@@ -317,6 +317,24 @@ moved here unchanged from the Tinta Office fork of PdfCraft (`StDenis1980/pdfcra
 are AI-assisted with Claude Code and written from the plain meaning of the English; rows the shared
 `common.tsv` already has were left out. No native-speaker review is recorded yet.
 
+## European Portuguese and Valencian for PdfCraft and WordCraft (Tinta Office fork)
+
+Denys Mishchenko (@StDenis1980) contributed the `pt-pt` (Português (Portugal)) and `ca-valencia`
+(Valencià) catalogs: `common.tsv`, `pdfcraft.tsv` and `wordcraft.tsv` in each, for the Tinta Office
+forks of PdfCraft and WordCraft (2026-12). They are AI-generated with Claude Code and **not reviewed
+by a native speaker**:
+
+- `pt-pt` was converted from this repository's own `pt-br` catalogs (the credits of `pt-br` above
+  apply to the wording it keeps) by a rule-based script for European Portuguese under the 1990
+  spelling agreement (for example ficheiro, guardar, ecrã, eliminar, utilizador, palavra-passe,
+  "A guardar…" for progress text, an article before possessives), then spot-checked by the AI.
+- `ca-valencia` was converted from this repository's own `ca` catalogs (credits above) by a
+  rule-based script for the Valencian standard (for example este/esta, meua/seua, guardar for desar,
+  inchoative -ix forms such as afig, inserix, suprimix, eixir, hui, xicotet, anglés).
+
+Both follow the meaning of the English source; no other product's localisation was consulted.
+Corrections from Portuguese and Valencian speakers are welcome.
+
 ## PhotoCraft: freeze top-up at `2772ac1e77ee612479c636557e28b4128849bfbc`
 
 PhotoCraft #11490 (@Raghav2012Code) adds 13 crop-options-bar strings to all 34
