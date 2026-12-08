@@ -205,6 +205,9 @@ msgstr "ღილაკი"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "სუფთა ოთახის მეთოდით შექმნილი, ღია კოდის PDF აპლიკაცია, დაწერილი Rust-ზე. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr ""
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr ""
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "სკრიპტი"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "ნაკადი LZW შეკუმშვას იყენებს"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "შეჯამება ცხრილის დანიშნულებასა და განლაგებას აღწერს. დაამატეთ Summary ატრიბუტი თითოეულ ცხრილს."
@@ -434,6 +479,9 @@ msgid "Accept"
 msgstr ""
 
 msgid "Accept entire page"
+msgstr ""
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
 msgstr ""
 
 msgid "Accepted"
@@ -498,6 +546,9 @@ msgstr "რეალური ზომა"
 
 msgid "Actual text"
 msgstr "ფაქტობრივი ტექსტი"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr ""
@@ -725,7 +776,7 @@ msgid "Add search index"
 msgstr "საძიებო ინდექსის დამატება"
 
 msgid "Add searchable text"
-msgstr ""
+msgstr "საძიებო ტექსტის დამატება"
 
 msgid "Add signature"
 msgstr "ხელმოწერის დამატება"
@@ -857,7 +908,7 @@ msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's wind
 msgstr ""
 
 msgid "AI Assistant"
-msgstr ""
+msgstr "AI ასისტენტი"
 
 msgid "AI assistant"
 msgstr "AI ასისტენტი"
@@ -944,7 +995,7 @@ msgid "Already trusted"
 msgstr ""
 
 msgid "Also"
-msgstr ""
+msgstr "ასევე"
 
 msgid "Also recognize pages that already have text"
 msgstr "იმ გვერდების ამოცნობაც, რომლებსაც უკვე აქვს ტექსტი"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1040,7 +1094,7 @@ msgid "Animation that flashes can cause seizures. Check scripts and media for fl
 msgstr "მოციმციმე ანიმაციამ შეიძლება გულყრა გამოიწვიოს. შეამოწმეთ სკრიპტები და მედია ციმციმზე."
 
 msgid "Annotation"
-msgstr ""
+msgstr "ანოტაცია"
 
 msgid "Annotations inside the trim"
 msgstr ""
@@ -1239,7 +1293,7 @@ msgid "Attachments"
 msgstr "დანართები"
 
 msgid "Attachments panel"
-msgstr ""
+msgstr "დანართების პანელი"
 
 msgid "Attachments Panel and Page"
 msgstr "დანართების პანელი და გვერდი"
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "შავი თეთრზე"
 
@@ -1448,7 +1505,7 @@ msgid "Bookmarks are present in large documents"
 msgstr "დიდ დოკუმენტებში სანიშნეები არის"
 
 msgid "Bookmarks panel"
-msgstr ""
+msgstr "სანიშნეების პანელი"
 
 msgid "Bookmarks Panel and Page"
 msgstr "სანიშნეების პანელი და გვერდი"
@@ -1507,6 +1564,9 @@ msgstr "საკუთარი მოდელის გამოყენე�
 msgid "Browser's print dialog"
 msgstr "ბრაუზერის ბეჭდვის დიალოგი"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "ბურთულებიანი სია"
 
@@ -1527,6 +1587,9 @@ msgstr "ღილაკის სტილი:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "ერთნაირი სახელისა და მნიშვნელობის ღილაკები ერთად მოინიშნება"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr ""
@@ -1565,6 +1628,9 @@ msgid "Cancel caption placement"
 msgstr ""
 
 msgid "Cancel drawing"
+msgstr ""
+
+msgid "Cancel re-read"
 msgstr ""
 
 msgid "Cancel reverse sides"
@@ -1622,7 +1688,7 @@ msgid "Centre points"
 msgstr ""
 
 msgid "Certificate"
-msgstr ""
+msgstr "სერტიფიკატი"
 
 msgid "Certificate authority"
 msgstr "სერტიფიცირების ორგანო"
@@ -1782,6 +1848,9 @@ msgstr "ხელმისაწვდომობის შემოწმე�
 
 msgid "Check for accessibility…"
 msgstr "ხელმისაწვდომობის შემოწმება…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "განახლებების შემოწმება…"
@@ -2132,7 +2201,7 @@ msgid "Close Window"
 msgstr ""
 
 msgid "Close window"
-msgstr ""
+msgstr "ფანჯრის დახურვა"
 
 msgid "Closed arrow"
 msgstr "დახურული ისარი"
@@ -2144,7 +2213,7 @@ msgid "CloudSigner (mSzafir) is found by itself when it is installed: start it a
 msgstr ""
 
 msgid "CMYK"
-msgstr ""
+msgstr "CMYK"
 
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
@@ -2212,11 +2281,17 @@ msgstr "სვეტების სიგანეები"
 msgid "Column {n}"
 msgstr "სვეტი {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "უჯრებად დაყოფა:"
 
 msgid "Comb of characters"
 msgstr "სიმბოლოების უჯრებად დაყოფა"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "ფაილების გაერთიანება"
@@ -2303,7 +2378,7 @@ msgid "Common scales"
 msgstr "გავრცელებული მასშტაბები"
 
 msgid "Compact"
-msgstr ""
+msgstr "კომპაქტური"
 
 msgid "Compact Home (tools and recent files only)"
 msgstr ""
@@ -2318,13 +2393,13 @@ msgid "Compare files…"
 msgstr "ფაილების შედარება…"
 
 msgid "Compare panel"
-msgstr ""
+msgstr "შედარების პანელი"
 
 msgid "Compare this file with an older version: Compare files… in All tools."
 msgstr "შეადარეთ ეს ფაილი ძველ ვერსიას: ფაილების შედარება… — ყველა ხელსაწყოში."
 
 msgid "Complete"
-msgstr ""
+msgstr "მზადაა"
 
 msgid "Completed"
 msgstr "დასრულებული"
@@ -2417,7 +2492,7 @@ msgid "Convert colors"
 msgstr "ფერების გარდაქმნა"
 
 msgid "Convert colours"
-msgstr ""
+msgstr "ფერების გარდაქმნა"
 
 msgid "Convert colours…"
 msgstr ""
@@ -2426,7 +2501,7 @@ msgid "Convert mode"
 msgstr ""
 
 msgid "Convert to"
-msgstr ""
+msgstr "გარდაქმნა:"
 
 msgid "Convert to PDF and email…"
 msgstr ""
@@ -2480,7 +2555,7 @@ msgid "Copy a text box or an image first"
 msgstr ""
 
 msgid "Copy comment"
-msgstr ""
+msgstr "კომენტარის კოპირება"
 
 msgid "Copy comments"
 msgstr ""
@@ -2762,7 +2837,7 @@ msgid "Create Link…"
 msgstr "ბმულის შექმნა…"
 
 msgid "Create PDF"
-msgstr ""
+msgstr "PDF-ის შექმნა"
 
 msgid "Create PDF Comment Summary"
 msgstr "PDF-ის კომენტარების შეჯამების შექმნა"
@@ -2833,6 +2908,9 @@ msgstr "შემქმნელი აპლიკაცია"
 msgid "Credit Cards"
 msgstr "საკრედიტო ბარათები"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "CRL-ების ხელმოწერა"
 
@@ -2877,6 +2955,9 @@ msgid "Cursor Coordinates"
 msgstr ""
 
 msgid "Cursor coordinates"
+msgstr "კურსორის კოორდინატები"
+
+msgid "Custom calculation script:"
 msgstr ""
 
 msgid "Custom Color"
@@ -3059,7 +3140,7 @@ msgid "Delete comment"
 msgstr "კომენტარის წაშლა"
 
 msgid "Delete comments"
-msgstr ""
+msgstr "კომენტარების წაშლა"
 
 msgid "Delete content"
 msgstr "შიგთავსის წაშლა"
@@ -3095,7 +3176,7 @@ msgid "Delete measurement"
 msgstr ""
 
 msgid "Delete object"
-msgstr ""
+msgstr "ობიექტის წაშლა"
 
 msgid "Delete objects"
 msgstr ""
@@ -3155,7 +3236,7 @@ msgid "Delete {o}"
 msgstr "{o}-ის წაშლა"
 
 msgid "Deleted page"
-msgstr ""
+msgstr "წაშლილი გვერდი"
 
 msgid "Denoise"
 msgstr ""
@@ -3195,6 +3276,12 @@ msgstr "ნაპოვნია 1 ფორმის ველი"
 
 msgid "Detected {n} form fields"
 msgstr "ნაპოვნია ფორმის ველები: {n}"
+
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
 
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "გამოყენებულია მოწყობილობის ფერი, მაგრამ PDF/A გამოტანის პროფილი არ არის"
@@ -3273,6 +3360,12 @@ msgstr "გვერდების ჩაშენებული ესკი�
 
 msgid "Discard embedded print settings"
 msgstr "ჩაშენებული ბეჭდვის პარამეტრების მოშორება"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "დამალული შრეების შიგთავსის მოშორება"
@@ -3404,7 +3497,7 @@ msgid "Document structure provides a logical reading order"
 msgstr "დოკუმენტის სტრუქტურა კითხვის ლოგიკურ რიგს უზრუნველყოფს"
 
 msgid "Document timestamp"
-msgstr ""
+msgstr "დოკუმენტის დროის შტამპი"
 
 msgid "Document title is showing in title bar"
 msgstr "დოკუმენტის სათაური სათაურის ზოლში ჩანს"
@@ -3422,7 +3515,7 @@ msgid "Does not match what was signed"
 msgstr ""
 
 msgid "Domain"
-msgstr ""
+msgstr "დომენი"
 
 msgid "Don't ask again"
 msgstr ""
@@ -3605,7 +3698,7 @@ msgid "Dropdown Properties"
 msgstr "ჩამოსაშლელი სიის თვისებები"
 
 msgid "Duplex"
-msgstr ""
+msgstr "ორმხრივი ბეჭდვა"
 
 msgid "Duplex is not offered."
 msgstr ""
@@ -3641,7 +3734,7 @@ msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "დინამიკური XFA ფორმა, განლაგებული მისი შაბლონიდან: {pages}, {fields}."
 
 msgid "Dynamic zoom"
-msgstr ""
+msgstr "დინამიკური მასშტაბი"
 
 msgid "E-Sign"
 msgstr "ელ-ხელმოწერა"
@@ -3713,6 +3806,9 @@ msgstr "PDF-ის რედაქტირება"
 msgid "Edit Action"
 msgstr "ქმედების რედაქტირება"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "კომენტარის რედაქტირება"
 
@@ -3721,6 +3817,9 @@ msgstr ""
 
 msgid "Edit content"
 msgstr "შიგთავსის რედაქტირება"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "დოკუმენტის JavaScript-ის რედაქტირება"
@@ -3741,7 +3840,7 @@ msgid "Edit measurement viewport"
 msgstr ""
 
 msgid "Edit mode"
-msgstr ""
+msgstr "რედაქტირების რეჟიმი"
 
 msgid "Edit script of {name}"
 msgstr "{name}-ის სკრიპტის რედაქტირება"
@@ -3834,6 +3933,9 @@ msgstr "საბოლოო სუბიექტი"
 msgid "Endpoints"
 msgstr "ბოლო წერტილები"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr ""
 
@@ -3919,11 +4021,14 @@ msgid "Erase drawings"
 msgstr "ნახაზების წაშლა"
 
 msgid "Errors"
-msgstr ""
+msgstr "შეცდომები"
 
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr ""
@@ -3989,7 +4094,7 @@ msgid "Execute a menu item"
 msgstr "მენიუს ბრძანების შესრულება"
 
 msgid "Executive"
-msgstr ""
+msgstr "Executive"
 
 msgid "Expand all"
 msgstr "ყველას ჩამოშლა"
@@ -4082,7 +4187,7 @@ msgid "Export to EPUB…"
 msgstr ""
 
 msgid "Export to Excel"
-msgstr ""
+msgstr "Excel-ში ექსპორტირება"
 
 msgid "Export to Excel…"
 msgstr ""
@@ -4194,7 +4299,7 @@ msgid "Fast"
 msgstr "სწრაფი"
 
 msgid "Fast Web View"
-msgstr ""
+msgstr "ვებში სწრაფი ნახვა"
 
 msgid "February"
 msgstr "თებერვალი"
@@ -4258,7 +4363,7 @@ msgid "Field value is not validated"
 msgstr "ველის მნიშვნელობა არ მოწმდება"
 
 msgid "Field: {field}"
-msgstr ""
+msgstr "ველი: {field}"
 
 msgid "Field: {field} on page {p}"
 msgstr "ველი: {field}, გვერდი {p}"
@@ -4381,7 +4486,7 @@ msgid "Fill in {name}"
 msgstr "{name}-ის შევსება"
 
 msgid "Fill opacity"
-msgstr ""
+msgstr "შევსების გაუმჭვირვალობა"
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "ფორმის ველების შევსება და არსებული ხელმოწერის ველების ხელმოწერა"
@@ -4456,7 +4561,7 @@ msgid "First / last page"
 msgstr "პირველი / ბოლო გვერდი"
 
 msgid "First page"
-msgstr ""
+msgstr "პირველი გვერდი"
 
 msgid "First row number"
 msgstr "პირველი სტრიქონის ნომერი"
@@ -4597,7 +4702,7 @@ msgid "Font colour:"
 msgstr "შრიფტის ფერი:"
 
 msgid "Font file"
-msgstr ""
+msgstr "შრიფტის ფაილი"
 
 msgid "Font size 0 uses automatic sizing."
 msgstr "შრიფტის ზომა 0 ავტომატურ ზომას იყენებს."
@@ -4852,6 +4957,9 @@ msgstr ""
 msgid "Full area"
 msgstr ""
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "სრულეკრანიანი რეჟიმი"
 
@@ -4883,7 +4991,7 @@ msgid "Get help, share feedback and follow development on Discord."
 msgstr "მიიღეთ დახმარება, გაგვიზიარეთ აზრი და ადევნეთ თვალი განვითარებას Discord-ზე."
 
 msgid "Go"
-msgstr ""
+msgstr "გადასვლა"
 
 msgid "Go to a page view"
 msgstr "გვერდის ხედზე გადასვლა"
@@ -4970,7 +5078,7 @@ msgid "Hand (H)"
 msgstr "ხელი (H)"
 
 msgid "Hand tool"
-msgstr ""
+msgstr "ხელის ხელსაწყო"
 
 msgid "Handwriting requires upright horizontal lines in one text column. Columns, tables and marginal notes are not supported."
 msgstr ""
@@ -5192,6 +5300,9 @@ msgstr "გამოსახულებები და ტექსტი (PD
 msgid "Images on dark pages"
 msgstr ""
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5258,6 +5369,9 @@ msgstr "შეწევა"
 msgid "Information"
 msgstr "ინფორმაცია"
 
+msgid "Inherit Zoom"
+msgstr ""
+
 msgid "Initial View"
 msgstr "საწყისი ხედი"
 
@@ -5271,7 +5385,7 @@ msgid "Initials {n}"
 msgstr ""
 
 msgid "Ink"
-msgstr ""
+msgstr "მელანი"
 
 msgid "Ink sensitivity"
 msgstr "მელნის მგრძნობელობა"
@@ -5376,7 +5490,7 @@ msgid "Installed version: {v}"
 msgstr ""
 
 msgid "Instruction"
-msgstr ""
+msgstr "ინსტრუქცია"
 
 msgid "Integrity"
 msgstr ""
@@ -5389,7 +5503,7 @@ msgid "Intended usage"
 msgstr "დანიშნულება"
 
 msgid "Intent"
-msgstr ""
+msgstr "დანიშნულება"
 
 msgid "Interactive JavaScript menus require the desktop application"
 msgstr ""
@@ -5569,7 +5683,7 @@ msgid "June"
 msgstr "ივნისი"
 
 msgid "Keep"
-msgstr ""
+msgstr "შენარჩუნება"
 
 msgid "Keep all images"
 msgstr ""
@@ -5663,7 +5777,7 @@ msgid "Larger pages"
 msgstr "უფრო დიდი გვერდები"
 
 msgid "Larger text"
-msgstr ""
+msgstr "უფრო დიდი ტექსტი"
 
 msgid "Larger than 512 MiB"
 msgstr ""
@@ -5693,7 +5807,7 @@ msgid "Layers (optional content) need PDF 1.5, newer than {} allows"
 msgstr ""
 
 msgid "Layers panel"
-msgstr ""
+msgstr "შრეების პანელი"
 
 msgid "Layers Panel and Page"
 msgstr "შრეების პანელი და გვერდი"
@@ -5902,11 +6016,14 @@ msgstr ""
 msgid "Lock your signature into the page?"
 msgstr ""
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "კითხვის ლოგიკური რიგი"
 
 msgid "Logo"
-msgstr ""
+msgstr "ლოგო"
 
 msgid "Logo and name"
 msgstr ""
@@ -6069,7 +6186,7 @@ msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
 
 msgid "Marks"
-msgstr ""
+msgstr "ნიშნები"
 
 msgid "Marks do not remove content. Select Redact all, then save."
 msgstr ""
@@ -6176,6 +6293,12 @@ msgstr "მონაცემთა ფაილების გაერთი�
 
 msgid "metadata"
 msgstr "მეტამონაცემები"
+
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
 
 msgid "Metres"
 msgstr ""
@@ -6352,6 +6475,9 @@ msgstr "აწევა"
 msgid "Moved page"
 msgstr ""
 
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
+
 msgid "Moves only what must move"
 msgstr "გადაადგილდება მხოლოდ ის, რაც აუცილებელია"
 
@@ -6428,7 +6554,7 @@ msgid "Nested alternate text"
 msgstr "ჩადგმული ალტერნატიული ტექსტი"
 
 msgid "Network"
-msgstr ""
+msgstr "ქსელი"
 
 msgid "Network address"
 msgstr ""
@@ -6700,6 +6826,9 @@ msgstr ""
 msgid "No preview"
 msgstr "გადახედვა არ არის"
 
+msgid "No printers match."
+msgstr ""
+
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "პრინტერები ვერ მოიძებნა. შეამოწმეთ, რომ პრინტერი დაინსტალირებულია და ბეჭდვის რიგის სერვისი გაშვებულია, შემდეგ კვლავ გახსენით „დაბეჭდვა“."
 
@@ -6843,7 +6972,7 @@ msgid "not allowed directly inside {in}"
 msgstr ""
 
 msgid "Not checked"
-msgstr ""
+msgstr "არ შემოწმებულა"
 
 msgid "Not confirmed by the printer"
 msgstr ""
@@ -6906,7 +7035,7 @@ msgid "Note"
 msgstr "შენიშვნა"
 
 msgid "Nothing"
-msgstr ""
+msgstr "არაფერი"
 
 msgid "nothing in the file matches this document"
 msgstr "ფაილში არაფერი შეესაბამება ამ დოკუმენტს"
@@ -7002,7 +7131,7 @@ msgid "Off, a document's request to open in Full Screen mode is ignored. You can
 msgstr ""
 
 msgid "Office documents"
-msgstr ""
+msgstr "Office-ის დოკუმენტები"
 
 msgid "Offset from centre"
 msgstr "წანაცვლება ცენტრიდან"
@@ -7096,6 +7225,9 @@ msgid "Only the page content changes: links, comments, form fields and bookmarks
 msgstr "იცვლება მხოლოდ გვერდის შიგთავსი: ორიგინალ გვერდებზე ბმულები, კომენტარები, ფორმის ველები და სანიშნეები რჩება."
 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
+msgstr ""
+
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
 msgstr ""
 
 msgid "Open a document first"
@@ -7200,6 +7332,9 @@ msgstr "გახსენით, რომ ნახოთ, რას მოი
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr ""
 
@@ -7265,6 +7400,12 @@ msgstr "ოპტიმიზაცია… იდენტური ობი�
 
 msgid "Optimizing… merging image fragments"
 msgstr "ოპტიმიზაცია… გამოსახულების ფრაგმენტების გაერთიანება"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "ოპტიმიზაცია… მომხმარებლის მონაცემების მოშორება"
@@ -7405,7 +7546,7 @@ msgid "Page grid"
 msgstr "გვერდების ბადე"
 
 msgid "Page information"
-msgstr ""
+msgstr "გვერდის ინფორმაცია"
 
 msgid "Page labels"
 msgstr "გვერდის ჭდეები"
@@ -7449,6 +7590,12 @@ msgstr "გვერდების დიაპაზონი"
 msgid "Page Range Options"
 msgstr "გვერდების დიაპაზონის პარამეტრები"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "გვერდის ზომა"
 
@@ -7462,7 +7609,7 @@ msgid "Page thumbnails"
 msgstr "გვერდების ესკიზები"
 
 msgid "Page thumbnails panel"
-msgstr ""
+msgstr "გვერდების ესკიზების პანელი"
 
 msgid "Page tools"
 msgstr "გვერდების ხელსაწყოები"
@@ -7507,7 +7654,7 @@ msgid "Page {page} holds more content than PdfCraft can read: part of it isn't d
 msgstr ""
 
 msgid "Page {p}"
-msgstr ""
+msgstr "გვერდი {p}"
 
 msgid "Page {p} doesn't tab in structure order"
 msgstr "გვერდზე {p} Tab-ით გადასვლა სტრუქტურის რიგს არ მიჰყვება"
@@ -7542,8 +7689,14 @@ msgstr "გვერდი {p}: {n} არატეგირებული შ�
 msgid "Page {p}: {n} untagged content items"
 msgstr "გვერდი {p}: {n} არატეგირებული შიგთავსის ელემენტი"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "გვერდს {} დამატებითი ქმედებები აქვს"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr ""
@@ -7665,6 +7818,9 @@ msgstr "ჩასმა შემდეგ"
 msgid "Paste an OpenRouter key"
 msgstr ""
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr ""
 
@@ -7696,7 +7852,7 @@ msgid "Pause reading"
 msgstr ""
 
 msgid "Paused"
-msgstr ""
+msgstr "შეჩერებულია"
 
 msgid "Paused (page {page})"
 msgstr ""
@@ -7779,8 +7935,14 @@ msgstr ""
 msgid "PdfCraft {v} is available."
 msgstr "ხელმისაწვდომია PdfCraft {v}."
 
-msgid "PdfCraft's own"
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
 msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
+
+msgid "PdfCraft's own"
+msgstr "PdfCraft-ის საკუთარი"
 
 msgid "People may need more time to respond. Check that nothing has a time limit."
 msgstr "ადამიანებს პასუხისთვის შეიძლება მეტი დრო დასჭირდეთ. შეამოწმეთ, რომ არაფერს აქვს დროის ლიმიტი."
@@ -7822,7 +7984,7 @@ msgid "Pictures too"
 msgstr ""
 
 msgid "PIN"
-msgstr ""
+msgstr "PIN"
 
 msgid "Pin"
 msgstr "მიმაგრება"
@@ -7965,6 +8127,9 @@ msgstr "გავრცელებისთვის მომზადებ�
 msgid "Prepare for distribution…"
 msgstr "გავრცელებისთვის მომზადება…"
 
+msgid "Prepare grouped text"
+msgstr ""
+
 msgid "Preparing form detection…"
 msgstr ""
 
@@ -8086,7 +8251,7 @@ msgid "Printer default"
 msgstr "პრინტერის ნაგულისხმევი"
 
 msgid "printer marks"
-msgstr ""
+msgstr "საბეჭდი ნიშნები"
 
 msgid "Printer marks added"
 msgstr ""
@@ -8158,10 +8323,10 @@ msgid "Protected: the combined file won't keep its security settings"
 msgstr "დაცული: გაერთიანებული ფაილი მის უსაფრთხოების პარამეტრებს არ შეინარჩუნებს"
 
 msgid "Provider"
-msgstr ""
+msgstr "მომწოდებელი"
 
 msgid "Public domain"
-msgstr ""
+msgstr "საზოგადოებრივი საკუთრება"
 
 msgid "Public key"
 msgstr "საჯარო გასაღები"
@@ -8180,7 +8345,7 @@ msgid "PushButton"
 msgstr "PushButton"
 
 msgid "Quality:"
-msgstr ""
+msgstr "ხარისხი:"
 
 msgid "Quantity"
 msgstr ""
@@ -8195,7 +8360,7 @@ msgid "Quirks"
 msgstr ""
 
 msgid "Quit"
-msgstr ""
+msgstr "გასვლა"
 
 msgid "Quit PdfCraft"
 msgstr ""
@@ -8219,7 +8384,7 @@ msgid "RAM {gb} GB"
 msgstr ""
 
 msgid "Rating"
-msgstr ""
+msgstr "შეფასება"
 
 msgid "Raw:"
 msgstr ""
@@ -8231,6 +8396,12 @@ msgid "Re-OCR entire page"
 msgstr ""
 
 msgid "Re-OCR this region"
+msgstr ""
+
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
 msgstr ""
 
 msgid "Re-type Password"
@@ -8252,7 +8423,7 @@ msgid "Read Out Loud"
 msgstr ""
 
 msgid "Read out loud"
-msgstr ""
+msgstr "ხმამაღლა წაკითხვა"
 
 msgid "Read Out Loud ({key})"
 msgstr ""
@@ -8288,6 +8459,9 @@ msgid "Reading Preferences"
 msgstr ""
 
 msgid "Reading preferences…"
+msgstr ""
+
+msgid "Reading the drawing for snapping…"
 msgstr ""
 
 msgid "Reading the printer's settings…"
@@ -8333,7 +8507,7 @@ msgid "Recent files to keep"
 msgstr "ბოლოს გახსნილი ფაილების რაოდენობა"
 
 msgid "Recipients"
-msgstr ""
+msgstr "მიმღებები"
 
 msgid "Recognize scanned text automatically"
 msgstr ""
@@ -8441,7 +8615,7 @@ msgid "Redo {action}"
 msgstr "ხელახლა შესრულება: {action}"
 
 msgid "Reduce"
-msgstr ""
+msgstr "შემცირება"
 
 msgid "Reduce & Optimize"
 msgstr ""
@@ -8596,6 +8770,9 @@ msgstr "დაფარვის ნიშნების მოხსნა"
 msgid "Remove saved {what}"
 msgstr "შენახული {what} წაშლა"
 
+msgid "Remove scan speckle"
+msgstr ""
+
 msgid "Remove security"
 msgstr "დაცვის მოხსნა"
 
@@ -8639,7 +8816,7 @@ msgid "Remove watermark"
 msgstr "ჭვირნიშნის წაშლა"
 
 msgid "Remove white margins"
-msgstr ""
+msgstr "თეთრი ველების მოცილება"
 
 msgid "Remove white margins is already running"
 msgstr ""
@@ -8741,7 +8918,7 @@ msgid "Replace ({key})"
 msgstr ""
 
 msgid "Replace all"
-msgstr ""
+msgstr "ყველას ჩანაცვლება"
 
 msgid "Replace document colours"
 msgstr "დოკუმენტის ფერების ჩანაცვლება"
@@ -8775,7 +8952,7 @@ msgid "Replace this document's guides with the set's, to move and change them"
 msgstr ""
 
 msgid "Replace with"
-msgstr ""
+msgstr "ჩანაცვლება:"
 
 msgid "Replace XMP metadata"
 msgstr ""
@@ -8893,7 +9070,7 @@ msgid "Retain existing"
 msgstr "არსებულის შენარჩუნება"
 
 msgid "Retry"
-msgstr ""
+msgstr "ხელახლა ცდა"
 
 msgid "Return to document"
 msgstr ""
@@ -8986,7 +9163,7 @@ msgid "Right-to-left page order in two-page view"
 msgstr ""
 
 msgid "Right-to-left text"
-msgstr ""
+msgstr "ტექსტი მარჯვნიდან მარცხნივ"
 
 msgid "Role map"
 msgstr ""
@@ -9004,7 +9181,7 @@ msgid "Rotate clockwise"
 msgstr "შემობრუნება საათის ისრის მიმართულებით"
 
 msgid "Rotate comment"
-msgstr ""
+msgstr "კომენტარის შემობრუნება"
 
 msgid "Rotate corner {n}"
 msgstr ""
@@ -9122,7 +9299,7 @@ msgid "Safety margin (pt)"
 msgstr ""
 
 msgid "Same as interface"
-msgstr ""
+msgstr "როგორც ინტერფეისში"
 
 msgid "Same as interface ({language})"
 msgstr "როგორც ინტერფეისში ({language})"
@@ -9344,7 +9521,7 @@ msgid "Saves the guides, the unit and, if ticked, the grid as one set: a text fi
 msgstr ""
 
 msgid "Saving"
-msgstr ""
+msgstr "შენახვა"
 
 msgid "Saving… {pct}%"
 msgstr ""
@@ -9410,13 +9587,13 @@ msgid "Scanned pages need OCR. Reading order follows extracted page text."
 msgstr ""
 
 msgid "scanned text"
-msgstr ""
+msgstr "სკანირებული ტექსტი"
 
 msgid "Scanned text detected"
 msgstr ""
 
 msgid "Scanner"
-msgstr ""
+msgstr "სკანერი"
 
 msgid "Scanner settings"
 msgstr ""
@@ -9503,7 +9680,7 @@ msgid "Scroll tabs right"
 msgstr "ჩანართების მარჯვნივ გადახვევა"
 
 msgid "Scroll the page"
-msgstr ""
+msgstr "გვერდის გადახვევა"
 
 msgid "Search a folder"
 msgstr ""
@@ -9521,6 +9698,9 @@ msgid "Search complete."
 msgstr ""
 
 msgid "Search panel"
+msgstr "ძიების პანელი"
+
+msgid "Search printers"
 msgstr ""
 
 msgid "Search results"
@@ -9539,7 +9719,7 @@ msgid "Search tools…"
 msgstr "ხელსაწყოების ძიება…"
 
 msgid "Searchable Image"
-msgstr ""
+msgstr "საძიებო გამოსახულება"
 
 msgid "Searchable Image (Exact)"
 msgstr "საძიებო გამოსახულება (ზუსტი)"
@@ -9560,7 +9740,7 @@ msgid "Search…"
 msgstr "ძიება…"
 
 msgid "Secured"
-msgstr ""
+msgstr "დაცული"
 
 msgid "Security handler"
 msgstr ""
@@ -9656,7 +9836,7 @@ msgid "Select Tool"
 msgstr "მონიშვნის ხელსაწყო"
 
 msgid "Select tool"
-msgstr ""
+msgstr "მონიშვნის ხელსაწყო"
 
 msgid "Select tools to display on your Home page for quick access."
 msgstr "აირჩიეთ ხელსაწყოები, რომლებიც სწრაფი წვდომისთვის საწყის ეკრანზე გამოჩნდება."
@@ -9682,6 +9862,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "თვითხელმოწერილი"
 
@@ -9690,7 +9873,7 @@ msgid "Self-signed"
 msgstr "თვითხელმოწერილი"
 
 msgid "Send"
-msgstr ""
+msgstr "გაგზავნა"
 
 msgid "Send backward"
 msgstr "უკან გადატანა"
@@ -9746,11 +9929,14 @@ msgstr ""
 msgid "Separating page {n}…"
 msgstr ""
 
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
+
 msgid "Separator style:"
 msgstr "გამყოფის სტილი:"
 
 msgid "Sepia"
-msgstr ""
+msgstr "სეპია"
 
 msgid "Sepia night"
 msgstr ""
@@ -9770,7 +9956,7 @@ msgid "Serial number"
 msgstr "სერიული ნომერი"
 
 msgid "Service"
-msgstr ""
+msgstr "სერვისი"
 
 msgid "Service address"
 msgstr ""
@@ -9889,7 +10075,7 @@ msgid "Sheet {s} of {n}"
 msgstr "ფურცელი {s} / {n}"
 
 msgid "Sheets"
-msgstr ""
+msgstr "ფურცლები"
 
 msgid "Sheets printed: {done} of {total}"
 msgstr ""
@@ -9935,7 +10121,7 @@ msgid "Show all comments"
 msgstr "ყველა კომენტარის ჩვენება"
 
 msgid "Show art, trim and bleed boxes"
-msgstr ""
+msgstr "შიგთავსის, საბოლოო ზომისა და ჭრისპირა არის ჩარჩოების ჩვენება"
 
 msgid "Show certificate…"
 msgstr "სერტიფიკატის ჩვენება…"
@@ -9980,7 +10166,7 @@ msgid "Show less"
 msgstr "ნაკლების ჩვენება"
 
 msgid "Show line weights"
-msgstr ""
+msgstr "ხაზების სისქის ჩვენება"
 
 msgid "Show on other pages too"
 msgstr ""
@@ -10005,6 +10191,9 @@ msgstr "პაროლის ჩვენება"
 
 msgid "Show Report"
 msgstr "ანგარიშის ჩვენება"
+
+msgid "Show tab numbers"
+msgstr ""
 
 msgid "Show template {name}"
 msgstr ""
@@ -10040,7 +10229,7 @@ msgid "Show {n} more"
 msgstr "კიდევ {n}-ის ჩვენება"
 
 msgid "Show/Hide"
-msgstr ""
+msgstr "ჩვენება/დამალვა"
 
 msgid "Showing the first 2,000 results — more matches may exist."
 msgstr ""
@@ -10121,7 +10310,7 @@ msgid "Signature panel"
 msgstr "ხელმოწერის პანელი"
 
 msgid "Signature valid"
-msgstr ""
+msgstr "ხელმოწერა ვალიდურია"
 
 msgid "Signature validity is unknown"
 msgstr "ხელმოწერის ვალიდურობა უცნობია"
@@ -10178,7 +10367,7 @@ msgid "Signer's name"
 msgstr "ხელმომწერის სახელი"
 
 msgid "Signers"
-msgstr ""
+msgstr "ხელმომწერები"
 
 msgid "Signing"
 msgstr ""
@@ -10237,6 +10426,9 @@ msgstr "ერთი გვერდი, უწყვეტი"
 msgid "Single word or phrase"
 msgstr "ერთი სიტყვა ან ფრაზა"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr ""
 
@@ -10278,7 +10470,7 @@ msgid "Snap"
 msgstr ""
 
 msgid "Snap targets"
-msgstr ""
+msgstr "მიბმის სამიზნეები"
 
 msgid "Snap to drawing"
 msgstr "ნახაზზე მიბმა"
@@ -10321,6 +10513,9 @@ msgstr "ზოგიერთი სანიშნე აქ არ ჩან�
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "ზოგიერთი შიგთავსის საიმედოდ კლასიფიცირება ვერ მოხერხდა და ის დათვლაში დარჩა."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "ზოგი დასახელება შესრულებისას იქმნება"
@@ -10442,7 +10637,7 @@ msgstr "შტამპები"
 
 msgctxt "document scrollbar width"
 msgid "Standard"
-msgstr ""
+msgstr "სტანდარტული"
 
 msgid "Standard (96 ppi)"
 msgstr ""
@@ -10514,10 +10709,16 @@ msgstr ""
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr ""
 
 msgid "Straighten skewed scans"
+msgstr ""
+
+msgid "Straighten skewed text lines"
 msgstr ""
 
 msgid "Straighten the page"
@@ -10536,7 +10737,7 @@ msgid "String length (0 turns it off)"
 msgstr ""
 
 msgid "Stroke colour"
-msgstr ""
+msgstr "კონტურის ფერი"
 
 msgid "Strong"
 msgstr "ძლიერი"
@@ -10604,7 +10805,7 @@ msgid "Surfaces"
 msgstr ""
 
 msgid "Swap width and height"
-msgstr ""
+msgstr "სიგანისა და სიმაღლის გაცვლა"
 
 msgid "Switch light / dark theme"
 msgstr "ღია / ბნელი თემის გადართვა"
@@ -10628,7 +10829,7 @@ msgid "System default"
 msgstr ""
 
 msgid "System font"
-msgstr ""
+msgstr "სისტემის შრიფტი"
 
 msgid "System print dialog…"
 msgstr ""
@@ -10726,6 +10927,9 @@ msgstr ""
 msgid "Task"
 msgstr ""
 
+msgid "Tesseract"
+msgstr ""
+
 msgid "Test voice"
 msgstr ""
 
@@ -10751,7 +10955,7 @@ msgid "Text Color:"
 msgstr "ტექსტის ფერი:"
 
 msgid "Text direction"
-msgstr ""
+msgstr "ტექსტის მიმართულება"
 
 msgid "Text editing line"
 msgstr "ტექსტის რედაქტირების სტრიქონი"
@@ -10808,10 +11012,10 @@ msgid "Text recognition isn't installed: its models are missing (run `cargo xtas
 msgstr "ტექსტის ამოცნობა დაყენებული არ არის: მისი მოდელები აკლია (გაუშვით `cargo xtask models` ან მიუთითეთ PDFCRAFT_MODELS)."
 
 msgid "Text rendering"
-msgstr ""
+msgstr "ტექსტის რენდერირება"
 
 msgid "Text style"
-msgstr ""
+msgstr "ტექსტის სტილი"
 
 msgid "Text to find"
 msgstr "მოსაძებნი ტექსტი"
@@ -10940,6 +11144,9 @@ msgstr ""
 msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10972,6 +11179,9 @@ msgstr "ფაილის არჩევისას დოკუმენტ�
 
 msgid "The document changed while you were editing field properties."
 msgstr "ველის თვისებების რედაქტირებისას დოკუმენტი შეიცვალა."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr ""
@@ -11147,7 +11357,16 @@ msgstr "ველი {name} აღარ არსებობს."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr ""
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11199,6 +11418,9 @@ msgid "The form's purpose and its fields (names, types, tab order)"
 msgstr ""
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
+msgstr ""
+
+msgid "The halftone for the colorant {} has no transfer function"
 msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
@@ -11474,10 +11696,16 @@ msgstr ""
 msgid "The provider's page didn't come back in time. Try again."
 msgstr ""
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr ""
 
 msgid "The re-read found no text; the existing words are unchanged"
+msgstr ""
+
+msgid "The re-read was cancelled; the words are unchanged"
 msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
@@ -11747,6 +11975,9 @@ msgstr ""
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "სტანდარტული შრიფტები ვერ ხატავს „{c}“-ს ({code}). ჯერჯერობით ტექსტად მხოლოდ დასავლეთევროპული სიმბოლოების დამატებაა შესაძლებელი."
 
@@ -11828,6 +12059,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11859,6 +12093,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "Windows-ის საცავის ციფრული ID-ების ჩამოთვლა ვერ მოხერხდა: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12212,7 +12470,13 @@ msgstr "ამ პრინტერის დრაივერი ორმხ
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "ეს მოთხოვნა დოკუმენტიდან მოდის და არა PdfCraft-იდან. პაროლი შეიყვანეთ მხოლოდ იმ შემთხვევაში, თუ ამ დოკუმენტს ენდობით."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
+msgstr ""
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
 msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
@@ -12336,7 +12600,7 @@ msgid "Tooltip:"
 msgstr "მინიშნება:"
 
 msgid "Top left"
-msgstr ""
+msgstr "ზედა მარცხენა"
 
 msgid "Top right"
 msgstr ""
@@ -12348,7 +12612,7 @@ msgid "Top-level bookmarks ({n})"
 msgstr "ზედა დონის სანიშნეები ({n})"
 
 msgid "Total area coverage"
-msgstr ""
+msgstr "ფართობის ჯამური დაფარვა"
 
 msgid "Touch and pen"
 msgstr ""
@@ -12390,7 +12654,7 @@ msgid "Trust selected ({n})"
 msgstr ""
 
 msgid "Try again"
-msgstr ""
+msgstr "ხელახლა ცდა"
 
 msgid "Try the form as people filling it in will see it"
 msgstr "ფორმის ნახვა ისე, როგორც შემვსები დაინახავს"
@@ -12403,6 +12667,12 @@ msgid "Turn JPEG XL images back into the JPEGs they were made from"
 msgstr ""
 
 msgid "Turn off continuous scrolling"
+msgstr ""
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
 msgstr ""
 
 msgid "Turn on continuous scrolling"
@@ -12524,7 +12794,7 @@ msgid "Unknown author"
 msgstr "უცნობი ავტორი"
 
 msgid "unknown signer"
-msgstr ""
+msgstr "უცნობი ხელმომწერი"
 
 msgid "Unlock comment"
 msgstr "კომენტარის განბლოკვა"
@@ -12614,13 +12884,13 @@ msgid "URL to submit to"
 msgstr "გაგზავნის URL"
 
 msgid "US Letter"
-msgstr ""
+msgstr "US Letter"
 
 msgid "US survey feet"
 msgstr ""
 
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 msgid "Use 72 DPI (one point per pixel)"
 msgstr "72 DPI-ის გამოყენება (ერთი პუნქტი პიქსელზე)"
@@ -12704,7 +12974,7 @@ msgid "Use the chosen engine's reading alone"
 msgstr ""
 
 msgid "Use the default"
-msgstr ""
+msgstr "ნაგულისხმევის გამოყენება"
 
 msgid "Use the default look"
 msgstr ""
@@ -12822,10 +13092,10 @@ msgid "Verify"
 msgstr "შემოწმება"
 
 msgid "Verify PDF/UA"
-msgstr ""
+msgstr "PDF/UA-ის შემოწმება"
 
 msgid "Verify PDF/X"
-msgstr ""
+msgstr "PDF/X-ის შემოწმება"
 
 msgid "Verify to see what the document needs."
 msgstr "შეამოწმეთ, რომ ნახოთ, რა სჭირდება დოკუმენტს."
@@ -12838,7 +13108,7 @@ msgid "Version {v}"
 msgstr "ვერსია {v}"
 
 msgid "Vertex"
-msgstr ""
+msgstr "წვერო"
 
 msgid "Vertex snapping"
 msgstr ""
@@ -12981,7 +13251,7 @@ msgstr "მხოლოდ მთლიანი სიტყვები"
 
 msgctxt "document scrollbar width"
 msgid "Wide"
-msgstr ""
+msgstr "ფართო"
 
 msgid "Widen the page to make room"
 msgstr ""
@@ -13062,7 +13332,7 @@ msgid "XML source"
 msgstr ""
 
 msgid "XMP metadata"
-msgstr ""
+msgstr "XMP მეტამონაცემები"
 
 msgid "Yellow on black"
 msgstr "ყვითელი შავზე"

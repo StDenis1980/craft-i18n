@@ -205,6 +205,9 @@ msgstr ""
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "用 Rust 从零编写的开源 PDF 应用。MIT OR Apache-2.0 许可。"
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "在标签左侧、标题栏通常显示的位置放一个徽标或名称：PdfCraft 自己的，或你公司的。"
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,7 +376,13 @@ msgstr "一个 PNG 或 SVG 文件。每次 PdfCraft 启动时都从此位置读�
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
+msgstr ""
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
 msgstr ""
 
 msgid "a second {} in its table"
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "数据流使用 LZW 压缩"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "摘要描述表格的用途和布局。请为每个表格添加 Summary 属性。"
@@ -435,6 +480,9 @@ msgstr "接受"
 
 msgid "Accept entire page"
 msgstr "接受整页"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "已接受"
@@ -498,6 +546,9 @@ msgstr "实际大小"
 
 msgid "Actual text"
 msgstr "实际文本"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "为每个文件添加书签"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr "黑白文档"
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "白底黑字"
 
@@ -1507,6 +1564,9 @@ msgstr "自备模型（默认关闭）"
 msgid "Browser's print dialog"
 msgstr "浏览器的打印对话框"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "项目符号列表"
 
@@ -1527,6 +1587,9 @@ msgstr "按钮样式："
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "同名同值的按钮一起选中"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "按标准设备公式转换;不应用配置文件。"
@@ -1566,6 +1629,9 @@ msgstr "取消标题放置"
 
 msgid "Cancel drawing"
 msgstr "取消绘制"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "取消背面扫描"
@@ -1782,6 +1848,9 @@ msgstr "无障碍检查"
 
 msgid "Check for accessibility…"
 msgstr "无障碍检查…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "检查更新…"
@@ -2211,11 +2280,17 @@ msgstr "列宽"
 msgid "Column {n}"
 msgstr "第 {n} 列"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "梳状（每格一字符），共"
 
 msgid "Comb of characters"
 msgstr "字符梳"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "合并文件"
@@ -2832,6 +2907,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "信用卡"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2877,6 +2955,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "光标坐标"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3193,6 +3274,12 @@ msgstr "检测到 1 个表单域"
 msgid "Detected {n} form fields"
 msgstr "检测到 {n} 个表单域"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "使用了设备颜色，但未设置 PDF/A 输出意图"
 
@@ -3270,6 +3357,12 @@ msgstr "丢弃嵌入的页面缩略图"
 
 msgid "Discard embedded print settings"
 msgstr "丢弃嵌入的打印设置"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "丢弃隐藏图层内容"
@@ -3709,6 +3802,9 @@ msgstr "编辑 PDF"
 msgid "Edit Action"
 msgstr "编辑操作"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "编辑注释"
 
@@ -3717,6 +3813,9 @@ msgstr "编辑内容"
 
 msgid "Edit content"
 msgstr "编辑内容"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "编辑文档 JavaScript"
@@ -3830,6 +3929,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "端点"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "引擎 · 策略"
 
@@ -3920,6 +4022,9 @@ msgstr "错误"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "预计大小：约 {size}"
@@ -4848,6 +4953,9 @@ msgstr "已扫描正面：{n}。请翻转整叠纸张，使最后一张在最上
 msgid "Full area"
 msgstr "整页"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "全屏模式"
 
@@ -5188,6 +5296,9 @@ msgstr "图像和文本（转换为 PDF）"
 msgid "Images on dark pages"
 msgstr "深色页面上的图片"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5253,6 +5364,9 @@ msgstr "缩进"
 
 msgid "Information"
 msgstr "信息"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "初始视图"
@@ -5898,6 +6012,9 @@ msgstr "立即锁定"
 msgid "Lock your signature into the page?"
 msgstr "将签名锁定到页面中？"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "逻辑阅读顺序"
 
@@ -6173,6 +6290,12 @@ msgstr "合并数据文件需要桌面端应用"
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr "米"
 
@@ -6347,6 +6470,9 @@ msgstr "上移"
 
 msgid "Moved page"
 msgstr "移动的页"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "只移动必须移动的"
@@ -6695,6 +6821,9 @@ msgstr "未安装插件。插件是单个 .wasm 文件；请在上方安装一�
 
 msgid "No preview"
 msgstr "无预览"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "未找到打印机。请检查打印机是否已安装、打印后台处理程序是否在运行，然后重新打开“打印”。"
@@ -7094,6 +7223,9 @@ msgstr "仅更改页面内容：原页面的链接、注释、表单域和书签
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "只有收件人可以打开此文档，每人使用自己证书的私钥。"
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "请先打开文档"
 
@@ -7196,6 +7328,9 @@ msgstr "打开以查看计划包含的功能"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "从 CAdES 签名信封打开 — 只读。"
 
@@ -7261,6 +7396,12 @@ msgstr "正在优化…合并相同对象"
 
 msgid "Optimizing… merging image fragments"
 msgstr "正在优化… 正在合并图像碎片"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "正在优化…删除用户数据"
@@ -7445,6 +7586,12 @@ msgstr "页面范围"
 msgid "Page Range Options"
 msgstr "页面范围选项"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "页面大小"
 
@@ -7538,7 +7685,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7661,6 +7814,9 @@ msgstr "在后面粘贴"
 msgid "Paste an OpenRouter key"
 msgstr "粘贴 OpenRouter 密钥"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "粘贴注释"
 
@@ -7774,6 +7930,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} 可用。"
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCraft 自己的"
@@ -7960,6 +8122,9 @@ msgstr "准备分发"
 
 msgid "Prepare for distribution…"
 msgstr "准备分发…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "正在准备表单检测…"
@@ -8229,6 +8394,12 @@ msgstr "重新识别整页"
 msgid "Re-OCR this region"
 msgstr "重新识别此区域"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "重新输入密码"
 
@@ -8285,6 +8456,9 @@ msgstr "朗读偏好设置"
 
 msgid "Reading preferences…"
 msgstr "朗读偏好设置…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "正在读取打印机设置…"
@@ -8590,6 +8764,9 @@ msgid "Remove redaction marks"
 msgstr "移除密文标记"
 
 msgid "Remove saved {what}"
+msgstr ""
+
+msgid "Remove scan speckle"
 msgstr ""
 
 msgid "Remove security"
@@ -9519,6 +9696,9 @@ msgstr "搜索完成。"
 msgid "Search panel"
 msgstr "搜索面板"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9678,6 +9858,9 @@ msgstr "所选单位"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "选择结果会将此查询应用于目标文档的查找。"
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "自签名"
 
@@ -9741,6 +9924,9 @@ msgstr "单独设置纵向单位"
 
 msgid "Separating page {n}…"
 msgstr "正在分色第 {n} 页…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "分隔符样式："
@@ -10002,6 +10188,9 @@ msgstr "显示密码"
 msgid "Show Report"
 msgstr "显示报告"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "显示模板 {name}"
 
@@ -10233,6 +10422,9 @@ msgstr "单页连续"
 msgid "Single word or phrase"
 msgstr "单个词或短语"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "跳过已包含文本的文件"
 
@@ -10317,6 +10509,9 @@ msgstr "此处未显示部分书签：面板列出的书签数量和嵌套深度
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "部分内容无法可靠分类，已保留在统计中。"
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "部分名称在运行时才拼出"
@@ -10510,11 +10705,17 @@ msgstr "将 JPEG 图像存储为 JPEG XL（更小，可撤销；需要支持 JPE
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "校正扫描页面的倾斜"
 
 msgid "Straighten skewed scans"
 msgstr "校正扫描件倾斜"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "扶正页面"
@@ -10721,6 +10922,9 @@ msgstr "从列表中删除此纸张尺寸"
 
 msgid "Task"
 msgstr "任务"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "测试语音"
@@ -10935,6 +11139,9 @@ msgstr "复制的注释比此页面大，已按原样放置"
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "无法写入要附加的副本：{e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10967,6 +11174,9 @@ msgstr ""
 
 msgid "The document changed while you were editing field properties."
 msgstr "编辑字段属性时文档已更改。"
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "无法准备文档"
@@ -11142,7 +11352,16 @@ msgstr "字段 {name} 已不存在。"
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "此签名锁定的字段（{names}）将可以再次更改。"
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11195,6 +11414,9 @@ msgstr "表单的用途及其字段（名称、类型、Tab 顺序）"
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "已扫描的正面已保留，供扫描背面使用。"
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11469,11 +11691,17 @@ msgstr "无法理解打印机的回复"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "提供商页面未及时返回。请重试。"
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "原始文本已被截断。"
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "重新读取未发现文本；现有词语保持不变"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "密文标记不适合第 {page} 页；未标记任何页面。"
@@ -11742,6 +11970,9 @@ msgstr "拆分后的文件不受保护：原文档的安全设置不会带过去
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "标准字体无法显示“{c}”（{code}）。目前只能添加西欧字符作为文本。"
 
@@ -11823,6 +12054,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11854,6 +12088,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr ""
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12207,8 +12465,14 @@ msgstr "此打印机的驱动程序不接受其他程序的双面打印设置，
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "此请求来自文档，而非 PdfCraft。仅在您信任此文档时才输入密码。"
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "此签名无法单独移除"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12399,6 +12663,12 @@ msgstr "将 JPEG XL 图像还原为生成它们的 JPEG"
 
 msgid "Turn off continuous scrolling"
 msgstr "关闭连续滚动"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "开启连续滚动"

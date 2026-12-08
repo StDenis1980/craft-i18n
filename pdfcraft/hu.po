@@ -205,6 +205,9 @@ msgstr "Egy gomb"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Tiszta szobás, nyílt forráskódú PDF-alkalmazás, Rustban írva. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "Egy logó vagy név a lapoktól balra, ahol a címsor mutatná: a PdfCraft sajátja vagy a cégedé."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr "Egy PNG vagy SVG fájl. A PdfCraft minden indításakor erről a helyrő
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "Egy szkript"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "Egy adatfolyam LZW-tömörítést használ"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Az összefoglaló leírja a táblázat célját és elrendezését. Adj minden táblázathoz Summary attribútumot."
@@ -435,6 +480,9 @@ msgstr "Elfogadás"
 
 msgid "Accept entire page"
 msgstr "Teljes oldal elfogadása"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "Elfogadva"
@@ -498,6 +546,9 @@ msgstr "Tényleges méret"
 
 msgid "Actual text"
 msgstr "Tényleges szöveg"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Könyvjelző hozzáadása minden fájlhoz"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr "Fekete-fehér dokumentum"
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Fekete fehéren"
 
@@ -1507,6 +1564,9 @@ msgstr "Saját modell használata (alapból ki van kapcsolva)"
 msgid "Browser's print dialog"
 msgstr "A böngésző nyomtatási párbeszédablaka"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "Felsorolás"
 
@@ -1527,6 +1587,9 @@ msgstr "Gomb stílusa:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Az azonos nevű és értékű gombok együtt lesznek kijelölve"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "A szabványos eszközképletek szerint; profilok nincsenek alkalmazva."
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Rajzolás megszakítása"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Hátoldalak megszakítása"
@@ -1782,6 +1848,9 @@ msgstr "Akadálymentesség ellenőrzése"
 
 msgid "Check for accessibility…"
 msgstr "Akadálymentesség ellenőrzése…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "Frissítések keresése…"
@@ -2212,11 +2281,17 @@ msgstr "Oszlopszélességek"
 msgid "Column {n}"
 msgstr "{n}. oszlop"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "Fésű, ennyi karakter"
 
 msgid "Comb of characters"
 msgstr "Karakterfésű"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Fájlok egyesítése"
@@ -2833,6 +2908,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "Bankkártyák"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2878,6 +2956,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "Kurzor koordinátái"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3196,6 +3277,12 @@ msgstr "1 űrlapmezőt találtunk"
 msgid "Detected {n} form fields"
 msgstr "{n} űrlapmezőt találtunk"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Eszközszín van használatban, de nincs PDF/A kimeneti cél"
 
@@ -3273,6 +3360,12 @@ msgstr "Beágyazott oldalbélyegképek elvetése"
 
 msgid "Discard embedded print settings"
 msgstr "Beágyazott nyomtatási beállítások elvetése"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Rejtett rétegek tartalmának elvetése"
@@ -3713,6 +3806,9 @@ msgstr "PDF szerkesztése"
 msgid "Edit Action"
 msgstr "Művelet szerkesztése"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Megjegyzés szerkesztése"
 
@@ -3721,6 +3817,9 @@ msgstr "Tartalom szerkesztése"
 
 msgid "Edit content"
 msgstr "Tartalom szerkesztése"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Dokumentum-JavaScript szerkesztése"
@@ -3834,6 +3933,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "Végpontok"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "MOTOR · STRATÉGIA"
 
@@ -3924,6 +4026,9 @@ msgstr "Hibák"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Becsült méret: körülbelül {size}"
@@ -4852,6 +4957,9 @@ msgstr "Beolvasott előlapok: {n}. Fordítsa meg a köteget úgy, hogy az utols�
 msgid "Full area"
 msgstr "Teljes terület"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Teljes képernyő"
 
@@ -5192,6 +5300,9 @@ msgstr "Képek és szöveg (PDF-fé alakítva)"
 msgid "Images on dark pages"
 msgstr "Képek sötét oldalakon"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5257,6 +5368,9 @@ msgstr "Behúzás"
 
 msgid "Information"
 msgstr "Információ"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Kezdeti nézet"
@@ -5902,6 +6016,9 @@ msgstr "Rögzítés most"
 msgid "Lock your signature into the page?"
 msgstr "Rögzíti az aláírását az oldalba?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "Logikai olvasási sorrend"
 
@@ -6177,6 +6294,12 @@ msgstr "Az adatfájlok egyesítéséhez az asztali alkalmazás kell"
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6351,6 +6474,9 @@ msgstr "Feljebb"
 
 msgid "Moved page"
 msgstr "Áthelyezett oldal"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "Csak azt mozgatja, amit muszáj"
@@ -6699,6 +6825,9 @@ msgstr "Nincs telepített bővítmény. A bővítmény egyetlen .wasm fájl; tel
 
 msgid "No preview"
 msgstr "Nincs előnézet"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Nem található nyomtató. Ellenőrizze, hogy a nyomtató telepítve van-e, és fut-e a nyomtatási sorkezelő, majd nyissa meg újra a Nyomtatást."
@@ -7098,6 +7227,9 @@ msgstr "Csak az oldaltartalom változik: az eredeti oldalak hivatkozásai, megje
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Csak a címzettek nyithatják meg a dokumentumot, mindegyikük a saját tanúsítványa titkos kulcsával."
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "Előbb nyiss meg egy dokumentumot"
 
@@ -7200,6 +7332,9 @@ msgstr "nyisd meg, és meglátod, mi lesz benne"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "CAdES aláírás-borítékból megnyitva — csak olvasható."
 
@@ -7265,6 +7400,12 @@ msgstr "Optimalizálás… azonos objektumok egyesítése"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimalizálás… képtöredékek egyesítése"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimalizálás… felhasználói adatok eltávolítása"
@@ -7449,6 +7590,12 @@ msgstr "Oldaltartomány"
 msgid "Page Range Options"
 msgstr "Oldaltartomány beállításai"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "Oldalméret"
 
@@ -7542,7 +7689,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7665,6 +7818,9 @@ msgstr "Beillesztés utána"
 msgid "Paste an OpenRouter key"
 msgstr "OpenRouter-kulcs beillesztése"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "Megjegyzések beillesztése"
 
@@ -7778,6 +7934,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "Elérhető a PdfCraft {v}."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "A PdfCraft sajátja"
@@ -7964,6 +8126,9 @@ msgstr "Előkészítés terjesztésre"
 
 msgid "Prepare for distribution…"
 msgstr "Előkészítés terjesztésre…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "Űrlapfelismerés előkészítése…"
@@ -8233,6 +8398,12 @@ msgstr "Teljes oldal újra-OCR-ezése"
 msgid "Re-OCR this region"
 msgstr "Ennek a területnek az újra-OCR-ezése"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Jelszó újra"
 
@@ -8289,6 +8460,9 @@ msgstr "Olvasási beállítások"
 
 msgid "Reading preferences…"
 msgstr "Olvasási beállítások…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "A nyomtató beállításainak beolvasása…"
@@ -8595,6 +8769,9 @@ msgstr "Kitakarásjelölések eltávolítása"
 
 msgid "Remove saved {what}"
 msgstr "Mentett {what} eltávolítása"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Védelem eltávolítása"
@@ -9523,6 +9700,9 @@ msgstr "A keresés befejeződött."
 msgid "Search panel"
 msgstr "Keresés panel"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9682,6 +9862,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Egy találat kiválasztása ezt a lekérdezést alkalmazza a céldokumentum keresésében."
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "Önaláírt"
 
@@ -9745,6 +9928,9 @@ msgstr ""
 
 msgid "Separating page {n}…"
 msgstr "{n}. oldal színbontása…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Elválasztó stílusa:"
@@ -10006,6 +10192,9 @@ msgstr "Jelszó megjelenítése"
 msgid "Show Report"
 msgstr "Jelentés megjelenítése"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "A(z) {name} sablon megjelenítése"
 
@@ -10237,6 +10426,9 @@ msgstr "Egy oldal, folyamatos"
 msgid "Single word or phrase"
 msgstr "Egy szó vagy kifejezés"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "A már szöveget tartalmazó fájlok kihagyása"
 
@@ -10321,6 +10513,9 @@ msgstr "Néhány könyvjelző itt nem látható: a panel korlátozott számút �
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Egyes tartalmakat nem lehetett megbízhatóan besorolni, ezért beleszámítanak az eredménybe."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Néhány név futás közben áll össze"
@@ -10514,11 +10709,17 @@ msgstr "JPEG-képek tárolása JPEG XL-ként (kisebb, visszaállítható; JPEG X
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "Beszkennelt oldal kiegyenesítése"
 
 msgid "Straighten skewed scans"
 msgstr "Ferde szkennelt oldalak kiegyenesítése"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "Oldal egyenesítése"
@@ -10725,6 +10926,9 @@ msgstr "Ennek a papírméretnek az eltávolítása a listáról"
 
 msgid "Task"
 msgstr "Feladat"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "Hang tesztelése"
@@ -10940,6 +11144,9 @@ msgstr "A másolt megjegyzések nagyobbak ennél az oldalnál; változatlanul ke
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "A csatolandó másolatot nem sikerült kiírni: {e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10972,6 +11179,9 @@ msgstr "A dokumentum megváltozott, amíg fájlt választottál, ezért semmi se
 
 msgid "The document changed while you were editing field properties."
 msgstr "A dokumentum megváltozott, miközben a mezőtulajdonságokat szerkesztetted."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "A dokumentumot nem sikerült előkészíteni"
@@ -11147,7 +11357,16 @@ msgstr "A(z) {name} mező már nem létezik."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Az aláírás által zárolt mezők ({names}) ismét módosíthatók lesznek."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11200,6 +11419,9 @@ msgstr "Az űrlap célja és mezői (nevek, típusok, tab-sorrend)"
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "A már beolvasott előlapok megmaradtak a hátoldalak menetéhez."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11474,11 +11696,17 @@ msgstr "A nyomtató válasza nem értelmezhető"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "A szolgáltató oldala nem tért vissza időben. Próbálja újra."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "A nyers szöveg csonkolva lett."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Az újraolvasás nem talált szöveget; a meglévő szavak változatlanok"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "A kitakarás nem fér el a(z) {page}. oldalon; nem lett oldal megjelölve."
@@ -11747,6 +11975,9 @@ msgstr "A felosztott fájlok nem védettek: az eredeti biztonsági beállítása
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "A szabványos betűtípusok nem tudják megjeleníteni ezt: „{c}” ({code}). Egyelőre csak nyugat-európai karakterek adhatók hozzá szövegként."
 
@@ -11828,6 +12059,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11859,6 +12093,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "A Windows-tároló digitális azonosítóit nem sikerült listázni: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12212,8 +12470,14 @@ msgstr "A nyomtató illesztőprogramja nem fogadja el más programoktól a kéto
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Ez a kérés a dokumentumtól származik, nem a PdfCrafttól. Csak akkor adjon meg jelszót, ha megbízik ebben a dokumentumban."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "ez az aláírás nem távolítható el önmagában"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12404,6 +12668,12 @@ msgstr "JPEG XL-képek visszaalakítása az eredeti JPEG-ekké"
 
 msgid "Turn off continuous scrolling"
 msgstr "Folyamatos görgetés kikapcsolása"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "Folyamatos görgetés bekapcsolása"

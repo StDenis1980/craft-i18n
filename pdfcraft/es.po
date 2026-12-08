@@ -205,6 +205,9 @@ msgstr "Un botón"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Una aplicación PDF de código abierto, de sala limpia, escrita en Rust. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "Una imagen en color se dibuja a {} ppp"
 
@@ -268,17 +271,47 @@ msgstr "Un XObject de formulario hace referencia a una página de otro archivo (
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr "Un XObject de formulario con contenido marcado (MCID) se dibuja {n} veces"
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr "Un estado gráfico fija una opacidad inferior a 1"
 
 msgid "A graphics state uses a soft mask"
 msgstr "Un estado gráfico usa una máscara suave"
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr "Un estado gráfico usa el modo de fusión {}"
 
 msgid "A gray image is drawn at {} ppi"
 msgstr "Una imagen en gris se dibuja a {} ppp"
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
+msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
 msgstr "celda de encabezado sin Scope, en una tabla que no usa Headers"
@@ -306,6 +339,9 @@ msgstr "Un logotipo o un nombre a la izquierda de las pestañas, donde lo mostra
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "Los colores de un sombreado de malla cambian demasiado bruscamente entre sus vértices para convertirlos a CMYK con exactitud"
+
+msgid "A name is longer than 127 bytes"
+msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
 msgstr "Un recuento de páginas detiene el alimentador tras esas hojas. Cancelar termina la transferencia antes; las páginas ya recibidas permanecen en el documento."
@@ -340,8 +376,14 @@ msgstr "Un archivo PNG o SVG. Se lee desde esta ubicación cada vez que se inici
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr "Una anotación PrinterMark se superpone al TrimBox o al ArtBox"
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "Un script"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr "un segundo {} en su tabla"
@@ -381,6 +423,9 @@ msgstr "Una secuencia usa compresión JBIG2"
 
 msgid "A stream uses LZW compression"
 msgstr "Una secuencia usa compresión LZW"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Un resumen describe el propósito y la disposición de la tabla. Añade un atributo Summary a cada tabla."
@@ -435,6 +480,9 @@ msgstr "Aceptar"
 
 msgid "Accept entire page"
 msgstr "Aceptar toda la página"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "Aceptado"
@@ -498,6 +546,9 @@ msgstr "Tamaño real"
 
 msgid "Actual text"
 msgstr "Texto real"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Añadir un marcador para cada archivo"
@@ -1021,6 +1072,9 @@ msgstr "La tabla de un espacio de color indexado es demasiado corta para convert
 msgid "An inline image uses {} colour"
 msgstr "Una imagen en línea usa color {}"
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr "Un objeto tiene acciones adicionales (/AA)"
 
@@ -1414,6 +1468,9 @@ msgstr "Imágenes de un bit"
 msgid "Black & White Document"
 msgstr "Documento en blanco y negro"
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Negro sobre blanco"
 
@@ -1507,6 +1564,9 @@ msgstr "Usa tu propio modelo (desactivado por defecto)"
 msgid "Browser's print dialog"
 msgstr "Diálogo de impresión del navegador"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "Lista con viñetas"
 
@@ -1527,6 +1587,9 @@ msgstr "Estilo del botón:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Los botones con el mismo nombre y valor se seleccionan a la vez"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Con las fórmulas estándar de dispositivo; no se aplican perfiles."
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Cancelar el dibujo"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancelar los reversos"
@@ -1782,6 +1848,9 @@ msgstr "Comprobar accesibilidad"
 
 msgid "Check for accessibility…"
 msgstr "Comprobar accesibilidad…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "Buscar actualizaciones…"
@@ -2212,11 +2281,17 @@ msgstr "Anchos de columna"
 msgid "Column {n}"
 msgstr "Columna {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "Peine de"
 
 msgid "Comb of characters"
 msgstr "Peine de caracteres"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Combinar archivos"
@@ -2833,6 +2908,9 @@ msgstr "Creador"
 msgid "Credit Cards"
 msgstr "Tarjetas de crédito"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "Firma de CRL"
 
@@ -2878,6 +2956,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "Coordenadas del cursor"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3196,6 +3277,12 @@ msgstr "Se ha detectado 1 campo de formulario"
 msgid "Detected {n} form fields"
 msgstr "Se han detectado {n} campos de formulario"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Se usa color de dispositivo, pero no hay propósito de salida PDF/A"
 
@@ -3273,6 +3360,12 @@ msgstr "Descartar miniaturas de página incrustadas"
 
 msgid "Discard embedded print settings"
 msgstr "Descartar ajustes de impresión incrustados"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Descartar contenido de capas ocultas"
@@ -3713,6 +3806,9 @@ msgstr "Editar un PDF"
 msgid "Edit Action"
 msgstr "Editar acción"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Editar comentario"
 
@@ -3721,6 +3817,9 @@ msgstr "Editar contenido"
 
 msgid "Edit content"
 msgstr "Editar contenido"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Editar JavaScript del documento"
@@ -3834,6 +3933,9 @@ msgstr "Entidad final"
 msgid "Endpoints"
 msgstr "Extremos"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "MOTOR · ESTRATEGIA"
 
@@ -3924,6 +4026,9 @@ msgstr "Errores"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Tamaño estimado: unos {size}"
@@ -4852,6 +4957,9 @@ msgstr "Anversos escaneados: {n}. Dé la vuelta a la pila para que la última ho
 msgid "Full area"
 msgstr "Área completa"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Modo de pantalla completa"
 
@@ -5192,6 +5300,9 @@ msgstr "Imágenes y texto (convertidos a PDF)"
 msgid "Images on dark pages"
 msgstr "Imágenes en páginas oscuras"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5257,6 +5368,9 @@ msgstr "Aumentar sangría"
 
 msgid "Information"
 msgstr "Información"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Vista inicial"
@@ -5902,6 +6016,9 @@ msgstr "Fijar ahora"
 msgid "Lock your signature into the page?"
 msgstr "¿Fijar su firma en la página?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "Orden de lectura lógico"
 
@@ -6177,6 +6294,12 @@ msgstr "Combinar archivos de datos requiere la aplicación de escritorio"
 msgid "metadata"
 msgstr "metadatos"
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6351,6 +6474,9 @@ msgstr "Subir"
 
 msgid "Moved page"
 msgstr "Página movida"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "Mueve solo lo que debe moverse"
@@ -6699,6 +6825,9 @@ msgstr "No hay complementos instalados. Un complemento es un único archivo .was
 
 msgid "No preview"
 msgstr "Sin vista previa"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "No se encontró ninguna impresora. Compruebe que la impresora está instalada y que la cola de impresión está en marcha, y vuelva a abrir Imprimir."
@@ -7098,6 +7227,9 @@ msgstr "Solo cambia el contenido de la página: los enlaces, comentarios, campos
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Solo los destinatarios pueden abrir el documento, cada uno con la clave privada de su propio certificado."
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "Abre primero un documento"
 
@@ -7200,6 +7332,9 @@ msgstr "abre para ver qué incluirá"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Abierto desde un sobre de firma CAdES — solo lectura."
 
@@ -7265,6 +7400,12 @@ msgstr "Optimizando… combinando objetos idénticos"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimizando… combinando fragmentos de imagen"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimizando… eliminando datos de usuario"
@@ -7449,6 +7590,12 @@ msgstr "Intervalo de páginas"
 msgid "Page Range Options"
 msgstr "Opciones de intervalo de páginas"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "Tamaño de página"
 
@@ -7542,8 +7689,14 @@ msgstr "Página {p}: {n} elemento de contenido sin etiquetar"
 msgid "Page {p}: {n} untagged content items"
 msgstr "Página {p}: {n} elementos de contenido sin etiquetar"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "La página {} tiene acciones adicionales"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr "El TrimBox, el BleedBox y el CropBox de la página {} no se solapan"
@@ -7665,6 +7818,9 @@ msgstr "Pegar después"
 msgid "Paste an OpenRouter key"
 msgstr "Pegar una clave de OpenRouter"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "Pegar comentarios"
 
@@ -7778,6 +7934,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} está disponible."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "El de PdfCraft"
@@ -7964,6 +8126,9 @@ msgstr "Preparar para distribución"
 
 msgid "Prepare for distribution…"
 msgstr "Preparar para distribución…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "Preparando la detección de formularios…"
@@ -8233,6 +8398,12 @@ msgstr "Volver a reconocer toda la página"
 msgid "Re-OCR this region"
 msgstr "Volver a reconocer esta región"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Vuelve a escribir la contraseña"
 
@@ -8289,6 +8460,9 @@ msgstr "Preferencias de lectura"
 
 msgid "Reading preferences…"
 msgstr "Preferencias de lectura…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "Leyendo la configuración de la impresora…"
@@ -8595,6 +8769,9 @@ msgstr "Quitar marcas de censura"
 
 msgid "Remove saved {what}"
 msgstr "Quitar {what} de lo guardado"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Quitar seguridad"
@@ -9523,6 +9700,9 @@ msgstr "Búsqueda completada."
 msgid "Search panel"
 msgstr "Panel de búsqueda"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr "Resultados de la búsqueda"
 
@@ -9682,6 +9862,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Seleccionar un resultado aplica esta consulta a Buscar en el documento de destino."
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "Autofirmado"
 
@@ -9745,6 +9928,9 @@ msgstr ""
 
 msgid "Separating page {n}…"
 msgstr "Separando la página {n}…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Estilo de separador:"
@@ -10006,6 +10192,9 @@ msgstr "Mostrar contraseña"
 msgid "Show Report"
 msgstr "Mostrar informe"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "Mostrar la plantilla {name}"
 
@@ -10237,6 +10426,9 @@ msgstr "Una sola página continua"
 msgid "Single word or phrase"
 msgstr "Una palabra o frase"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "Omitir los archivos que ya tienen texto"
 
@@ -10321,6 +10513,9 @@ msgstr "Algunos marcadores no se muestran aquí: el panel muestra un número lim
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Parte del contenido no se pudo clasificar de forma fiable y se mantuvo en el recuento."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Algunos nombres se construyen al ejecutarse"
@@ -10514,11 +10709,17 @@ msgstr "Guardar las imágenes JPEG como JPEG XL (más pequeñas, reversible; req
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "Enderezar página escaneada"
 
 msgid "Straighten skewed scans"
 msgstr "Enderezar las páginas escaneadas torcidas"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "Enderezar la página"
@@ -10725,6 +10926,9 @@ msgstr "Quitar este tamaño de papel de la lista"
 
 msgid "Task"
 msgstr "Tarea"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "Probar voz"
@@ -10940,6 +11144,9 @@ msgstr "Los comentarios copiados son más grandes que esta página; se colocaron
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "No se pudo escribir la copia para adjuntar: {e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr "La configuración predeterminada de contenido opcional (D) no tiene Name"
 
@@ -10972,6 +11179,9 @@ msgstr "El documento cambió mientras elegías un archivo, así que no se modifi
 
 msgid "The document changed while you were editing field properties."
 msgstr "El documento cambió mientras editabas las propiedades de los campos."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "No se pudo preparar el documento"
@@ -11147,8 +11357,17 @@ msgstr "El campo {name} ya no existe."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Los campos que bloqueaba esta firma ({names}) se podrán volver a cambiar."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
 msgstr "El archivo tiene un XObject de referencia (Ref)"
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
+msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
 msgstr "El archivo está cifrado, pero su diccionario de cifrado no tiene permisos (P)"
@@ -11200,6 +11419,9 @@ msgstr "El propósito del formulario y sus campos (nombres, tipos, orden de tabu
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "Los anversos ya escaneados se conservan para la pasada de los reversos."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11474,11 +11696,17 @@ msgstr "No se entendió la respuesta de la impresora"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "La página del proveedor no volvió a tiempo. Inténtelo de nuevo."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "El texto original se ha truncado."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "La relectura no encontró texto; las palabras existentes no cambian"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "La redacción no cabe en la página {page}; no se ha marcado ninguna página."
@@ -11747,6 +11975,9 @@ msgstr "Los archivos divididos no están protegidos: la configuración de seguri
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr "La tinta plana {} tiene un espacio alternativo que aún no se puede convertir a CMYK"
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "Las fuentes estándar no pueden mostrar «{c}» ({code}). Por ahora solo se pueden añadir como texto caracteres de Europa occidental."
 
@@ -11828,6 +12059,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr "La clave Trapped y el pdf:Trapped de los metadatos no coinciden"
 
@@ -11860,6 +12094,30 @@ msgstr "No se pudieron listar los ID digitales del almacén de Windows: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr "El formulario XFA exige representación dinámica (dynamicRender)"
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
+msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr "El espacio de color {} no está permitido: PDF/X-1a solo admite CMYK, gris y tintas planas"
@@ -12212,8 +12470,14 @@ msgstr "El controlador de esta impresora no acepta los ajustes de doble cara de 
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Esta solicitud procede del documento, no de PdfCraft. Introduzca una contraseña solo si confía en este documento."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "esta firma no se puede quitar por sí sola"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr "Esta firma usa una clave RSA de menos de 2048 bits, que ya no se considera lo bastante fuerte para firmas. Sigue siendo válida, pero no conviene fiarse de ella."
@@ -12404,6 +12668,12 @@ msgstr "Convertir las imágenes JPEG XL de nuevo en los JPEG de los que proceden
 
 msgid "Turn off continuous scrolling"
 msgstr "Desactivar el desplazamiento continuo"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "Activar el desplazamiento continuo"

@@ -205,6 +205,9 @@ msgstr ""
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Rustలో రాసిన క్లీన్-రూమ్, ఓపెన్-సోర్స్ PDF అప్లికేషన్. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "ట్యాబ్‌లకు ఎడమవైపు, టైటిల్ బార్ చూపించే చోట, ఒక లోగో లేదా పేరు: PdfCraft యొక్కది లేదా మీ సంస్థది."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,7 +376,13 @@ msgstr "ఒక PNG లేదా SVG ఫైల్. PdfCraft ప్రారంభ
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
+msgstr ""
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
 msgstr ""
 
 msgid "a second {} in its table"
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "ఒక స్ట్రీమ్ LZW కుదింపును ఉపయోగిస్తోంది"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "సారాంశం పట్టిక ఉద్దేశాన్ని, లేఅవుట్‌ను వివరిస్తుంది. ప్రతి పట్టికకు Summary ఆట్రిబ్యూట్‌ను జోడించండి."
@@ -435,6 +480,9 @@ msgstr "అంగీకరించు"
 
 msgid "Accept entire page"
 msgstr "మొత్తం పేజీని అంగీకరించు"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "ఆమోదించబడింది"
@@ -498,6 +546,9 @@ msgstr "అసలు పరిమాణం"
 
 msgid "Actual text"
 msgstr "వాస్తవ వచనం"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "ప్రతి ఫైల్‌కు ఒక బుక్‌మార్క్ జోడించు"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr "నలుపు తెలుపు పత్రం"
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "తెలుపుపై నలుపు"
 
@@ -1507,6 +1564,9 @@ msgstr "మీ సొంత మోడల్ (డిఫాల్ట్‌గా �
 msgid "Browser's print dialog"
 msgstr "బ్రౌజర్ ముద్రణ డైలాగ్"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "బుల్లెట్ జాబితా"
 
@@ -1527,6 +1587,9 @@ msgstr "బటన్ శైలి:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "ఒకే పేరు, విలువ ఉన్న బటన్‌లు ఒకేసారి ఎంచుకోబడతాయి"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "ప్రామాణిక పరికర సూత్రాలతో; ప్రొఫైల్‌లు వర్తించవు."
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "గీయడం రద్దు చేయి"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancel reverse sides"
@@ -1782,6 +1848,9 @@ msgstr "యాక్సెసిబిలిటీని తనిఖీ చే�
 
 msgid "Check for accessibility…"
 msgstr "యాక్సెసిబిలిటీని తనిఖీ చేయి…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "అప్‌డేట్‌ల కోసం తనిఖీ చేయి…"
@@ -2212,11 +2281,17 @@ msgstr "నిలువు వరుసల వెడల్పులు"
 msgid "Column {n}"
 msgstr "నిలువు వరుస {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "ప్రతి అక్షరానికి ఒక గడి, మొత్తం"
 
 msgid "Comb of characters"
 msgstr "అక్షరాల దువ్వెన"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "ఫైల్‌లను కలుపు"
@@ -2833,6 +2908,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "క్రెడిట్ కార్డ్‌లు"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2878,6 +2956,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "కర్సర్ కోఆర్డినేట్‌లు"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3196,6 +3277,12 @@ msgstr "1 ఫారం ఫీల్డ్ గుర్తించబడిం�
 msgid "Detected {n} form fields"
 msgstr "{n} ఫారం ఫీల్డ్‌లు గుర్తించబడ్డాయి"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "పరికరంపై ఆధారపడే రంగు ఉపయోగించబడింది, కానీ PDF/A అవుట్‌పుట్ ఇంటెంట్ లేదు"
 
@@ -3273,6 +3360,12 @@ msgstr "పొందుపరిచిన పేజీ థంబ్‌నెయ�
 
 msgid "Discard embedded print settings"
 msgstr "పొందుపరిచిన ముద్రణ సెట్టింగ్‌లను విస్మరించు"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "దాచిన లేయర్ కంటెంట్‌ను విస్మరించు"
@@ -3713,6 +3806,9 @@ msgstr "PDFను సవరించు"
 msgid "Edit Action"
 msgstr "చర్యను సవరించు"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "వ్యాఖ్యను సవరించు"
 
@@ -3721,6 +3817,9 @@ msgstr "కంటెంట్‌ను సవరించండి"
 
 msgid "Edit content"
 msgstr "కంటెంట్‌ను సవరించు"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "పత్రం స్థాయి JavaScriptను సవరించు"
@@ -3834,6 +3933,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "అంత్య బిందువులు"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "ఇంజిన్ · వ్యూహం"
 
@@ -3924,6 +4026,9 @@ msgstr "లోపాలు"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "అంచనా పరిమాణం: సుమారు {size}"
@@ -4852,6 +4957,9 @@ msgstr "Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload 
 msgid "Full area"
 msgstr "Full area"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "పూర్తి స్క్రీన్ మోడ్"
 
@@ -5192,6 +5300,9 @@ msgstr "చిత్రాలు, టెక్స్ట్ (PDFగా మార�
 msgid "Images on dark pages"
 msgstr "ముదురు పేజీలలో చిత్రాలు"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5257,6 +5368,9 @@ msgstr "లోపలికి జరుపు"
 
 msgid "Information"
 msgstr "సమాచారం"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "ప్రారంభ వీక్షణ"
@@ -5902,6 +6016,9 @@ msgstr "ఇప్పుడే లాక్ చేయి"
 msgid "Lock your signature into the page?"
 msgstr "మీ సంతకాన్ని పేజీలో లాక్ చేయాలా?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "తార్కిక చదివే క్రమం"
 
@@ -6177,6 +6294,12 @@ msgstr "డేటా ఫైల్‌లను విలీనం చేయడా
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6351,6 +6474,9 @@ msgstr "పైకి తరలించు"
 
 msgid "Moved page"
 msgstr "తరలించిన పేజీ"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "తప్పనిసరిగా జరపాల్సినవాటినే జరుపుతుంది"
@@ -6699,6 +6825,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "ప్రివ్యూ లేదు"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "ప్రింటర్లు ఏవీ కనుగొనబడలేదు. ప్రింటర్ ఇన్‌స్టాల్ అయిందో, ప్రింట్ స్పూలర్ నడుస్తోందో తనిఖీ చేసి, ముద్రణను మళ్లీ తెరవండి."
@@ -7098,6 +7227,9 @@ msgstr "పేజీ కంటెంట్ మాత్రమే మారుత
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "గ్రహీతలు మాత్రమే ఈ పత్రాన్ని తెరవగలరు, ప్రతి ఒక్కరూ తమ సొంత సర్టిఫికెట్ ప్రైవేట్ కీతో."
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "ముందుగా ఒక పత్రాన్ని తెరవండి"
 
@@ -7200,6 +7332,9 @@ msgstr "ఇందులో ఏమేమి ఉంటాయో చూడటాన
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "CAdES సంతక లకోట నుండి తెరవబడింది — చదవడానికి మాత్రమే."
 
@@ -7265,6 +7400,12 @@ msgstr "ఆప్టిమైజ్ చేస్తోంది… ఒకేల�
 
 msgid "Optimizing… merging image fragments"
 msgstr "ఆప్టిమైజ్ చేస్తోంది… చిత్ర శకలాలను విలీనం చేస్తోంది"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "ఆప్టిమైజ్ చేస్తోంది… వినియోగదారు డేటాను తీసివేస్తోంది"
@@ -7449,6 +7590,12 @@ msgstr "పేజీ పరిధి"
 msgid "Page Range Options"
 msgstr "పేజీ పరిధి ఎంపికలు"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "పేజీ పరిమాణం"
 
@@ -7542,7 +7689,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7665,6 +7818,9 @@ msgstr "ఎంపిక తర్వాత అతికించు"
 msgid "Paste an OpenRouter key"
 msgstr "OpenRouter కీని అతికించండి"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "వ్యాఖ్యలను అతికించు"
 
@@ -7778,6 +7934,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} అందుబాటులో ఉంది."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCraft యొక్కది"
@@ -7964,6 +8126,9 @@ msgstr "పంపిణీకి సిద్ధం చేయి"
 
 msgid "Prepare for distribution…"
 msgstr "పంపిణీకి సిద్ధం చేయి…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr ""
@@ -8233,6 +8398,12 @@ msgstr "మొత్తం పేజీకి మళ్లీ OCR"
 msgid "Re-OCR this region"
 msgstr "ఈ ప్రాంతానికి మళ్లీ OCR"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "పాస్‌వర్డ్‌ను మళ్లీ టైప్ చేయండి"
 
@@ -8289,6 +8460,9 @@ msgstr "పఠన ప్రాధాన్యతలు"
 
 msgid "Reading preferences…"
 msgstr "పఠన ప్రాధాన్యతలు…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "ప్రింటర్ సెట్టింగ్‌లను చదువుతోంది…"
@@ -8594,6 +8768,9 @@ msgid "Remove redaction marks"
 msgstr "రెడాక్షన్ గుర్తులను తీసివేయి"
 
 msgid "Remove saved {what}"
+msgstr ""
+
+msgid "Remove scan speckle"
 msgstr ""
 
 msgid "Remove security"
@@ -9523,6 +9700,9 @@ msgstr "శోధన పూర్తయింది."
 msgid "Search panel"
 msgstr "శోధన ప్యానెల్"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9682,6 +9862,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "ఫలితాన్ని ఎంచుకోవడం ఈ ప్రశ్నను లక్ష్య పత్రంలోని వెతుకు సదుపాయానికి వర్తింపజేస్తుంది."
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "స్వీయ-సంతకం చేసినది"
 
@@ -9744,6 +9927,9 @@ msgid "Separate vertical units"
 msgstr ""
 
 msgid "Separating page {n}…"
+msgstr ""
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
 msgstr ""
 
 msgid "Separator style:"
@@ -10006,6 +10192,9 @@ msgstr "పాస్‌వర్డ్‌ను చూపించు"
 msgid "Show Report"
 msgstr "నివేదికను చూపించు"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "టెంప్లేట్ {name}ను చూపించు"
 
@@ -10237,6 +10426,9 @@ msgstr "ఒకే పేజీ, నిరంతర స్క్రోలిం�
 msgid "Single word or phrase"
 msgstr "ఒకే పదం లేదా పదబంధం"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "ఇప్పటికే టెక్స్ట్ ఉన్న ఫైళ్లను దాటవేయి"
 
@@ -10321,6 +10513,9 @@ msgstr "కొన్ని బుక్‌మార్క్‌లు ఇక్�
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "కొంత కంటెంట్‌ను విశ్వసనీయంగా వర్గీకరించలేకపోయాం, కాబట్టి దాన్ని లెక్కలో ఉంచాం."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "కొన్ని పేర్లు నడుస్తున్నప్పుడు కూర్చబడతాయి"
@@ -10514,11 +10709,17 @@ msgstr "JPEG చిత్రాలను JPEG XLగా నిల్వ చేయ
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "స్కాన్ చేసిన పేజీని సరిచేయి"
 
 msgid "Straighten skewed scans"
 msgstr "వంగిన స్కాన్‌లను నిటారుగా చేయి"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "Straighten the page"
@@ -10725,6 +10926,9 @@ msgstr "ఈ కాగితం పరిమాణాన్ని జాబిత
 
 msgid "Task"
 msgstr "పని"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "వాయిస్‌ని పరీక్షించండి"
@@ -10940,6 +11144,9 @@ msgstr "కాపీ చేసిన వ్యాఖ్యలు ఈ పేజ�
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "జోడించాల్సిన కాపీని రాయలేకపోయింది: {e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10972,6 +11179,9 @@ msgstr ""
 
 msgid "The document changed while you were editing field properties."
 msgstr "మీరు ఫీల్డ్ లక్షణాలను సవరిస్తున్నప్పుడు పత్రం మారింది."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "పత్రాన్ని సిద్ధం చేయలేకపోయింది"
@@ -11147,7 +11357,16 @@ msgstr "{name} ఫీల్డ్ ఇకపై లేదు."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "ఈ సంతకం లాక్ చేసిన ఫీల్డ్‌లను ({names}) మళ్లీ మార్చవచ్చు."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11200,6 +11419,9 @@ msgstr "ఫారం ఉద్దేశ్యం మరియు దాని �
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "The fronts already scanned are kept for the reverse-side pass."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11474,11 +11696,17 @@ msgstr "ప్రింటర్ ప్రత్యుత్తరం అర్�
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "ప్రొవైడర్ పేజీ సమయానికి తిరిగి రాలేదు. మళ్లీ ప్రయత్నించండి."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "ముడి పాఠం కత్తిరించబడింది."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "మళ్లీ చదవడంలో టెక్స్ట్ కనబడలేదు; ఉన్న పదాలు మారలేదు"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "రెడాక్షన్ {page} పేజీలో సరిపోదు; ఏ పేజీని గుర్తించలేదు."
@@ -11747,6 +11975,9 @@ msgstr "విభజించిన ఫైళ్లు రక్షించబ�
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr ""
 
@@ -11828,6 +12059,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11859,6 +12093,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr ""
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12212,8 +12470,14 @@ msgstr ""
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "ఈ అభ్యర్థన PdfCraft నుండి కాదు, పత్రం నుండి వస్తోంది. ఈ పత్రాన్ని మీరు నమ్మితేనే పాస్‌వర్డ్ నమోదు చేయండి."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "ఈ సంతకాన్ని ఒక్కదాన్నే తొలగించలేము"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12404,6 +12668,12 @@ msgstr "JPEG XL చిత్రాలను అవి తయారైన JPEGల
 
 msgid "Turn off continuous scrolling"
 msgstr "నిరంతర స్క్రోలింగ్‌ను ఆఫ్ చేయి"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "నిరంతర స్క్రోలింగ్‌ను ఆన్ చేయి"

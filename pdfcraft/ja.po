@@ -205,6 +205,9 @@ msgstr "ボタン"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Rust で記述したクリーンルーム方式のオープンソース PDF アプリケーション。MIT OR Apache-2.0。"
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "タブの左側、タイトルバーが表示する位置に出すロゴや名前。PdfCraft のもの、または会社のものを指定できます。"
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr "PNG または SVG ファイル。PdfCraft の起動のたびにこの場
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "スクリプト"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "ストリームに LZW 圧縮が使用されています"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "概要は表の目的と構成を説明します。各表に Summary 属性を追加してください。"
@@ -435,6 +480,9 @@ msgstr "承認"
 
 msgid "Accept entire page"
 msgstr "ページ全体を承認"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "承認"
@@ -498,6 +546,9 @@ msgstr "実際のサイズ"
 
 msgid "Actual text"
 msgstr "実際のテキスト"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "ファイルごとにしおりを追加"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr "白黒の文書"
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "白地に黒"
 
@@ -1507,6 +1564,9 @@ msgstr "自分のモデルを使用（初期設定では無効）"
 msgid "Browser's print dialog"
 msgstr "ブラウザーの印刷ダイアログ"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "箇条書き"
 
@@ -1527,6 +1587,9 @@ msgstr "ボタンの形状:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "同じ名前と値を持つボタンを連動して選択"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "標準のデバイス式で変換します。プロファイルは適用しません。"
@@ -1566,6 +1629,9 @@ msgstr "キャプション配置を取り消す"
 
 msgid "Cancel drawing"
 msgstr "描画をキャンセル"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "裏面のスキャンをやめる"
@@ -1782,6 +1848,9 @@ msgstr "アクセシビリティをチェック"
 
 msgid "Check for accessibility…"
 msgstr "アクセシビリティをチェック…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "更新を確認…"
@@ -2211,11 +2280,17 @@ msgstr "列の幅"
 msgid "Column {n}"
 msgstr "列 {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "マス目の数:"
 
 msgid "Comb of characters"
 msgstr "文字のマス目"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "ファイルを結合"
@@ -2832,6 +2907,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "クレジットカード番号"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2877,6 +2955,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "カーソル座標"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3193,6 +3274,12 @@ msgstr "フォームフィールドを 1 件検出しました"
 msgid "Detected {n} form fields"
 msgstr "フォームフィールドを {n} 件検出しました"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "デバイスカラーが使用されていますが、PDF/A 出力インテントがありません"
 
@@ -3270,6 +3357,12 @@ msgstr "埋め込みページサムネイルを破棄"
 
 msgid "Discard embedded print settings"
 msgstr "埋め込み印刷設定を破棄"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "非表示レイヤーの内容を破棄"
@@ -3709,6 +3802,9 @@ msgstr "PDF を編集"
 msgid "Edit Action"
 msgstr "アクションを編集"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "注釈を編集"
 
@@ -3717,6 +3813,9 @@ msgstr "コンテンツを編集"
 
 msgid "Edit content"
 msgstr "コンテンツを編集"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "文書の JavaScript を編集"
@@ -3830,6 +3929,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "端点"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "エンジン · 結合方式"
 
@@ -3920,6 +4022,9 @@ msgstr "エラー"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "推定サイズ: 約 {size}"
@@ -4848,6 +4953,9 @@ msgstr "スキャン済みのおもて面: {n} 枚。最後の1枚が一番上�
 msgid "Full area"
 msgstr "全体"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "全画面表示"
 
@@ -5188,6 +5296,9 @@ msgstr "画像とテキスト（PDF に変換）"
 msgid "Images on dark pages"
 msgstr "暗いページの画像"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5253,6 +5364,9 @@ msgstr "インデントを増やす"
 
 msgid "Information"
 msgstr "情報"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "初期表示"
@@ -5898,6 +6012,9 @@ msgstr "今すぐ固定"
 msgid "Lock your signature into the page?"
 msgstr "署名をページに固定しますか？"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "論理的な読み取り順序"
 
@@ -6173,6 +6290,12 @@ msgstr "データファイルの結合にはデスクトップ版が必要です
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr "メートル"
 
@@ -6347,6 +6470,9 @@ msgstr "上へ移動"
 
 msgid "Moved page"
 msgstr "移動したページ"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "必要な分だけ移動します"
@@ -6695,6 +6821,9 @@ msgstr "プラグインがインストールされていません。プラグイ
 
 msgid "No preview"
 msgstr "プレビューなし"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "プリンターが見つかりません。プリンターがインストールされ、印刷スプーラーが動作していることを確認してから、もう一度［印刷］を開いてください。"
@@ -7094,6 +7223,9 @@ msgstr "ページ内容のみを変更します。元のページのリンク、
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "文書を開けるのは受信者だけで、各受信者は自分の証明書の秘密鍵を使います。"
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "先に文書を開いてください"
 
@@ -7196,6 +7328,9 @@ msgstr "開くと予定されている機能を確認できます"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "CAdES署名エンベロープから開いています — 読み取り専用。"
 
@@ -7261,6 +7396,12 @@ msgstr "最適化中… 同一オブジェクトを統合しています"
 
 msgid "Optimizing… merging image fragments"
 msgstr "最適化中… 画像の断片を結合しています"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "最適化中… ユーザーデータを削除しています"
@@ -7445,6 +7586,12 @@ msgstr "ページ範囲"
 msgid "Page Range Options"
 msgstr "ページ範囲のオプション"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "ページサイズ"
 
@@ -7538,7 +7685,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7661,6 +7814,9 @@ msgstr "後ろに貼り付け"
 msgid "Paste an OpenRouter key"
 msgstr "OpenRouterキーを貼り付け"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "コメントを貼り付け"
 
@@ -7774,6 +7930,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} が利用できます。"
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCraft のもの"
@@ -7960,6 +8122,9 @@ msgstr "配布の準備"
 
 msgid "Prepare for distribution…"
 msgstr "配布の準備…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "フォーム検出を準備中…"
@@ -8229,6 +8394,12 @@ msgstr "ページ全体を再認識"
 msgid "Re-OCR this region"
 msgstr "この範囲を再認識"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "パスワードを再入力"
 
@@ -8285,6 +8456,9 @@ msgstr "読み上げ環境設定"
 
 msgid "Reading preferences…"
 msgstr "読み上げ環境設定…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "プリンターの設定を読み込んでいます…"
@@ -8591,6 +8765,9 @@ msgstr "墨消しマークを削除"
 
 msgid "Remove saved {what}"
 msgstr "保存済みの{what}を削除"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "セキュリティを解除"
@@ -9519,6 +9696,9 @@ msgstr "検索が完了しました。"
 msgid "Search panel"
 msgstr "検索パネル"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9678,6 +9858,9 @@ msgstr "選択した単位"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "結果を選ぶと、移動先の文書の検索にこの検索語句が適用されます。"
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "自己署名"
 
@@ -9741,6 +9924,9 @@ msgstr "縦方向の単位を個別に設定"
 
 msgid "Separating page {n}…"
 msgstr "ページ {n} を色分解しています…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "区切り文字の形式:"
@@ -10002,6 +10188,9 @@ msgstr "パスワードを表示"
 msgid "Show Report"
 msgstr "レポートを表示"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "テンプレート {name} を表示"
 
@@ -10233,6 +10422,9 @@ msgstr "単一ページ（連続）"
 msgid "Single word or phrase"
 msgstr "単語または語句"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "テキストがあるファイルをスキップ"
 
@@ -10317,6 +10509,9 @@ msgstr "一部のしおりはここに表示されません。パネルに表示
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "正確に分類できなかった内容は集計に含まれています。"
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "一部の名前は実行中に組み立てられます"
@@ -10510,11 +10705,17 @@ msgstr "JPEG 画像を JPEG XL で保存（小さくなり、元に戻せます�
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "スキャンしたページの傾きを補正"
 
 msgid "Straighten skewed scans"
 msgstr "スキャンの傾きを補正"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "ページをまっすぐにする"
@@ -10721,6 +10922,9 @@ msgstr "この用紙サイズをリストから削除"
 
 msgid "Task"
 msgstr "タスク"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "音声をテスト"
@@ -10935,6 +11139,9 @@ msgstr "コピーしたコメントはこのページより大きいため、そ
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "添付用のコピーを書き込めませんでした：{e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10967,6 +11174,9 @@ msgstr "ファイルを選択している間に文書が変更されたため、
 
 msgid "The document changed while you were editing field properties."
 msgstr "フィールドのプロパティを編集中に文書が変更されました。"
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "文書を準備できませんでした"
@@ -11142,7 +11352,16 @@ msgstr "フィールド {name} はもう存在しません。"
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "この署名がロックしていたフィールド（{names}）を再び変更できるようになります。"
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11195,6 +11414,9 @@ msgstr "フォームの目的とフィールド（名前、種類、タブ順）
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "スキャン済みのおもて面は、裏面のスキャン用に保持されています。"
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11469,11 +11691,17 @@ msgstr "プリンターの応答を解釈できませんでした"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "プロバイダーのページが時間内に戻りませんでした。もう一度お試しください。"
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "テキストが収まる長さに切り詰められました。"
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "再読み取りではテキストが見つからず、既存の単語は変更されていません"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "墨消しがページ {page} に収まらないため、ページはマークされませんでした。"
@@ -11742,6 +11970,9 @@ msgstr "分割したファイルは保護されません。元の文書のセキ
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "標準フォントでは「{c}」（{code}）を表示できません。現在、テキストとして追加できるのは西ヨーロッパの文字のみです。"
 
@@ -11823,6 +12054,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11854,6 +12088,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "Windows 証明書ストアのデジタル ID の一覧を取得できませんでした：{e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12207,8 +12465,14 @@ msgstr "このプリンターのドライバーは他のプログラムからの
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "この要求は PdfCraft ではなく文書から送られています。この文書を信頼できる場合にのみパスワードを入力してください。"
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "この署名だけを削除することはできません"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12399,6 +12663,12 @@ msgstr "JPEG XL 画像を元の JPEG に戻す"
 
 msgid "Turn off continuous scrolling"
 msgstr "連続スクロールをオフにする"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "連続スクロールをオンにする"

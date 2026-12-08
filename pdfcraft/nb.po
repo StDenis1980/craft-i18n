@@ -205,6 +205,9 @@ msgstr "En knapp"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Et uavhengig utviklet PDF-program med åpen kildekode, skrevet i Rust. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "En logo eller et navn til venstre for fanene, der en tittellinje ville vist det: PdfCrafts egen eller bedriftens."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr "En PNG- eller SVG-fil. Den leses fra dette stedet hver gang PdfCraft sta
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "Et skript"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "En strøm bruker LZW-komprimering"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Et sammendrag beskriver tabellens formål og oppsett. Legg til et Summary-attributt på hver tabell."
@@ -434,6 +479,9 @@ msgid "Accept"
 msgstr ""
 
 msgid "Accept entire page"
+msgstr ""
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
 msgstr ""
 
 msgid "Accepted"
@@ -498,6 +546,9 @@ msgstr "Faktisk størrelse"
 
 msgid "Actual text"
 msgstr "Faktisk tekst"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Legg til et bokmerke for hver fil"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Svart på hvitt"
 
@@ -1507,6 +1564,9 @@ msgstr "Bruk din egen modell (av som standard)"
 msgid "Browser's print dialog"
 msgstr "Nettleserens utskriftsdialog"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr ""
 
@@ -1527,6 +1587,9 @@ msgstr "Knappestil:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Knapper med samme navn og verdi velges samtidig"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr ""
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Avbryt tegning"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancel reverse sides"
@@ -1782,6 +1848,9 @@ msgstr "Sjekk tilgjengelighet"
 
 msgid "Check for accessibility…"
 msgstr "Sjekk tilgjengelighet…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "Se etter oppdateringer…"
@@ -2212,11 +2281,17 @@ msgstr ""
 msgid "Column {n}"
 msgstr ""
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "Kam på"
 
 msgid "Comb of characters"
 msgstr "Tegnkam"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Slå sammen filer"
@@ -2833,6 +2908,9 @@ msgstr "Opprettet av"
 msgid "Credit Cards"
 msgstr "Kredittkort"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "CRL-signering"
 
@@ -2877,6 +2955,9 @@ msgid "Cursor Coordinates"
 msgstr ""
 
 msgid "Cursor coordinates"
+msgstr ""
+
+msgid "Custom calculation script:"
 msgstr ""
 
 msgid "Custom Color"
@@ -3196,6 +3277,12 @@ msgstr "Fant 1 skjemafelt"
 msgid "Detected {n} form fields"
 msgstr "Fant {n} skjemafelt"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Enhetsfarge brukes, men det finnes ingen PDF/A-utdataintensjon"
 
@@ -3273,6 +3360,12 @@ msgstr "Forkast innebygde sideminiatyrer"
 
 msgid "Discard embedded print settings"
 msgstr "Forkast innebygde utskriftsinnstillinger"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Forkast innhold i skjulte lag"
@@ -3713,6 +3806,9 @@ msgstr "Rediger en PDF"
 msgid "Edit Action"
 msgstr "Rediger handling"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Rediger kommentar"
 
@@ -3721,6 +3817,9 @@ msgstr "Rediger innhold"
 
 msgid "Edit content"
 msgstr "Rediger innhold"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Rediger dokument-JavaScript"
@@ -3834,6 +3933,9 @@ msgstr "Sluttenhet"
 msgid "Endpoints"
 msgstr "Endepunkter"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr ""
 
@@ -3924,6 +4026,9 @@ msgstr ""
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr ""
@@ -4852,6 +4957,9 @@ msgstr "Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload 
 msgid "Full area"
 msgstr "Full area"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Fullskjermmodus"
 
@@ -5192,6 +5300,9 @@ msgstr "Bilder og tekst (konvertert til PDF)"
 msgid "Images on dark pages"
 msgstr ""
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5257,6 +5368,9 @@ msgstr "Innrykk"
 
 msgid "Information"
 msgstr "Informasjon"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Startvisning"
@@ -5902,6 +6016,9 @@ msgstr "Lås nå"
 msgid "Lock your signature into the page?"
 msgstr "Vil du låse signaturen inn i siden?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "Logisk leserekkefølge"
 
@@ -6177,6 +6294,12 @@ msgstr "Sammenslåing av datafiler krever skrivebordsappen"
 msgid "metadata"
 msgstr "metadata"
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6351,6 +6474,9 @@ msgstr "Flytt opp"
 
 msgid "Moved page"
 msgstr "Flyttet side"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr ""
@@ -6699,6 +6825,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "Ingen forhåndsvisning"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Fant ingen skrivere. Kontroller at skriveren er installert og at utskriftskøen kjører, og åpne Skriv ut på nytt."
@@ -7098,6 +7227,9 @@ msgstr "Bare sideinnholdet endres: lenker, kommentarer, skjemafelt og bokmerker 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr ""
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "Åpne et dokument først"
 
@@ -7200,6 +7332,9 @@ msgstr "åpne for å se hva som blir med"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr ""
 
@@ -7265,6 +7400,12 @@ msgstr "Optimaliserer… slår sammen identiske objekter"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimaliserer … slår sammen bildefragmenter"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimaliserer… fjerner brukerdata"
@@ -7449,6 +7590,12 @@ msgstr "Sideområde"
 msgid "Page Range Options"
 msgstr "Alternativer for sideområde"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "Sidestørrelse"
 
@@ -7542,8 +7689,14 @@ msgstr "Side {p}: {n} utagget innholdselement"
 msgid "Page {p}: {n} untagged content items"
 msgstr "Side {p}: {n} utaggede innholdselementer"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "Side {} har tilleggshandlinger"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr ""
@@ -7665,6 +7818,9 @@ msgstr "Lim inn etter"
 msgid "Paste an OpenRouter key"
 msgstr ""
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "Lim inn kommentarer"
 
@@ -7778,6 +7934,12 @@ msgstr "PdfCraft {c} er oppdatert."
 
 msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} er tilgjengelig."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCrafts egen"
@@ -7964,6 +8126,9 @@ msgstr "Forbered for distribusjon"
 
 msgid "Prepare for distribution…"
 msgstr "Forbered for distribusjon…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr ""
@@ -8233,6 +8398,12 @@ msgstr ""
 msgid "Re-OCR this region"
 msgstr ""
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Gjenta passord"
 
@@ -8288,6 +8459,9 @@ msgid "Reading Preferences"
 msgstr ""
 
 msgid "Reading preferences…"
+msgstr ""
+
+msgid "Reading the drawing for snapping…"
 msgstr ""
 
 msgid "Reading the printer's settings…"
@@ -8595,6 +8769,9 @@ msgstr "Fjern sladdemerker"
 
 msgid "Remove saved {what}"
 msgstr "Fjern lagret {what}"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Fjern sikkerhet"
@@ -9523,6 +9700,9 @@ msgstr ""
 msgid "Search panel"
 msgstr "Søkepanel"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr "Søkeresultater"
 
@@ -9682,6 +9862,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "Selvsignert"
 
@@ -9744,6 +9927,9 @@ msgid "Separate vertical units"
 msgstr ""
 
 msgid "Separating page {n}…"
+msgstr ""
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
 msgstr ""
 
 msgid "Separator style:"
@@ -10006,6 +10192,9 @@ msgstr "Vis passord"
 msgid "Show Report"
 msgstr "Vis rapport"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "Vis malen {name}"
 
@@ -10237,6 +10426,9 @@ msgstr "Enkeltside, sammenhengende"
 msgid "Single word or phrase"
 msgstr "Enkeltord eller frase"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr ""
 
@@ -10321,6 +10513,9 @@ msgstr "Noen bokmerker vises ikke her: panelet viser et begrenset antall, med be
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Noe innhold kunne ikke klassifiseres sikkert og ble beholdt i tellingen."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Some names are built as it runs"
@@ -10514,10 +10709,16 @@ msgstr "Lagre JPEG-bilder som JPEG XL (mindre, kan angres; krever en leser som s
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr ""
 
 msgid "Straighten skewed scans"
+msgstr ""
+
+msgid "Straighten skewed text lines"
 msgstr ""
 
 msgid "Straighten the page"
@@ -10724,6 +10925,9 @@ msgid "Take this paper size off the list"
 msgstr ""
 
 msgid "Task"
+msgstr ""
+
+msgid "Tesseract"
 msgstr ""
 
 msgid "Test voice"
@@ -10940,6 +11144,9 @@ msgstr "De kopierte kommentarene er større enn denne siden; de ble plassert uen
 msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10972,6 +11179,9 @@ msgstr "Dokumentet ble endret mens du valgte en fil, så ingenting ble endret."
 
 msgid "The document changed while you were editing field properties."
 msgstr "Dokumentet ble endret mens du redigerte feltegenskaper."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr ""
@@ -11147,7 +11357,16 @@ msgstr "Feltet {name} finnes ikke lenger."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Feltene denne signaturen låste ({names}) kan endres igjen."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11200,6 +11419,9 @@ msgstr ""
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "The fronts already scanned are kept for the reverse-side pass."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11474,10 +11696,16 @@ msgstr ""
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "Leverandørens side kom ikke tilbake i tide. Prøv igjen."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr ""
 
 msgid "The re-read found no text; the existing words are unchanged"
+msgstr ""
+
+msgid "The re-read was cancelled; the words are unchanged"
 msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
@@ -11747,6 +11975,9 @@ msgstr ""
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "Standardskriftene kan ikke tegne «{c}» ({code}). Foreløpig kan bare vesteuropeiske tegn legges til som tekst."
 
@@ -11828,6 +12059,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11859,6 +12093,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "Kunne ikke liste opp de digitale ID-ene i Windows-lageret: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12212,8 +12470,14 @@ msgstr "Driveren til denne skriveren tar ikke imot tosidig-innstillinger fra and
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Denne forespørselen kommer fra dokumentet, ikke fra PdfCraft. Skriv bare inn et passord hvis du stoler på dette dokumentet."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "denne signaturen kan ikke fjernes alene"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12404,6 +12668,12 @@ msgstr "Gjør JPEG XL-bilder om til JPEG-ene de ble laget av"
 
 msgid "Turn off continuous scrolling"
 msgstr "Slå av kontinuerlig rulling"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "Slå på kontinuerlig rulling"

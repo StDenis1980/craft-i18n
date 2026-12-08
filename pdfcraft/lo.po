@@ -205,6 +205,9 @@ msgstr "ປຸ່ມ"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "ແອັບພລິເຄຊັນ PDF ໂອເພນຊອດແບບ clean-room ທີ່ຂຽນດ້ວຍ Rust. ພາຍໃຕ້ສັນຍາອະນຸຍາດ MIT ຫຼື Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "ໂລໂກ້ ຫຼື ຊື່ ຢູ່ທາງຊ້າຍຂອງແທັບ, ບ່ອນທີ່ແຖບຫົວຂໍ້ຈະສະແດງ: ຂອງ PdfCraft ເອງ ຫຼື ຂອງບໍລິສັດທ່ານ."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr "ໄຟລ໌ PNG ຫຼື SVG. ມັນຈະຖືກອ່ານຈ�
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "ສະຄຣິບ"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "ສະຕຣີມໃຊ້ການບີບອັດແບບ LZW"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "ບົດສະຫຼຸບຫຍໍ້ອະທິບາຍເຖິງຈຸດປະສົງ ແລະ ໂຄງຮ່າງຂອງຕາຕະລາງ. ເພີ່ມຄຸນລັກສະນະ Summary ໃສ່ແຕ່ລະຕາຕະລາງ."
@@ -434,6 +479,9 @@ msgid "Accept"
 msgstr ""
 
 msgid "Accept entire page"
+msgstr ""
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
 msgstr ""
 
 msgid "Accepted"
@@ -498,6 +546,9 @@ msgstr "ຂະໜາດຕົວຈິງ"
 
 msgid "Actual text"
 msgstr "ຂໍ້ຄວາມຈິງ"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "ເພີ່ມບຸກມາກໃຫ້ແຕ່ລະໄຟລ໌"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "ຕົວໜັງສືດຳພື້ນຂາວ"
 
@@ -1507,6 +1564,9 @@ msgstr "ໃຊ້ໂມເດວຂອງທ່ານເອງ (ປິດໄວ�
 msgid "Browser's print dialog"
 msgstr "ກ່ອງຂໍ້ຄວາມການພິມຂອງບຣາວເຊີ"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr ""
 
@@ -1527,6 +1587,9 @@ msgstr "ຮູບແບບປຸ່ມ:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "ປຸ່ມທີ່ມີຊື່ ແລະ ຄ່າຄືກັນຈະຖືກເລືອກພ້ອມກັນ"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr ""
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "ຍົກເລີກການແຕ້ມ"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Cancel reverse sides"
@@ -1782,6 +1848,9 @@ msgstr "ກວດສອບຄວາມສະດວກໃນການເຂົ້
 
 msgid "Check for accessibility…"
 msgstr "ກວດສອບຄວາມສະດວກໃນການເຂົ້າເຖິງ…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "ກວດສອບການອັບເດດ…"
@@ -2211,11 +2280,17 @@ msgstr ""
 msgid "Column {n}"
 msgstr ""
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "ແບ່ງເປັນຊ່ອງຈຳນວນ"
 
 msgid "Comb of characters"
 msgstr "ຊ່ອງຕາລາງຕົວອັກສອນ"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "ຮວມໄຟລ໌"
@@ -2832,6 +2907,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "ບັດເຄຣດິດ"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2876,6 +2954,9 @@ msgid "Cursor Coordinates"
 msgstr ""
 
 msgid "Cursor coordinates"
+msgstr ""
+
+msgid "Custom calculation script:"
 msgstr ""
 
 msgid "Custom Color"
@@ -3193,6 +3274,12 @@ msgstr "ກວດພົບຊ່ອງຟອມ 1 ຊ່ອງ"
 msgid "Detected {n} form fields"
 msgstr "ກວດພົບຊ່ອງຟອມ {n} ຊ່ອງ"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "ມີການໃຊ້ສີອຸປະກອນ ແຕ່ບໍ່ມີ PDF/A output intent"
 
@@ -3270,6 +3357,12 @@ msgstr "ຕັດຮູບຫຍໍ້ຂອງໜ້າທີ່ຝັງໄວ
 
 msgid "Discard embedded print settings"
 msgstr "ຕັດການຕັ້ງຄ່າການພິມທີ່ຝັງໄວ້ອອກ"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "ຕັດເນື້ອຫາເລເຍີທີ່ເຊື່ອງໄວ້ອອກ"
@@ -3709,6 +3802,9 @@ msgstr "ແກ້ໄຂ PDF"
 msgid "Edit Action"
 msgstr "ແກ້ໄຂການກະທຳ"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "ແກ້ໄຂຄວາມເຫັນ"
 
@@ -3717,6 +3813,9 @@ msgstr "ແກ້ໄຂເນື້ອຫາ"
 
 msgid "Edit content"
 msgstr "ແກ້ໄຂເນື້ອໃນ"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "ແກ້ໄຂ JavaScript ຂອງເອກະສານ"
@@ -3830,6 +3929,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "ຈຸດປາຍ"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr ""
 
@@ -3920,6 +4022,9 @@ msgstr ""
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr ""
@@ -4848,6 +4953,9 @@ msgstr "Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload 
 msgid "Full area"
 msgstr "Full area"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "ໂໝດເຕັມຈໍ"
 
@@ -5188,6 +5296,9 @@ msgstr "ຮູບພາບ ແລະ ຂໍ້ຄວາມ (ແປງເປັ�
 msgid "Images on dark pages"
 msgstr ""
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5252,6 +5363,9 @@ msgid "Indent"
 msgstr "ຫຍໍ້ໜ້າເຂົ້າ"
 
 msgid "Information"
+msgstr ""
+
+msgid "Inherit Zoom"
 msgstr ""
 
 msgid "Initial View"
@@ -5898,6 +6012,9 @@ msgstr "ລັອກດຽວນີ້"
 msgid "Lock your signature into the page?"
 msgstr "ລັອກລາຍເຊັນຂອງທ່ານເຂົ້າໃນໜ້າບໍ່?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "ລຳດັບການອ່ານຕາມເຫດຜົນ"
 
@@ -6173,6 +6290,12 @@ msgstr "ການຮວມໄຟລ໌ຂໍ້ມູນຕ້ອງການແ
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6347,6 +6470,9 @@ msgstr "ຍ້າຍຂຶ້ນ"
 
 msgid "Moved page"
 msgstr "ໜ້າທີ່ຍ້າຍ"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr ""
@@ -6695,6 +6821,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "ບໍ່ມີຕົວຢ່າງສະແດງ"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "ບໍ່ພົບເຄື່ອງພິມ. ກວດສອບໃຫ້ແນ່ໃຈວ່າໄດ້ຕິດຕັ້ງເຄື່ອງພິມແລ້ວ ແລະ ລະບົບພິມກຳລັງເຮັດວຽກ, ຈາກນັ້ນເປີດໜ້າພິມຄືນໃໝ່."
@@ -7094,6 +7223,9 @@ msgstr "ປ່ຽນແປງສະເພາະເນື້ອໃນໜ້າ: �
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr ""
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "ເປີດເອກະສານກ່ອນ"
 
@@ -7196,6 +7328,9 @@ msgstr "ເປີດເພື່ອເບິ່ງສິ່ງທີ່ຈະຮ
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr ""
 
@@ -7261,6 +7396,12 @@ msgstr "ກຳລັງປັບແຕ່ງ… ກຳລັງຮວມວັ�
 
 msgid "Optimizing… merging image fragments"
 msgstr "ກຳລັງປັບແຕ່ງ… ກຳລັງຮວມຊິ້ນສ່ວນຮູບພາບ"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "ກຳລັງປັບແຕ່ງ… ກຳລັງລຶບຂໍ້ມູນຜູ້ໃຊ້ອອກ"
@@ -7445,6 +7586,12 @@ msgstr "ຂອບເຂດໜ້າ"
 msgid "Page Range Options"
 msgstr "ຕົວເລືອກໄລຍະໜ້າ"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "ຂະໜາດໜ້າ"
 
@@ -7538,7 +7685,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7661,6 +7814,9 @@ msgstr "ວາງຕໍ່ທ້າຍ"
 msgid "Paste an OpenRouter key"
 msgstr ""
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "ວາງບັນດາຄຳເຫັນ"
 
@@ -7774,6 +7930,12 @@ msgstr "PdfCraft {c} ເປັນເວີຊັນລ່າສຸດແລ້�
 
 msgid "PdfCraft {v} is available."
 msgstr "ມີ PdfCraft {v} ພ້ອມໃຫ້ໃຊ້ງານແລ້ວ."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "ຂອງ PdfCraft ເອງ"
@@ -7960,6 +8122,9 @@ msgstr "ກະກຽມສຳລັບການແຈກຢາຍ"
 
 msgid "Prepare for distribution…"
 msgstr "ກະກຽມສຳລັບການແຈກຢາຍ…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr ""
@@ -8229,6 +8394,12 @@ msgstr ""
 msgid "Re-OCR this region"
 msgstr ""
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "ປ້ອນລະຫັດຜ່ານຄືນໃໝ່"
 
@@ -8284,6 +8455,9 @@ msgid "Reading Preferences"
 msgstr ""
 
 msgid "Reading preferences…"
+msgstr ""
+
+msgid "Reading the drawing for snapping…"
 msgstr ""
 
 msgid "Reading the printer's settings…"
@@ -8591,6 +8765,9 @@ msgstr "ລຶບເຄື່ອງໝາຍປິດບັງອອກ"
 
 msgid "Remove saved {what}"
 msgstr "ລຶບ {what} ທີ່ບັນທຶກໄວ້ອອກ"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "ປົດການປ້ອງກັນຄວາມປອດໄພ"
@@ -9519,6 +9696,9 @@ msgstr ""
 msgid "Search panel"
 msgstr "ແຜງຄົ້ນຫາ"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9678,6 +9858,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "ເຊັນດ້ວຍຕົນເອງ"
 
@@ -9740,6 +9923,9 @@ msgid "Separate vertical units"
 msgstr ""
 
 msgid "Separating page {n}…"
+msgstr ""
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
 msgstr ""
 
 msgid "Separator style:"
@@ -10002,6 +10188,9 @@ msgstr "ສະແດງລະຫັດຜ່ານ"
 msgid "Show Report"
 msgstr "ສະແດງລາຍງານ"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "ສະແດງແມ່ແບບ {name}"
 
@@ -10233,6 +10422,9 @@ msgstr "ໜ້າດຽວຕໍ່ເນື່ອງ"
 msgid "Single word or phrase"
 msgstr "ຄຳດ່ຽວ ຫຼື ວະລີ"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr ""
 
@@ -10317,6 +10509,9 @@ msgstr "ບາງບຸກມາກບໍ່ໄດ້ສະແດງຢູ່ນ
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "ເນື້ອໃນບາງສ່ວນບໍ່ສາມາດຈັດໝວດໝູ່ໄດ້ຢ່າງແນ່ນອນ ແລະ ຍັງຄົງຖືກນັບຮວມໄວ້."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Some names are built as it runs"
@@ -10510,10 +10705,16 @@ msgstr "ບັນທຶກຮູບ JPEG ເປັນ JPEG XL (ນ້ອຍກ�
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr ""
 
 msgid "Straighten skewed scans"
+msgstr ""
+
+msgid "Straighten skewed text lines"
 msgstr ""
 
 msgid "Straighten the page"
@@ -10720,6 +10921,9 @@ msgid "Take this paper size off the list"
 msgstr ""
 
 msgid "Task"
+msgstr ""
+
+msgid "Tesseract"
 msgstr ""
 
 msgid "Test voice"
@@ -10935,6 +11139,9 @@ msgstr "ຄຳເຫັນທີ່ສຳເນົາໄວ້ໃຫຍ່ກວ
 msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10967,6 +11174,9 @@ msgstr "ເອກະສານມີການປ່ຽນແປງໃນຂະນ
 
 msgid "The document changed while you were editing field properties."
 msgstr "ເອກະສານມີການປ່ຽນແປງໃນຂະນະທີ່ທ່ານກຳລັງແກ້ໄຂຄຸນສົມບັດຊ່ອງຂໍ້ມູນ."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr ""
@@ -11142,7 +11352,16 @@ msgstr "ຊ່ອງຂໍ້ມູນ {name} ບໍ່ມີຢູ່ນີ້�
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr ""
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11195,6 +11414,9 @@ msgstr ""
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "The fronts already scanned are kept for the reverse-side pass."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11469,10 +11691,16 @@ msgstr ""
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "ໜ້າຂອງຜູ້ໃຫ້ບໍລິການບໍ່ກັບມາທັນເວລາ. ລອງໃໝ່."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr ""
 
 msgid "The re-read found no text; the existing words are unchanged"
+msgstr ""
+
+msgid "The re-read was cancelled; the words are unchanged"
 msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
@@ -11742,6 +11970,9 @@ msgstr ""
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "ຟອນມາດຕະຖານບໍ່ສາມາດສະແດງ “{c}” ({code}) ໄດ້. ໃນປະຈຸບັນ ສາມາດເພີ່ມໄດ້ສະເພາະຕົວອັກສອນຢູໂຣບຕາເວັນຕົກເທົ່ານັ້ນ."
 
@@ -11823,6 +12054,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11854,6 +12088,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "ບໍ່ສາມາດສະແດງລາຍການ ID ດິຈິທອນຂອງ Windows store ໄດ້: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12207,7 +12465,13 @@ msgstr "ໄດຣເວີຂອງເຄື່ອງພິມນີ້ບໍ່
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "ຄຳຂໍນີ້ມາຈາກເອກະສານ, ບໍ່ແມ່ນຈາກ PdfCraft. ໃສ່ລະຫັດຜ່ານສະເພາະເມື່ອທ່ານໄວ້ວາງໃຈເອກະສານນີ້ເທົ່ານັ້ນ."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
+msgstr ""
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
 msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
@@ -12399,6 +12663,12 @@ msgstr "ປ່ຽນຮູບ JPEG XL ກັບເປັນ JPEG ທີ່ສ້
 
 msgid "Turn off continuous scrolling"
 msgstr "ປິດການເລື່ອນຕໍ່ເນື່ອງ"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "ເປີດການເລື່ອນຕໍ່ເນື່ອງ"

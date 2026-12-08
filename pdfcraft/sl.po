@@ -205,6 +205,9 @@ msgstr "Gumb"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Odprtokodna aplikacija za PDF, razvita po postopku clean-room in napisana v jeziku Rust. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -268,16 +271,46 @@ msgstr ""
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr ""
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr ""
 
 msgid "A graphics state uses a soft mask"
 msgstr ""
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr ""
 
 msgid "A gray image is drawn at {} ppi"
+msgstr ""
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
 msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
@@ -305,6 +338,9 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr "Logotip ali ime levo od zavihkov, kjer bi ga pokazala naslovna vrstica: PdfCraftov ali vašega podjetja."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
+msgstr ""
+
+msgid "A name is longer than 127 bytes"
 msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
@@ -340,8 +376,14 @@ msgstr "Datoteka PNG ali SVG. Prebere se s tega mesta ob vsakem zagonu PdfCrafta
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr ""
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "Skript"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr ""
@@ -381,6 +423,9 @@ msgstr ""
 
 msgid "A stream uses LZW compression"
 msgstr "Tok uporablja stiskanje LZW"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Povzetek opisuje namen in postavitev tabele. Vsaki tabeli dodajte atribut Summary."
@@ -435,6 +480,9 @@ msgstr "Sprejmi"
 
 msgid "Accept entire page"
 msgstr "Sprejmi celo stran"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "Potrjeno"
@@ -498,6 +546,9 @@ msgstr "Dejanska velikost"
 
 msgid "Actual text"
 msgstr "Dejansko besedilo"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Dodaj zaznamek za vsako datoteko"
@@ -1021,6 +1072,9 @@ msgstr ""
 msgid "An inline image uses {} colour"
 msgstr ""
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr ""
 
@@ -1414,6 +1468,9 @@ msgstr ""
 msgid "Black & White Document"
 msgstr ""
 
+msgid "Black and white (binarize)"
+msgstr ""
+
 msgid "Black on white"
 msgstr "Črno na belem"
 
@@ -1507,6 +1564,9 @@ msgstr "Uporabite lasten model (privzeto izklopljeno)"
 msgid "Browser's print dialog"
 msgstr "Pogovorno okno za tiskanje v brskalniku"
 
+msgid "Built-in"
+msgstr ""
+
 msgid "Bulleted list"
 msgstr "Označen seznam"
 
@@ -1527,6 +1587,9 @@ msgstr "Slog gumba:"
 
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Izbirni gumbi z istim imenom in vrednostjo se izberejo hkrati"
+
+msgid "by"
+msgstr ""
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Po standardnih formulah naprav; profili se ne uporabijo."
@@ -1566,6 +1629,9 @@ msgstr ""
 
 msgid "Cancel drawing"
 msgstr "Prekliči risanje"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Prekliči hrbtne strani"
@@ -1782,6 +1848,9 @@ msgstr "Preveri dostopnost"
 
 msgid "Check for accessibility…"
 msgstr "Preveri dostopnost…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "Preveri posodobitve…"
@@ -2214,11 +2283,17 @@ msgstr "Širine stolpcev"
 msgid "Column {n}"
 msgstr "Stolpec {n}"
 
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
+
 msgid "Comb of"
 msgstr "Glavnik za"
 
 msgid "Comb of characters"
 msgstr "Glavnik znakov"
+
+msgid "Combine engines"
+msgstr ""
 
 msgid "Combine files"
 msgstr "Združi datoteke"
@@ -2835,6 +2910,9 @@ msgstr ""
 msgid "Credit Cards"
 msgstr "Kreditne kartice"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr ""
 
@@ -2880,6 +2958,9 @@ msgstr ""
 
 msgid "Cursor coordinates"
 msgstr "Koordinate kazalca"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr ""
@@ -3202,6 +3283,12 @@ msgstr "Zaznano je 1 polje obrazca"
 msgid "Detected {n} form fields"
 msgstr "Zaznanih polj obrazca: {n}"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Uporabljena je barva naprave, vendar ni izhodnega namena PDF/A"
 
@@ -3279,6 +3366,12 @@ msgstr "Zavrzi vdelane sličice strani"
 
 msgid "Discard embedded print settings"
 msgstr "Zavrzi vdelane nastavitve tiskanja"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Zavrzi vsebino skritih plasti"
@@ -3721,6 +3814,9 @@ msgstr "Uredi PDF"
 msgid "Edit Action"
 msgstr "Uredi dejanje"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Uredi komentar"
 
@@ -3729,6 +3825,9 @@ msgstr "Uredi vsebino"
 
 msgid "Edit content"
 msgstr "Uredi vsebino"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Uredi JavaScript dokumenta"
@@ -3842,6 +3941,9 @@ msgstr ""
 msgid "Endpoints"
 msgstr "Končne točke"
 
+msgid "Engine"
+msgstr ""
+
 msgid "ENGINE · STRATEGY"
 msgstr "POGON · STRATEGIJA"
 
@@ -3932,6 +4034,9 @@ msgstr "Napake"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Ocenjena velikost: približno {size}"
@@ -4860,6 +4965,9 @@ msgstr "Prebrane sprednje strani: {n}. Obrnite sveženj, tako da je zadnji list 
 msgid "Full area"
 msgstr "Celotna površina"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Celozaslonski način"
 
@@ -5200,6 +5308,9 @@ msgstr "Slike in besedilo (pretvorjeno v PDF)"
 msgid "Images on dark pages"
 msgstr "Slike na temnih straneh"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr ""
 
@@ -5265,6 +5376,9 @@ msgstr "Zamik"
 
 msgid "Information"
 msgstr "Informacije"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Začetni pogled"
@@ -5910,6 +6024,9 @@ msgstr "Zakleni zdaj"
 msgid "Lock your signature into the page?"
 msgstr "Zakleniti podpis v stran?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "Logični vrstni red branja"
 
@@ -6185,6 +6302,12 @@ msgstr "Združevanje podatkovnih datotek zahteva namizno aplikacijo"
 msgid "metadata"
 msgstr ""
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr ""
 
@@ -6359,6 +6482,9 @@ msgstr "Premakni navzgor"
 
 msgid "Moved page"
 msgstr "Premaknjena stran"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "Premakne le, kar je treba"
@@ -6707,6 +6833,9 @@ msgstr "Ni nameščenih vtičnikov. Vtičnik je ena datoteka .wasm; namestite ga
 
 msgid "No preview"
 msgstr "Ni predogleda"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Ni najdenih tiskalnikov. Preverite, ali je tiskalnik nameščen in ali tiskalna vrsta deluje, nato znova odprite Natisni."
@@ -7106,6 +7235,9 @@ msgstr "Spremeni se samo vsebina strani: povezave, komentarji, polja obrazca in 
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Dokument lahko odprejo samo prejemniki, vsak z zasebnim ključem svojega potrdila."
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "Najprej odprite dokument"
 
@@ -7208,6 +7340,9 @@ msgstr "odprite, da vidite, kaj bo vključeval"
 msgid "Open Units and guides"
 msgstr ""
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Odprto iz ovoja podpisa CAdES — samo za branje."
 
@@ -7273,6 +7408,12 @@ msgstr "Optimiziranje… združevanje enakih objektov"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimiziranje… združevanje delcev slik"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimiziranje… odstranjevanje uporabniških podatkov"
@@ -7457,6 +7598,12 @@ msgstr "Obseg strani"
 msgid "Page Range Options"
 msgstr "Možnosti obsega strani"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "Velikost strani"
 
@@ -7550,7 +7697,13 @@ msgstr ""
 msgid "Page {p}: {n} untagged content items"
 msgstr ""
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
+msgstr ""
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
 msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
@@ -7673,6 +7826,9 @@ msgstr "Prilepi za"
 msgid "Paste an OpenRouter key"
 msgstr "Prilepite ključ OpenRouter"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "Prilepi komentarje"
 
@@ -7786,6 +7942,12 @@ msgstr ""
 
 msgid "PdfCraft {v} is available."
 msgstr "Na voljo je PdfCraft {v}."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCraftov"
@@ -7972,6 +8134,9 @@ msgstr "Pripravi za distribucijo"
 
 msgid "Prepare for distribution…"
 msgstr "Pripravi za distribucijo…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "Priprava zaznavanja obrazcev…"
@@ -8241,6 +8406,12 @@ msgstr "Ponovni OCR cele strani"
 msgid "Re-OCR this region"
 msgstr "Ponovni OCR tega območja"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Ponovno vnesite geslo"
 
@@ -8297,6 +8468,9 @@ msgstr "Možnosti branja"
 
 msgid "Reading preferences…"
 msgstr "Možnosti branja…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "Branje nastavitev tiskalnika…"
@@ -8603,6 +8777,9 @@ msgstr "Odstrani oznake za počrnitev"
 
 msgid "Remove saved {what}"
 msgstr "Odstrani shranjeno: {what}"
+
+msgid "Remove scan speckle"
+msgstr ""
 
 msgid "Remove security"
 msgstr "Odstrani zaščito"
@@ -9531,6 +9708,9 @@ msgstr "Iskanje je končano."
 msgid "Search panel"
 msgstr "Razdelek za iskanje"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr ""
 
@@ -9690,6 +9870,9 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Izbira rezultata uporabi to poizvedbo pri iskanju v ciljnem dokumentu."
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "Samopodpisano"
 
@@ -9753,6 +9936,9 @@ msgstr ""
 
 msgid "Separating page {n}…"
 msgstr "Ločevanje strani {n}…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Slog ločila:"
@@ -10014,6 +10200,9 @@ msgstr "Pokaži geslo"
 msgid "Show Report"
 msgstr "Pokaži poročilo"
 
+msgid "Show tab numbers"
+msgstr ""
+
 msgid "Show template {name}"
 msgstr "Pokaži predlogo {name}"
 
@@ -10245,6 +10434,9 @@ msgstr "Ena stran, neprekinjeno"
 msgid "Single word or phrase"
 msgstr "Ena beseda ali besedna zveza"
 
+msgid "Skip"
+msgstr ""
+
 msgid "Skip files that already have text"
 msgstr "Preskoči datoteke, ki že vsebujejo besedilo"
 
@@ -10329,6 +10521,9 @@ msgstr "Nekateri zaznamki tu niso prikazani: seznam prikaže omejeno število za
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Nekatere vsebine ni bilo mogoče zanesljivo razvrstiti, zato je ostala vključena v štetje."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Nekatera imena se sestavijo med izvajanjem"
@@ -10522,11 +10717,17 @@ msgstr "Shrani slike JPEG kot JPEG XL (manjše, razveljavljivo; zahteva bralnik 
 msgid "Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight"
 msgstr ""
 
+msgid "Straighten pages scanned sideways or upside down"
+msgstr ""
+
 msgid "Straighten scanned page"
 msgstr "Poravnaj skenirano stran"
 
 msgid "Straighten skewed scans"
 msgstr "Poravnaj poševne skene"
+
+msgid "Straighten skewed text lines"
+msgstr ""
 
 msgid "Straighten the page"
 msgstr "Poravnaj stran"
@@ -10733,6 +10934,9 @@ msgstr "Odstrani to velikost papirja s seznama"
 
 msgid "Task"
 msgstr "Naloga"
+
+msgid "Tesseract"
+msgstr ""
 
 msgid "Test voice"
 msgstr "Preizkusi glas"
@@ -10950,6 +11154,9 @@ msgstr "Kopirani komentarji so večji od te strani; postavljeni so bili taki, ko
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Kopije za prilogo ni bilo mogoče zapisati: {e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
 
@@ -10982,6 +11189,9 @@ msgstr "Dokument se je spremenil, medtem ko ste izbirali datoteko, zato ni bilo 
 
 msgid "The document changed while you were editing field properties."
 msgstr "Dokument se je spremenil med urejanjem lastnosti polja."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "Dokumenta ni bilo mogoče pripraviti"
@@ -11157,7 +11367,16 @@ msgstr "Polje {name} ne obstaja več."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Polja, ki jih je ta podpis zaklepal ({names}), bo mogoče znova spreminjati."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
 msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
@@ -11210,6 +11429,9 @@ msgstr "Namen obrazca in njegova polja (imena, vrste, vrstni red z Tab)"
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "Že prebrane sprednje strani so shranjene za prehod s hrbtnimi stranmi."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr ""
@@ -11484,11 +11706,17 @@ msgstr "Odgovora tiskalnika ni bilo mogoče razumeti"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "Stran ponudnika se ni pravočasno vrnila. Poskusite znova."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "Surovo besedilo je bilo skrajšano."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Ponovno branje ni našlo besedila; obstoječe besede ostanejo nespremenjene"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "Prekritje ne ustreza strani {page}; nobena stran ni bila označena."
@@ -11757,6 +11985,9 @@ msgstr "Razdeljene datoteke niso zaščitene: varnostne nastavitve izvirnika se 
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr ""
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr ""
 
@@ -11838,6 +12069,9 @@ msgstr ""
 msgid "The token PIN is locked. PUK is required."
 msgstr ""
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
@@ -11869,6 +12103,30 @@ msgid "The Windows store's digital IDs couldn't be listed: {e}"
 msgstr "Digitalnih identitet iz shrambe Windows ni bilo mogoče prikazati: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
 msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
@@ -12222,8 +12480,14 @@ msgstr "Gonilnik tega tiskalnika ne sprejema nastavitev obojestranskega tiskanja
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Ta zahteva prihaja iz dokumenta, ne iz programa PdfCraft. Geslo vnesite le, če temu dokumentu zaupate."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "tega podpisa ni mogoče odstraniti samostojno"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr ""
@@ -12414,6 +12678,12 @@ msgstr "Pretvori slike JPEG XL nazaj v JPEG, iz katerih so nastale"
 
 msgid "Turn off continuous scrolling"
 msgstr "Izklopi neprekinjeno pomikanje"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "Vklopi neprekinjeno pomikanje"
