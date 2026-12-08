@@ -14,6 +14,7 @@
 	  Cancel  	  Cancelar  
 	  OK  	  OK  
 	 or [	 ou [
+	(select)	(selecionar)
 	* Wildcard Match	* Correspondência com curinga
 	*VARIES*	*VARIADO*
 	+  |  Top  |  2D Wireframe	+  |  Superior  |  Wireframe 2D
@@ -43,6 +44,7 @@
 	> Greater than	> Maior que
 	A built-in table: editing it keeps an edited copy in the drawing.	Uma tabela integrada: ao editá-la, uma cópia editada é mantida no desenho.
 	A drawing opened from a file keeps that file's format.	Um desenho aberto de um arquivo mantém o formato desse arquivo.
+	A file path is required.	Um caminho de arquivo é obrigatório.
 	A variable name starts with a letter and has only letters, digits and _	Um nome de variável começa com uma letra e contém apenas letras, dígitos e _
 	About CADCraft	Sobre o CADCraft
 	Add Current Scale	Adicionar escala atual
@@ -100,6 +102,7 @@
 	Backup copies are off, so the current file will be replaced.	As cópias de backup estão desativadas, portanto o arquivo atual será substituído.
 	Backup copy	Cópia de backup
 	Base	Base
+	Base point	Ponto base
 	Batch Publish	Publicação em lote
 	Batch Publish...	Publicação em lote...
 	Binary assets added	Recursos binários adicionados
@@ -190,6 +193,7 @@
 	Concentric	Concêntrico
 	Constraint Bars	Barras de restrição
 	Constraint Settings	Configurações de restrição
+	Construction Geometry	Geometria de construção
 	Construction Line	Linha de construção
 	contains authoring elements. Open in Block Editor?	contém elementos de autoria. Abrir no editor de blocos?
 	Contents	Conteúdo
@@ -391,6 +395,7 @@ menu	Draw	Desenho
 	External References	Referências externas
 	Extrude	Extrudar
 	Feet	Pés
+	File name and path	Nome e caminho do arquivo
 	File Tab	Guia de arquivo
 	Fillet	Concordância
 	Filters	Filtros
@@ -467,6 +472,7 @@ menu	Draw	Desenho
 	ID Point	Coordenadas do ponto
 	Imperial (inches)	Imperial (polegadas)
 	Implied Loops	Laços implícitos
+	Import GIS Data...	Importar dados GIS...
 	Import...	Importar...
 	In	Aproximar
 	In-window Menu Bar	Barra de menus na janela
@@ -493,6 +499,8 @@ menu	Draw	Desenho
 	Inspection	Inspeção
 	Interface scale	Escala da interface
 	Interface theme	Tema da interface
+	Invalid base X coordinate.	Coordenada X base inválida.
+	Invalid base Y coordinate.	Coordenada Y base inválida.
 	Inverted	Invertido
 	Island	Ilha
 	Island detection	Detecção de ilhas
@@ -631,6 +639,7 @@ menu	Modify	Modificar
 	No contributor data was built into this copy.	Nenhum dado de colaboradores foi incluído nesta cópia.
 	No external references are attached.	Nenhuma referência externa está anexada.
 	No model credits were built into this copy.	Nenhum crédito de modelos foi incluído nesta cópia.
+	No objects selected	Nenhum objeto selecionado
 	No plot style tables.	Nenhuma tabela de estilos de plotagem.
 	No saved layer states	Nenhum estado de camada salvo
 	No supported 3D mouse found	Nenhum mouse 3D compatível encontrado
@@ -653,6 +662,7 @@ menu	Modify	Modificar
 	Object Snap Tracking Settings	Configurações de rastreamento de snap a objetos
 	Object type:	Tipo de objeto:
 	objects	objetos
+	Objects	Objetos
 	Objects on locked layers	Objetos em camadas bloqueadas
 	Oblique	Oblíqua
 	Offset	Offset
@@ -706,6 +716,7 @@ menu	Modify	Modificar
 	Paste to Original Coordinates	Colar nas coordenadas originais
 	Path Array	Matriz em trajetória
 	Perpendicular	Perpendicular
+	Pick point	Indicar ponto
 	Pickbox size	Tamanho do quadrado de seleção
 	Plot	Plotar
 	Plot (click: do not plot)	Plotar (clique para não plotar)
@@ -849,6 +860,7 @@ menu	Modify	Modificar
 	Select 2D polyline	Selecione a polilinha 2D
 	Select a 2D polyline.	Selecione uma polilinha 2D.
 	Select a block reference.	Selecione uma referência de bloco.
+	Select a block.	Selecione um bloco.
 	Select a circle or arc.	Selecione um círculo ou arco.
 	Select a closed polyline	Selecione uma polilinha fechada
 	Select a closed polyline, circle, ellipse or closed spline.	Selecione uma polilinha fechada, círculo, elipse ou spline fechada.
@@ -1241,6 +1253,8 @@ menu	View	Exibir
 	Working Set	Conjunto de trabalho
 	Workspace Switching	Troca de espaço de trabalho
 	Write Block	Gravar bloco
+	Write Block Pick	Seleção de Gravar bloco
+	Write Block was opened on another drawing; open it again.	Gravar bloco foi aberto em outro desenho; abra-o novamente.
 	X offset (mm)	Deslocamento X (mm)
 	Xline	Linha infinita
 	Xref	Referência externa

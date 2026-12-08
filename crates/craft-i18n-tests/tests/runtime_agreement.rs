@@ -39,7 +39,15 @@ fn plural_form_counts_match_the_runtime_crate() {
     let mut disagree = Vec::new();
     for locale in locales() {
         let Ok(n) = plural_forms(&locale) else {
-            disagree.push(format!("{locale}: {:?}", plural_forms(&locale)));
+            // Both agree when the crate also has no rules (`tlh`): the checker rejects every
+            // `@plural` row, and the apps show plurals in English.
+            let runtime = runtime_problems(&locale, 1);
+            if !runtime.iter().any(|p| p.contains("no plural rules")) {
+                disagree.push(format!(
+                    "{locale}: {:?}, runtime {runtime:?}",
+                    plural_forms(&locale)
+                ));
+            }
             continue;
         };
         // The crate takes exactly `n` forms: `n` passes, one fewer and one more don't.
@@ -119,6 +127,14 @@ fn plural_forms_table_matches_the_runtime_crate() {
 
     let mut disagree = Vec::new();
     for (locale, nplurals, expr) in rows {
+        if nplurals == 0 {
+            // No plural rules (`tlh`): the runtime must agree, or a plural would be lost.
+            let runtime = runtime_problems(locale, 1);
+            if !runtime.iter().any(|p| p.contains("no plural rules")) {
+                disagree.push(format!("{locale}: nplurals 0, runtime {runtime:?}"));
+            }
+            continue;
+        }
         if plural_forms(locale) != Ok(nplurals) {
             disagree.push(format!(
                 "{locale}: nplurals {nplurals}, checker {:?}",

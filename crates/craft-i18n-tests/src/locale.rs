@@ -26,8 +26,8 @@ const MAX_FORMS: usize = 6;
 /// How many plural forms `locale`'s `@plural` rows list, taken from craft-libs' `craft-i18n` runtime
 /// crate itself, so the checker passes exactly the rows the apps accept: the CLDR cardinal
 /// categories whole numbers 0..=1000 reach, from the crate's own CLDR data. The crate has no call
-/// that returns the count, so this embeds one `@plural` row of each count from 1 to [`MAX_FORMS`]
-/// and returns the one it doesn't reject.
+/// that returns the count, so this embeds one `@plural` row of each count from 1 to 6 (the most
+/// plural forms a CLDR locale has) and returns the one it doesn't reject.
 ///
 /// # Errors
 ///

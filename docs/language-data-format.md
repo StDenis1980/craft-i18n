@@ -14,7 +14,7 @@ One `[[file]]` per upstream file:
 
 ```toml
 [[file]]
-locale = "nl"                 # lowercase BCP 47
+locale = "nl"                 # lowercase BCP 47 (or the private-use tag la-x-liturgic)
 kind = "spelling-aff"         # spelling-aff | spelling-dic | hyphenation | licence
 url = "https://raw.githubusercontent.com/LibreOffice/dictionaries/<commit>/nl_NL/nl_NL.aff"
 commit = "<upstream commit sha>"
@@ -69,7 +69,8 @@ reason = "craft-proof doesn't support compounding yet (COMPOUNDFLAG)"
 ```
 
 Common words, written here (this repository's licence). A regional locale without its own file
-uses its language's (`es-mx` uses `es`). **`hidden = true`** keeps a pack out of releases while
+uses its language's (`es-mx` uses `es`); a private-use tag such as `la-x-liturgic` never does.
+**`hidden = true`** keeps a pack out of releases while
 `craft-proof` can't read it, or can't yet use it well; it needs a `reason`. The reason names the
 gap in the pinned `craft-proof`: an unsupported feature (`craft-proof doesn't support <feature> yet
 (<AFF flag>)`), missing word segmentation, or suggestions too slow to use. It is a statement of fact
@@ -82,7 +83,8 @@ its 12,066 affix rules; th, which needs word segmentation), 75 published.
 
 Every CI run (`cargo test --workspace`, no network):
 
-- the manifest parses; every entry has a valid lowercase BCP 47 locale (no English), a URL that
+- the manifest parses; every entry has a valid lowercase BCP 47 locale (no English; the one private-use
+  tag `la-x-liturgic`, liturgical Latin, is also accepted, and no other `-x-` tag), a URL that
   parses as `https://raw.githubusercontent.com/<owner>/<repo>/<commit>/<path>` with its 40-digit
   `commit` as the third segment (no empty or dot segments, query or fragment), a 64-digit
   lowercase `sha256`, a size of 1 byte to 64 MiB (`craft-proof`'s limit), a licence and a class;

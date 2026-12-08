@@ -63,6 +63,32 @@ fn clean_tree_passes() {
 }
 
 #[test]
+fn draft_list_entry_needs_its_catalog_row() {
+    let common = format!("{H}{NAME}\tSave\tEnregistrer\n");
+    let app = format!("{H}\tSave\tSauvegarder\n\tPlay\tJouer\n");
+    assert_problems(
+        "drafts",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/fr/anicraft.tsv", &app),
+            (
+                "drafts/fr/common.tsv",
+                "# Drafts\n\tSave\n\tOpen\n\tSave\n@id\tlanguage.name\n",
+            ),
+            ("drafts/fr/anicraft.tsv", "\tPlay\n\tSave\n"),
+            ("drafts/fr/cadcraft.tsv", "\tPlay\n"),
+        ],
+        &[
+            "drafts/fr/anicraft.tsv: line 2: an override",
+            "drafts/fr/cadcraft.tsv: line 1: no such row",
+            "drafts/fr/common.tsv: line 3: no such row",
+            "drafts/fr/common.tsv: line 4: listed twice",
+            "drafts/fr/common.tsv: line 5: an @id row",
+        ],
+    );
+}
+
+#[test]
 fn bad_row_names_file_and_line() {
     let common = format!("{H}{NAME}\tSave\n");
     assert_problems(
@@ -140,6 +166,17 @@ fn plural_count_by_locale() {
         "plural-ja",
         &[("locales/ja/common.tsv", &common)],
         &["locales/ja/common.tsv: line 3:"],
+    );
+}
+
+/// A language with no plural rules (Klingon) passes, but its `@plural` rows don't.
+#[test]
+fn no_plural_rules_rejects_only_plural_rows() {
+    let common = format!("{H}{NAME}\tSave\tpol\n@plural\t{{n}} a|{{n}} b\t{{n}} x\n");
+    assert_problems(
+        "plural-tlh",
+        &[("locales/tlh/common.tsv", &common)],
+        &["locales/tlh/common.tsv: line 4:"],
     );
 }
 

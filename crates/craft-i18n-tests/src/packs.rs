@@ -283,10 +283,14 @@ pub fn load_checks(dir: &Path) -> Result<BTreeMap<String, Checks>, String> {
     Ok(out)
 }
 
-/// The checks for `locale`: its own file, else its language's (`es-mx` uses `es`).
+/// The checks for `locale`: its own file, else its language's (`es-mx` uses `es`). A private-use
+/// tag (`la-x-liturgic`) is a distinct edition, so it never falls back to its language.
 #[must_use]
 pub fn checks_for<'a>(checks: &'a BTreeMap<String, Checks>, locale: &str) -> Option<&'a Checks> {
     checks.get(locale).or_else(|| {
+        if locale.contains("-x-") {
+            return None;
+        }
         let lang = locale.split('-').next().unwrap_or(locale);
         checks.get(lang)
     })
@@ -391,6 +395,15 @@ pub fn licence_ids(expr: &str) -> Result<BTreeSet<String>, String> {
         .collect())
 }
 
+fn check_pack_locale_name(locale: &str) -> Result<(), String> {
+    // This upstream edition is distinct from unqualified Latin; do not change catalog parsing.
+    if locale == "la-x-liturgic" {
+        Ok(())
+    } else {
+        crate::locale::check_locale_name(locale)
+    }
+}
+
 /// The licence ids `locale`'s data files are used under, that its archive must carry a full text
 /// of: an SPDX id's standard text from `language-data/licences/`, a `LicenseRef-` id's from a
 /// `licence` entry that names it.
@@ -416,7 +429,7 @@ pub fn check(
     let mut seen: BTreeSet<(String, String)> = BTreeSet::new();
     for (n, e) in manifest.file.iter().enumerate() {
         let at = format!("file {} ({} {:?})", n + 1, e.locale, e.kind);
-        if let Err(err) = crate::locale::check_locale_name(&e.locale) {
+        if let Err(err) = check_pack_locale_name(&e.locale) {
             errors.push(format!("{at}: {err}"));
         }
         if e.locale == "en" || e.locale.starts_with("en-") {

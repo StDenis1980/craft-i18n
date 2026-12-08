@@ -18,12 +18,14 @@
 	2D view only	Apenas vista 2D
 	32 bits (float)	32 bits (float)
 	3D mesh	Malha 3D
+	3D MESH	MALHA 3D
 	3D meshes	Malhas 3D
 	3D texture painting: layers, masks, smart materials, mesh map baking and export.	Pintura de texturas 3D: camadas, máscaras, materiais inteligentes, bake de mapas de malha e exportação.
 	3D view only	Apenas vista 3D
 	3D/2D views	Vistas 3D/2D
 	A click fills what is under it; a dragged rectangle fills what it selects as it grows	Um clique preenche o que está embaixo; um retângulo arrastado preenche o que seleciona enquanto cresce
 	A folder blends its children (pass-through). Set per-channel opacity in the layer rows.	Uma pasta mescla seus filhos (passagem). Defina a opacidade por canal nas linhas das camadas.
+	A layout named {name} already exists. Replace it?	Já existe uma disposição chamada {name}. Substituir?
 	a missing layer	uma camada ausente
 	About TextureCraft	Sobre o TextureCraft
 	About TextureCraft...	Sobre o TextureCraft...
@@ -55,6 +57,7 @@
 	Add white mask	Adicionar máscara branca
 	Add...	Adicionar...
 	Advanced settings	Configurações avançadas
+	Aligned	Alinhado
 	Aligned: the offset set by the first stroke is kept. V + click sets a new source.	Alinhado: o deslocamento definido pelo primeiro traço é mantido. V + clique define uma nova origem.
 	Alignment and culling	Alinhamento e descarte
 	All	Todos
@@ -63,6 +66,7 @@
 	Alphas	Alphas
 	Also bound to {item} ({menu})	Também atribuído a {item} ({menu})
 	Alt + LMB drag	Alt + arrastar com botão esquerdo
+	Alt+click: show only this layer. Alt+Shift+click: without its mask.	Alt+clique: exibir somente esta camada. Alt+Shift+clique: sem a máscara.
 	Amber	Âmbar
 	Ambient	Ambiente
 	Ambient Occlusion	Oclusão de ambiente
@@ -84,6 +88,7 @@
 	AO intensity	Intensidade de AO
 	Aperture	Abertura
 	Apply Diffusion	Aplicar difusão
+	Apply smart mask {name}	Aplicar máscara inteligente {name}
 	ArtCraft website...	Site da ArtCraft...
 	Assets	Recursos
 	Attenuation	Atenuação
@@ -96,6 +101,7 @@
 	Axis	Eixo
 	Axis position	Posição do eixo
 	Back to painting	Voltar à pintura
+	Back view	Vista traseira
 	Backface culling	Descarte de faces traseiras
 	Bake an ID map (F8) to pick colors from the mesh.	Faça o bake de um mapa de ID (F8) para coletar cores da malha.
 	Bake Mesh Maps	Bake de mapas de malha
@@ -120,15 +126,21 @@
 	Blending mode of the displayed channel	Modo de mesclagem do canal exibido
 	Blur and sharpen	Desfoque e nitidez
 	Blur Directional	Desfoque direcional
+	Bottom view	Vista inferior
 	Bounces	Rebatimentos
 	Bricks	Tijolos
 	Brush	Pincel
+	Brush flow (left/right) and angle (up/down)	Fluxo do pincel (esquerda/direita) e ângulo (para cima/para baixo)
 	Brush name	Nome do pincel
 	Brush size	Tamanho do pincel
+	Brush size (left/right) and hardness (up/down)	Tamanho do pincel (esquerda/direita) e dureza (para cima/para baixo)
+	Brush size (wheel up smaller, down larger)	Tamanho do pincel (roda para cima menor, para baixo maior)
+	Brush size and hardness in fine steps	Tamanho e dureza do pincel em passos finos
 	Brush size down / up	Diminuir / aumentar o pincel
 	Brushed lines	Linhas escovadas
 	BSphere	Esfera delimitadora
 	Built-in (read-only): duplicate it to edit	Embutido (somente leitura): duplique-o para editar
+	Built-in mesh	Malha embutida
 	Built-in templates are read-only: duplicate one to edit it	Os modelos embutidos são somente leitura: duplique um para editá-lo
 	Built-in: {mesh}	Embutida: {mesh}
 	By Mesh Name	Por nome da malha
@@ -142,18 +154,27 @@
 	Cavities	Cavidades
 	Cell size (texels at 2K)	Tamanho da célula (texels em 2K)
 	Cells	Células
+	Change them in Texture Set Settings	Altere-os em Configurações do conjunto de texturas
 	Channel source: uniform value, procedural, image or anchor	Origem do canal: valor uniforme, procedural, imagem ou âncora
+	Channels dragged	Canais arrastados
 	Check All	Marcar todos
 	Check for Updates...	Verificar atualizações...
 	Checker	Xadrez
+	Choose another mesh file for the project. It is read when you press OK.	Escolha outro arquivo de malha para o projeto. Ele é lido quando você clica em OK.
+	Choosing or reimporting a mesh recomputes all channels.	Escolher ou reimportar uma malha recalcula todos os canais.
 	Clamp	Limitar
 	Clear mask	Limpar máscara
 	Clear recent projects	Limpar projetos recentes
+	Click (Path tool)	Clique (ferramenta Caminho)
 	Click a mesh part to show or hide the selected layer on it.	Clique em uma parte da malha para mostrar ou ocultar nela a camada selecionada.
+	Click the first point (Path tool)	Clique no primeiro ponto (ferramenta Caminho)
 	Click the mesh to pick its material into the brush	Clique na malha para capturar o material dela no pincel
 	Click the mesh to place the decal	Clique na malha para posicionar o decalque
+	Click the model to place the symmetry plane there (Esc cancels)	Clique no modelo para posicionar o plano de simetria ali (Esc cancela)
 	Click, then press the new shortcut (Esc cancels)	Clique e pressione o novo atalho (Esc cancela)
 	Click: turn this channel on or off. Alt+click: this channel only	Clique: liga ou desliga este canal. Alt+clique: só este canal
+	Clone on {layer}	Clonar em {layer}
+	Clone: pick the point to copy from	Clonar: escolha o ponto de onde copiar
 	Closed path	Caminho fechado
 	Cloud	Nuvem
 	Clouds	Nuvens
@@ -175,6 +196,7 @@
 	Color to replace	Cor a substituir
 	Colors near the first shift towards the second, keeping their shading.	As cores próximas da primeira passam para a segunda, mantendo o sombreamento.
 	Colors read as gray. Add a levels or blur effect above to shape the result.	As cores são lidas como cinza. Adicione um efeito de níveis ou desfoque acima para ajustar o resultado.
+	Colors the procedural or anchor from dark to light through color stops	Colore o procedural ou a âncora do escuro ao claro por meio de paradas de cor
 	Combine with the layer's height	Combinar com a altura da camada
 	Common Parameters	Parâmetros comuns
 	Common Settings	Configurações comuns
@@ -192,6 +214,7 @@
 	Copy effect	Copiar efeito
 	Copy from	Copiar de
 	Copy layer(s)	Copiar camada(s)
+	Copy mask to clipboard	Copiar máscara para a área de transferência
 	Copy RGB values	Copiar os valores RGB
 	Copy the selected layer alone (its empty parts copy nothing)	Copiar apenas a camada selecionada (suas partes vazias não copiam nada)
 	Copy to all texture sets	Copiar para todos os conjuntos de texturas
@@ -211,8 +234,15 @@
 	Count	Quantidade
 	Count per stamp	Quantidade por carimbo
 	Crate	Caixote
+	Create smart mask	Criar máscara inteligente
 	Create smart material	Criar material inteligente
+	Ctrl + LMB drag	Ctrl + arrastar com botão esquerdo
+	Ctrl + RMB drag	Ctrl + arrastar com botão direito
+	Ctrl + Shift + LMB	Ctrl + Shift + botão esquerdo
+	Ctrl + Shift + RMB drag	Ctrl + Shift + arrastar com botão direito
+	Ctrl + wheel	Ctrl + roda do mouse
 	Ctrl+right-drag in a view sets the size and hardness, Ctrl+left-drag the flow and angle.	Ctrl+arrastar com botão direito em uma vista ajusta o tamanho e a dureza; Ctrl+arrastar com botão esquerdo, o fluxo e o ângulo.
+	Ctrl+Shift+right-drag: size and hardness in fine steps.	Ctrl+Shift+arrastar com o botão direito: tamanho e dureza em passos finos.
 	Cube	Cubo
 	Current layer	Camada atual
 	Custom File	Arquivo personalizado
@@ -227,7 +257,10 @@
 	Decal	Decalque
 	Decal projection	Projeção de decalque
 	Default camera	Câmera padrão
+	Delete template	Excluir modelo
+	Delete the layout {name}?	Excluir a disposição {name}?
 	Delete the selected template	Excluir o modelo selecionado
+	Delete the template "{name}"? Its file is removed and this cannot be undone.	Excluir o modelo "{name}"? O arquivo dele é removido e isso não pode ser desfeito.
 	Delete this camera	Excluir esta câmera
 	Deleted template "{name}"	Modelo "{name}" excluído
 	Denoise	Remover ruído
@@ -243,6 +276,7 @@
 	DirectX normal map	Mapa normal DirectX
 	Dirt	Sujeira
 	Disable	Desativado
+	Discard changes	Descartar alterações
 	Dismiss	Fechar
 	Displacement (height channel)	Deslocamento (canal de altura)
 	Display material	Exibir material
@@ -266,7 +300,9 @@
 	Drag onto an output channel	Arraste para um canal de saída
 	Drag the frame to move the decal, a corner to scale it, the round handle to turn it	Arraste o quadro para mover o decalque, um canto para redimensioná-lo e a alça redonda para girá-lo
 	Drags the layer stack's values along the stroke into the selected layer.	Arrasta os valores da pilha de camadas ao longo do traço para a camada selecionada.
+	Draw snapped straight lines	Desenhar linhas retas com ajuste
 	Draws {name} of texture set "{set}". Edits to the source show in every instance.	Desenha {name} do conjunto de texturas "{set}". As edições na origem aparecem em todas as instâncias.
+	Drop an image from the Assets panel here to use it as the stencil	Solte aqui uma imagem do painel de recursos para usá-la como estêncil
 	Drop an image from the Assets panel here to use it as this mesh map	Solte aqui uma imagem do painel Recursos para usá-la como este mapa de malha
 	Dry streaks	Estrias secas
 	Duplicate effect	Duplicar efeito
@@ -279,6 +315,7 @@
 	Edges	Bordas
 	Edges and cavities	Bordas e cavidades
 	Edit keyboard shortcuts...	Editar atalhos de teclado...
+	Edit path {n}	Editar caminho {n}
 	Edit quick mask	Editar máscara rápida
 	Editing quick mask: paint where painting is allowed (U to finish)	Editando a máscara rápida: pinte onde a pintura é permitida (U para concluir)
 	Editing the quick mask: fills paint where painting is allowed. Press U to finish.	Editando a máscara rápida: os preenchimentos pintam onde a pintura é permitida. Pressione U para concluir.
@@ -297,7 +334,11 @@
 	Environment settings	Configurações do ambiente
 	Environment: {name}	Ambiente: {name}
 	Environments	Ambientes
+	Erase mask of {layer}	Apagar máscara de {layer}
+	Erase on {layer}	Apagar em {layer}
+	Esc (Path tool)	Esc (ferramenta Caminho)
 	Expand or collapse the folder	Expandir ou recolher a pasta
+	Export mask to file...	Exportar máscara para arquivo...
 	Export mesh	Exportar malha
 	Export Mesh...	Exportar malha...
 	Export template	Exportar modelo
@@ -314,6 +355,7 @@
 	Field of view (deg)	Campo de visão (graus)
 	File ID	ID do arquivo
 	File name without extension; variables insert names	Nome do arquivo sem extensão; variáveis inserem nomes
+	File not found	Arquivo não encontrado
 	File type	Tipo de arquivo
 	Fill layer	Camada de preenchimento
 	Fill mode	Modo de preenchimento
@@ -324,8 +366,11 @@
 	Filters	Filtros
 	Fine noise	Ruído fino
 	Fingerprints	Impressões digitais
+	Finish or cancel the path first; it is in the 2D view	Conclua ou cancele o caminho primeiro; ele está na vista 2D
+	Finish or cancel the path first; it is in the 3D view	Conclua ou cancele o caminho primeiro; ele está na vista 3D
 	Fit the input range to the histogram	Ajustar o intervalo de entrada ao histograma
 	Flatten layer	Achatar camada
+	Flip the copy's image	Virar a imagem da cópia
 	Flips the image's green channel, for normal maps made with Y pointing down	Inverte o canal verde da imagem, para mapas normais feitos com Y apontando para baixo
 	Flow	Fluxo
 	Flow and opacity	Fluxo e opacidade
@@ -337,9 +382,11 @@
 	Follow Newest Map	Seguir o mapa mais recente
 	Follow path	Seguir caminho
 	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	Para todo o projeto: como as imagens de mapa normal usadas como mapas de malha são lidas (atribua-as de novo após uma mudança), e o padrão para exportação
+	Frame texture set	Enquadrar o conjunto de texturas
 	Free and open source (MIT OR Apache-2.0), written in Rust.	Livre e de código aberto (MIT OR Apache-2.0), escrito em Rust.
 	From template	Do modelo
 	From template / project	Do modelo / projeto
+	Front view	Vista frontal
 	Full Scene	Cena inteira
 	General export parameters	Parâmetros gerais de exportação
 	General properties	Propriedades gerais
@@ -368,6 +415,7 @@
 	Gray + A	Cinza + A
 	Gray 50%	Cinza 50%
 	Grayscale	Escala de cinza
+	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	Convenção do canal verde dos mapas normais: OpenGL (Y+) ou DirectX (Y-). Os mapas normais importados e exportados a seguem.
 	Ground Plane	Plano do solo
 	Ground Plane Offset	Deslocamento do solo
 	Group layer(s)	Agrupar camada(s)
@@ -413,6 +461,7 @@
 	Import material...	Importar material...
 	Import MaterialX material...	Importar material MaterialX...
 	Import resources...	Importar recursos...
+	Import settings	Configurações de importação
 	Import...	Importar...
 	Imported template "{name}"	Modelo "{name}" importado
 	Imported {name}	{name} importado
@@ -437,14 +486,17 @@
 	Jitters	Variações
 	Join the ArtCraft community on Discord	Participe da comunidade ArtCraft no Discord
 	Join the community (Discord)...	Participar da comunidade (Discord)...
+	Keep editing	Continuar editando
 	Key light (shadow-casting light, direct only)	Luz principal (projeta sombras, apenas direta)
 	Keyboard	Teclado
 	Keyboard shortcuts	Atalhos de teclado
 	Layer mask	Máscara de camada
 	Layer memory: {mb} MB	Memória das camadas: {mb} MB
+	Layouts	Disposições
 	Lazy mouse	Lazy mouse
 	Lazy mouse distance	Distância do lazy mouse
 	Leather grain	Grão de couro
+	Left view	Vista esquerda
 	Lens size: how quickly things blur away from the focus distance	Tamanho da lente: quão rápido os objetos desfocam fora da distância de foco
 	Lifetime (steps)	Duração (passos)
 	Light / direction	Luz / direção
@@ -458,6 +510,7 @@
 	Linear light	Luz linear
 	List of exports	Lista de exportações
 	LMB	Botão esquerdo
+	LMB drag on a point (Path tool)	Arrastar com botão esquerdo sobre um ponto (ferramenta Caminho)
 	Load Cage	Carregar gaiola
 	Load UI Layout	Carregar layout da interface
 	Loaded UI layout {path}	Layout da interface carregado de {path}
@@ -467,13 +520,17 @@
 	Made by the ArtCraft team and community.	Feito pela equipe e pela comunidade ArtCraft.
 	Magenta / green	Magenta / verde
 	Main shader	Shader principal
+	Manage layouts	Gerenciar disposições
+	Manage layouts...	Gerenciar disposições...
 	Manipulator size	Tamanho do manipulador
 	Manual	Manual
 	Marble veins	Veios de mármore
+	Mask copied to the clipboard	Máscara copiada para a área de transferência
 	Mask Editor: Edge wear	Editor de máscara: Desgaste de bordas
 	Mask effects	Efeitos da máscara
 	Mask value (gray)	Valor da máscara (cinza)
 	Mask with height	Mascarar com altura
+	MASK: {layer}	MÁSCARA: {layer}
 	Match	Correspondência
 	Material	Material
 	Material ball	Esfera de material
@@ -509,6 +566,7 @@
 	min	min
 	Min Occluder Distance	Distância mínima do oclusor
 	Minimum size (%)	Tamanho mínimo (%)
+	Mirror across	Espelhar em
 	Mirror symmetry	Simetria espelhada
 	missing	ausente
 	Missing (bake to create)	Ausente (faça o bake para criar)
@@ -521,8 +579,11 @@
 	Moves the surface by the height channel on a finer copy of the mesh, at the height to normal strength (viewport only: painting follows the base surface)	Desloca a superfície pelo canal de altura em uma cópia mais fina da malha, com a intensidade de altura para normal (apenas na viewport: a pintura segue a superfície base)
 	Multiply	Multiplicação
 	My brushes	Meus pincéis
+	My smart masks	Minhas máscaras inteligentes
 	My smart materials	Meus materiais inteligentes
 	Name each file after its texture set, like Body_normal.png	Nomeie cada arquivo com o nome do seu conjunto de texturas, como Body_normal.png
+	Name of the layout	Nome da disposição
+	Navigation buttons	Botões de navegação
 	New project	Novo projeto
 	New project...	Novo projeto...
 	New template	Novo modelo
@@ -534,6 +595,8 @@
 	No padding (passthrough)	Sem margem (passagem direta)
 	No Parameters	Sem parâmetros
 	No recent projects yet	Nenhum projeto recente ainda
+	No saved layouts	Nenhuma disposição salva
+	No UV tiles	Sem tiles UV
 	Noise amount	Quantidade de ruído
 	Noise scale	Escala do ruído
 	none	nenhum
@@ -549,6 +612,7 @@
 	Normalization	Normalização
 	Normalization Scale	Escala de normalização
 	Normalization Type	Tipo de normalização
+	Not aligned: every stroke starts at the source. V + click sets a new source.	Não alinhado: cada traço começa na origem. V + clique define uma nova origem.
 	Not enough GPU memory to show texture set "{name}" fully: lower the viewport Texture resolution in Settings. Painting and export are not affected.	Memória de GPU insuficiente para mostrar o conjunto de texturas "{name}" por completo: reduza nas Configurações a resolução das texturas da viewport. A pintura e a exportação não são afetadas.
 	Not enough GPU memory to show {count} texture sets fully ({names}): lower the viewport Texture resolution in Settings. Painting and export are not affected.	Memória de GPU insuficiente para mostrar por completo {count} conjuntos de texturas ({names}): reduza nas Configurações a resolução das texturas da viewport. A pintura e a exportação não são afetadas.
 	Not exported: no source in this texture set	Não exportado: sem origem neste conjunto de texturas
@@ -562,6 +626,7 @@
 	Offset {axis}	Deslocamento {axis}
 	Offsets the textures by the height channel, at the height to normal strength	Desloca as texturas pelo canal de altura, com a intensidade de altura para normal
 	On	Ligado
+	On: the offset from the first stroke is kept. Off: every stroke starts at the source point.	Ligado: o deslocamento em relação ao primeiro traço é mantido. Desligado: cada traço começa no ponto de origem.
 	Only Same Mesh Name	Somente o mesmo nome de malha
 	op	opac
 	Open in MaterialCraft	Abrir no MaterialCraft
@@ -571,6 +636,8 @@
 	Opened {name}	{name} aberto
 	Optional channels add a clear coat (Coat weight, Coat roughness, Coat normal), sheen (Sheen weight, color, roughness), anisotropy (Anisotropy level, angle), subsurface scattering (Scattering weight) and transmission (Transmission).	Canais opcionais adicionam verniz (Peso do verniz, Rugosidade do verniz, Normal do verniz), lustro (Peso do lustro, cor, rugosidade), anisotropia (Nível de anisotropia, ângulo), dispersão subsuperficial (Peso de dispersão) e transmissão (Transmissão).
 	Orbit	Orbitar
+	Orbit (3D view)	Orbitar (vista 3D)
+	Orbit: press and drag to turn the view around the model	Orbitar: pressione e arraste para girar a vista ao redor do modelo
 	Orthographic	Ortográfica
 	Output directory	Pasta de saída
 	Output high	Saída alta
@@ -581,16 +648,21 @@
 	Overlay opacity	Opacidade da sobreposição
 	Padding	Margem
 	Paint	Pintura
+	Paint a straight line from where the last stroke ended	Pintar uma linha reta de onde o último traço terminou
 	Paint Cage	Pintar gaiola
 	Paint chips	Lascas de tinta
 	Paint layer	Camada de pintura
+	Paint mask of {layer}	Pintura da máscara de {layer}
 	Paint on the mesh to edit the layer content.	Pinte na malha para editar o conteúdo da camada.
 	Paint on the mesh to edit this mask. Use the Material tab's mask value for gray.	Pinte na malha para editar esta máscara. Use o valor de máscara da aba Material para cinza.
+	Paint on {layer}	Pintura em {layer}
 	Paint Skew Correction	Pintar correção de inclinação
 	Paint with the current tool	Pintar com a ferramenta atual
 	Painted layer pixels {pixels} MB, composited channels {composites} MB, compositing cache {cache} MB	Pixels das camadas pintadas {pixels} MB, canais compostos {composites} MB, cache de composição {cache} MB
+	Painted strokes follow the surface when the new mesh's UVs differ	Os traços pintados acompanham a superfície quando as UVs da nova malha são diferentes
 	Painting is paused while a bake is shown. Cancel the bake or wait for it to finish.	A pintura fica em pausa enquanto um bake é exibido. Cancele o bake ou espere ele terminar.
 	Pan	Deslocar
+	Pan: press and drag to move the view	Deslocar: pressione e arraste para mover a vista
 	Parallax occlusion (height channel)	Oclusão de paralaxe (canal de altura)
 	Parameters change in the desktop app, with MaterialCraft installed	Os parâmetros mudam no app para desktop, com o MaterialCraft instalado
 	Partial mask values follow the layer's height: high parts show first	Valores parciais de máscara seguem a altura da camada: as partes altas aparecem primeiro
@@ -602,7 +674,13 @@
 	Paste effect	Colar efeito
 	Paste layer(s)	Colar camada(s)
 	Path trace on the processor instead of the graphics card (slower)	Fazer path tracing no processador em vez da placa de vídeo (mais lento)
+	Path: add a point; on the curve it inserts one	Caminho: adicionar um ponto; sobre a curva, insere um
+	Path: apply it with the brush	Caminho: aplicá-lo com o pincel
+	Path: cancel it	Caminho: cancelá-lo
 	Path: click adds a point, click the curve inserts one, drag moves it, Enter applies, Esc cancels	Caminho: clicar adiciona um ponto, clicar na curva insere um, arrastar o move, Enter aplica, Esc cancela
+	Path: close it (needs 3 points)	Caminho: fechá-lo (precisa de 3 pontos)
+	Path: move the point	Caminho: mover o ponto
+	Path: remove the selected or last point	Caminho: remover o ponto selecionado ou o último
 	Paths stay editable: pick one to move its points or change its brush and material, and the sublayer repaints at once. Add paths with the Path tool.	Os caminhos continuam editáveis: escolha um para mover seus pontos ou mudar seu pincel e material, e a subcamada é repintada na hora. Adicione caminhos com a ferramenta Caminho.
 	Pattern scale	Escala do padrão
 	PBR - Metallic Roughness (TextureCraft)	PBR - Metálico Rugosidade (TextureCraft)
@@ -610,6 +688,7 @@
 	Perlin noise	Ruído Perlin
 	Pick color	Coletar cor
 	Pick focus in the viewport	Escolher o foco na viewport
+	Pick point	Escolher ponto
 	Pin light	Luz pontual
 	Place as decal	Colocar como decalque
 	Place on the surface	Posicionar na superfície
@@ -621,23 +700,37 @@
 	Pores	Poros
 	Position gradient	Gradiente de posição
 	Position jitter	Variação de posição
+	Position X	Posição X
+	Position Y	Posição Y
+	Preserve stroke positions on mesh	Preservar a posição dos traços na malha
 	Press a key...	Pressione uma tecla...
 	Procedurals	Procedurais
 	Project	Projeto
+	Project configuration	Configuração do projeto
 	Project Configuration...	Configuração do projeto...
 	Project Mesh (LP)	Malha de projeção (LP)
 	Project opened	Projeto aberto
+	PROJECT SETTINGS	CONFIGURAÇÕES DO PROJETO
 	Project template	Modelo de projeto
 	Projection	Projeção
+	Projection mask of {layer}	Projeção da máscara de {layer}
+	Projection on {layer}	Projeção em {layer}
+	Projection paints in the 3D view	A projeção pinta na vista 3D
+	Projection: move the stencil	Projeção: mover o estêncil
+	Projection: rotate the stencil	Projeção: girar o estêncil
+	Projection: scale the stencil	Projeção: dimensionar o estêncil
 	Projects and meshes	Projetos e malhas
+	Put the stencil back in the middle of the view at its starting size and rotation	Coloca o estêncil de volta no meio da vista, com o tamanho e a rotação iniciais
 	Quarter	Um quarto
 	Quick mask	Máscara rápida
+	Quick mask stroke	Traço de máscara rápida
 	Quit	Sair
 	Radial settings	Configurações radiais
 	Radial symmetry	Simetria radial
 	Radius (texels at 2K)	Raio (texels em 2K)
 	Raw curvature	Curvatura bruta
 	Re-cook	Recalcular
+	Read the mesh file again, keeping the layers and painted strokes	Lê o arquivo da malha novamente, mantendo as camadas e os traços pintados
 	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	Lê o mapa de curvatura como foi assado: mudar o modo ou um tamanho ativa os tamanhos de detalhe.
 	Rebind any menu item, tool or command	Reatribuir qualquer item de menu, ferramenta ou comando
 	Recent projects	Projetos recentes
@@ -648,6 +741,7 @@
 	Relative to Low Mesh	Relativo à malha de baixa resolução
 	Relative to Min/Max	Relativo ao mínimo/máximo
 	Relative to Ray Distances	Relativo às distâncias dos raios
+	Relative to the bounding box diagonal.	Relativo à diagonal da caixa delimitadora.
 	Remove Cage	Remover gaiola
 	Remove channel	Remover canal
 	Remove effect	Remover efeito
@@ -672,11 +766,15 @@
 	Rendering on GPU: {n} / {max} samples, {s} s	Renderizando na GPU: {n} / {max} amostras, {s} s
 	Rendering, path traced	Renderização com path tracing
 	Replace Color	Substituir cor
+	Replace layout	Substituir disposição
 	Replacement color	Cor de substituição
 	Report a bug...	Relatar um bug...
 	Rescan the library folder	Reexaminar a pasta da biblioteca
 	Reset all	Redefinir tudo
 	Reset Painted Cage	Redefinir Gaiola Pintada
+	Reset panel layout	Redefinir disposição dos painéis
+	Reset stencil	Redefinir estêncil
+	Reset the panels, view layout, zoom and every other view setting to their defaults? Settings and shortcuts stay. To reset only the panels, use Reset panel layout.	Redefinir os painéis, o layout das vistas, o zoom e todas as outras configurações de vista para os padrões? As configurações e os atalhos são mantidos. Para redefinir apenas os painéis, use Redefinir disposição dos painéis.
 	Reset to defaults	Redefinir para o padrão
 	Reset to {shortcut}	Redefinir para {shortcut}
 	Reset UI	Redefinir interface
@@ -685,25 +783,32 @@
 	Restore every default shortcut	Restaurar todos os atalhos padrão
 	Return to Painting Mode	Voltar ao modo de pintura
 	Return to this step	Voltar a esta etapa
+	Right view	Vista direita
+	Right-click a layer > Create smart mask	Clique com o botão direito em uma camada > Criar máscara inteligente
 	Right-click a layer > Create smart material	Clique com o botão direito em uma camada > Criar material inteligente
+	RMB drag	Arrastar com botão direito
 	Rotation (degrees)	Rotação (graus)
 	rough	rugos
 	Roughness	Rugosidade
 	Roughness from glossiness	Rugosidade a partir do brilho
 	Round	Redondo
 	Rounded cube	Cubo arredondado
+	S + left-drag rotates (with Shift in 15° steps), S + right-drag scales, S + middle-drag moves; or use Position X / Y.	S + arrastar com o botão esquerdo gira (com Shift em passos de 15°), S + arrastar com o direito dimensiona, S + arrastar com o do meio move; ou use Posição X / Y.
 	Samples	Amostras
 	Sampling Radius	Raio de amostragem
 	Save a copy...	Salvar uma cópia...
 	Save as...	Salvar como...
 	Save current brush	Salvar o pincel atual
+	Save current layout as...	Salvar a disposição atual como...
 	Save current layout...	Salvar layout atual...
 	Save current project as template	Salvar o projeto atual como modelo
+	Save layout	Salvar disposição
 	Save render...	Salvar renderização...
 	Save the changes to {name} before closing?	Salvar as alterações em {name} antes de fechar?
 	Save the changes to {name} first?	Salvar primeiro as alterações em {name}?
 	Save UI Layout	Salvar layout da interface
 	Save view as camera	Salvar vista como câmera
+	Saved layout {name}	Disposição {name} salva
 	Saved UI layout {path}	Layout da interface salvo em {path}
 	Saved {path}	{path} salvo
 	Saving UI layouts to files is available in the desktop app	Salvar layouts da interface em arquivos está disponível no aplicativo para desktop
@@ -741,6 +846,8 @@
 	sheen rough	rug lust
 	Sheen roughness	Rugosidade do lustro
 	Sheen weight	Peso do lustro
+	Shift + LMB	Shift + botão esquerdo
+	Shift + RMB drag	Shift + arrastar com botão direito
 	Shift + wheel	Shift + roda do mouse
 	Shortcuts list...	Lista de atalhos...
 	Show all	Mostrar tudo
@@ -767,12 +874,18 @@
 	Skew Correction Method	Método de Correção de Distorção
 	Slope Blur	Desfoque de inclinação
 	Slope scale	Escala da inclinação
+	Smart mask saved to {path}	Máscara inteligente salva em {path}
 	Smart masks	Máscaras inteligentes
 	Smart material saved to {path}	Material inteligente salvo em {path}
 	Smart materials	Materiais inteligentes
 	Smooth	Suave
 	Smudge	Borrar
+	Smudge on {layer}	Borrar em {layer}
 	Soft light	Luz suave
+	Solo layer	Camada em solo
+	Solo layer without its mask	Camada em solo sem a máscara
+	Solo: {layer}	Solo: {layer}
+	Solo: {layer} (mask ignored)	Solo: {layer} (máscara ignorada)
 	Source  U {u}  V {v}	Origem  U {u}  V {v}
 	spec	espec
 	Specular	Especular
@@ -804,6 +917,7 @@
 	Template name	Nome do modelo
 	Temporal anti-aliasing (refines the 3D view while it is still)	Antisserrilhamento temporal (refina a vista 3D enquanto está parada)
 	Texture resolution	Resolução das texturas
+	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	O conjunto de texturas '{name}' não está ativo para pintura. Selecione-o na lista Conjuntos de texturas.
 	Texture set channels	Canais do conjunto de texturas
 	Texture set resolution	Resolução do conjunto de texturas
 	Texture Set Settings	Configurações do conjunto de texturas
@@ -817,15 +931,21 @@
 	Textures	Texturas
 	Textures embedded; for game engines and most viewers	Texturas incorporadas; para engines de jogos e a maioria dos visualizadores
 	Textures packaged; for USD tools and AR Quick Look	Texturas empacotadas; para ferramentas USD e AR Quick Look
+	That name is taken	Esse nome já está em uso
 	The bake worker stopped	O processo de bake parou
 	The eraser removes paint from the enabled channels.	A borracha remove a pintura dos canais ativados.
 	The file dialog couldn't be shown: {error}	Não foi possível mostrar a caixa de diálogo de arquivos: {error}
 	The first stroke sets the offset from the source.	O primeiro traço define o deslocamento em relação à origem.
 	The GPU couldn't render this scene: {error}	A GPU não conseguiu renderizar esta cena: {error}
 	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	O alpha da imagem recorta a forma do decalque; faces voltadas para trás e superfícies além da sua profundidade ficam intactas.
+	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	A última edição do modelo "{name}" não foi salva: {error}. Ao trocar de modelo, ela será descartada.
+	The mesh file the project is built on. Hover the path to see it in full.	O arquivo de malha em que o projeto se baseia. Passe o mouse sobre o caminho para vê-lo por inteiro.
 	The next click in the 3D view moves the decal there	O próximo clique na vista 3D move o decalque para lá
 	The project changed while the dialog was open, so nothing was done	O projeto mudou enquanto a caixa de diálogo estava aberta, então nada foi feito
 	The resize worker stopped	O processo de redimensionamento parou
+	The UV tiles (UDIMs) of each texture set, shown for reference. Change them in Texture Set Settings.	Os tiles UV (UDIM) de cada conjunto de texturas, apenas para consulta. Altere-os em Configurações do conjunto de texturas.
+	There is no mesh file to read again. Select one.	Não há nenhum arquivo de malha para ler novamente. Selecione um.
+	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	Estes são os canais de material do pincel, os mesmos que Pintura grava e que a aba Material mostra. Um canal que a camada selecionada não tem é ignorado.
 	Thin areas	Áreas finas
 	Tile	Repetir
 	Tiles	Ladrilhos
@@ -833,12 +953,14 @@
 	Title bar	Barra de título
 	Toggle mask	Alternar máscara
 	Tone mapping	Mapeamento de tons
+	Top view	Vista superior
 	Torus	Toro
 	transm	transm
 	Transmission	Transmissão
 	Tri-planar projection	Projeção triplanar
 	Triangle fill	Preenchimento de triângulos
 	Triangle fills single triangles, Polygon whole quads and n-gons, Mesh the connected geometry, UV island the UV islands	Triângulo preenche triângulos isolados, Polígono quads e n-gons inteiros, Malha a geometria conectada, Ilha UV as ilhas UV
+	Turn the environment light (3D view)	Girar a luz de ambiente (vista 3D)
 	Twill weave	Tecido sarja
 	UDIM plane	Plano UDIM
 	UDIM tiles painted by this texture set, each at the set's size	Tiles UDIM pintados por este conjunto de texturas, cada um no tamanho do conjunto
@@ -846,6 +968,7 @@
 	UI layout: {error}	Layout da interface: {error}
 	UI layouts	Layouts da interface
 	UI {ms} ms	Interface {ms} ms
+	Unfinished template edit	Edição de modelo não concluída
 	Uniform value	Valor uniforme
 	USD binary, textures alongside	USD binário, texturas ao lado
 	USD text, textures alongside	USD em texto, texturas ao lado
@@ -860,6 +983,7 @@
 	UV island fill	Preenchimento de ilhas UV
 	UV projection	Projeção UV
 	UV Seams	Costuras UV
+	UV Tile settings (UDIMs)	Configurações de tiles UV (UDIM)
 	UV tile {tile} resolution	Resolução do tile UV {tile}
 	UV tiles	Tiles UV
 	UV tiles (UDIM)	Tiles UV (UDIM)
@@ -886,10 +1010,18 @@
 	Wood grain	Veio de madeira
 	Works in texture space, like the blur: it does not cross UV seams.	Funciona no espaço de textura, como o desfoque: não atravessa costuras de UV.
 	World Space Normal	Normal no espaço do mundo
+	Write 1 minus the value in this channel	Gravar 1 menos o valor neste canal
 	Yellow / blue	Amarelo / azul
+	Zoom: press and drag up to move closer, down to move away	Zoom: pressione e arraste para cima para aproximar e para baixo para afastar
+	Zoom: press and drag up to zoom in, down to zoom out	Zoom: pressione e arraste para cima para ampliar e para baixo para reduzir
 	{action} (undone)	{action} (desfeito)
 	{count} effects	{count} efeitos
 	{file}: add above the selected layer (or drag it into the layer stack or onto the viewport)	{file}: adicionar acima da camada selecionada (ou arraste-o para a pilha de camadas ou para a viewport)
+	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: substituir a máscara da camada selecionada (ou arrastá-la para uma camada da pilha)
+	{key} + LMB	{key} + botão esquerdo
+	{key} + LMB drag	{key} + arrastar com botão esquerdo
+	{key} + MMB drag	{key} + arrastar com botão do meio
+	{key} + RMB drag	{key} + arrastar com botão direito
 	{name} copy	Cópia de {name}
 	{n} bits	{n} bits
 	{n} control points. Click the mesh (or the 2D view) to add points and drag them to adjust; click the first point to close the path. Enter paints it with the brush (a closed, filled path fills its inside), Esc cancels.	{n} pontos de controle. Clique na malha (ou na vista 2D) para adicionar pontos e arraste-os para ajustar; clique no primeiro ponto para fechar o caminho. Enter pinta o caminho com o pincel (um caminho fechado e preenchido preenche o interior), Esc cancela.

@@ -80,7 +80,7 @@
 	A line has width 0, the thinnest the printer can draw	Một đường có độ dày 0, mảnh nhất mà máy in vẽ được
 	A line is {} pt wide	Một đường dày {} pt
 	A link	Một liên kết
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Liên kết hoặc tệp đặc biệt, sẽ bị bỏ qua
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	Một logo hoặc tên ở bên trái các thẻ, nơi thanh tiêu đề thường hiển thị: của PdfCraft hoặc của công ty bạn.
 	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	Màu của một tô chuyển sắc dạng lưới thay đổi quá đột ngột giữa các góc để chuyển chính xác sang CMYK
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Số trang sẽ dừng khay nạp sau ngần ấy tờ. Hủy sẽ kết thúc quá trình truyền sớm; các trang đã nhận vẫn ở lại trong tài liệu.
@@ -464,7 +464,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Certificate Viewer	Trình xem chứng chỉ
 	Certificates	Chứng chỉ
 	Certification signature (level {p})	Chữ ký chứng nhận (mức {p})
-	Certified by {by}	Được chứng nhận bởi {by}
+	Certified by {by}	Chứng nhận bởi {by}
 	Certify	Chứng nhận
 	Certify (invisible signature)	Chứng nhận (chữ ký ẩn)
 	Certify (visible signature)	Chứng nhận (chữ ký hiển thị)
@@ -518,7 +518,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Check the pages of {name}: {why}	Kiểm tra các trang của {name}: {why}
 	Check the scanner is on and connected, then choose Continue.	Kiểm tra máy quét đã bật và được kết nối, rồi chọn Tiếp tục.
 	Check the scanner is on and connected, then choose Try again.	Kiểm tra máy quét đã bật và được kết nối, rồi chọn Thử lại.
-	CheckBox	CheckBox
+	CheckBox	Hộp kiểm
 	Checkbox	Hộp kiểm
 	Checked	Đã đánh dấu chọn
 	Checked {objects} objects against the Arlington PDF Model for PDF {version}.	Đã kiểm tra {objects} đối tượng theo Arlington PDF Model cho PDF {version}.
@@ -623,7 +623,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Combine files…	Kết hợp tệp…
 	Combine the rest	Kết hợp phần còn lại
 	Combined {n} files	Đã kết hợp {n} tệp
-	Combo	Combo
+	Combo	Danh sách thả xuống
 	Coming in milestone	Sẽ có ở cột mốc
 	Coming in milestone {m}. Items marked Ready work today.	Sẽ có ở cột mốc {m}. Các mục được đánh dấu Sẵn sàng hoạt động ngay hôm nay.
 	Coming soon	Sắp ra mắt
@@ -684,7 +684,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Convert to	Chuyển sang
 	Convert to PDF and email…	Chuyển sang PDF và gửi email…
 	Convert to PDF with PdfCraft	Chuyển sang PDF bằng PdfCraft
-	Converted from an EPUB book.	Converted from an EPUB book.
+	Converted from an EPUB book.	Đã chuyển đổi từ sách EPUB.
 	Converted from an EPUB book. Details lists how it was laid out and what was left out.	Đã chuyển đổi từ sách EPUB. Chi tiết cho biết sách được dàn trang thế nào và phần nào bị bỏ qua.
 	Converted to {level} ({n} changes)	Đã chuyển đổi sang {level} ({n} thay đổi)
 	Converted {c} colours and {i} pictures on {p} pages	Đã chuyển đổi {c} màu và {i} hình ảnh trên {p} trang
@@ -721,7 +721,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Could not save: {e}	Không thể lưu: {e}
 	Couldn't add {name}: {e}	Không thể thêm {name}: {e}
 	Couldn't attach the file	Không thể đính kèm tệp
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Không thể đọc: {reason}
 	Couldn't combine files: {e}	Không thể kết hợp các tệp: {e}
 	Couldn't copy the image: {e}	Không thể sao chép hình ảnh: {e}
 	Couldn't create a PDF: {e}	Không thể tạo PDF: {e}
@@ -906,7 +906,7 @@ key	Delete	Delete
 	Digital signature	Chữ ký số
 	Digital Signature Properties	Thuộc tính chữ ký số
 	Digitally sign	Ký số
-	Digitally signed by	Được ký số bởi
+	Digitally signed by	Ký số bởi
 	Disabled	Đã tắt
 	Discard all comments, forms and multimedia	Loại bỏ tất cả bình luận, biểu mẫu và đa phương tiện
 	Discard all form submission, import and reset actions	Loại bỏ tất cả thao tác gửi, nhập và đặt lại biểu mẫu
@@ -1067,7 +1067,7 @@ comment menu	Edit	Sửa
 key	End	End
 	End entity	Thực thể cuối
 	Endpoints	Điểm cuối
-	English	English
+	English	Tiếng Anh
 	Enhance camera image	Nâng cao chất lượng ảnh chụp từ máy ảnh
 	Enhance page	Nâng cao chất lượng trang
 	Enhance scanned file	Nâng cao chất lượng tệp quét
@@ -1580,7 +1580,7 @@ certificate	Key usage	Mục đích sử dụng khóa
 	Large scan	Bản quét lớn
 	Larger pages	Trang lớn hơn
 	Larger text	Chữ lớn hơn
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Lớn hơn 512 MiB
 	Larger thumbnails	Tăng kích thước hình thu nhỏ
 	Last page	Trang cuối
 	Later in calculation order	Muộn hơn theo thứ tự tính toán
@@ -1602,7 +1602,6 @@ certificate	Key usage	Mục đích sử dụng khóa
 	Left out: {names}	Đã bỏ qua: {names}
 	Left-to-right text	Văn bản từ trái sang phải
 	Legacy text encoding	Bảng mã văn bản cũ
-	Less	Less
 	less than a minute left	còn chưa đến một phút
 	LI must be a child of L	LI phải là con của L
 	Light blue	Xanh lam nhạt
@@ -1636,14 +1635,14 @@ certificate	Key usage	Mục đích sử dụng khóa
 	List items belong in a list. Fix the list's tags.	Các mục danh sách phải nằm trong một danh sách. Hãy sửa thẻ của danh sách.
 	List labels and bodies belong in a list item. Fix the list's tags.	Nhãn và nội dung danh sách phải nằm trong một mục danh sách. Hãy sửa thẻ của danh sách.
 	Listing scanners…	Đang liệt kê máy quét…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Đang liệt kê thư mục…
 	Lists	Danh sách
 	Load document font	Tải phông chữ của tài liệu
 	Load font…	Tải phông chữ…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Nạp thêm giấy rồi chọn Tiếp tục; hoặc chọn Hoàn tất để giữ những gì đã quét.
 	Load sheets in the feeder, then choose Try again.	Nạp giấy vào khay nạp, rồi chọn Thử lại.
-	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Load to edit	Nạp để chỉnh sửa
+	Loading {name}…	Đang nạp {name}…
 	Loading…	Đang tải…
 	Local cross-PDF links require the desktop app	Liên kết PDF cục bộ giữa các tệp yêu cầu ứng dụng máy tính
 	Location: 	Vị trí: 
@@ -1663,7 +1662,7 @@ certificate	Key usage	Mục đích sử dụng khóa
 	Loop	Vòng lặp
 	Low resolution	Độ phân giải thấp
 	Low Resolution (150 dpi)	Độ phân giải thấp (150 dpi)
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Giảm giá trị này sẽ bỏ bớt các tệp cũ nhất. Đặt bằng 0 để tắt danh sách.
 	Make accessible	Cải thiện khả năng tiếp cận
 	Make Current Properties Default	Đặt thuộc tính hiện tại làm mặc định
 	Make Properties Default	Đặt thuộc tính làm mặc định
@@ -1699,7 +1698,7 @@ calendar date	March	tháng 3
 	Match field sizes	Khớp kích thước trường
 	Match page at 100%	Khớp trang ở mức 100%
 	Matches what was signed	Khớp với nội dung được ký
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Kết quả khớp: {matches}. Tệp có kết quả: {files}. Tệp PDF đã đọc hết: {searched}/{found}.
 	maximum	tối đa
 	May	Tháng 5
 calendar date	May	tháng 5
@@ -1930,7 +1929,7 @@ scroll speed	Normal	Bình thường
 	Not present	Không có mặt
 	Not rated	Chưa xếp hạng
 	Not replaced: {why}	Không thay thế: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Chưa tìm: {n}
 	not the first child of its list	không phải là phần tử con đầu tiên của danh sách
 	not the first or last child of its table	không phải là phần tử con đầu tiên hay cuối cùng của bảng
 	Note	Ghi chú
@@ -2128,7 +2127,7 @@ animation effects	On	Bật
 	Pages per sheet:	Số trang mỗi tờ:
 	Pages selected	Số trang đã chọn
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Các trang chỉ là hình chụp của văn bản không thể được đọc to hoặc tìm kiếm. Hãy nhận dạng văn bản (OCR) để thêm lớp văn bản.
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Số trang không thể đọc: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual.	Các trang dùng phông chữ Type 3 được in dưới dạng hình ảnh, vì Windows có thể đóng PdfCraft khi in các trang này. Các trang khác được in như bình thường.
 	Pages to Print	Các trang cần in
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Các trang không đọc được văn bản: {n}. Các kết quả khớp trên các trang đó không được liệt kê.
@@ -2302,7 +2301,7 @@ animation effects	On	Bật
 	Public key	Khóa công khai
 certificate	Public key	Khóa công khai
 	pure black stays 100% K or gray 0 instead of a mix	màu đen thuần giữ ở 100% K hoặc xám 0 thay vì màu pha trộn
-	PushButton	PushButton
+	PushButton	Nút bấm
 	Quality:	Chất lượng:
 	Query printer	Truy vấn máy in
 	Query the printer first to see what it supports.	Hãy truy vấn máy in trước để xem máy in hỗ trợ những gì.
@@ -2310,7 +2309,7 @@ certificate	Public key	Khóa công khai
 	Quit	Thoát
 	Quit PdfCraft	Thoát PdfCraft
 	Quit {app}	Thoát {app}
-	Radio	Radio
+	Radio	Nút radio
 	Radio button	Nút radio
 	Radio Button Properties	Thuộc tính nút radio
 	Rating	Xếp hạng
@@ -2323,7 +2322,7 @@ certificate	Public key	Khóa công khai
 	Read out loud	Đọc thành tiếng
 	Read out loud requires Windows, macOS or Linux.	Tính năng Đọc thành tiếng yêu cầu Windows, macOS hoặc Linux.
 	Reading colours	Màu khi đọc
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Đang đọc tệp {n}/{total}: {name}
 	Reading the printer's settings…	Đang đọc cài đặt của máy in…
 	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Đọc {names}, các trường này lại đọc ngược nó. Không thứ tự nào sửa được vòng lặp: hãy đổi một trong các công thức.
 	Reads {name}, which calculates later, so it shows an old value.	Đọc {name}, trường được tính sau, nên hiển thị giá trị cũ.
@@ -2333,7 +2332,7 @@ certificate	Public key	Khóa công khai
 	Reasons: {reasons}	Lý do: {reasons}
 	Reassign	Gán lại
 	Recent colours	Màu gần đây
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Số tệp gần đây cần giữ
 	Recipients	Người nhận
 	Recognize scanned text automatically	Tự động nhận dạng văn bản đã quét
 	Recognize Text	Nhận dạng văn bản
@@ -2493,14 +2492,13 @@ review-suggestion	Replacement text	Văn bản được thay vào
 	Restrictions	Hạn chế
 	Restrictions lifted	Đã gỡ các hạn chế
 	Results shown: {n} · Documents: {d}	Kết quả hiển thị: {n} · Tài liệu: {d}
-	Resume	Tiếp tục
 	Retain existing	Giữ nguyên hiện có
 	Retry	Thử lại
 	Return to document	Quay lại tài liệu
-	Rev. {rev}: Certified by an unknown signer	Bản sửa đổi {rev}: Được chứng nhận bởi người ký không rõ
-	Rev. {rev}: Certified by {name}	Bản sửa đổi {rev}: Được chứng nhận bởi {name}
-	Rev. {rev}: Signed by an unknown signer	Bản sửa đổi {rev}: Được ký bởi người ký không rõ
-	Rev. {rev}: Signed by {name}	Bản sửa đổi {rev}: Được ký bởi {name}
+	Rev. {rev}: Certified by an unknown signer	Bản sửa đổi {rev}: Chứng nhận bởi người ký không rõ
+	Rev. {rev}: Certified by {name}	Bản sửa đổi {rev}: Chứng nhận bởi {name}
+	Rev. {rev}: Signed by an unknown signer	Bản sửa đổi {rev}: Ký bởi người ký không rõ
+	Rev. {rev}: Signed by {name}	Bản sửa đổi {rev}: Ký bởi {name}
 	Reveal in File Explorer	Hiện trong File Explorer
 	Reverse closed arrow	Mũi tên đóng đảo ngược
 	Reverse landscape	Ngang đảo ngược
@@ -2670,8 +2668,8 @@ calendar weekday	Sa	T7
 	Scroll tabs left	Cuộn các thẻ sang trái
 	Scroll tabs right	Cuộn các thẻ sang phải
 	Scroll the page	Cuộn trang
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Tìm trong thư mục
+	Search a folder…	Tìm trong thư mục…
 	Search comments	Tìm bình luận
 	Search complete.	Đã tìm kiếm xong.
 	Search panel	Bảng tìm kiếm
@@ -2681,11 +2679,11 @@ calendar weekday	Sa	T7
 	Search tools…	Tìm kiếm công cụ…
 	Searchable Image	Ảnh có thể tìm kiếm
 	Searchable Image (Exact)	Ảnh có thể tìm kiếm (Chính xác)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Tìm trong thư mục yêu cầu ứng dụng máy tính
 	Searching… {s} of {p} pages	Đang tìm… {s} trên {p} trang
 	Searching… {s}/{p}	Đang tìm… {s}/{p}
 	Search…	Tìm kiếm…
-	Secured	Secured
+	Secured	Đã bảo mật
 	Security handler	Trình xử lý bảo mật
 	Security method	Phương thức bảo mật
 	Security properties	Thuộc tính bảo mật
@@ -2792,7 +2790,6 @@ key	Shift	Shift
 	Shift- or Ctrl/Command-click to select several fields.	Nhấn Shift hoặc Ctrl/Command khi bấm để chọn nhiều trường.
 	Shift-click to select several objects. Drag empty space to select an area.	Nhấn Shift khi bấm để chọn nhiều đối tượng. Kéo vùng trống để chọn một khu vực.
 	ships in milestone {m}	sẽ phát hành ở cột mốc {m}
-	Shortcut	Shortcut
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Hiện thanh tiêu đề đơn giản cho các nút cửa sổ thay vì dải tab. GNOME không vẽ thanh tiêu đề cho ứng dụng, nên thanh này không theo chủ đề của nó.
 	Show a field	Hiện một trường
 	Show a notice when a document is secured	Hiển thị thông báo khi tài liệu được bảo mật
@@ -2816,7 +2813,7 @@ key	Shift	Shift
 	Show Report	Hiện báo cáo
 	Show template {name}	Hiện mẫu {name}
 	Show the accessibility report	Hiện báo cáo trợ năng
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Hiển thị số trang hiện tại trên tài liệu
 	Show the Discord button in the title bar and the community card on Home	Hiển thị nút Discord trên thanh tiêu đề và thẻ cộng đồng ở Trang chủ
 	Show the formatting toolbar when editing text	Hiện thanh định dạng khi chỉnh sửa văn bản
 	Show the menus in the macOS menu bar	Hiển thị menu trên thanh menu của macOS
@@ -2941,7 +2938,7 @@ key	Space	Space
 document scrollbar width	Standard	Tiêu chuẩn
 	Standard (96 ppi)	Tiêu chuẩn (96 ppi)
 	Standard (Inter)	Tiêu chuẩn (Inter)
-	Standard Business	Standard Business
+	Standard Business	Doanh nghiệp tiêu chuẩn
 	Standard structure type {} is remapped to {to}	Kiểu cấu trúc chuẩn {} bị ánh xạ lại thành {to}
 	Standards	Chuẩn
 	Start	Bắt đầu
@@ -2953,10 +2950,9 @@ action wizard	Start	Bắt đầu
 	Still printing; the job continues on the printer	Vẫn đang in; lệnh in tiếp tục trên máy in
 	Still rendering — this page is unusually complex…	Vẫn đang kết xuất — trang này phức tạp bất thường…
 	Still waiting for your email app…	Vẫn đang chờ ứng dụng email của bạn…
-	Stop	Stop
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	Đã dừng ở {limit} kết quả khớp.
+	Stopped before the end.	Đã dừng trước khi kết thúc.
+	Stopped: too many files took too long to read.	Đã dừng: quá nhiều tệp đọc quá lâu.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Lưu ảnh JPEG dưới dạng JPEG XL (nhỏ hơn, có thể hoàn tác; cần trình đọc hỗ trợ JPEG XL)
 	Straighten scanned page	Căn thẳng trang đã quét
 	Straighten skewed scans	Căn thẳng các bản quét bị nghiêng
@@ -2971,7 +2967,6 @@ action wizard	Start	Bắt đầu
 calendar weekday	Su	CN
 certificate	Subject	Chủ thể chứng chỉ
 	Submit a form	Gửi một biểu mẫu
-	Subscript	Subscript
 	Success	Thành công
 	Suggest edits	Đề xuất chỉnh sửa
 	sum (+)	tổng (+)
@@ -2980,7 +2975,6 @@ certificate	Subject	Chủ thể chứng chỉ
 	Summarize Options	Tùy chọn tóm tắt
 	Summarize with AI	Tóm tắt bằng AI
 	Summary: {errors} errors, {warnings} warnings, {info} information	Tóm tắt: {errors} lỗi, {warnings} cảnh báo, {info} thông tin
-	Superscript	Superscript
 	Swap width and height	Hoán đổi chiều rộng và chiều cao
 	Switch light / dark theme	Chuyển chủ đề sáng / tối
 	Switch the scanner off and on again, wait until it is ready, then choose Continue.	Tắt rồi bật lại máy quét, chờ đến khi sẵn sàng, rồi chọn Tiếp tục.
@@ -3247,7 +3241,7 @@ calendar weekday	Th	T5
 	The replacement file doesn't have that many pages.	Tệp thay thế không có nhiều trang như vậy.
 	the request stopped without an answer	yêu cầu đã dừng mà không có phản hồi
 	The resolution of an image can't be measured	Không đo được độ phân giải của một ảnh
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Phần còn lại không hiển thị trong danh sách này.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Các hạn chế áp dụng cho người nhận không có “Mọi quyền”. Thay đổi được áp dụng khi bạn lưu.
 	The reverse sides already scanned are kept.	Các mặt sau đã quét được giữ lại.
 	The reverse sides were cancelled: their document was closed.	Đã hủy quét mặt sau: tài liệu của chúng đã bị đóng.
@@ -3272,7 +3266,7 @@ calendar weekday	Th	T5
 	The scanner reported a lamp or device error.	Máy quét báo lỗi đèn hoặc lỗi thiết bị.
 	The scanner reported a paper problem (a jam or several sheets fed together).	Máy quét báo sự cố giấy (kẹt giấy hoặc nhiều tờ bị nạp cùng lúc).
 	The screen's own pixels per inch. Calibrate with a ruler so that Actual size (100%) shows pages at their real size.	Số điểm ảnh thực trên mỗi inch của màn hình. Hiệu chỉnh bằng thước để Kích thước thực (100%) hiển thị trang đúng kích thước thật.
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Quá trình tìm kiếm đã dừng đột ngột.
 	The security settings don't allow screen readers to read the text	Cài đặt bảo mật không cho phép trình đọc màn hình đọc văn bản
 	The selected area has been copied ({w} × {h} pixels)	Đã sao chép vùng đã chọn ({w} × {h} điểm ảnh)
 	The selected area is no longer on a page of this document.	Vùng đã chọn không còn nằm trên trang nào của tài liệu này.
@@ -3409,7 +3403,7 @@ calendar weekday	Th	T5
 	This document hides the toolbars and panels. Press {key} to show them.	Tài liệu này ẩn thanh công cụ và bảng. Nhấn {key} để hiện lại.
 	This document is digitally signed. Sanitizing rewrites the whole file, which invalidates the signatures, so it can only go ahead without them.	Tài liệu này có chữ ký số. Làm sạch sẽ ghi lại toàn bộ tệp, khiến chữ ký mất hiệu lực, nên chỉ có thể tiếp tục khi không có chúng.
 	This document is not inside a CAdES envelope	Tài liệu này không nằm trong phong bì ký CAdES.
-	This document is secured. Some changes are restricted by its security settings.	Tài liệu này được bảo mật. Một số thay đổi bị hạn chế bởi cài đặt bảo mật của nó.
+	This document is secured. Some changes are restricted by its security settings.	Tài liệu này được bảo mật. Một số thay đổi bị giới hạn theo cài đặt bảo mật.
 	This document is signed. A change adds a new version: the signatures stay valid for the version they signed, and viewers will show that the document was changed after signing.	Tài liệu này đã được ký. Mỗi thay đổi sẽ thêm một phiên bản mới: chữ ký vẫn hợp lệ cho phiên bản mà chúng đã ký, và trình xem sẽ cho thấy tài liệu đã bị thay đổi sau khi ký.
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	tài liệu này đã được ký: việc ghi lại nó sẽ làm mất hiệu lực các chữ ký của nó (hãy lưu tăng dần thay vào đó)
 	This document is trying to open a local file:	Tài liệu này đang cố mở một tệp cục bộ:
@@ -3425,7 +3419,7 @@ calendar weekday	Th	T5
 	This file is already as small as it can be made ({size}). No copy was saved.	Tệp này đã nhỏ hết mức có thể ({size}). Không có bản sao nào được lưu.
 	this file isn't XFDF, FDF, XML or text form data	tệp này không phải dữ liệu biểu mẫu XFDF, FDF, XML hoặc văn bản
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Tệp này bị hỏng và đã được sửa chữa. Việc lưu sẽ giữ phiên bản đã sửa.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Thư mục này quá lớn hoặc quá sâu để tìm kiếm toàn bộ.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Thư mục này hiện không khả dụng. Nó có thể đã bị di chuyển, hoặc ổ đĩa hay đồng bộ đám mây của nó đang ngoại tuyến.
 	This form also contains XFA data, which PdfCraft doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Biểu mẫu này còn chứa dữ liệu XFA mà PdfCraft chưa đọc được. Bạn có thể điền các trường của nó, nhưng Acrobat có thể hiển thị giá trị XFA thay thế.
 	This form has too many fields, or a field name too long, for PdfCraft to read them all. Any signature among the rest is not listed, so the document is treated as signed.	Biểu mẫu này có quá nhiều trường, hoặc tên trường quá dài, nên PdfCraft không đọc hết được. Chữ ký trong các trường còn lại không được liệt kê, vì vậy tài liệu được coi là đã ký.
@@ -3439,7 +3433,7 @@ calendar weekday	Th	T5
 	This is the last PDF in its folder	Đây là PDF cuối cùng trong thư mục
 	This key is used for “{what}” and can't be changed.	Phím này được dùng cho “{what}” và không thể thay đổi.
 	This key moves around the interface on its own. Add Ctrl to use it.	Phím này tự di chuyển trong giao diện. Thêm Ctrl để sử dụng.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Tệp lớn này đang được đọc trực tiếp từ đĩa để tiết kiệm bộ nhớ, nên chưa thể chỉnh sửa, điền biểu mẫu hoặc ký.
 	This measurement needs at least {n} points.	Phép đo này cần ít nhất {n} điểm.
 	This page contains objects that cannot be selected together.	Trang này chứa các đối tượng không thể chọn cùng nhau.
 	This page couldn't be displayed.\n{e}	Không thể hiển thị trang này.\n{e}
@@ -3473,7 +3467,7 @@ calendar weekday	Th	T5
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Dấu thời gian và thông tin thu hồi cần ứng dụng máy tính. Hãy tắt chúng trong Tùy chọn > Chữ ký để ký tại đây.
 	to	đến
 	To change locked fields, also set Locked to No.	Để thay đổi các trường đã khóa, hãy đặt thêm Đã khóa thành Không.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Để in tệp lớn này, trước tiên hãy nạp toàn bộ bằng Nạp để chỉnh sửa.
 	to {n}	đến {n}
 	To:	Đến:
 	Today	Hôm nay
@@ -3486,7 +3480,7 @@ calendar weekday	Th	T5
 	Too many copies: increase the spacing or the size.	Quá nhiều bản sao: hãy tăng khoảng cách hoặc kích thước.
 	Too many spot inks to separate: {names}	Quá nhiều mực pha để tách màu: {names}
 	Too many windows are open	Đã mở quá nhiều cửa sổ
-	Took too long to read	Took too long to read
+	Took too long to read	Đọc quá lâu
 	Tools panel side	Phía của bảng công cụ
 	Tools shown in All tools	Công cụ hiển thị trong Tất cả công cụ
 	Tooltip	Chú giải công cụ

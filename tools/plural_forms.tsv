@@ -3,6 +3,8 @@
 # The expression's index is the form's position in the catalog's `@plural` row: CLDR order, over the
 # categories whole numbers 0..=1000 reach (docs/catalog-format.md, Plurals). The test
 # `plural_forms_table_matches_the_runtime_crate` checks every row against craft-libs' runtime crate.
+# nplurals 0: CLDR has no plural rules for the language (`tlh`), so the apps show its plurals in
+# English and Weblate is offered no `@plural` rows for it.
 ar	6	n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5
 az	2	n != 1
 bg	2	n != 1
@@ -16,6 +18,8 @@ da	2	n != 1
 de	2	n != 1
 dv	2	n != 1
 el	2	n != 1
+en-pirate	2	n != 1
+en-yeolde	2	n != 1
 es	2	n != 1
 et	2	n != 1
 eu	2	n != 1
@@ -52,6 +56,7 @@ sv	2	n != 1
 ta	2	n != 1
 te	2	n != 1
 th	1	0
+tlh	0	0
 tr	2	n != 1
 uk	3	n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2
 ur	2	n != 1

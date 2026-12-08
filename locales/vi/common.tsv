@@ -16,7 +16,9 @@
 	(none)	(không có)
 	1 file	1 tệp
 	16 bit	16-bit
+	24 bit	24-bit
 	24 bits/pixel	24 bit/pixel
+	32 bit	32-bit
 	32 bits/pixel	32 bit/pixel
 	8 bit	8-bit
 	About	Giới thiệu
@@ -48,7 +50,7 @@
 	Align Text	Căn chữ
 	Align to Selection	Căn theo vùng chọn
 	Alignment	Căn chỉnh
-	Alignment:	Căn lề:
+	Alignment:	Căn chỉnh:
 	All	Tất cả
 	All Caps	Viết hoa toàn bộ
 	All Categories	Tất cả danh mục
@@ -92,6 +94,7 @@ theme	Appearance	Giao diện
 	Aspect Ratio	Tỷ lệ khung hình
 	Assign	Gán
 	Assign Profile…	Gán hồ sơ màu…
+	Audio	Âm thanh
 	Author	Tác giả
 	Author:	Tác giả:
 	Auto	Tự động
@@ -100,6 +103,7 @@ theme	Appearance	Giao diện
 	Automate	Tự động hóa
 	Automatic	Tự động
 	Automatically	Tự động
+	AutoSave	Tự động lưu
 	Available	Có sẵn
 	Average	Trung bình
 	Background	Nền
@@ -146,6 +150,7 @@ theme	Appearance	Giao diện
 	Brightness	Độ sáng
 	Bring Forward	Đưa lên trước
 	Bring to Front	Đưa lên trên cùng
+	Brown	Nâu
 	Browse	Duyệt
 	Browse…	Duyệt…
 	Brush Size	Cỡ cọ
@@ -159,6 +164,7 @@ theme	Appearance	Giao diện
 	Canvas	Vùng vẽ
 	Caption	Chú thích
 	Cascade	Xếp tầng
+	Case Sensitive	Phân biệt chữ hoa/thường
 	Category	Thể loại
 	Category:	Danh mục:
 	Cell Size	Kích thước ô
@@ -179,7 +185,9 @@ theme	Appearance	Giao diện
 	Character Styles	Các kiểu ký tự
 	Characters	Ký tự
 	Check for updates	Kiểm tra bản cập nhật
+	Check for Updates	Kiểm tra cập nhật
 	Check Spelling…	Kiểm tra chính tả…
+	Checkerboard	Ô bàn cờ
 	Choose…	Chọn…
 	Circle	Hình tròn
 	City	Thành phố
@@ -235,6 +243,7 @@ theme	Appearance	Giao diện
 	Compare	So sánh
 	Comparison	Phép so sánh
 	Compatibility	Tương thích
+	Composite	Tổng hợp
 	Compression	Nén
 	Cone	Hình nón
 	Contains	Chứa
@@ -268,6 +277,7 @@ theme	Appearance	Giao diện
 	Ctrl	Ctrl
 	Current	Hiện tại
 	Current page	Trang hiện tại
+	Current Time	Thời gian hiện tại
 	Curvature	Độ cong
 	Curve	Đường cong
 	Curves	Đường cong
@@ -288,6 +298,7 @@ theme	Appearance	Giao diện
 	Data Sets	Tập dữ liệu
 	Date	Ngày
 	Date and Time	Ngày và giờ
+	Date Created	Ngày tạo
 	Date format	Định dạng ngày
 	Dates	Ngày tháng
 	De-Interlace	Khử xen kẽ
@@ -297,9 +308,11 @@ theme	Appearance	Giao diện
 	Delete Brush	Xóa cọ
 	Delete Group	Xóa nhóm
 	Delete Layer	Xóa lớp
+	Delete Mask	Xóa mặt nạ
 	Delete Style	Xóa kiểu
 	Delete Workspace	Xóa không gian làm việc
 	Deleted	Đã xóa
+	Delete…	Xóa…
 	Depth	Độ sâu
 	Desaturate	Khử bão hòa
 	Descending	Giảm dần
@@ -311,6 +324,7 @@ theme	Appearance	Giao diện
 	Destination:	Đích đến:
 	Details	Chi tiết
 	Diagonal	Đường chéo
+	Diameter	Đường kính
 	Diameter:	Đường kính:
 	Diamond	Hình thoi
 	Difference	Hiệu
@@ -383,6 +397,7 @@ theme	Appearance	Giao diện
 	Emboss	Dập nổi
 	En Dash	Gạch ngang ngắn
 	En Space	Khoảng trắng en
+	Enable	Bật
 	Endpoint	Điểm cuối
 	Enlarged	Phóng to
 	Enter	Enter
@@ -402,6 +417,7 @@ theme	Appearance	Giao diện
 	Export	Xuất
 	Export As	Xuất thành
 	Export As…	Xuất thành…
+	Export Options	Tùy chọn xuất
 	Export PDF	Xuất PDF
 	Export to	Xuất ra
 	Exported to {path}	Đã xuất ra {path}
@@ -421,9 +437,12 @@ theme	Appearance	Giao diện
 	Fields	Các trường
 	Fields:	Các trường:
 	File	Tệp
+	File Format	Định dạng tệp
 	File Handling	Xử lý tệp
 	File Info…	Thông tin tệp…
 	File Name	Tên tệp
+	File Size	Kích thước tệp
+@id	file.close	Đóng tệp
 	Files	Tệp
 	Fill	Tô
 	Fill:	Tô:
@@ -470,7 +489,7 @@ theme	Appearance	Giao diện
 	Gamma	Gamma
 	Gamma Correction	Hiệu chỉnh gamma
 	Gamut Warning	Cảnh báo ngoài dải màu
-	Gaussian Blur	Mờ Gaussian
+	Gaussian Blur	Làm mờ Gaussian
 	Gaussian Blur…	Làm mờ Gaussian…
 	General	Chung
 	General…	Chung…
@@ -531,7 +550,7 @@ theme	Appearance	Giao diện
 	High resolution	Độ phân giải cao
 	Highlight Area	Vùng tô sáng
 	Highlights	Vùng sáng
-	Hindi	Hindi
+	Hindi	Tiếng Hindi
 	Histogram	Histogram
 	History	Lịch sử
 	Hollow	Rỗng
@@ -677,6 +696,7 @@ theme	Appearance	Giao diện
 	Magnification	Độ phóng đại
 	Margins	Lề
 	Mask	Mặt nạ
+	Masks	Các mặt nạ
 	Matte	Nền mờ
 	Maximize	Phóng to
 	Maximum	Tối đa
@@ -768,6 +788,7 @@ theme	Appearance	Giao diện
 	Nonbreaking Space	Khoảng trắng không ngắt
 	None	Không có
 	Normal	Thường
+	Not available	Không khả dụng
 	NTSC Colors	Màu NTSC
 	Number	Số
 	Object	Đối tượng
@@ -775,6 +796,7 @@ theme	Appearance	Giao diện
 	Odd Fields	Trường lẻ
 	Odd pages only	Chỉ các trang lẻ
 	Off	Tắt
+	Offline	Ngoại tuyến
 	Offset	Độ lệch
 	Offset:	Độ lệch:
 	OK	OK
@@ -810,6 +832,7 @@ theme	Appearance	Giao diện
 	Page {page} of {pages}	Trang {page} trên {pages}
 	Pages	Trang
 	Painting	Vẽ
+	Panel	Bảng
 	Panel menu	Menu bảng
 	Panel Options…	Tùy chọn bảng…
 	Panels	Bảng
@@ -952,6 +975,7 @@ theme	Appearance	Giao diện
 	Resolution:	Độ phân giải:
 	Restore	Khôi phục
 	Result	Kết quả
+	Resume	Tiếp tục
 	Reveal in Finder	Hiện trong Finder
 	Reverse	Đảo thứ tự
 	Reverse the order	Đảo ngược thứ tự
@@ -975,6 +999,7 @@ theme	Appearance	Giao diện
 	Rulers	Thước
 	Rulers & Grids	Thước & Lưới
 	Russian	Tiếng Nga
+	Sample Size	Cỡ mẫu
 	Sandstone	Đá sa thạch
 	Saturation	Độ bão hòa
 	Save	Lưu
@@ -1018,6 +1043,7 @@ theme	Appearance	Giao diện
 	Set as Default	Đặt làm mặc định
 	Set:	Bộ:
 	Settings	Cài đặt
+	Settings:	Cài đặt:
 	Settings…	Cài đặt…
 	Shadow	Bóng
 	Shadows	Vùng tối
@@ -1081,7 +1107,7 @@ theme	Appearance	Giao diện
 	Speckle	Đốm
 	Speed	Tốc độ
 	Spelling	Chính tả
-	Spherize	Cầu hoá
+	Spherize	Cầu hóa
 	Split	Tách
 	Spot Color	Màu đặc biệt
 	Spray Radius	Bán kính phun
@@ -1152,6 +1178,7 @@ theme	Appearance	Giao diện
 	Tile Size	Kích thước gạch
 	Tilt	Độ nghiêng
 	Time	Thời gian
+	Timecode	Mã thời gian
 	Timeline	Dòng thời gian
 	Tint	Tông màu
 	Tint Color	Màu nhuộm
@@ -1198,8 +1225,10 @@ theme	Appearance	Giao diện
 	Untitled	Chưa đặt tên
 	Up	Lên
 	Update	Cập nhật
+	Updates	Cập nhật
 	UPPERCASE	CHỮ HOA
 	Use Default	Dùng mặc định
+	User	Người dùng
 	Username	Tên người dùng
 	Value	Giá trị
 	Value:	Giá trị:
@@ -1241,6 +1270,7 @@ theme	Appearance	Giao diện
 	Words	Từ
 	Working CMYK	CMYK làm việc
 	Workspace	Không gian làm việc
+	Workspaces	Không gian làm việc
 	X	X
 	Y	Y
 	Yellow	Vàng
@@ -1253,13 +1283,22 @@ theme	Appearance	Giao diện
 	Zoom Out	Thu nhỏ
 	Zoom out	Thu nhỏ
 	Zoom Tool	Công cụ thu phóng
+unit	{n} B	{n} B
 @plural	{n} byte|{n} bytes	{n} byte
 @plural	{n} commit|{n} commits	{n} commit
 	{n} files	{n} tệp
+unit	{n} GB	{n} GB
+unit	{n} GiB	{n} GiB
 	{n} h ago	{n} giờ trước
 @plural	{n} item|{n} items	{n} mục
+unit	{n} KB	{n} KB
+unit	{n} KiB	{n} KiB
 @plural	{n} Layer|{n} Layers	{n} lớp
+unit	{n} MB	{n} MB
+unit	{n} MiB	{n} MiB
 	{n} min ago	{n} phút trước
 @plural	{n} step|{n} steps	{n} bước
+unit	{n} TB	{n} TB
+unit	{n} TiB	{n} TiB
 	−Bin	−Bin
 	● Recording	● Đang ghi

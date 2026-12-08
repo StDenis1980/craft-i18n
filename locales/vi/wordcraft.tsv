@@ -129,7 +129,6 @@
 	Align Top Left	Căn trên trái
 	Align Top Right	Căn trên phải
 	Aligned at:	Căn chỉnh tại:
-	Alignment:	Căn chỉnh:
 	All - Linear	Tất cả - Dạng tuyến tính
 	All - Professional	Tất cả - Dạng trình bày
 	All Borders	Tất cả viền
@@ -180,6 +179,7 @@
 	Arch Down	Vòm xuống
 	Arch Up	Vòm lên
 	Area	Vùng
+	Arrange All	Sắp xếp tất cả
 	Arrange\nAll	Sắp xếp\ntất cả
 	Article I.	Điều I.
 	Artistic Effects	Hiệu ứng nghệ thuật
@@ -216,7 +216,6 @@
 	Automatically hyphenate document	Tự động ngắt từ trong tài liệu
 	Automatically Update Document Styles	Tự động cập nhật kiểu tài liệu
 	Automatically update document styles	Tự động cập nhật kiểu tài liệu
-	AutoSave	Tự động lưu
 	AutoSave documents you have saved in WordCraft	Tự động lưu các tài liệu bạn đã lưu trong WordCraft
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Không thể tự động lưu: {error}. Hãy lưu tài liệu để bật lại tính năng này.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Tự động lưu không khả dụng trong trình duyệt: không thể ghi vào tệp của bạn. Lưu sẽ tải xuống một bản sao.
@@ -978,7 +977,6 @@
 	Highlight Merge Fields	Làm nổi bật trường trộn
 	Highlight\nMerge Fields	Làm nổi bật\ntrường trộn
 	Highlighter	Bút tô sáng
-	Hindi	Tiếng Hindi
 	Home folder	Thư mục chính
 	Horizontal Line	Đường kẻ ngang
 	How many pages the whole document has	Tổng số trang của toàn bộ tài liệu
@@ -1436,6 +1434,7 @@ template	Letter	Thư
 	No items to show.	Không có mục nào để hiển thị.
 	No Markup	Không có đánh dấu
 	No model credits were built into this copy.	Bản sao này không tích hợp sẵn thông tin ghi công mô hình.
+	No other WordCraft windows are open.	Không có cửa sổ WordCraft nào khác đang mở.
 	No Outline	Không viền
 	No Paragraph Space	Không giãn cách đoạn
 	No printers found. Configure a system printer or export a PDF.	Không tìm thấy máy in. Hãy thiết lập máy in hệ thống hoặc xuất PDF.
@@ -1529,6 +1528,7 @@ template	Letter	Thư
 	only in Outline view	chỉ trong dạng xem Dàn ý
 	Only in this document	Chỉ trong tài liệu này
 	Only the allowed styles can be applied.	Chỉ có thể áp dụng các kiểu được cho phép.
+	only the desktop app has several windows	chỉ ứng dụng máy tính mới có nhiều cửa sổ
 	Only web (http, https) and email (mailto) links can be followed	Chỉ mở được liên kết web (http, https) và email (mailto)
 	Open a document first	Hãy mở một tài liệu trước
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	Mở tệp bằng trình duyệt tệp của WordCraft khi hộp thoại tệp của hệ thống không xuất hiện.
@@ -2182,8 +2182,11 @@ template	Letter	Thư
 	Swap footnotes and endnotes	Đổi chỗ chú thích chân trang và chú thích cuối tài liệu
 	Swedish	Tiếng Thụy Điển
 	Switch Modes	Chuyển chế độ
+	Switch Windows	Chuyển cửa sổ
 	Switch\nModes	Chuyển\nchế độ
+	Switch\nWindows	Chuyển\ncửa sổ
 	Symbols	Các ký hiệu
+	Synchronous Scrolling	Cuộn đồng bộ
 	Synonyms	Từ đồng nghĩa
 	Tab Character	Ký tự tab
 	Tab character	Ký tự tab
@@ -2349,6 +2352,7 @@ template	Letter	Thư
 	Tue	T3
 	Turabian	Turabian
 	Turkish	Tiếng Thổ Nhĩ Kỳ
+	turn on View Side by Side first	hãy bật Xem song song trước
 	Two	Hai
 	Two-sided printing	In hai mặt
 	Two-sided: long edge	Hai mặt: cạnh dài
@@ -2429,6 +2433,7 @@ template	Letter	Thư
 	Vertical Dots	Dấu ba chấm dọc
 	View Alt Text…	Xem văn bản thay thế…
 	View Gridlines	Hiện đường lưới bảng
+	View Side by Side	Xem song song
 	View State	Trạng thái hiển thị
 	View › Focus hides everything but your words. I'll wait outside.	Xem › Tập trung ẩn mọi thứ trừ câu chữ của bạn. Tôi sẽ đợi bên ngoài.
 	Views	Các chế độ xem
