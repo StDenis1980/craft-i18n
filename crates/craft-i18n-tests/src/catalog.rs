@@ -129,6 +129,9 @@ fn check_plural(source: &str, translation: &str, forms: usize) -> Result<(), Str
     if one.is_empty() || other.is_empty() || placeholders(one) != placeholders(other) {
         return Err("plural source forms must be nonempty with the same placeholders".into());
     }
+    if forms == 0 {
+        return Err("this language has no plural rules, so the apps show plurals in English: leave @plural rows out".into());
+    }
     let translated: Vec<&str> = translation.split('|').collect();
     if translated.len() != forms || translated.iter().any(|f| f.is_empty()) {
         return Err(format!("expected {forms} nonempty plural forms"));
@@ -142,7 +145,7 @@ fn check_plural(source: &str, translation: &str, forms: usize) -> Result<(), Str
     Ok(())
 }
 
-fn unescape(text: &str) -> Result<String, String> {
+pub(crate) fn unescape(text: &str) -> Result<String, String> {
     let mut out = String::with_capacity(text.len());
     let mut chars = text.chars();
     while let Some(c) = chars.next() {

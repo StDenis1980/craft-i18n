@@ -71,7 +71,7 @@
 	A font isn't embedded	Une police n'est pas incorporée
 	A form field has additional actions	Un champ de formulaire contient des actions supplémentaires
 	A link	Un lien
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Un lien ou un fichier spécial, qui n'est pas suivi
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Un modèle local n'est pas un modèle de pointe du cloud : il peut se tromper, et une longue réponse prend son temps sur le processeur. Vérifiez tout ce qui est critique, et pesez la taille du modèle face à cette machine avant de le télécharger.
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	Un logo ou un nom à gauche des onglets, là où une barre de titre l'afficherait : celui de PdfCraft ou celui de votre entreprise.
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Un nombre de pages arrête le chargeur après autant de feuilles. Annuler interrompt le transfert plus tôt ; les pages déjà reçues restent dans le document.
@@ -242,7 +242,6 @@
 	Align middle	Centrer verticalement
 	Align objects	Aligner les objets
 	Align top	Aligner en haut
-	Alignment	Alignment
 	All annotations are tagged	Toutes les annotations sont balisées
 	All document contents	Tout le contenu du document
 	All document contents except metadata	Tout le contenu du document sauf les métadonnées
@@ -749,7 +748,7 @@ certificate	Basic constraints	Contraintes de base
 	Could not save: {e}	Impossible d'enregistrer : {e}
 	Couldn't add {name}: {e}	Impossible d'ajouter {name} : {e}
 	Couldn't attach the file	Impossible de joindre le fichier
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Lecture impossible : {reason}
 	Couldn't combine files: {e}	Impossible de combiner les fichiers : {e}
 	Couldn't copy the image: {e}	Impossible de copier l'image : {e}
 	Couldn't create a PDF: {e}	Impossible de créer un PDF : {e}
@@ -1632,7 +1631,7 @@ certificate	Key usage	Usage de la clé
 	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	Outils de dessin agrandis. Utilisez deux doigts pour déplacer ou zoomer, ou l’outil Main pour déplacer avec un doigt.
 	Larger pages	Pages plus grandes
 	Larger text	Texte plus grand
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Plus de 512 Mio
 	Larger thumbnails	Agrandir les vignettes
 	Last page	Dernière page
 	Later in calculation order	Plus tard dans l'ordre de calcul
@@ -1655,7 +1654,6 @@ certificate	Key usage	Usage de la clé
 	Left-to-right text	Texte de gauche à droite
 	Legacy text encoding	Encodage de texte hérité
 	Legal	Légal
-	Less	Less
 	less than a minute left	moins d'une minute restante
 	Letter	Lettre
 	LI must be a child of L	LI doit être un enfant de L
@@ -1689,14 +1687,14 @@ certificate	Key usage	Usage de la clé
 	List labels and bodies belong in a list item. Fix the list's tags.	Les étiquettes et les corps de liste appartiennent à un élément de liste. Corrigez les balises de la liste.
 	List PKCS #11 token (smart card, HSM) signing identities	Lister les identités de signature des jetons PKCS #11 (cartes à puce, HSM)
 	Listing scanners…	Liste des scanners…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Lecture du contenu du dossier…
 	Lists	Listes
 	Load document font	Charger la police du document
 	Load font…	Charger une police…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Chargez d’autres feuilles puis choisissez « Continuer la numérisation », ou choisissez « Terminer » pour conserver ce qui a été numérisé.
 	Load sheets in the feeder, then choose Try again.	Chargez des feuilles dans le chargeur, puis choisissez « Réessayer ».
-	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Load to edit	Charger pour modifier
+	Loading {name}…	Chargement de {name}…
 	Loading…	Chargement…
 	Local and private	Local et privé
 	Local cross-PDF links require the desktop app	Les liens locaux entre PDF nécessitent l'application de bureau
@@ -1722,7 +1720,7 @@ certificate	Key usage	Usage de la clé
 	Low resolution	Basse résolution
 	Low Resolution (150 dpi)	Basse résolution (150 ppp)
 	LOW-CONFIDENCE WORDS	MOTS PEU SÛRS
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Réduire cette valeur oublie les fichiers les plus anciens. À 0, il n'y a pas de liste.
 	Make accessible	Rendre accessible
 	Make Current Properties Default	Utiliser les propriétés actuelles par défaut
 	Make default paper size	Définir comme format de papier par défaut
@@ -1768,7 +1766,7 @@ calendar date	March	mars
 	Match field sizes	Uniformiser la taille des champs
 	Match page at 100%	Adapter le papier à la page à 100 %
 	Matches what was signed	Correspond à ce qui a été signé
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Correspondances : {matches}. Fichiers avec des correspondances : {files}. PDF lus jusqu'au bout : {searched} sur {found}.
 	maximum	le maximum
 	May	mai
 calendar date	May	mai
@@ -2012,7 +2010,7 @@ scroll speed	Normal	Normale
 	Not present	Absent
 	Not rated	Non noté
 	Not replaced: {why}	Non remplacé : {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Non recherchés : {n}
 	Note	Note
 	Nothing	Rien
 	nothing in the file matches this document	rien dans le fichier ne correspond à ce document
@@ -2218,7 +2216,7 @@ animation effects	On	Activés
 	Pages per sheet:	Pages par feuille :
 	Pages selected	Pages sélectionnées
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Les pages qui ne sont que des images de texte ne peuvent pas être lues à voix haute ni recherchées. Reconnaissez le texte (OCR) pour ajouter une couche de texte.
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Pages illisibles : {n}
 	Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual.	Les pages qui utilisent des polices Type 3 s'impriment comme des images, car Windows peut fermer PdfCraft pendant leur impression. Les autres pages s'impriment normalement.
 	Pages to Print	Pages à imprimer
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Pages dont le texte n'a pas pu être lu : {n}. Les correspondances qu'elles contiennent ne sont pas listées.
@@ -2437,7 +2435,7 @@ certificate	Public key	Clé publique
 	Read to end of document	Lire jusqu'à la fin du document
 	Read {n} words on {m} of {t} pages	{n} mots lus sur {m} des {t} pages
 	Reading colours	Couleurs de lecture
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Lecture du fichier {n} sur {total} : {name}
 	Reading options…	Options de lecture…
 	Reading page {page}…	Lecture de la page {page}…
 	Reading Preferences	Préférences de lecture
@@ -2455,7 +2453,7 @@ certificate	Public key	Clé publique
 	Reasons: {reasons}	Motifs : {reasons}
 	Reassign	Réattribuer
 	Recent colours	Couleurs récentes
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Fichiers récents à conserver
 	Recipients	Destinataires
 	Recognize scanned text automatically	Reconnaître automatiquement le texte numérisé
 	Recognize Text	Reconnaître le texte
@@ -2825,8 +2823,8 @@ calendar weekday	Sa	Sa
 	Scroll tabs left	Faire défiler les onglets vers la gauche
 	Scroll tabs right	Faire défiler les onglets vers la droite
 	Scroll the page	Faire défiler la page
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Rechercher dans un dossier
+	Search a folder…	Rechercher dans un dossier…
 	Search comments	Rechercher dans les commentaires
 	Search complete.	Recherche terminée.
 	Search panel	Panneau de recherche
@@ -2836,12 +2834,12 @@ calendar weekday	Sa	Sa
 	Search tools…	Rechercher des outils…
 	Searchable Image	Image consultable
 	Searchable Image (Exact)	Image recherchable (exacte)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	La recherche dans un dossier nécessite l'application de bureau
 	Searching…	Recherche…
 	Searching… {s} of {p} pages	Recherche… {s} sur {p} pages
 	Searching… {s}/{p}	Recherche… {s}/{p}
 	Search…	Rechercher…
-	Secured	Secured
+	Secured	Protégé
 	Security	Protection
 	Security method	Méthode de protection
 	Security properties	Propriétés de protection
@@ -2955,7 +2953,6 @@ key	Shift	Maj
 	Shift- or Ctrl/Command-click to select several fields.	Cliquez avec Maj ou Ctrl/Commande pour sélectionner plusieurs champs.
 	Shift-click to select several objects. Drag empty space to select an area.	Maj-clic pour sélectionner plusieurs objets. Faites glisser dans un espace vide pour sélectionner une zone.
 	ships in milestone {m}	arrivera dans le jalon {m}
-	Shortcut	Shortcut
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Afficher une barre de titre simple pour les boutons de la fenêtre au lieu de la barre d’onglets. GNOME ne dessine pas de barre de titre pour les applications : celle-ci ne suit donc pas son thème.
 	Show a field	Afficher un champ
 	Show a notice when a document is secured	Afficher un avis lorsqu’un document est protégé
@@ -2983,7 +2980,7 @@ key	Shift	Maj
 	Show Report	Afficher le rapport
 	Show template {name}	Afficher le modèle {name}
 	Show the accessibility report	Afficher le rapport d'accessibilité
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Afficher le numéro de la page actuelle par-dessus le document
 	Show the Discord button in the title bar and the community card on Home	Afficher le bouton Discord dans la barre de titre et la carte Communauté dans l'Accueil
 	Show the formatting toolbar when editing text	Afficher la barre de mise en forme lors de la modification du texte
 	Show the menus in the macOS menu bar	Afficher les menus dans la barre des menus de macOS
@@ -3130,11 +3127,10 @@ action wizard	Start	Démarrer
 	Still printing; the job continues on the printer	Impression en cours ; le travail continue sur l'imprimante
 	Still rendering — this page is unusually complex…	Rendu toujours en cours : cette page est exceptionnellement complexe…
 	Still waiting for your email app…	En attente de votre application de courrier…
-	Stop	Stop
 	Stop reading	Arrêter la lecture
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	Arrêt à {limit} correspondances.
+	Stopped before the end.	Arrêt avant la fin.
+	Stopped: too many files took too long to read.	Arrêt : trop de fichiers ont pris trop de temps à lire.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Enregistrer les images JPEG au format JPEG XL (plus petites, réversible ; nécessite un lecteur compatible JPEG XL)
 	Straighten scanned page	Redresser la page numérisée
 	Straighten skewed scans	Redresser les pages numérisées de travers
@@ -3153,7 +3149,6 @@ certificate	Subject	Titulaire
 	Submit FDF data	Envoyer les données FDF
 	Submit PDF document	Envoyer le document PDF
 	Submit XFDF data	Envoyer les données XFDF
-	Subscript	Subscript
 	Success	Succès
 	Suggest edits	Suggérer des modifications
 	Suggestions	Suggestions
@@ -3162,7 +3157,6 @@ certificate	Subject	Titulaire
 	Summarize comments	Résumer les commentaires
 	Summarize Options	Options du résumé
 	Summarize with AI	Résumer avec l'IA
-	Superscript	Superscript
 	Surfaces	Surfaces
 	Swap width and height	Permuter largeur et hauteur
 	Switch light / dark theme	Basculer entre les thèmes clair et sombre
@@ -3404,7 +3398,7 @@ calendar weekday	Th	Je
 	The release is not a published stable update. Try again later.	Cette version n’est pas une mise à jour stable publiée. Réessayez plus tard.
 	The replacement file doesn't have that many pages.	Le fichier de remplacement n'a pas autant de pages.
 	the request stopped without an answer	la demande s'est arrêtée sans réponse
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Les autres ne figurent pas dans cette liste.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Les restrictions s'appliquent aux destinataires sans « Toutes les autorisations ». Appliqué à l'enregistrement.
 	The reverse sides already scanned are kept.	Les verso déjà numérisés sont conservés.
 	the rows are too short: make the area taller, or use fewer rows or less row spacing	les lignes sont trop basses : agrandissez la zone en hauteur, ou utilisez moins de lignes ou un espacement des lignes plus petit
@@ -3426,7 +3420,7 @@ calendar weekday	Th	Je
 	The scanner reported a lamp or device error.	Le scanner signale une erreur de lampe ou de l’appareil.
 	The scanner reported a paper problem (a jam or several sheets fed together).	Le scanner signale un problème de papier (bourrage ou plusieurs feuilles entraînées ensemble).
 	The screen's own pixels per inch. Calibrate with a ruler so that Actual size (100%) shows pages at their real size.	Le nombre réel de pixels par pouce de l’écran. Calibrez avec une règle pour que la taille réelle (100 %) affiche les pages à leur vraie taille.
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	La recherche s'est arrêtée de façon inattendue.
 	The searchable copies are written here under the source names	Les copies recherchables y sont écrites sous les noms des sources
 	The security settings don't allow screen readers to read the text	Les paramètres de protection ne permettent pas aux lecteurs d'écran de lire le texte
 	The selected area has been copied ({w} × {h} pixels)	La zone sélectionnée a été copiée ({w} × {h} pixels)
@@ -3574,7 +3568,7 @@ calendar weekday	Th	Je
 	This file is already as small as it can be made ({size}). No copy was saved.	Ce fichier est déjà aussi petit que possible ({size}). Aucune copie n'a été enregistrée.
 	this file isn't XFDF, FDF, XML or text form data	ce fichier n'est pas des données de formulaire XFDF, FDF, XML ou texte
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Ce fichier était endommagé et a été réparé. L'enregistrement conserve la version réparée.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Ce dossier est trop volumineux ou trop profond pour être entièrement parcouru.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Ce dossier n'est pas disponible pour le moment. Il a peut-être été déplacé, ou son disque ou sa synchronisation cloud est hors ligne.
 	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Ce fichier de police ne peut pas être utilisé. Choisissez un fichier TTF, OTF ou TTC lisible.
 	This form also contains XFA data, which PdfCraft doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Ce formulaire contient aussi des données XFA, que PdfCraft ne lit pas encore. Vous pouvez remplir ses champs, mais Acrobat peut afficher les valeurs XFA à la place.
@@ -3590,7 +3584,7 @@ calendar weekday	Th	Je
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	C'est la dernière tentative avant le verrouillage du code PIN du jeton. Un code PIN erroné ici peut le verrouiller définitivement.
 	This key is used for “{what}” and can't be changed.	Cette touche sert à « {what} » et ne peut pas être modifiée.
 	This key moves around the interface on its own. Add Ctrl to use it.	Cette touche sert seule à se déplacer dans l'interface. Ajoutez Ctrl pour l'utiliser.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Ce fichier volumineux est lu depuis le disque pour économiser la mémoire ; il ne peut donc pas encore être modifié, rempli ni signé.
 	This machine: {ram} GB RAM, {disk} GB free	Cette machine : {ram} Go de RAM, {disk} Go libres
 	This measurement needs at least {n} points.	Cette mesure nécessite au moins {n} points.
 	This page contains objects that cannot be selected together.	Cette page contient des objets qui ne peuvent pas être sélectionnés ensemble.
@@ -3628,7 +3622,7 @@ calendar weekday	Th	Je
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	L'horodatage et les informations de révocation nécessitent l'application de bureau. Désactivez-les dans Préférences > Signatures pour signer ici.
 	to	à
 	To change locked fields, also set Locked to No.	Pour modifier les champs verrouillés, réglez aussi « Verrouillé » sur « Non ».
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Pour imprimer ce fichier volumineux, chargez-le d'abord entièrement avec « Charger pour modifier ».
 	to {n}	à {n}
 	To:	À :
 	Today	Aujourd'hui
@@ -3641,7 +3635,7 @@ calendar weekday	Th	Je
 	Too many copies: increase the spacing or the size.	Trop de copies : augmentez l'espacement ou la taille.
 	Too many spot inks to separate: {names}	Trop d'encres d'accompagnement à séparer : {names}
 	Too many windows are open	Trop de fenêtres sont ouvertes
-	Took too long to read	Took too long to read
+	Took too long to read	Lecture trop longue
 	Tools panel side	Côté du panneau Outils
 	Tools shown in All tools	Outils affichés dans Tous les outils
 	Tooltip	Info-bulle
@@ -4509,6 +4503,20 @@ review-suggestion	Replacement text	Texte de remplacement
 	({n} at {dpi} dpi, the largest size they can be drawn at)	({n} à {dpi} ppp, la plus grande taille possible pour les dessiner)
 	({s} not exported: {first})	({s} non exportées : {first})
 	, Expires:	, expire :
+	A CMap maps a character code to a CID above 65535	Une CMap associe un code de caractère à un CID supérieur à 65535
+	A graphics state has a halftone phase (HTP)	Un état graphique a une phase de trame (HTP)
+	A graphics state has a rendering intent that isn't a name	Un état graphique a une intention de rendu qui n'est pas un nom
+	A graphics state has a transfer function (TR)	Un état graphique a une fonction de transfert (TR)
+	A graphics state has a transfer function (TR2) other than Default	Un état graphique a une fonction de transfert (TR2) autre que Default
+	A graphics state has the rendering intent {}, which isn't a standard one	Un état graphique a l'intention de rendu {}, qui n'est pas une intention standard
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	Un état graphique utilise le mode de fusion {}, que l'ISO 32000-1 ne définit pas
+	A halftone has a HalftoneName	Une trame a un HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Une trame a une fonction de transfert, que seule la trame d'un colorant non primaire peut avoir
+	A halftone has type {}: only types 1 and 5 are allowed	Une trame est de type {} : seuls les types 1 et 5 sont autorisés
+	A halftone's HalftoneType is missing or isn't an integer	Le HalftoneType d'une trame est absent ou n'est pas un entier
+	A name is longer than 127 bytes	Un nom dépasse 127 octets
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Un nombre réel est en dehors de ±3,403 × 10³⁸, ou est non nul mais compris dans ±1,175 × 10⁻³⁸
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Un script modifié ici ne peut pas dépasser 256 Kio ; cette modification n'a pas été effectuée.
 	Issued by:	Émis par :
 	Keychain  ·	Trousseau  ·
 	Page order	Ordre des pages
@@ -4517,11 +4525,15 @@ review-suggestion	Replacement text	Texte de remplacement
 	· not fixable here	· non corrigeable ici
 	· password-protected	· protégé par mot de passe
 	A signature is still waiting for its approval.	Une signature est en attente d'approbation.
+	A string is longer than 32767 bytes	Une chaîne dépasse 32767 octets
+	Accept or reject the OCR review of the other document before running OCR here	Acceptez ou refusez la vérification OCR de l'autre document avant de lancer l'OCR ici
+	Add 3D model	Ajouter un modèle 3D
 	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…	Approuvez la signature sur l'appareil (pour mSzafir : dans la fenêtre de CloudSigner et l'application mSzafir)…
 	Signed and saved to {path}. The document changed while the signature was being approved; those changes aren't in the signed file.	Signé et enregistré dans {path}. Le document a été modifié pendant l'approbation de la signature ; ces modifications ne figurent pas dans le fichier signé.
 	Added {n} to your trusted certificates.	{n} ajouté aux certificats approuvés.
 	Adobe Acrobat Standard	Adobe Acrobat Standard
 	Already trusted	Déjà approuvé
+	An integer is outside the 32-bit range	Un entier est en dehors de la plage 32 bits
 	Background image	Image d'arrière-plan
 	Background opacity:	Opacité de l'arrière-plan :
 	Certificates in {file}	Certificats dans {file}
@@ -4553,6 +4565,9 @@ review-suggestion	Replacement text	Texte de remplacement
 	Scanning isn't available in the web version	La numérisation n'est pas disponible dans la version web
 	Auto Detect	Détection automatique
 	Bottom-left	En bas à gauche
+	by	par
+	Cancel re-read	Annuler la relecture
+	Check for updates when PdfCraft starts	Rechercher les mises à jour au démarrage de PdfCraft
 	Copied!	Copié !
 	Couldn't insert from clipboard: {e}	Impossible d'insérer depuis le presse-papiers : {e}
 	Cursor Coordinates	Coordonnées du curseur
@@ -4566,7 +4581,67 @@ review-suggestion	Replacement text	Texte de remplacement
 	Translating…	Traduction…
 	Unit:	Unité :
 	Chinese (Simplified) and English	Chinois (simplifié) et anglais
+	Columns and rows must each be 1 to 99.	Les colonnes et les lignes doivent chacune être comprises entre 1 et 99.
+	Creep:	Chasse :
+	Custom calculation script:	Script de calcul personnalisé :
+	Detecting paper…	Détection du papier…
+	Detecting…	Détection…
+	Discard embedded search index	Ignorer l'index de recherche incorporé
+	Discard external cross-references	Ignorer les références croisées externes
+	Edit attachment description	Modifier la description de la pièce jointe
+	Edit description	Modifier la description
+	Esc leaves full screen	Échap quitte le mode plein écran
 	Field names with + - * / and parentheses; put \\\\ before spaces in names.	Noms de champs avec + - * / et parenthèses ; mettez \\\\ avant les espaces dans les noms.
+	Full screen fills the screen with one page at a time	Le mode plein écran affiche une page à la fois sur tout l'écran
+	Import bookmarks	Importer des signets
+	Inherit Zoom	Conserver le zoom
+	locked field	champ verrouillé
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	Le flux de métadonnées {object} écrit l'espace de noms {namespace} avec le préfixe {written}, et non {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	Le flux de métadonnées {object} écrit l'espace de noms {namespace} sans préfixe, et non avec {prefix}
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Décale les pages de chaque feuille vers le pli de cette valeur de plus que la feuille qui l'entoure, pour que les marges correspondent une fois le livret plié et rogné.
+	No printers match.	Aucune imprimante ne correspond.
 	on page {p}	à la page {p}
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Seules les adresses web (http, https) et e-mail s'ouvrent, et PdfCraft demande d'abord confirmation, comme pour les autres liens.
+	Open web and email addresses written in the page text	Ouvrir les adresses web et e-mail écrites dans le texte de la page
+	Optimizing… reading page {d} of {t}	Optimisation… lecture de la page {d} sur {t}
+	Optimizing… reading the pages	Optimisation… lecture des pages
+	Page setup dialog is not available on this system.	La boîte de dialogue de mise en page n'est pas disponible sur ce système.
+	Page Setup…	Mise en page…
+	Page {} has a boundary smaller than 3 or larger than 14400 units	La page {} a une zone de page inférieure à 3 ou supérieure à 14400 unités
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	La page {} contient de la transparence, mais ni espace colorimétrique de fusion indépendant du périphérique ni intention de sortie PDF/A
+	Paste bookmarks	Coller des signets
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	Les vérifications de PdfCraft n'ont trouvé aucun problème pour {level}. Ce n'est pas le résultat d'un validateur.
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	Les vérifications de PdfCraft ne trouvent plus aucun problème pour {level}. Ce n'est pas le résultat d'un validateur. Enregistrez pour conserver les modifications.
+	Prepare grouped text	Préparer le texte groupé
+	Re-reading the page…	Relecture de la page…
+	Re-reading the region…	Relecture de la zone…
+	Reading the drawing for snapping…	Lecture du dessin pour l'accrochage…
+	Search printers	Rechercher des imprimantes
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Choisit le format et l'orientation du papier dans le pilote d'imprimante. Pour le bac à papier, la qualité d'impression ou d'autres réglages par défaut du pilote, utilisez Propriétés…
+	Separation colour spaces named {} differ in their alternate space or tint transform	Des espaces colorimétriques Separation nommés {} diffèrent par leur espace de remplacement ou leur transformation de teinte
+	Show tab numbers	Afficher les numéros d'ordre de tabulation
+	Some content could not be read for device colour	Une partie du contenu n'a pas pu être lue pour le contrôle de la couleur de périphérique
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	La chasse décale trop les pages de la feuille la plus intérieure pour ce nombre de pages. Réduisez « Chasse ».
+	The document changed. Reopen Document Properties to edit the current version.	Le document a changé. Rouvrez « Propriétés du document » pour modifier la version actuelle.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Le fichier ne commence pas par une ligne d'en-tête %PDF-1.0 à %PDF-1.7
+	The file header isn't followed by a comment of four bytes above 127	L'en-tête du fichier n'est pas suivi d'un commentaire de quatre octets supérieurs à 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	L'identifiant de fichier (ID) du trailer n'est pas formé de deux chaînes non vides
+	The halftone for the colorant {} has no transfer function	La trame du colorant {} n'a pas de fonction de transfert
+	the range selects more than {limit} pages	la plage sélectionne plus de {limit} pages
+	The re-read was cancelled; the words are unchanged	La relecture a été annulée ; les mots sont inchangés
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Le ton direct {} d'un espace colorimétrique DeviceN ne figure pas dans son dictionnaire Colorants
+	The trailer has no file identifier (ID)	Le trailer n'a pas d'identifiant de fichier (ID)
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Le conteneur de schémas d'extension XMP du flux de métadonnées {object} ne contient aucun rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Le conteneur de schémas d'extension XMP du flux de métadonnées {object} contient {found}, et non un seul rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	Le schéma d'extension XMP {schema} du flux de métadonnées {object} décrit {item} avec une entrée {entry} vide
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	Le schéma d'extension XMP {schema} du flux de métadonnées {object} décrit {item} sans entrée {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	Le schéma d'extension XMP {schema} du flux de métadonnées {object} a une entrée {entry} vide
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	Le schéma d'extension XMP {schema} du flux de métadonnées {object} n'a pas d'entrée {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	La propriété XMP {property} du flux de métadonnées {object} devrait avoir le type de valeur {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	La propriété XMP {property} du flux de métadonnées {object}, écrite {written}, devrait avoir le type de valeur {type}
 	This document's script is asking	Le script de ce document demande
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Cette demande provient du document, pas de PdfCraft. Ne saisissez un mot de passe que si vous faites confiance à ce document.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Ce script est trop long pour être modifié ici ({kib} Kio) ; seul son début est affiché. Il est conservé tel quel.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Cette signature comporte des autorisations de certification, mais le document ne la désigne pas comme sa certification ; elle est donc vérifiée comme une signature d'approbation.
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Désactivez cette option pour que seul Ctrl+L (⌘L sur macOS) quitte le mode plein écran, comme sur une borne d'affichage.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Désactivez cette option pour conserver l'affichage des pages, comme le défilement continu, en mode plein écran.

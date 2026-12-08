@@ -13,7 +13,8 @@ context <TAB> English source text <TAB> translation
 ```
 
 - **Source text** is the English exactly as the app writes it (`tl!("Save")`). It is the key:
-  English is never translated, so there are no English catalogs.
+  English is never translated, so there are no English catalogs, except the Easter-egg locales
+  `en-pirate` and `en-yeolde` ([ADR 0009](adr/0009-easter-egg-locales.md)), which Weblate never offers.
 - **Context** is usually empty. A plain word (`menu`, `preview`, `cameraRaw`) is a label that tells
   apart two meanings of the same English; the app falls back to the plain row. Contexts starting
   with `@` mean something to the apps, and only these exist:
@@ -48,7 +49,8 @@ An `@plural` row's source text is `one|other` English forms, both with the same 
 translation lists the locale's plural forms, `|`-separated, in CLDR order (`zero`, `one`, `two`,
 `few`, `many`, `other`, leaving out those the language doesn't use). The number of forms is the
 CLDR cardinal categories whole numbers 0 to 1000 reach: 1 for Japanese, 2 for French, 3 for
-Russian, 6 for Arabic.
+Russian, 6 for Arabic. A language CLDR has no plural rules for (Klingon, `tlh`) has no `@plural` rows:
+the apps show its plurals in English, so CI rejects them.
 
 ```
 @plural	{n} page|{n} pages	{n} page|{n} pages
@@ -69,6 +71,26 @@ Russian, 6 for Arabic.
   fall back, since `sr-latn` to `sr` would show Cyrillic, and `pt-br` falls back only if `pt/` exists.
 - Partial catalogs are welcome. `cargo test coverage_report -- --nocapture` prints each catalog's
   row count against the largest catalog of the same name.
+
+## Draft lists
+
+A Draft is a row the app already shows that no Reviewer has accepted yet, such as a row of an
+AI-assisted first catalog ([ADR 0007](adr/0007-drafts-listed-beside-the-catalogs.md)). Drafts are
+listed outside `locales/`, so no app reads the list:
+
+```
+drafts/<locale>/<catalog>.tsv      e.g. drafts/fr/anicraft.tsv for locales/fr/anicraft.tsv
+context <TAB> English source text  one row per Draft, written exactly as in the catalog
+```
+
+- `#` lines and empty lines are ignored. Two columns, escaped as in the catalog.
+- CI fails a row that names no row of its catalog, or that is listed twice.
+- Weblate shows a listed row as "Needs editing". When a Reviewer accepts it, the next sync PR
+  takes it off the list (and changes its wording if the Reviewer did). If the row changed on
+  `main` after the export, it stays listed, and Weblate shows the new wording as "Needs editing".
+- A list names no `@id` row, and an app list no override of a shared string: Weblate offers
+  neither, so they can't be accepted there.
+- Rows added before ADR 0007 are not listed.
 
 ## What an app shows
 

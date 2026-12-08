@@ -423,6 +423,7 @@ mod fixtures {
         let c = words();
         assert!(packs::checks_for(&c, "nl-be").is_some());
         assert!(packs::checks_for(&c, "fr").is_none());
+        assert!(packs::checks_for(&c, "nl-x-liturgic").is_none());
     }
 
     #[test]
@@ -454,6 +455,65 @@ mod fixtures {
         assert_eq!(packs::verify(&e, b"hello"), Ok(()));
         assert!(packs::verify(&e, b"hellO").unwrap_err().contains("sha256"));
         assert!(packs::verify(&e, b"hello!").unwrap_err().contains("bytes"));
+    }
+
+    #[test]
+    fn liturgical_latin_manifest_and_index_keep_the_exact_tag() {
+        let locale = "la-x-liturgic";
+        let dir =
+            std::env::temp_dir().join(format!("craft-i18n-liturgical-{}", std::process::id()));
+        let cache = dir.join("cache");
+        std::fs::create_dir_all(&cache).unwrap();
+        let mut file = Vec::new();
+        for (kind, path, bytes) in [
+            (
+                Kind::Hyphenation,
+                "hyph-la-x-liturgic.tex",
+                &b"\\patterns{ma1ison}\n"[..],
+            ),
+            (Kind::Licence, "NOTICE", &b"MIT\n"[..]),
+        ] {
+            let mut row = entry(locale, kind, path, "MIT", Class::Embeddable);
+            row.name = Some("Liturgical Latin".into());
+            row.sha256 = packs::sha256_hex(bytes);
+            row.size = bytes.len() as u64;
+            std::fs::write(packs::cache_path(&cache, &row), bytes).unwrap();
+            file.push(row);
+        }
+        let manifest = Manifest { file };
+        let checks = BTreeMap::new();
+        let licences = texts();
+        assert!(packs::check(&manifest, &checks, &licences).is_empty());
+        for malformed in ["la-x", "la-x-liturgic-extra", "LA-x-liturgic"] {
+            let mut file = manifest.file.clone();
+            for row in &mut file {
+                row.locale = malformed.into();
+            }
+            let errors = packs::check(&Manifest { file }, &checks, &licences);
+            assert!(
+                errors.iter().any(|e| e.contains(malformed)),
+                "{malformed}: {errors:?}"
+            );
+        }
+        let opts = packs::BuildOptions {
+            cache,
+            out: dir.join("out"),
+            release: "language-packs-test".into(),
+            version: "abc123".into(),
+            base_url: "http://127.0.0.1:8765/".into(),
+            only: vec![],
+            download: false,
+        };
+        let index = packs::build(&manifest, &checks, &licences, &opts).unwrap();
+        let [pack] = index.packs.as_slice() else {
+            panic!("{index:?}")
+        };
+        assert_eq!(pack.locale, locale);
+        assert_eq!(pack.url, "http://127.0.0.1:8765/la-x-liturgic.tar.zst");
+        assert!(pack.hyphenation && !pack.spelling);
+        assert!(opts.out.join("la-x-liturgic.tar.zst").is_file());
+        assert!(!opts.out.join("la.tar.zst").exists());
+        std::fs::remove_dir_all(dir).unwrap();
     }
 
     /// The archive holds the contract layout, is the same bytes every time, and `build` writes it
