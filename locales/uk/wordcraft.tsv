@@ -2289,3 +2289,914 @@
 @msg	a diagram holds at most {MAX_ITEMS} items	схема може містити щонайбільше {MAX_ITEMS} елементів
 @msg	unknown decorative text style `{id}`	невідомий стиль декоративного тексту `{id}`
 	select a shape or decorative text first	спочатку виберіть фігуру або декоративний текст
+# Rows the interface report listed as missing (Preview 5 testing).
+	+Bin	+Bin
+	+LOC	+LOC
+	0 picks a free port; AI apps find it by themselves	0 вибирає вільний порт; застосунки ШІ знаходять його самі
+	1.5 lines	1,5 рядка
+	3D Models	3D-моделі
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} рядків (Δ {delta}), +{binAdded} / −{binDeleted} бінарних ресурсів, {first} – {last}
+	A ( needs a closing )	Для ( потрібна закривальна )
+	A ) has no ( before it	Перед ) немає (
+	A [ needs a closing ]	Для [ потрібна закривальна ]
+	A \\ must be followed by a character it can escape	Після \\ має йти символ, який можна екранувати
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Файл словника власних слів (.dic або звичайний текст), що використовується разом з основним словником. Якщо порожньо, використовується custom-dictionary.txt.
+	A group name must be a word, used once	Назва групи має бути словом і використовуватися лише один раз
+	A number between {low} and {high} is required. Closest value inserted.	Потрібне число від {low} до {high}. Вставлено найближче значення.
+	A range of a [ ] class must go up, as in [a-z]	Діапазон у класі [ ] має зростати, як-от [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Лічильник повторів — це число, число з комою або два числа, де перше не більше за друге
+	A value between {low} and {high} is required. Closest value inserted.	Потрібне значення від {low} до {high}. Вставлено найближче значення.
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Застосунки ШІ, як-от Claude, можуть відкривати, редагувати й зберігати документи в цьому вікні, поки ввімкнено ArtCraft Launcher › Налаштування › Агенти ШІ › Дозволити агентам ШІ користуватися застосунками Craft. Підключатися можуть лише програми на цьому комп’ютері.
+	About {app}	Про {app}
+	Above/below	Над/під
+	Accept and Move to Next	Прийняти й перейти до наступної
+	Accessibility findings	Результати перевірки доступності
+	Add Blank Paragraphs Between	Додати порожні абзаци між
+	Add Note	Додати примітку
+	Add/Edit Bibliography	Додати або змінити бібліографію
+	Add/Edit Citation	Додати або змінити цитату
+	Advanced Properties…	Додаткові властивості…
+	After	Після
+	After text	Після тексту
+	Agents can connect on 127.0.0.1:{port}.	Агенти можуть підключатися за адресою 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Агенти не можуть підключитися: «Дозволити керування агентами» вимкнено у файлі налаштувань.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	Агенти не можуть підключитися: порт керування {port} поза діапазоном від 0 до 65535.
+	Agents can't connect: the token file could not be written: {error}	Агенти не можуть підключитися: не вдалося записати файл токена: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	Агенти не можуть підключитися: у {app} немає папки налаштувань (немає домашньої папки).
+	All Classes	Усі класи
+	All Scripts	Усі писемності
+	All done. We made {n} replacements.	Готово. Виконано замін: {n}.
+	All releases are listed at	Усі випуски доступні на
+	Allow Agent Control	Дозволити керування агентами
+	An integer between {low} and {high} is required. Closest value inserted.	Потрібне ціле число від {low} до {high}. Вставлено найближче значення.
+	An opening brace needs a closing brace	Для відкривальної фігурної дужки потрібна закривальна
+	An opening bracket needs a closing bracket	Для відкривальної квадратної дужки потрібна закривальна
+	Any Kind	Будь-який тип
+	Any Number of Characters	Будь-яка кількість символів
+	Any Single Character	Будь-який один символ
+	Around	Навколо
+	Ask to open {app}	Запитувати перед відкриттям {app}
+	At	На
+	Auto-Collapse Iconic Panels	Автоматично згортати панелі значків
+	B4 (JIS)	B4 (JIS)
+	B5 (JIS)	B5 (JIS)
+	Back	Назад
+	Back-references (\\1) work in Replace with, not in Find what	Зворотні посилання (\\1) працюють у полі «Замінити на», а не в полі «Знайти»
+	Back-references and look-around are not supported	Зворотні посилання та перевірки контексту не підтримуються
+	Before	Перед
+	Before text	Перед текстом
+	Bengali	Бенгальська
+	Blackletter	Готичний
+	Block Authors	Блокувати авторів
+	Bookmark:	Закладка:
+	Bookmarks	Закладки
+	Borders:	Межі:
+	Bottom left	Внизу ліворуч
+	Bottom right	Внизу праворуч
+	By	За
+	Cannot auto-update this installation type. Please download manually.	Цей тип встановлення неможливо оновити автоматично. Завантажте оновлення вручну.
+	Caps Only	Лише великі літери
+	Case	Регістр
+	Case-sensitive	З урахуванням регістру
+	Centimetres	Сантиметри
+	Centre	Центр
+	Change view	Змінити вигляд
+	Characters per line	Символів у рядку
+	Chart data	Дані діаграми
+	Chart types	Типи діаграм
+	Check Again	Перевірити ще раз
+	Check Now	Перевірити зараз
+	Check for\nUpdates…	Перевірити\nоновлення…
+	Checking for updates…	Перевірка оновлень…
+	Choose a workspace	Виберіть робочий простір
+	Citation Provider	Постачальник цитат
+	Clear Highlighting	Очистити виділення
+	Clear Similar Fonts	Очистити схожі шрифти
+	Clear search	Очистити пошук
+	Click to sort.	Клацніть, щоб відсортувати.
+	Clipped to the layer below	Обрізано за нижнім шаром
+	Close\nOutline View	Закрити\nструктуру
+	Close Document	Закрити документ
+	Close panel window	Закрити вікно панелі
+	Close {name}	Закрити {name}
+	Close {tab}	Закрити {tab}
+	Collapse (Alt-click: all groups)	Згорнути (Alt+клацання: усі групи)
+	Collapse Class and Tag List	Згорнути список класів і тегів
+	Collapse column to icons	Згорнути стовпець до значків
+	Collapse the Ribbon	Згорнути стрічку
+	Collapse to Icons	Згорнути до значків
+	Collapse {row}	Згорнути {row}
+	Content controls	Елементи керування вмістом
+	Context Menu	Контекстне меню
+	Control Port	Порт керування
+	Convert Indents to Spaces	Перетворити відступи на пробіли
+	Convert Line Breaks to Paragraphs	Перетворити розриви рядків на абзаци
+	Convert Spaces to Indentation	Перетворити пробіли на відступ
+	Corporate Author	Колективний автор
+	Couldn't listen on 127.0.0.1:{port}: {error}	Не вдалося прослуховувати 127.0.0.1:{port}: {error}
+	Couldn't publish the agent connection: {error}	Не вдалося опублікувати підключення агента: {error}
+	Couldn't save preferences: {error}. Retrying…	Не вдалося зберегти налаштування: {error}. Повторна спроба…
+	Counts go up to {max}	Лічильники сягають {max}
+	Create New Document from Current State	Створити новий документ із поточного стану
+	Create New Snapshot	Створити новий знімок
+	Created	Створено
+	Cross-reference text:	Текст перехресного посилання:
+	Decorative	Декоративний
+	Default font	Шрифт за замовчуванням
+	Degrees	Градуси
+	Delete Blank Paragraphs	Видалити порожні абзаци
+	Delete Blank Paragraphs in the Whole Document	Видалити порожні абзаци в усьому документі
+	Delete Current State	Видалити поточний стан
+	Delete Previous Sentence	Видалити попереднє речення
+	Density:	Щільність:
+	Devanagari	Деванагарі
+	Dictionary file:	Файл словника:
+	Document Fonts	Шрифти документа
+	Document Preferences	Налаштування документа
+	Document Setup	Параметри документа
+	Document Tabs	Вкладки документів
+	Document background	Тло документа
+	Document fitted to 1 page (font: -2.0 pt, spacing: 88%).	Документ вміщено на 1 сторінку (шрифт: −2,0 пт, інтервал: 88 %).
+	Don't Replace	Не замінювати
+	Don't show again	Більше не показувати
+	Don't show this again	Більше не показувати це повідомлення
+	Drag its edge to resize it.	Перетягніть його край, щоб змінити розмір.
+	Drag to move the column.	Перетягніть, щоб перемістити стовпець.
+	E-mail Address	Адреса електронної пошти
+	E-mail address:	Адреса електронної пошти:
+	East Asian	Східноазійські
+	Edit Hyperlink	Змінити гіперпосилання
+	Emphasis Mark	Позначка наголосу
+	End	End
+	Endnote Mark	Позначка кінцевої виноски
+	Equation frame	Рамка рівняння
+	Error Reports	Звіти про помилки
+	Error! Bookmark not defined.	Помилка! Закладку не визначено.
+	Error! Reference source not found.	Помилка! Джерело посилання не знайдено.
+	Escape	Esc
+	Executive	Executive
+	Exit Focus	Вийти з режиму фокусування
+	Exit Focus (Esc)	Вийти з режиму фокусування (Esc)
+	Expand (Alt-click: all groups)	Розгорнути (Alt+клацання: усі групи)
+	Expand Panels	Розгорнути панелі
+	Expand column	Розгорнути стовпець
+	Expand {row}	Розгорнути {row}
+	Facing Pages	Дзеркальні сторінки
+	Favorite {row}	Обране: {row}
+	Feet	Фути
+	Feet & Inches	Фути й дюйми
+	Figures	Цифри
+	Files you open show here.	Файли, які ви відкриєте, з’являться тут.
+	Filter by class	Фільтр за класом
+	Find options	Параметри пошуку
+	Find text	Знайти текст
+	Find whole words only	Лише цілі слова
+	Find “{text}” in the document	Знайти «{text}» у документі
+	Fit\nOne Page	Вмістити\nна сторінку
+	Fit One Page	Вмістити на сторінку
+	Flat OpenDocument Text (*.fodt)	Простий текст OpenDocument (*.fodt)
+	Float	Плаваючий
+	Folder agents can open from	Папка, з якої агенти можуть відкривати
+	Folder agents can save to	Папка, у яку агенти можуть зберігати
+	Folder unavailable	Папка недоступна
+	Font Preview Size	Розмір попереднього перегляду шрифтів
+	Font Technology	Технологія шрифту
+	Font information is loading.	Інформація про шрифт завантажується.
+	Font preview: {family}	Попередній перегляд шрифту: {family}
+	Footer Margin	Поле нижнього колонтитула
+	Footnote Mark	Позначка виноски
+	For which item:	Для якого елемента:
+	Fuchsia	Фуксія
+	Get Add-ins	Отримати додатки
+	Get the Missing Fonts	Отримати відсутні шрифти
+	GitHub's request limit was reached. Try again later.	Досягнуто ліміту запитів GitHub. Спробуйте пізніше.
+	Grid Table 4 – Blue	Таблиця-сітка 4 – синя
+	Grid Table 4 – Green	Таблиця-сітка 4 – зелена
+	Grid Table 4 – Orange	Таблиця-сітка 4 – помаранчева
+	Grid Table 4 – Purple	Таблиця-сітка 4 – фіолетова
+	Gujarati	Гуджараті
+	Gurmukhi	Гурмухі
+	Gutter	Корінець
+	Ha	Ha
+	Handwritten	Рукописний
+	Hanging	Виступ
+	Hardness:	Жорсткість:
+	Header Margin	Поле верхнього колонтитула
+	Heading	Заголовок
+	Heading text	Текст заголовка
+	Heavy	Жирний
+	Hex color	Колір у шістнадцятковому коді
+	Hide Font Classes	Сховати класи шрифтів
+	Hide bar	Сховати панель
+	Hide styles	Сховати стилі
+	Highlight All	Виділити все
+	Highlight click	Підсвічувати під час клацання
+	History Brush Source	Джерело архівного пензля
+	Hold {chord}	Утримуйте {chord}
+	Horizontal guide	Горизонтальна напрямна
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Файли Hunspell .aff і .dic у цій папці (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) використовуються раніше за системні.\nУстановлений мовний пакет використовується після цієї папки.
+	Hyphens	Дефіси
+	If you have the font file, add it with Add Font… at the end of this list.	Якщо у вас є файл шрифту, додайте його за допомогою «Додати шрифт…» в кінці цього списку.
+	Ignore Once	Пропустити один раз
+	Indent Leading Spaces	Перетворити початкові пробіли на відступ
+	Indent from left	Відступ зліва
+	Indents to Leading Spaces	Відступи на початкові пробіли
+	Indigo	Індиго
+	Ink Equation	Рукописне рівняння
+	Ink to Math	Рукопис у формулу
+	Insert Blank Paragraphs Between	Вставити порожні абзаци між
+	Insert reference to:	Вставити посилання на:
+	Install Language Pack	Установити мовний пакет
+	Installed	Установлено
+	Installing…	Установлення…
+	Inverse	Інверсія
+	Item Color	Колір елемента
+	Join Lines	Об’єднати рядки
+	Journal article	Стаття в журналі
+	Justify low	Вирівняти за нижнім краєм
+	Kannada	Каннада
+	Language Packs	Мовні пакети
+	Language data	Мовні дані
+	Language packs aren't available in the browser	Мовні пакети недоступні в браузері
+	Language packs need the font store folder, and there is none on this computer.	Мовним пакетам потрібна папка сховища шрифтів, а на цьому комп’ютері її немає.
+	Larger Thumbnails	Більші мініатюри
+	Last Opened	Останнє відкриття
+	Latin	Латиниця
+	Legal - Half	Legal – половина
+	Letter - Half	Letter – половина
+	License	Ліцензія
+	Licenses	Ліцензії
+	Lines per page	Рядків на сторінці
+	Lines/Centimetre	Рядків/сантиметр
+	Lines/Inch	Рядків/дюйм
+	Lining	Рівні цифри
+	Link Text Box	Зв’язати текстове поле
+	List Table 3 – Blue	Таблиця-список 3 – синя
+	List Table 3 – Green	Таблиця-список 3 – зелена
+	List Table 3 – Orange	Таблиця-список 3 – помаранчева
+	List Table 3 – Purple	Таблиця-список 3 – фіолетова
+	Loading fonts…	Завантаження шрифтів…
+	Lock {row}	Заблокувати {row}
+	Looking for files…	Пошук файлів…
+	Macro name:	Назва макросу:
+	Malayalam	Малаялам
+	Managed by the launch options (--control).	Керується параметрами запуску (--control).
+	Markdown	Markdown
+	Markdown Source	Вихідний код Markdown
+	Markdown Source Text	Текст вихідного коду Markdown
+	Menu	Меню
+	Menu bar	Рядок меню
+	Merge to New Document	Злити в новий документ
+	Merge to Printer	Злити на принтер
+	Metres	Метри
+	Millimetres	Міліметри
+	Milliseconds	Мілісекунди
+	Minutes	Хвилини
+	Missing Fonts	Відсутні шрифти
+	Mixed	Змішаний
+	Monospace	Моноширинний
+	More ({row})	Більше ({row})
+	More actions	Більше дій
+	More options	Більше параметрів
+	Mouse wheel scroll speed:	Швидкість прокручування колесом миші:
+	Move Panel To	Перемістити панель до
+	Move bar	Перемістити панель
+	Move panel column	Перемістити стовпець панелей
+	Move panel window	Перемістити вікно панелі
+	Move tab group	Перемістити групу вкладок
+	Multiple	Кілька
+	Navigation views	Подання навігації
+	Next Screen	Наступний екран
+	Next row	Наступний рядок
+	No errors	Помилок немає
+	No favorite fonts yet: click the star beside a font to add it.	Улюблених шрифтів ще немає: клацніть зірочку біля шрифту, щоб додати його.
+	No files	Немає файлів
+	No findings	Результатів немає
+	No history	Історії немає
+	No matches	Збігів немає
+	No matches found.	Збігів не знайдено.
+	No matching settings	Відповідних налаштувань немає
+	No properties	Властивостей немає
+	No similar fonts: the current font doesn't say what it looks like.	Схожих шрифтів немає: поточний шрифт не описує свого вигляду.
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Жоден із шрифтів, яких бракує в цьому документі, не можна безкоштовно завантажити від видавця.
+	Not in Dictionary	Немає в словнику
+	Not installed	Не встановлено
+	Note	Примітка
+	Nothing before the repeat (*, +, ? or a count)	Перед повтором нічого немає (*, +, ? або лічильник)
+	Nothing of this type in the document.	У документі немає нічого такого типу.
+	Number of Pages	Кількість сторінок
+	Number of columns	Кількість стовпців
+	Number of rows	Кількість рядків
+	Object frame	Рамка об’єкта
+	Odia	Орія
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Вимкнено: увімкніть агентів ШІ в ArtCraft Launcher › Налаштування › Агенти ШІ.
+	Oldstyle	Старий стиль
+	Online Pictures	Інтернет-зображення
+	Online Video	Інтернет-відео
+	Open path	Відкрити шлях
+	Open {app}	Відкрити {app}
+	OpenDocument Text Template (*.ott)	Шаблон тексту OpenDocument (*.ott)
+	Opening {name}…	Відкриття {name}…
+	Order	Порядок
+	Outline edges	Краї контуру
+	Own name and code	Власна назва й код
+	Page color	Колір сторінки
+	Page number	Номер сторінки
+	Page text	Текст сторінки
+	Page {page} of {count}	Сторінка {page} з {count}
+	Pane options	Параметри панелі
+	Panel Menu	Меню панелі
+	Paper size	Розмір паперу
+	Paragraph\nTools	Інструменти\nабзацу
+	Paragraph Tools	Інструменти абзацу
+	Part of	Частина
+	Paste as Nested Table	Вставити як вкладену таблицю
+	Pasteboard	Монтажна область
+	Per Inch	На дюйм
+	Pick a date	Виберіть дату
+	Pick a template on the desktop app	Виберіть шаблон у настільному застосунку
+	Pick by	Вибрати за
+	Pin Folder…	Закріпити папку…
+	Pin bar position	Положення закріпленої панелі
+	Pin the folders you open often.	Закріпіть папки, які ви часто відкриваєте.
+	Pinned Folders	Закріплені папки
+	Pinned folder	Закріплена папка
+	Pixels/Centimetre	Пікселів/сантиметр
+	Pixels/Inch	Пікселів/дюйм
+	Preferences can't be saved	Налаштування неможливо зберегти
+	Preferences saved	Налаштування збережено
+	Preferences were reset; the unreadable file was kept as {path}.	Налаштування скинуто; нечитабельний файл збережено як {path}.
+	Preferences won't be saved: {reason}	Налаштування не буде збережено: {reason}
+	Preferred width	Бажана ширина
+	Prev	Попер.
+	Preview failed	Не вдалося створити попередній перегляд
+	Previous Screen	Попередній екран
+	Previous row	Попередній рядок
+	Provider	Постачальник
+	Rating of {name}	Оцінка {name}
+	Reading Page Color	Колір сторінки читання
+	Recent file	Нещодавній файл
+	Record	Запис
+	Records	Записи
+	Record…	Запис…
+	Reference type:	Тип посилання:
+	Reject and Move to Next	Відхилити й перейти до наступної
+	Release Notes	Нотатки до випуску
+	Remove Extra Spaces	Видалити зайві пробіли
+	Remove Extra Spaces in the Whole Document	Видалити зайві пробіли в усьому документі
+	Remove Language Pack	Видалити мовний пакет
+	Remove Leading Spaces	Видалити початкові пробіли
+	Remove Leading Spaces in the Whole Document	Видалити початкові пробіли в усьому документі
+	Remove Line Breaks	Видалити розриви рядків
+	Remove Link	Видалити посилання
+	Remove {name} from Recent	Видалити {name} з нещодавніх
+	Rendering…	Відтворення…
+	Replace & Find	Замінити й знайти
+	Replace Fonts	Замінити шрифти
+	Replace With	Замінити на
+	Replace…	Замінити…
+	Reset Interface Size	Скинути розмір інтерфейсу
+	Reset Section	Скинути розділ
+	Reset bar position	Скинути положення панелі
+	Reset to default	Скинути до типового
+	Reset to default: {value}	Скинути до типового: {value}
+	Restart to Update	Перезапустити для оновлення
+	Ribbon menu	Меню стрічки
+	Row height is	Висота рядка
+	Run	Виконати
+	Sample	Зразок
+	Sample Text	Зразок тексту
+	Sans Serif	Без засічок
+	Save and Update	Зберегти й оновити
+	Saving your work…	Збереження вашої роботи…
+	Scale Font Sizes	Масштабувати розміри шрифтів
+	Screen Paper Color	Колір паперу на екрані
+	Screen Text Smoothing	Згладжування тексту на екрані
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Лише на екрані. Тло документів, друк і експорт зберігають свої кольори. Темна сторінка та явно задані кольори режиму читання мають пріоритет.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Лише на екрані. Субпіксельне згладжування робить краї тексту сторінки тоншими по горизонталі з ледь помітним кольором і довше малюється. Друк і експорт не змінюються.
+	Screen paper color:	Колір паперу на екрані:
+	Screen text smoothing:	Згладжування тексту на екрані:
+	ScreenTip:	Підказка:
+	Screenshot	Знімок екрана
+	Scroll bars	Смуги прокручування
+	Scrolling	Прокручування
+	Seafoam	Морська піна
+	Search and select fonts	Пошук і вибір шрифтів
+	Search commands	Пошук команд
+	Search commands, tools and panels…	Пошук команд, інструментів і панелей…
+	Search menus	Пошук у меню
+	Search settings	Пошук налаштувань
+	Searching… {s}/{p}	Пошук… {s}/{p}
+	Section direction	Напрямок розділу
+	Select Canvas Member	Виділити елемент полотна
+	Select a place in this document:	Виберіть місце в цьому документі:
+	Select a shape, text box or drawing canvas to format it.	Виділіть фігуру, текстове поле або полотно для малювання, щоб відформатувати його.
+	Select {name}	Вибрати {name}
+	Send My Words Automatically	Надсилати мої слова автоматично
+	Separate Paragraphs	Розділити абзаци
+	Separate text with	Розділити текст за допомогою
+	Sepia	Сепія
+	Serif	З засічками
+	Set the colors in the Text Pane to use custom colors.	Задайте кольори в панелі тексту, щоб використовувати власні кольори.
+	Set {row} as History Brush Source	Зробити {row} джерелом архівного пензля
+	Shape color	Колір фігури
+	Show Font Classes	Показати класи шрифтів
+	Show Variable Fonts	Показати змінні шрифти
+	Show favorite fonts	Показати улюблені шрифти
+	Show fonts similar to {row}	Показати шрифти, схожі на {row}
+	Show in one column	Показати в одному стовпці
+	Show in two columns	Показати у двох стовпцях
+	Show less	Показати менше
+	Show more	Показати більше
+	Show replace	Показати заміну
+	Show similar fonts	Показати схожі шрифти
+	Show styles	Показати стилі
+	Show variable fonts	Показати змінні шрифти
+	Skip Tour	Пропустити екскурсію
+	Slab Serif	Брусові засічки
+	Slider	Повзунок
+	Slow	Повільно
+	Smaller Thumbnails	Менші мініатюри
+	Soft gray	М’який сірий
+	Soft green	М’який зелений
+	Some preferences were reset	Деякі налаштування скинуто
+	Spacing after	Інтервал після
+	Spacing before	Інтервал перед
+	Spanish (Latin America)	Іспанська (Латинська Америка)
+	Spanish (Uruguay)	Іспанська (Уругвай)
+	Specify height	Задати висоту
+	Split Lines into Paragraphs	Розділити рядки на абзаци
+	Statement	Statement
+	Status bar	Рядок стану
+	Status bar count:	Лічильник у рядку стану:
+	Status count	Лічильник стану
+	Still rendering…	Відтворення триває…
+	Strict Export Report	Звіт про суворий експорт
+	Studio handbook	Довідник студії
+	Style Color	Колір стилю
+	Style Sets	Набори стилів
+	Styles Pane Position	Положення панелі стилів
+	Subject:	Тема:
+	Subpixel (LCD)	Субпіксельне (LCD)
+	Success	Успішно
+	Suggest My Words	Пропонувати мої слова
+	Suggested Words	Запропоновані слова
+	Suggestions	Пропозиції
+	Table Row Border	Межа рядка таблиці
+	Table direction	Напрямок таблиці
+	Table style preview	Попередній перегляд стилю таблиці
+	Task Panes	Області завдань
+	Tell me when a document's missing fonts can be downloaded	Повідомити мене, коли можна буде завантажити шрифти, яких бракує в документі
+	Telugu	Телугу
+	Text Size	Розмір тексту
+	Text box frame	Рамка текстового поля
+	Text cursor	Текстовий курсор
+	Text wrapping	Обтікання текстом
+	The Find what text is longer than {max} characters	Текст у полі «Знайти» довший за {max} символів
+	The app	Застосунок
+	The expression is too big	Вираз завеликий
+	The file is missing	Файл відсутній
+	The font list is ready.	Список шрифтів готовий.
+	The newest {shown} of {total}	Останні {shown} із {total}
+	The picture could not be made	Не вдалося створити зображення
+	The picture could not be read	Не вдалося прочитати зображення
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	У файлі налаштувань були значення, які {app} не може прочитати, у {paths}. Ці параметри повернуто до типових; решту налаштувань завантажено.
+	The thumbnail could not be made	Не вдалося створити мініатюру
+	The update check failed.	Не вдалося перевірити оновлення.
+	The update could not be installed: {reason}	Не вдалося встановити оновлення: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	Оновлення встановлено. Закрийте {app}, щоб завершити; він перезапуститься сам.
+	There are no macros yet. Record one to add it here.	Макросів ще немає. Запишіть макрос, щоб додати його сюди.
+	These settings aren't available yet.	Ці налаштування ще недоступні.
+	These settings can't be applied yet.	Ці налаштування ще не можна застосувати.
+	This flag is not supported	Цей прапорець не підтримується
+	This is not a valid regular expression	Недійсний регулярний вираз
+	This wildcard pattern can't be searched for	Цей шаблон із символами підстановки неможливо шукати
+	Times	Times
+	Top left	Угорі ліворуч
+	Top of the Document	Початок документа
+	Top right	Угорі праворуч
+	TrueType	TrueType
+	Type a size in any unit, such as 3 cm or 300 px.	Введіть розмір у будь-яких одиницях, наприклад 3 см або 300 пкс.
+	US Business Card	Візитна картка (США)
+	Unit	Одиниця
+	Unlink Citations	Розірвати зв’язок цитат
+	Unpin	Відкріпити
+	Unpin {name}	Відкріпити {name}
+	Unreadable	Нечитабельний
+	Update and Restart	Оновити й перезапустити
+	Update automatically	Оновлювати автоматично
+	Update available	Доступне оновлення
+	Update checks are turned off in {app}.	Перевірку оновлень вимкнено в {app}.
+	Update ready. Close {app} to install it.	Оновлення готове. Закрийте {app}, щоб установити його.
+	Updates have not been checked yet.	Оновлення ще не перевірялися.
+	Variable	Змінний
+	Vertical alignment	Вертикальне вирівнювання
+	Vertical guide	Вертикальна напрямна
+	View and edit the document's custom properties.	Перегляд і редагування власних властивостей документа.
+	Visibility {row}	Видимість {row}
+	Warm cream	Теплий кремовий
+	What's New	Що нового
+	When {app} is closed	Коли {app} закрито
+	Whole words only	Лише цілі слова
+	Work without a window	Працювати без вікна
+	Yards	Ярди
+	You can also right-click the count in the status bar to change it.	Також можна клацнути правою кнопкою миші лічильник у рядку стану, щоб змінити його.
+	Zoom to	Масштаб:
+	[ ] needs at least one character	[ ] потребує щонайменше одного символу
+	[{from}-{to}] is not in ascending order	[{from}-{to}] не в порядку зростання
+	a shape inside a drawing canvas is placed by the canvas	фігуру всередині полотна для малювання розташовує саме полотно
+	artboard, canvas	монтажна область, полотно
+	background, bg	тло, фон
+	by {developer}	від {developer}
+	center, centre	центр, центрувати
+	color, colour	колір, барва
+	duplicate, clone	дублювати, клонувати
+	eyedropper, dropper	піпетка, вибір кольору
+	font '{family}' is not installed; text may render using a fallback face	шрифт «{family}» не встановлено; текст може відображатися запасним шрифтом
+	font, typeface	шрифт, гарнітура
+	gray, grey	сірий, сірі
+	grayscale, greyscale	відтінки сірого, сірий
+	image, picture, photo, img, bitmap	зображення, картинка, фото, img, растр
+	not in Read Mode	не в режимі читання
+	not in a protected document	не в захищеному документі
+	not with tracked changes	не з відстеженням змін
+	only floating connectors in the body text can be glued	приєднувати можна лише плаваючі з’єднувачі в основному тексті
+	only for Markdown (.md) files	лише для файлів Markdown (.md)
+	only in Markdown Source	лише у вихідному коді Markdown
+	only the desktop app has several windows	кілька вікон є лише в настільному застосунку
+	opacity, transparency	непрозорість, прозорість
+	picked	вибрано
+	preferences, settings, prefs	налаштування, параметри
+	reflect, flip	відобразити, перевернути
+	rejected	відхилено
+	remove, delete, erase, clear	вилучити, видалити, стерти, очистити
+	rotate, turn, spin	обертати, повернути, крутити
+	scale, resize	масштабувати, змінити розмір
+	set your name in File › Options	вкажіть своє ім’я в меню Файл › Параметри
+	swatch, palette	зразок кольору, палітра
+	text, type	текст, друк
+	trace, vectorize	трасувати, векторизувати
+	turn on View Side by Side first	спочатку ввімкніть «Поруч»
+	unite, combine	об’єднати, поєднати
+	zoom, magnify	масштаб, збільшити
+	{app} can't find “{text}”.	{app} не може знайти «{text}».
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} продовжує спроби; доки збереження не вдасться, зміни налаштувань буде втрачено під час закриття.
+	{app} updated to {version}.	{app} оновлено до {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} використовує версію, вибрану в лаунчері, тому не оновлюється сам.
+	{app} {running} is the newest version.	{app} {running} — найновіша версія.
+	{app} {version} is available with the latest features and bug fixes.	Доступний {app} {version} з новітніми функціями та виправленнями помилок.
+	{columns}x{rows} Table	Таблиця {columns}x{rows}
+	{count} is not a valid count	{count} не є допустимим лічильником
+	{c} of {n}{more}	{c} з {n}{more}
+	{distance} above centre	{distance} вище центру
+	{distance} below centre	{distance} нижче центру
+	{distance} left of centre	{distance} ліворуч від центру
+	{distance} right of centre	{distance} праворуч від центру
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} не встановлено на цьому комп’ютері, тому текст відображається шрифтом {face}. Розриви рядків і кількість сторінок можуть відрізнятися від тих, що були там, де створювали документ.
+	{field} must be from {min} to {max}	{field} має бути від {min} до {max}
+	{label} label	Мітка {label}
+	{label} options	Параметри {label}
+	{name}  {size} all	{name}  {size} усе
+	{name} in degrees	{name} у градусах
+	{name} margins	Поля {name}
+	{name} opacity	Непрозорість {name}
+	{name} options	Параметри {name}
+	{name} vertical	{name} вертикально
+	{n} cm	{n} см
+	{n} col	{n} ст.
+	{n} ft	{n} фт
+	{n} hyphens	Дефісів: {n}
+	{n} in	{n} дюйм.
+	{n} letters	Літер: {n}
+	{n} lpcm	{n} lpcm
+	{n} lpi	{n} lpi
+	{n} match	{n} збіг
+	{n} matches	Збігів: {n}
+	{n} min	{n} хв
+	{n} mm	{n} мм
+	{n} ms	{n} мс
+	{n} of {total}	{n} з {total}
+	{n} pica	{n} пік
+	{n} ppcm	{n} ppcm
+	{n} ppi	{n} ppi
+	{n} px	{n} пкс
+	{n} yd	{n} ярд.
+	{n}/in	{n}/дюйм
+	{shown} of {n} results. Keep typing to narrow them.	{shown} із {n} результатів. Вводьте далі, щоб звузити їх.
+	{tab}, modified	{tab}, змінено
+	{title} settings	Налаштування {title}
+	{title} — Edited	{title} — Змінено
+	{width} × {height} at {x}, {y}	{width} × {height} у {x}, {y}
+	ΔLOC	ΔLOC
+	…and {n} more	…і ще {n}
+	−LOC	−LOC
+	1×2 Empty Matrix	Порожня матриця 1×2
+	1×3 Empty Matrix	Порожня матриця 1×3
+	2×1 Empty Matrix	Порожня матриця 2×1
+	2×2 Determinant	Визначник 2×2
+	2×2 Empty Matrix	Порожня матриця 2×2
+	2×2 Identity Matrix	Одинична матриця 2×2
+	2×2 Identity Matrix (sparse)	Одинична матриця 2×2 (розріджена)
+	2×2 Matrix in Brackets	Матриця 2×2 у квадратних дужках
+	2×2 Matrix in Double Bars	Матриця 2×2 у подвійних лінійках
+	2×2 Matrix in Parentheses	Матриця 2×2 у круглих дужках
+	2×3 Empty Matrix	Порожня матриця 2×3
+	3×1 Empty Matrix	Порожня матриця 3×1
+	3×2 Empty Matrix	Порожня матриця 3×2
+	3×3 Empty Matrix	Порожня матриця 3×3
+	3×3 Identity Matrix	Одинична матриця 3×3
+	3×3 Identity Matrix (sparse)	Одинична матриця 3×3 (розріджена)
+	A xor B	A xor B
+	ASAP	ASAP
+	AaBbCcDd	AaBbCcDd
+	Absolute value cases	Випадки з модулем
+	Accents	Акценти
+	Acute	Акут
+	All - Linear	Усі – лінійний
+	All - Professional	Усі – професійний
+	Angle Brackets	Кутові дужки
+	Angle Brackets with Separator	Кутові дужки з роздільником
+	Angle Brackets with Two Separators	Кутові дужки з двома роздільниками
+	Baseline Dots	Крапки на базовій лінії
+	Basic Math	Базова математика
+	Bayes' rule	Правило Баєса
+	Binomial Coefficient	Біноміальний коефіцієнт
+	Binomial Coefficient (angle)	Біноміальний коефіцієнт (кутові дужки)
+	Binomial Coefficient with Angle Brackets	Біноміальний коефіцієнт із кутовими дужками
+	Binomial expansion of (x+a)ⁿ	Біноміальний розклад (x+a)ⁿ
+	Body text in a short paragraph to show spacing.	Основний текст у короткому абзаці, щоб показати інтервали.
+	Book Title	Назва книги
+	Boxed Formula	Формула в рамці
+	Boxed Formula (example)	Формула в рамці (приклад)
+	Boxed Formulas	Формули в рамках
+	Braces	Фігурні дужки
+	Braces with Separator	Фігурні дужки з роздільником
+	Brackets	Квадратні дужки
+	Brackets with Separators	Квадратні дужки з роздільниками
+	Breve	Брев
+	CONFIDENTIAL	КОНФІДЕНЦІЙНО
+	Cases (Three Conditions)	Випадки (три умови)
+	Cases (Two Conditions)	Випадки (дві умови)
+	Cases and Stacks	Випадки та стеки
+	Ceiling	Стеля
+	Centered as Group	Центровано як група
+	Change in y over change in x	Зміна y до зміни x
+	Check	Галочка
+	Check for Updates	Перевірити оновлення
+	Circle area from its radius	Площа круга за його радіусом
+	Circled Dot	Крапка в колі
+	Circled Plus	Плюс у колі
+	Circled Times	Множення в колі
+	Colon Equal	Двокрапка-дорівнює
+	Common Accent Objects	Поширені об’єкти акцентів
+	Common Brackets	Поширені дужки
+	Common Fractions	Поширені дроби
+	Common Functions	Поширені функції
+	Common Large Operators	Поширені великі оператори
+	Common Operator Structures	Поширені структури операторів
+	Common Operators	Поширені оператори
+	Common Radicals	Поширені радикали
+	Common Subscripts and Superscripts	Поширені нижні та верхні індекси
+	Contour Integral	Контурний інтеграл
+	Contour Integral with Limits	Контурний інтеграл із межами
+	Contour Integral with Stacked Limits	Контурний інтеграл зі складеними межами
+	Contour Integrals	Контурні інтеграли
+	Coproduct	Копродукт
+	Coproduct with Limits	Копродукт із межами
+	Coproduct with Lower Limit	Копродукт із нижньою межею
+	Coproduct with Subscript-Superscript Limits	Копродукт із межами у нижньому та верхньому індексах
+	Cosecant Function	Функція косеканса
+	Cosine 2x	Косинус 2x
+	Cosine Function	Функція косинуса
+	Cotangent Function	Функція котангенса
+	Cube Root	Кубічний корінь
+	Current - Linear	Поточний – лінійний
+	Current - Professional	Поточний – професійний
+	DO NOT COPY	НЕ КОПІЮВАТИ
+	DRAFT	ЧЕРНЕТКА
+	Delta Equal To	Дельта дорівнює
+	Delta over arrow	Дельта над стрілкою
+	Derivative as a limit	Похідна як границя
+	Diagonal Dots	Діагональні крапки
+	Differential	Диференціал
+	Differential theta	Диференціал тета
+	Differential x	Диференціал x
+	Differential y	Диференціал y
+	Differentials	Диференціали
+	Double Bar	Подвійна лінійка
+	Double Dot	Подвійна крапка
+	Double Integral	Подвійний інтеграл
+	Double Integral with Limits	Подвійний інтеграл із межами
+	Double Integral with Stacked Limits	Подвійний інтеграл зі складеними межами
+	Double Left Arrow with Text Above	Подвійна стрілка вліво з текстом над нею
+	Double Left Arrow with Text Below	Подвійна стрілка вліво з текстом під нею
+	Double Left Right Arrow with Text Above	Подвійна стрілка вліво-вправо з текстом над нею
+	Double Left Right Arrow with Text Below	Подвійна стрілка вліво-вправо з текстом під нею
+	Double Right Arrow with Text Above	Подвійна стрілка вправо з текстом над нею
+	Double Right Arrow with Text Below	Подвійна стрілка вправо з текстом під нею
+	Double Square Brackets	Подвійні квадратні дужки
+	Double Vertical Bars	Подвійні вертикальні лінійки
+	Double summation	Подвійна сума
+	Emphasis	Наголос
+	Empty Matrices	Порожні матриці
+	Endnote Reference	Посилання на кінцеву виноску
+	Endnote Text	Текст кінцевої виноски
+	Equal Equal	Дорівнює дорівнює
+	Equal by Definition	Дорівнює за означенням
+	Euler's identity	Тотожність Ейлера
+	Exponential	Експонента
+	Exponential series	Експоненційний ряд
+	Floor	Підлога
+	Footnote Reference	Посилання на виноску
+	Footnote Text	Текст виноски
+	Grave	Гравіс
+	Greek Letters	Грецькі літери
+	Grid Table 1 Light	Таблиця-сітка 1 світла
+	Grouping Character Above	Символ групування зверху
+	Grouping Character Below	Символ групування знизу
+	Hat	Циркумфлекс
+	Hyperbolic Cosecant Function	Функція гіперболічного косеканса
+	Hyperbolic Cosine Function	Функція гіперболічного косинуса
+	Hyperbolic Cotangent Function	Функція гіперболічного котангенса
+	Hyperbolic Functions	Гіперболічні функції
+	Hyperbolic Secant Function	Функція гіперболічного секанса
+	Hyperbolic Sine Function	Функція гіперболічного синуса
+	Hyperbolic Tangent Function	Функція гіперболічного тангенса
+	Hyperlink	Гіперпосилання
+	Hypotenuse	Гіпотенуза
+	Identity Matrices	Одиничні матриці
+	Integral of e^(−x²)	Інтеграл від e^(−x²)
+	Integral with Limits	Інтеграл із межами
+	Integral with Stacked Limits	Інтеграл зі складеними межами
+	Integrals	Інтеграли
+	Intense Emphasis	Сильний наголос
+	Intense Quote	Виразна цитата
+	Intense Reference	Сильне посилання
+	Intersection with Limits	Перетин із межами
+	Intersection with Lower Limit	Перетин із нижньою межею
+	Intersection with Subscript-Superscript Limits	Перетин із межами у нижньому та верхньому індексах
+	Inverse Cosecant Function	Функція арккосеканса
+	Inverse Cosine Function	Функція арккосинуса
+	Inverse Cotangent Function	Функція арккотангенса
+	Inverse Functions	Обернені функції
+	Inverse Hyperbolic Cosecant Function	Функція оберненого гіперболічного косеканса
+	Inverse Hyperbolic Cosine Function	Функція оберненого гіперболічного косинуса
+	Inverse Hyperbolic Cotangent Function	Функція оберненого гіперболічного котангенса
+	Inverse Hyperbolic Functions	Обернені гіперболічні функції
+	Inverse Hyperbolic Secant Function	Функція оберненого гіперболічного секанса
+	Inverse Hyperbolic Sine Function	Функція оберненого гіперболічного синуса
+	Inverse Hyperbolic Tangent Function	Функція оберненого гіперболічного тангенса
+	Inverse Secant Function	Функція арксеканса
+	Inverse Sine Function	Функція арксинуса
+	Inverse Tangent Function	Функція арктангенса
+	Left Arrow with Text Above	Стрілка вліво з текстом над нею
+	Left Arrow with Text Below	Стрілка вліво з текстом під нею
+	Left Bracket Twice	Подвійна ліва дужка
+	Left Right Arrow Above	Стрілка вліво-вправо зверху
+	Left Right Arrow with Text Above	Стрілка вліво-вправо з текстом над нею
+	Left Right Arrow with Text Below	Стрілка вліво-вправо з текстом під нею
+	Left Subscript-Superscript	Нижній і верхній індекси ліворуч
+	Leftwards Arrow Above	Стрілка вліво зверху
+	Leftwards Harpoon Above	Гарпун вліво зверху
+	Letter-Like Symbols	Буквоподібні символи
+	Level 1	Рівень 1
+	Level 2	Рівень 2
+	Level 3	Рівень 3
+	Limit	Границя
+	Limit Example	Приклад границі
+	Linear Fraction	Лінійний дріб
+	List Paragraph	Абзац списку
+	Logarithm	Логарифм
+	Logarithm with Base	Логарифм із основою
+	Logical AND	Логічне І
+	Logical AND with Limits	Логічне І з межами
+	Logical OR	Логічне АБО
+	Logical OR with Limits	Логічне АБО з межами
+	Matrices with Brackets	Матриці з квадратними дужками
+	Maximum Example	Приклад максимуму
+	Measured By	Виміряно за допомогою
+	Midline Dots	Крапки посередині рядка
+	Minus Equal	Мінус дорівнює
+	Natural Logarithm	Натуральний логарифм
+	Negated Relations	Заперечені відношення
+	No Spacing	Без інтервалу
+	Normal probability density	Нормальна щільність імовірності
+	Number the equation; the number sits at the right margin (or type # then the number)	Пронумерувати рівняння; номер стоїть на правому полі (або введіть # і номер)
+	Offline	Не в мережі
+	One half	Одна друга
+	Operator Structures	Структури операторів
+	Operators	Оператори
+	Other Large Operators	Інші великі оператори
+	Outward Brackets	Дужки назовні
+	Overbar	Риска зверху
+	Overbars and Underbars	Риски зверху та знизу
+	Overbrace	Верхня дужка
+	Parentheses	Круглі дужки
+	Parentheses with Separator	Круглі дужки з роздільником
+	Partial Differential	Частинний диференціал
+	Pi Over 2	Пі на 2
+	Plain Table 1	Звичайна таблиця 1
+	Plus Equal	Плюс дорівнює
+	Power series of (1+x)ⁿ	Степеневий ряд (1+x)ⁿ
+	Product	Добуток
+	Product of A	Добуток A
+	Product with Limits	Добуток із межами
+	Product with Lower Limit	Добуток із нижньою межею
+	Product with Subscript-Superscript Limits	Добуток із межами у нижньому та верхньому індексах
+	Products and Coproducts	Добутки та копродукти
+	Quadratic Root	Корінь квадратного рівняння
+	Quote	Цитата
+	Radical with Degree	Радикал зі ступенем
+	Radicals	Радикали
+	Right Arrow with Text Above	Стрілка вправо з текстом над нею
+	Right Arrow with Text Below	Стрілка вправо з текстом під нею
+	Right Bracket Twice	Подвійна права дужка
+	Rightwards Arrow Above	Стрілка вправо зверху
+	Rightwards Harpoon Above	Гарпун вправо зверху
+	Roots of ax²+bx+c	Корені ax²+bx+c
+	SAMPLE	ЗРАЗОК
+	Secant Function	Функція секанса
+	Show the equation in the line of text	Показувати рівняння в рядку тексту
+	Show the equation on a line of its own	Показувати рівняння в окремому рядку
+	Sides of a right triangle	Сторони прямокутного трикутника
+	Sine Function	Функція синуса
+	Sine and cosine series of f(x)	Ряд синусів і косинусів f(x)
+	Sine theta	Синус тета
+	Single Brackets	Одинарні дужки
+	Single Left Angle	Одинарна ліва кутова дужка
+	Single Left Bar	Одинарна ліва лінійка
+	Single Left Brace	Одинарна ліва фігурна дужка
+	Single Left Bracket	Одинарна ліва квадратна дужка
+	Single Left Parenthesis	Одинарна ліва кругла дужка
+	Single Right Brace	Одинарна права фігурна дужка
+	Single Right Bracket	Одинарна права квадратна дужка
+	Single Right Parenthesis	Одинарна права кругла дужка
+	Skewed Fraction	Похилий дріб
+	Small change	Мала зміна
+	Sparse Matrices	Розріджені матриці
+	Square Root	Квадратний корінь
+	Square Root with Degree	Квадратний корінь зі ступенем
+	Square Union	Квадратне об’єднання
+	Stack Object	Складений об’єкт
+	Stack Object (Three)	Складений об’єкт (три)
+	Stacked Fraction	Складений дріб
+	Stacked, no bar	Складений, без риски
+	Strong	Виділений
+	Subscript-Superscript	Нижній і верхній індекс
+	Subscripts and Superscripts	Нижні та верхні індекси
+	Subtitle	Підзаголовок
+	Subtle Emphasis	Ледь помітний наголос
+	Subtle Reference	Ледь помітне посилання
+	Sum of cosines	Сума косинусів
+	Sum or difference of sines	Сума або різниця синусів
+	Summation	Сума
+	Summation from 0 to n	Сума від 0 до n
+	Summation over binomials	Сума біноміальних коефіцієнтів
+	Summation with Limits	Сума з межами
+	Summation with Lower Limit	Сума з нижньою межею
+	Summation with Subscript Limit	Сума з межею в нижньому індексі
+	Summation with Subscript-Superscript Limits	Сума з межами у нижньому та верхньому індексах
+	Summations	Суми
+	Surface Integral	Поверхневий інтеграл
+	Surface Integral with Limits	Поверхневий інтеграл із межами
+	Surface Integral with Stacked Limits	Поверхневий інтеграл зі складеними межами
+	TOC Heading	Заголовок змісту
+	Table Grid	Сітка таблиці
+	Table of Figures	Список ілюстрацій
+	Tangent Function	Функція тангенса
+	Tangent formula	Формула тангенса
+	Text over Colon Equal	Текст над двокрапкою-дорівнює
+	Text over Equal	Текст над дорівнює
+	Tilde	Тильда
+	Track\nChanges	Відстеження\nзмін
+	Trigonometric Functions	Тригонометричні функції
+	Triple Dot	Три крапки
+	Triple Integral	Потрійний інтеграл
+	Triple Integral with Limits	Потрійний інтеграл із межами
+	Triple Integral with Stacked Limits	Потрійний інтеграл зі складеними межами
+	Type equations in LaTeX	Введення рівнянь у LaTeX
+	Type equations in the linear format (UnicodeMath)	Введення рівнянь у лінійному форматі (UnicodeMath)
+	Type normal (non-math) text in the equation	Ввести звичайний (нематематичний) текст у рівнянні
+	URGENT	ТЕРМІНОВО
+	Underbar	Риска знизу
+	Underbrace	Нижня дужка
+	Union of intersections	Об’єднання перетинів
+	Union with Limits	Об’єднання з межами
+	Union with Lower Limit	Об’єднання з нижньою межею
+	Union with Plus	Об’єднання з плюсом
+	Union with Subscript-Superscript Limits	Об’єднання з межами у нижньому та верхньому індексах
+	Unions and Intersections	Об’єднання та перетини
+	Up Diagonal Dots	Діагональні крапки вгору
+	Vector A	Вектор A
+	Vector AB	Вектор AB
+	Vertical Bars	Вертикальні лінійки
+	Vertical Dots	Вертикальні крапки
+	Volume Integral	Об’ємний інтеграл
+	Volume Integral with Limits	Об’ємний інтеграл із межами
+	Volume Integral with Stacked Limits	Об’ємний інтеграл зі складеними межами
+	Warning	Попередження
+	Yields	Дає
+	n×n Identity Matrix	Одинична матриця n×n
+	n×n Matrix	Матриця n×n
+	tOGGLE cASE	іНВЕРТУВАТИ рЕГІСТР
+	x bar	x з рискою
