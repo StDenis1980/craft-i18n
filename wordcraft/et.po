@@ -28,14 +28,26 @@ msgstr "(pilt või objekt)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 või rohkem märki"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Vormingupiirangud"
 
 msgid "1.5 Line Spacing"
 msgstr "Reavahe 1,5"
+
+msgid "1.5 lines"
+msgstr ""
 
 msgid "1/4 Em Space"
 msgstr "1/4 Em-tühik"
@@ -85,6 +97,9 @@ msgstr "Ruumiline"
 msgid "3. Start enforcement"
 msgstr "3. Kaitse jõustamine"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr ""
 
@@ -107,6 +122,27 @@ msgid "<< Remove"
 msgstr "<< Eemalda"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +168,14 @@ msgstr "Tasuta avatud lähtekoodiga tekstitöötlusprogramm, mis on kirjutatud R
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "Wordi tindiga rühma ei saa veel lahutada"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Kirjakoostevälja"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Nummerdatud jada (joonised, tabelid…)"
@@ -141,11 +183,20 @@ msgstr "Nummerdatud jada (joonised, tabelid…)"
 msgid "A password is required to open this document."
 msgstr "Selle dokumendi avamiseks on vaja parooli."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Sisukord"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +218,9 @@ msgstr "AaBbYyZz ÕõÄäÖöÜü"
 
 msgid "About WordCraft"
 msgstr "WordCrafti teave"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Diagrammi kohal"
@@ -243,6 +297,9 @@ msgstr "Lisa tabel"
 msgid "Add at least one field."
 msgstr "Lisa vähemalt üks väli."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Lisa diagrammi element"
 
@@ -263,6 +320,9 @@ msgstr "Lisa reanummerdus"
 
 msgid "Add New Source…"
 msgstr "Lisa uus allikas…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Lisa objekt valikusse"
@@ -311,6 +371,12 @@ msgstr "Lisa stiilivalikusse"
 
 msgid "Add whether it is above or below"
 msgstr "Lisa, kas see on üleval või all"
+
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
 
 msgid "Add/Edit\nBibliography"
 msgstr "Lisa/muuda\nallikaloendit"
@@ -372,11 +438,29 @@ msgstr "afrikaani"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Pärast:"
 
 msgid "Agents"
 msgstr "Agendid"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -392,6 +476,9 @@ msgstr "Ah, ladina keel. Sama surnud kui eilne tähtaeg."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ah, toimetamise faas. Minu lemmik. Väga otsustav."
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "albaania"
@@ -438,11 +525,17 @@ msgstr "Kõik äärised"
 msgid "All caps"
 msgstr "Suurtähed"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Kõik käsud"
 
 msgid "All documents based on the Normal template?"
 msgstr "Kõik dokumendid, mis põhinevad mallil Tavaline?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Kõik fondid"
@@ -456,11 +549,20 @@ msgstr "Kõik märgistused"
 msgid "All pages in the range"
 msgstr "Kõik vahemiku leheküljed"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Kõik sümbolikogud"
 
 msgid "All system fonts are already available."
 msgstr "Kõik süsteemifondid on juba saadaval."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Luba rippuvad kirjavahemärgid"
@@ -497,6 +599,15 @@ msgstr "agent"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Installitud keelepaketti kasutatakse pärast seda kausta."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "Ja"
@@ -546,8 +657,17 @@ msgstr "Suvaline number"
 msgid "Any field"
 msgstr "Mis tahes väli"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Suvaline täht"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Seda dokumenti saab avada igaüks. Privaatsena hoidmiseks krüpti see parooliga."
@@ -598,11 +718,17 @@ msgstr "Argentina"
 msgid "Armenian"
 msgstr "armeenia"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "Korralda kõik"
 
 msgid "Arrange\nAll"
 msgstr "Paiguta\nkõik"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Artikkel I."
@@ -625,11 +751,17 @@ msgstr "Aasia teksti font:"
 msgid "Asian Typography"
 msgstr "Aasia tüpograafia"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Assistendi soovitused"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Vähemalt"
@@ -656,6 +788,9 @@ msgid "Austria"
 msgstr "Austria"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -751,10 +886,28 @@ msgstr "Automaatsalvestus kirjutab muudatused faili veidi pärast seda, kui lõp
 msgid "AutoText"
 msgstr "Automaattekst"
 
+msgid "B4 (JIS)"
+msgstr ""
+
 msgid "B4 (JIS)   10.12\" × 14.33\""
 msgstr ""
 
+msgid "B5 (JIS)"
+msgstr ""
+
 msgid "B5 (JIS)   7.17\" × 10.12\""
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
 msgstr ""
 
 msgid "Balloons"
@@ -805,6 +958,9 @@ msgstr ""
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Enne:"
 
@@ -829,6 +985,9 @@ msgstr "Teksti all"
 msgid "Below the item"
 msgstr "Objekti all"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Vahel"
 
@@ -847,6 +1006,9 @@ msgstr ""
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr ""
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Tühi"
 
@@ -858,6 +1020,9 @@ msgstr "Tühi dokument"
 
 msgid "Blank Page"
 msgstr "Tühi leht"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Blokeeri\nautorid"
@@ -919,6 +1084,9 @@ msgstr "Äärised ja varjustus"
 msgid "Borders and Shading…"
 msgstr "Äärised ja varjustus…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnia ja Hertsegoviina"
 
@@ -931,6 +1099,9 @@ msgstr "Mõlemal küljel"
 msgid "Bottom Border"
 msgstr "Alumine ääris"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Alumine vasak lahter"
 
@@ -939,6 +1110,9 @@ msgstr "Alumine veeris"
 
 msgid "Bottom of Page"
 msgstr "Lehe allserv"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Alumine parem lahter"
@@ -1021,8 +1195,14 @@ msgstr "Täpitähiste kogu"
 msgid "Bullets"
 msgstr "Täpploend"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Autori järgi"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Cabo Verde"
@@ -1051,6 +1231,9 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Lõuendi element"
 
@@ -1072,6 +1255,9 @@ msgstr "Nädalapäevade nimed suure algustähega"
 msgid "Capitalize the first word of a sentence"
 msgstr ""
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Pealdiste nummerdamine"
 
@@ -1090,8 +1276,14 @@ msgstr "Ettevaatust, veel natuke tagasi ja võtame tagasi paberi leiutamise."
 msgid "Caret Character"
 msgstr "Katusmärk"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Tähesuuruse muutused"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr ""
@@ -1132,7 +1324,16 @@ msgstr "Lahtri\nveerised"
 msgid "Center Glow"
 msgstr "Keskne kuma"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
+msgstr ""
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
 msgstr ""
 
 msgid "Change Chart Type"
@@ -1204,6 +1405,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Muuda\ndiagrammi tüüpi"
 
@@ -1264,6 +1468,9 @@ msgstr "Märgid (tühikuteta)"
 msgid "Characters (with spaces)"
 msgstr "Märgid (tühikutega)"
 
+msgid "Characters per line"
+msgstr ""
+
 msgid "Characters per line:"
 msgstr "Märke reas:"
 
@@ -1312,6 +1519,9 @@ msgstr "Kontrolli vigu"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Kontrolli õigekirja kirjutamise ajal"
 
@@ -1356,6 +1566,9 @@ msgstr "Vali käsk"
 
 msgid "Choose a shortcut"
 msgstr "Vali kiirklahv"
+
+msgid "Choose a workspace"
+msgstr ""
 
 msgid "Choose date"
 msgstr ""
@@ -1405,8 +1618,17 @@ msgstr "Eemalda märgistiil"
 msgid "Clear Formatting Level"
 msgstr "Eemalda vormindustase"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Eemalda lõiguvormindus"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Klõpsa kahe lahtri vahelist äärist, et need ühendada. Esc lõpetab."
@@ -1420,6 +1642,9 @@ msgstr "Klõpsa muudetavat taset:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Klõpsa tühjal tekstiväljal, kus tekst peaks jätkuma (Esc tühistab)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Klõpsa, et naasta lisamisrežiimi"
 
@@ -1431,6 +1656,9 @@ msgstr "Lõikelaua üksused"
 
 msgid "Clipboard Pane"
 msgstr "Lõikelaua paan"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1447,6 +1675,15 @@ msgstr "Sule liigendusvaade"
 msgid "Close Outline\nView"
 msgstr "Sule\nliigendusvaade"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1462,8 +1699,26 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Veerg nr:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Ahenda valik"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Järjesta koopiad"
@@ -1482,6 +1737,9 @@ msgstr "Värvimudel:"
 
 msgid "Color only"
 msgstr "Ainult värv"
+
+msgid "color, colour"
+msgstr ""
 
 msgid "Color: {color}"
 msgstr "Värv: {color}"
@@ -1652,6 +1910,9 @@ msgstr ""
 msgid "Contour Integrals"
 msgstr ""
 
+msgid "Control Port"
+msgstr ""
+
 msgid "Controls"
 msgstr "Juhtelemendid"
 
@@ -1754,13 +2015,22 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCrafti ei õnnestunud vaikerakenduseks määrata: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Faili {path} avamine ebaõnnestus: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
@@ -1774,6 +2044,9 @@ msgstr "Samm:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Loenda sõnad ka tekstiväljadel ja märkustes"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Pöördumisvorm"
@@ -1796,11 +2069,20 @@ msgstr "Loo graafika"
 msgid "Create Link"
 msgstr "Loo link"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Loo uus stiil"
 
 msgid "Create Source"
 msgstr "Loo allikas"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Horvaadi"
@@ -1967,6 +2249,9 @@ msgstr "Päev"
 msgid "Decimal"
 msgstr "Kümnendkoht"
 
+msgid "Decorative"
+msgstr ""
+
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Dekoratiivsed objektid lisavad ainult visuaalset huvi: ekraanilugerid jätavad need vahele."
 
@@ -1983,6 +2268,9 @@ msgid "Deep"
 msgstr "Sügav"
 
 msgid "Default (field language)"
+msgstr ""
+
+msgid "Default font"
 msgstr ""
 
 msgid "Default format saved."
@@ -2015,6 +2303,9 @@ msgstr "Määra uus numbrivorming"
 msgid "Deflate"
 msgstr "Kokkutõmme"
 
+msgid "Degrees"
+msgstr ""
+
 msgid "Delete All Comments in Document"
 msgstr ""
 
@@ -2028,6 +2319,9 @@ msgid "Delete Back in Equation"
 msgstr "Kustuta võrrandis tagasi"
 
 msgid "Delete Blank Paragraphs"
+msgstr ""
+
+msgid "Delete Blank Paragraphs in the Whole Document"
 msgstr ""
 
 msgid "Delete Bookmark"
@@ -2044,6 +2338,9 @@ msgstr "Kustuta veerud"
 
 msgid "Delete Comment"
 msgstr "Kustuta kommentaar"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Kustuta võrrandis"
@@ -2090,6 +2387,9 @@ msgstr "Langeta taset"
 msgid "Demote to Body Text"
 msgstr "Langeta põhitekstiks"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr ""
 
@@ -2110,6 +2410,9 @@ msgstr "Eemalda mall"
 
 msgid "Detect language automatically"
 msgstr "Tuvasta keel automaatselt"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Arendaja"
@@ -2234,8 +2537,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Dokumendi lõpp"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Dokumendi vormindus"
@@ -2249,11 +2561,20 @@ msgstr "Dokumendi teave"
 msgid "Document name"
 msgstr "Dokumendi nimi"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Dokumendi atribuut"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Dokumendi algus"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Dokumendi mall:"
@@ -2290,6 +2611,12 @@ msgstr "Ära poolita"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Ära loe ette Zotero, Mendeley ega EndNote'i viiteid ja allikaloendeid"
+
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
 
 msgid "Don't show me this tip again"
 msgstr "Ära seda nõuannet enam näita"
@@ -2393,6 +2720,12 @@ msgstr ""
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Lohista ristkülik, et joonistada tabel, või joon üle lahtrite, et need tükeldada. Esc lõpetab."
 
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
+
 msgid "Draw Ink"
 msgstr "Joonista tindiga"
 
@@ -2432,13 +2765,25 @@ msgstr "Tekstis"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Eemaldab kogu vorminduse ja kleebib lihtteksti."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Hollandi, Nederlands või nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-kirjad"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
 msgstr ""
 
 msgid "Ecuador"
@@ -2467,6 +2812,9 @@ msgstr "Muuda jalust"
 
 msgid "Edit Header"
 msgstr "Muuda päist"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Redigeeri üksikdokumente…"
@@ -2546,6 +2894,9 @@ msgstr "Krüpti parooliga"
 msgid "Encrypt with Password…"
 msgstr "Krüpti parooliga…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Dokumendi lõpus"
 
@@ -2554,6 +2905,9 @@ msgstr "Jaotise lõpus"
 
 msgid "End of Word"
 msgstr "Sõna lõpp"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Lõpumärkuse viide"
@@ -2684,8 +3038,20 @@ msgstr "Ekvatoriaal-Guinea"
 msgid "Erase Ink"
 msgstr "Kustuta tint"
 
+msgid "Error Reports"
+msgstr ""
+
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Vead ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "esperanto"
@@ -2729,6 +3095,9 @@ msgstr "Erandid (valikuline)"
 msgid "Exceptions…"
 msgstr "Erandid…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2741,8 +3110,20 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Laienda või ahenda pealkiri"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr ""
@@ -2765,14 +3146,29 @@ msgstr "Laienda valikut ühikute kaupa"
 msgid "Extra space"
 msgstr ""
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Kiiremini: {command} on klaviatuuril {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2810,6 +3206,9 @@ msgstr "Väli…"
 msgid "Figure"
 msgstr "Joonis"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Failide asukohad"
 
@@ -2821,6 +3220,9 @@ msgstr ""
 
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Fail › Uus loetleb siinsed .dotx- ja .dotm-mallid jaotises Isiklik; Salvesta Wordi mallina alustab siit."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Täitevärv:"
@@ -2834,6 +3236,9 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Filtreerimine ja sortimine"
 
+msgid "Filter by class"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtreeri adressaate"
 
@@ -2843,11 +3248,17 @@ msgstr "Otsi loendist:"
 msgid "Find Next Editable Region"
 msgstr "Leia järgmine muudetav piirkond"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Otsi eelmine"
 
 msgid "Find Recipient"
 msgstr "Otsi adressaat"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Otsitav avaldis"
@@ -2857,6 +3268,9 @@ msgstr "Otsitav tekst"
 
 msgid "Find what:"
 msgstr "Otsitav tekst:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2918,11 +3332,23 @@ msgstr ""
 msgid "Floor"
 msgstr ""
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Numbrile järgneb:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Fondi värv"
@@ -2936,6 +3362,21 @@ msgstr "Fondi värv:"
 msgid "Font Dialog"
 msgstr "Fondi dialoog"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Font: {font}"
 
@@ -2948,8 +3389,14 @@ msgstr "Font…"
 msgid "Footer"
 msgstr "Jalus"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Allmärkus ja lõpumärkus"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Allmärkuse viide"
@@ -3062,6 +3509,9 @@ msgstr "Saatja: {name}"
 msgid "From:"
 msgstr "Alates:"
 
+msgid "Fuchsia"
+msgstr ""
+
 msgid "Full page of the same label"
 msgstr "Terve leht sama silti"
 
@@ -3098,6 +3548,9 @@ msgstr "Saksa (Saksamaa)"
 msgid "Germany"
 msgstr "Saksamaa"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3114,6 +3567,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Toob keelepakettide loendi ja seejärel selle keele paketi, kui see on olemas."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3176,10 +3632,16 @@ msgstr ""
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3236,11 +3698,29 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "K:"
 
+msgid "Ha"
+msgstr ""
+
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Eenduv taane"
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr ""
@@ -3253,6 +3733,9 @@ msgstr "Päis"
 
 msgid "Header & Footer"
 msgstr "Päis ja jalus"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Päiserida"
@@ -3287,8 +3770,14 @@ msgstr ""
 msgid "Heading {n}"
 msgstr "Pealkiri {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Heebrea"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3302,8 +3791,14 @@ msgstr "Peidetud järjehoidjad"
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "Peida koodid"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Peida stiililoenditest"
@@ -3313,6 +3808,9 @@ msgstr "Peida tint"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Peida kiirpääsuriba"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Peida tühi ala lehtede vahel"
@@ -3325,6 +3823,12 @@ msgstr "Hierarhia"
 
 msgid "Highlight"
 msgstr "Esiletõst"
+
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
 
 msgid "Highlight Merge Fields"
 msgstr "Tõsta ühendamisväljad esile"
@@ -3339,6 +3843,12 @@ msgctxt "numerals"
 msgid "Hindi"
 msgstr ""
 
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
+
 msgid "Home folder"
 msgstr "Kodukaust"
 
@@ -3347,6 +3857,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "Hongkongi erihalduspiirkond"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Rõhtjoon"
@@ -3411,6 +3924,9 @@ msgstr "Poolitussätted…"
 msgid "Hyphenation zone:"
 msgstr "Poolitusala:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Sidekriipsud (--) mõttekriipsudena (—)"
 
@@ -3444,6 +3960,9 @@ msgstr ""
 msgid "IEEE"
 msgstr ""
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Kui…Siis…Muidu"
 
@@ -3470,6 +3989,9 @@ msgstr "Eira numbritega sõnu"
 
 msgid "Illustrations"
 msgstr "Illustratsioonid"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Süvenemine"
@@ -3525,6 +4047,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Taane vasakult:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Taandus"
 
@@ -3536,6 +4061,9 @@ msgstr "Taanded"
 
 msgid "Indents and Spacing"
 msgstr "Taanded ja vahed"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Register ja tabelid"
@@ -3549,6 +4077,9 @@ msgstr ""
 msgid "India"
 msgstr "India"
 
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indoneesia"
 
@@ -3561,8 +4092,14 @@ msgstr "Initsiaalid:"
 msgid "Ink"
 msgstr "Tint"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Esita käsikiri"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Käsikiri kujundiks"
@@ -3747,6 +4284,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3891,6 +4431,9 @@ msgstr ""
 msgid "Jamaica"
 msgstr "Jamaica"
 
+msgid "Join Lines"
+msgstr ""
+
 msgid "Join the ArtCraft community on Discord"
 msgstr "Liitu ArtCrafti kogukonnaga Discordis"
 
@@ -3911,6 +4454,12 @@ msgstr ""
 
 msgid "Justified"
 msgstr "Rööpjoondatud"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kasahstan"
@@ -3987,6 +4536,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Suur\noperaator"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Ainult laiemal küljel"
 
@@ -4002,11 +4554,17 @@ msgstr "Viimane veerg"
 msgid "Last Name"
 msgstr "Perekonnanimi"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Viimane kirje"
 
 msgid "Last, First; Last, First"
 msgstr "Perenimi, Eesnimi; Perenimi, Eesnimi"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Ladina teksti font:"
@@ -4098,6 +4656,9 @@ msgstr ""
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Juriidiline nummerdus"
 
@@ -4118,6 +4679,9 @@ msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4154,6 +4718,12 @@ msgid "Levels:"
 msgstr "Tasemed:"
 
 msgid "Licence: {licence}. Source: {source}"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
 msgstr ""
 
 msgid "Liechtenstein"
@@ -4255,17 +4825,32 @@ msgstr "Read ja märgid"
 msgid "Lines only"
 msgstr "Ainult read"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Ridu lehel:"
 
 msgid "Lines to drop:"
 msgstr "Ridade arv:"
 
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
+
 msgid "Link entries to their headings"
 msgstr "Lingi kirjed pealkirjadega"
 
 msgid "Link level to style:"
 msgstr "Seo tase stiiliga:"
+
+msgid "Link Text Box"
+msgstr ""
 
 msgid "Link to Previous"
 msgstr "Seo eelmisega"
@@ -4321,6 +4906,9 @@ msgstr "Laadi süsteemi installitud fondid…"
 msgid "Loaded {count} system fonts."
 msgstr "Laaditi {count} süsteemifonti."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Teie brauser ei toeta kohalike fontide juurdepääsu."
 
@@ -4338,6 +4926,9 @@ msgstr "Lukusta kuvasuhe"
 
 msgid "Lock Fields"
 msgstr "Lukusta väljad"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr ""
@@ -4358,6 +4949,9 @@ msgid "Logical OR"
 msgstr ""
 
 msgid "Logical OR with Limits"
+msgstr ""
+
+msgid "Looking for files…"
 msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
@@ -4402,6 +4996,9 @@ msgstr "Määra WordCraft Wordi dokumentide vaikerakenduseks…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Muudab menüülindi, menüüd ja dialoogid suuremaks või väiksemaks. Automaatne järgib süsteemi ekraani skaleerimist; 100% on üks ekraanipiksel punkti kohta. Dokumendi suum on eraldi."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malaisia"
 
@@ -4413,6 +5010,9 @@ msgstr "Halda stiile"
 
 msgid "Manage Styles…"
 msgstr "Halda stiile…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Käsitsi poolitamine"
@@ -4468,6 +5068,9 @@ msgstr "Märgi\nõigusallikas"
 msgid "Mark\nEntry"
 msgstr "Märgi\nregistrikirje"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4475,6 +5078,9 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
 msgstr ""
 
 msgid "Match case"
@@ -4510,6 +5116,12 @@ msgstr ""
 msgid "Measurement units:"
 msgstr "Mõõtühikud:"
 
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
+
 msgid "Merge cells before split"
 msgstr "Ühenda lahtrid enne tükeldamist"
 
@@ -4519,8 +5131,17 @@ msgstr "Ühenda vormindus"
 msgid "Merge Record #"
 msgstr "Ühendatava kirje nr"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mesosfäär"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Mehhiko"
@@ -4528,7 +5149,16 @@ msgstr "Mehhiko"
 msgid "Midline Dots"
 msgstr ""
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
+msgstr ""
+
+msgid "Minutes"
 msgstr ""
 
 msgid "Mirror indents"
@@ -4548,6 +5178,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Autoriõigus (c) 2026 ArtCrafti meeskond ja WordCrafti kaasautorid."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr ""
@@ -4576,14 +5209,23 @@ msgstr "E"
 msgid "Monaco"
 msgstr "Monaco"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Montenegro"
 
 msgid "Month"
 msgstr "Kuu"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Rohkem >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Rohkem värve…"
@@ -4624,6 +5266,9 @@ msgstr "Maroko"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Liigu võrrandis"
 
@@ -4631,6 +5276,15 @@ msgid "Move or Resize"
 msgstr "Teisalda või muuda suurust"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4647,6 +5301,9 @@ msgstr "Liigu viite\njärele"
 
 msgid "Move Selected Ink"
 msgstr "Teisalda valitud tint"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Tabeli teisaldamine lohistades"
@@ -4680,6 +5337,9 @@ msgstr "Mitmetasemeline loend"
 
 msgid "Multilevel List Library"
 msgstr "Mitmetasemeliste loendite teek"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Mitu lehte"
@@ -4804,6 +5464,12 @@ msgstr "Järgmine allmärkus"
 msgid "Next Record"
 msgstr "Järgmine kirje"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Järgmine jaotis"
 
@@ -4843,14 +5509,26 @@ msgstr "Ükski dokument pole avatud. Looge või avage kõigepealt dokument."
 msgid "no equation at the caret"
 msgstr "kursori juures pole võrrandit"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Vigu ei leitud: kõik ühendamisväljad on adressaatide loendis."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Täiteta"
 
 msgid "No fill"
 msgstr "Täiteta"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Kumata"
@@ -4863,6 +5541,9 @@ msgstr "Ruudustikuta"
 
 msgid "No header row"
 msgstr "Päiserida puudub"
+
+msgid "No history"
+msgstr ""
 
 msgid "No icons match your search."
 msgstr "Otsingule vastavaid ikoone pole."
@@ -4882,6 +5563,15 @@ msgstr ""
 msgid "No Markup"
 msgstr "Märgistuseta"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Selles versioonis pole mudelite autoriteavet."
 
@@ -4900,6 +5590,9 @@ msgstr "Lõiguvaheta"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Printereid ei leitud. Seadista süsteemis printer või ekspordi PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4911,6 +5604,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Varjuta"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Pehmete servadeta"
@@ -4996,7 +5692,16 @@ msgstr "võrrandit ei redigeerita"
 msgid "Not equal to"
 msgstr "Ei võrdu"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5023,11 +5728,20 @@ msgstr "Määramata: süsteemi tavapärased asukohad"
 msgid "Not used by any command"
 msgstr "Ükski käsk ei kasuta seda"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Pole {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Mitte midagi"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Siin pole veel midagi. Kopeeritud või lõigatud üksused ilmuvad siia."
@@ -5058,6 +5772,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Veergude arv:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5113,6 +5830,12 @@ msgstr "Paaritud vahelduvad read"
 msgid "Odd Page"
 msgstr "Paaritu leht"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Kontor"
 
@@ -5155,6 +5878,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Vanad menüüklahvid: Alt, {keys}. Jätkake tippimist või tühistage Esc-klahviga."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,17 +5908,32 @@ msgstr "Üks leht"
 msgid "One-sided"
 msgstr "Ühepoolne"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Luba ainult seda tüüpi muutmist:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Lisada saab ainult kommentaare, välja arvatud muudetavaks märgitud piirkondades."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Ainult valitud teksti jaoks"
 
 msgid "Only form fields can be filled in."
 msgstr "Täita saab ainult vormivälju."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "ainult liigendusvaates"
@@ -5218,6 +5959,9 @@ msgstr "Avada saab ainult veebi- (http, https) ja e-posti (mailto) linke"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5228,6 +5972,12 @@ msgstr "Avage kõigepealt dokument"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Ava fail WordCrafti enda failisirvijaga, kui süsteemi failidialoog ei ilmu."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocumenti tekst (*.odt)"
 
@@ -5236,6 +5986,9 @@ msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "Prindidialoogi avamine…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Edaspidi avatakse .docx-, .doc-, .rtf- ja .odt-failid ning Wordi mallid WordCraftiga."
@@ -5299,6 +6052,9 @@ msgstr "Muu:"
 
 msgid "Otherwise insert:"
 msgstr "Muidu lisa:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Liigendustase"
@@ -5411,6 +6167,9 @@ msgstr "Lehekülg, kus järjehoidjaga lõik asub"
 msgid "Page Setup"
 msgstr "Lehe seadistus"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Lehe pealkiri"
 
@@ -5428,6 +6187,9 @@ msgstr "Leht X / Y"
 
 msgid "Page {page}"
 msgstr "Leht {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Lehe\näärised"
@@ -5454,6 +6216,15 @@ msgid "Panama"
 msgstr "Panama"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5507,6 +6278,9 @@ msgstr ""
 msgid "Parentheses with Separator"
 msgstr ""
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr ""
 
@@ -5543,6 +6317,9 @@ msgstr "Kleebi: säilita ainult tekst"
 msgid "Paste: Merge Formatting"
 msgstr "Kleebi: ühenda vormindus"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Kleebib lõikelaual oleva pildi."
 
@@ -5557,6 +6334,9 @@ msgstr "Pliiatsid"
 
 msgid "People"
 msgstr "Inimesed"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Perioodika"
@@ -5591,13 +6371,22 @@ msgstr ""
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Vali kohandatud rühm (nupp Uus rühm loob selle)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Vali loendist väli"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5635,6 +6424,27 @@ msgstr "Pildid"
 
 msgid "Pie"
 msgstr "Sektor"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Koht selles dokumendis"
@@ -5681,6 +6491,21 @@ msgstr "Sihtnumber"
 msgid "Power series of (1+x)ⁿ"
 msgstr ""
 
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
+
 msgid "Preferred width"
 msgstr ""
 
@@ -5695,6 +6520,12 @@ msgstr "Valmisüleminekud"
 
 msgid "Press a key combination"
 msgstr "Vajuta klahvikombinatsiooni"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Tulemuste eelvaade"
@@ -5713,6 +6544,12 @@ msgstr "Eelmine väli"
 
 msgid "Previous Record"
 msgstr "Eelmine kirje"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Eelmine jaotis"
@@ -5882,6 +6719,9 @@ msgstr ""
 msgid "Raised/lowered"
 msgstr "Tõstetud/langetatud"
 
+msgid "Rating of {name}"
+msgstr ""
+
 msgid "Read Aloud"
 msgstr "Loe ette"
 
@@ -5929,6 +6769,9 @@ msgstr "Loeb lõikelaualt veebisisu ja säilitab vorminduse."
 
 msgid "Recent documents to show:"
 msgstr "Kuvatavad hiljutised dokumendid:"
+
+msgid "Recent file"
+msgstr ""
 
 msgid "Recently Used Fonts"
 msgstr "Viimati kasutatud fondid"
@@ -5990,6 +6833,9 @@ msgstr ""
 msgid "References"
 msgstr "Viited"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Peegeldus"
 
@@ -6023,11 +6869,17 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Lükka muudatus tagasi"
 
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Seos"
 
 msgid "Relative to original picture size"
 msgstr "Pildi algsuuruse suhtes"
+
+msgid "Release Notes"
+msgstr ""
 
 msgid "Remove Added Font"
 msgstr "Eemalda lisatud font"
@@ -6045,6 +6897,9 @@ msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Kas eemaldada kõik kohandatud vahekaardid ja rühmad ning kuvada uuesti kõik vahekaardid?"
 
 msgid "Remove Extra Spaces"
+msgstr ""
+
+msgid "Remove Extra Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove field"
@@ -6071,7 +6926,13 @@ msgstr ""
 msgid "Remove Leading Spaces"
 msgstr ""
 
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove Line Breaks"
+msgstr ""
+
+msgid "Remove Link"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6107,6 +6968,12 @@ msgstr ""
 msgid "Remove Watermark"
 msgstr "Eemalda vesimärk"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6115,6 +6982,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Nimeta dokument ümber"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Ava uuesti"
@@ -6134,6 +7004,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Korduva jaotise sisujuhtelement"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Asenda kõik"
 
@@ -6143,11 +7016,20 @@ msgstr "Asenda tippimise ajal"
 msgid "Replace Document Text"
 msgstr "Asenda dokumendi tekst"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Asenda tekst tippimise ajal"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Asendav tekst:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Esita uuesti"
@@ -6164,6 +7046,9 @@ msgstr "Uurija vajab võrguteenust; WordCraft hoiab teie dokumendid võrguühend
 msgid "Reset All…"
 msgstr "Lähtesta kõik…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Lähtesta märgivorming"
 
@@ -6176,14 +7061,26 @@ msgstr "Lähtesta vaikevorming"
 msgid "Reset Graphic"
 msgstr "Lähtesta graafika"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Lähtesta lõiguvorming"
 
 msgid "Reset Picture"
 msgstr "Lähtesta pilt"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Lähtesta nõuanded"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Lähtesta tavaliseks"
@@ -6214,6 +7111,9 @@ msgstr "Alusta igas jaotises uuesti"
 
 msgid "Restart list after:"
 msgstr "Alusta loendit uuesti pärast:"
+
+msgid "Restart to Update"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6256,6 +7156,9 @@ msgstr "Lint"
 
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Lint ja kiirpääsuriba:"
+
+msgid "Ribbon menu"
+msgstr ""
 
 msgid "Ribbon tabs"
 msgstr "Lindi vahekaardid"
@@ -6335,6 +7238,9 @@ msgstr "Pööra paremale 90°"
 msgid "Rotate with shape"
 msgstr "Pööra koos kujundiga"
 
+msgid "rotate, turn, spin"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -6371,6 +7277,15 @@ msgstr "Elulookirjeldus"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Küllastus:"
 
@@ -6379,6 +7294,9 @@ msgstr ""
 
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Salvesta koopia teises vormingus. Printimiseks luuakse PDF, mille saad printida PDF-vaaturist."
+
+msgid "Save and Update"
+msgstr ""
 
 msgid "Save as Word Template…"
 msgstr "Salvesta Wordi mallina…"
@@ -6404,6 +7322,9 @@ msgstr "Salvestatud. Jälle salvestatud. Ikka salvestatud. Väga salvestatud."
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Salvestab .dotx-malli teie mallide kausta. See kuvatakse jaotises Fail › Uus all Isiklik."
 
+msgid "Saving your work…"
+msgstr ""
+
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Faili {name} salvestamine tühistati, see on endiselt avatud ja midagi ei läinud kaotsi."
 
@@ -6420,6 +7341,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6443,8 +7367,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Keri linti vasakule"
@@ -6455,11 +7388,23 @@ msgstr "Keri linti paremale"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Otsi käske"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Otsi käske ja abi"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search document"
 msgstr "Otsi dokumendist"
@@ -6470,11 +7415,20 @@ msgstr "Otsi malle"
 msgid "Search icons"
 msgstr "Otsi ikoone"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Otsingusuvandid"
 
+msgid "Search settings"
+msgstr ""
+
 msgid "Search:"
 msgstr "Otsi:"
+
+msgid "Searching… {s}/{p}"
+msgstr ""
 
 msgid "Secant Function"
 msgstr ""
@@ -6490,6 +7444,9 @@ msgstr "Jaotisepiirid"
 
 msgid "Section Character"
 msgstr "Paragrahvi märk"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Jaotise suund:"
@@ -6632,6 +7589,9 @@ msgstr "valige esmalt kaks või enam pilti või kujundit (Shift+klõps)"
 msgid "Select Word"
 msgstr "Vali sõna"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Vali\nadressaadid"
 
@@ -6646,6 +7606,9 @@ msgstr "Valikupaan"
 
 msgid "Semitransparent"
 msgstr "Poolläbipaistev"
+
+msgid "Send My Words Automatically"
+msgstr ""
 
 msgid "Send the document straight to the system print dialog, or save a copy in another format below."
 msgstr "Ava süsteemi prindidialoog või salvesta koopia mõnes allolevas vormingus."
@@ -6685,6 +7648,9 @@ msgstr "Sarja nimi"
 
 msgid "Series {n}"
 msgstr "Sari {n}"
+
+msgid "Serif"
+msgstr ""
 
 msgid "Set As Default"
 msgstr "Määra vaikeväärtuseks"
@@ -6732,6 +7698,9 @@ msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6803,11 +7772,26 @@ msgstr "Kuva dokumendid pööratud värvidega, nagu valik Vaade › Vaheta reži
 msgid "Show every bibliography field"
 msgstr "Näita kõiki bibliograafiavälju"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Kuva ainult esimene rida"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Kuva stiilivalikus"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Näita selle loendinumbrit"
@@ -6820,6 +7804,9 @@ msgstr "Näita selle numbrit koos kõigi kõrgemate tasemetega"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Näita klahvivihjeid (Alt või F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Kuva tase"
@@ -6854,6 +7841,9 @@ msgstr "Kuva tase 9"
 msgid "Show Markup"
 msgstr "Kuva märgistus"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Kuva märkused"
 
@@ -6869,8 +7859,17 @@ msgstr "Kuva või peida stiil"
 msgid "Show Quick Access Toolbar"
 msgstr "Kuva kiirpääsuriba"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Kuva redaktsioonid mullides"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Kuva teksti vorming"
@@ -6898,6 +7897,12 @@ msgstr "Näita WordCrafti käivitamisel avakuva"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Näitab uuesti nõuandeid, mille peitsid."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -7052,11 +8057,20 @@ msgstr "Jäta kirje vahele, kui"
 msgid "Skip Record If…"
 msgstr "Jäta kirje vahele, kui…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Kalle alla"
 
 msgid "Slant Up"
 msgstr "Kalle üles"
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "slovaki"
@@ -7064,10 +8078,16 @@ msgstr "slovaki"
 msgid "Slovenian"
 msgstr "sloveeni"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Kapiteelkiri"
 
 msgid "Small change"
+msgstr ""
+
+msgid "Smaller Thumbnails"
 msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
@@ -7094,6 +8114,12 @@ msgstr "Pehmed servad"
 msgid "Soft Glow"
 msgstr "Pehme kuma"
 
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
+
 msgid "Solid Accent"
 msgstr "Ühtlane rõhuvärv"
 
@@ -7101,6 +8127,9 @@ msgid "Solid fill"
 msgstr "Ühtlane täide"
 
 msgid "Solid line"
+msgstr ""
+
+msgid "Some preferences were reset"
 msgstr ""
 
 msgid "Sometimes"
@@ -7153,6 +8182,12 @@ msgstr "Vahe enne: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Vahe (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Hispaania"
@@ -7208,6 +8243,9 @@ msgstr "Koguja"
 msgid "Split Cells"
 msgstr "Tükelda lahtrid"
 
+msgid "Split Lines into Paragraphs"
+msgstr ""
+
 msgid "Split Table"
 msgstr "Tükelda tabel"
 
@@ -7259,6 +8297,9 @@ msgstr "Käivitamine"
 msgid "State"
 msgstr "Maakond või osariik"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7269,6 +8310,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7316,6 +8360,9 @@ msgstr "Struktuurid"
 msgid "Studio cover"
 msgstr "Stuudio esileht"
 
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr "Stuudio käsiraamat (näidis)"
 
@@ -7355,11 +8402,17 @@ msgstr "Laadid:"
 msgid "Subentry:"
 msgstr "Alamkirje:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Saada prinditöö"
 
 msgid "Submitting print job…"
 msgstr "Prinditöö saatmine…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr ""
@@ -7376,8 +8429,17 @@ msgstr "Tagasihoidlik rõhutus"
 msgid "Subtle Reference"
 msgstr "Tagasihoidlik viide"
 
+msgid "Success"
+msgstr ""
+
+msgid "Suggest My Words"
+msgstr ""
+
 msgid "Suggested"
 msgstr "Soovitused"
+
+msgid "Suggested Words"
+msgstr ""
 
 msgid "Suggestions"
 msgstr ""
@@ -7432,6 +8494,9 @@ msgstr "suahiili"
 
 msgid "Swap footnotes and endnotes"
 msgstr "Vaheta all- ja lõpumärkused"
+
+msgid "swatch, palette"
+msgstr ""
 
 msgid "Swedish"
 msgstr "Rootsi"
@@ -7533,6 +8598,9 @@ msgstr "Tabeli atribuudid"
 msgid "Table Properties…"
 msgstr "Tabeli atribuudid…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Tabeli reakõrgus"
 
@@ -7541,6 +8609,9 @@ msgstr "Tabeli suurus"
 
 msgid "Table Style Options"
 msgstr "Tabelistiili valikud"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Tabelistiilid"
@@ -7591,6 +8662,9 @@ msgid "Technology"
 msgstr "Tehnoloogia"
 
 msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Telugu"
 msgstr ""
 
 msgid "Template"
@@ -7680,6 +8754,12 @@ msgstr "Tekstivesimärk"
 msgid "Text Wrapping"
 msgstr "Tekstimähkimine"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Teksti-\nväli"
 
@@ -7696,6 +8776,9 @@ msgid "That password isn't right. Check it (passwords are case-sensitive) and tr
 msgstr "See parool pole õige. Kontrolli seda (paroolides on suur- ja väiketähed erinevad) ja proovi uuesti."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7731,6 +8814,18 @@ msgstr "Dokument salvestatakse parooliga. Kaitsmiseks salvesta see."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Redigeeritav dokument säilitab nimed ja kuupäevad; need jäetakse välja ainult salvestatud failist."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Veerised ei mahu selle suurusega lehele; vähendage esmalt veeriseid."
 
@@ -7739,6 +8834,9 @@ msgstr "Mõõt peab olema vahemikus {min} kuni {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Uus stiil kasutab praeguse lõigu vormindust."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Malli Tavaline ei õnnestunud lugeda, seega kasutab see dokument WordCrafti sisseehitatud vormingut."
@@ -7761,7 +8859,16 @@ msgstr "Parool on valikuline; ilma selleta saab igaüks kaitse lõpetada."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Parool on eemaldatud. Muudatuse säilitamiseks salvesta dokument."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7791,8 +8898,20 @@ msgstr "Süsteemi failidialoog pole saadaval, seega näitab WordCraft enda oma. 
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Sisestuskohal olev tekst on märgitud: Ära kontrolli õigekirja ega grammatikat."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Praegune kellaaeg"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7842,6 +8961,12 @@ msgstr "Need märgid on nähtavad ka siis, kui Kuva/peida ¶ on välja lülitatu
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Neid ühendamisvälju pole adressaatide loendis:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Neid sätteid kasutatakse uute dokumentide puhul."
 
@@ -7884,11 +9009,17 @@ msgstr "Ainult see dokument?"
 msgid "This field has no options."
 msgstr "Sellel väljal pole suvandeid."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Seda kausta ei saa lugeda: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Selles fondis pole kuvatavaid märke."
+
+msgid "This is not a valid regular expression"
+msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "see üksus on juba ülemisel tasemel"
@@ -7917,6 +9048,9 @@ msgstr "see SmartArt on loodud teises programmis: WordCraft kuvab seda, kuid ei 
 msgid "this text box is already linked: break the link first"
 msgstr "see tekstiväli on juba lingitud: katkestage esmalt link"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Kolm"
 
@@ -7927,6 +9061,9 @@ msgid "Tight"
 msgstr "Tihe"
 
 msgid "Tilde"
+msgstr ""
+
+msgid "Times"
 msgstr ""
 
 msgid "Tip"
@@ -7984,6 +9121,9 @@ msgstr "Üleval ja all"
 msgid "Top Border"
 msgstr "Ülemine ääris"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Ülemine vasak lahter"
 
@@ -7996,6 +9136,9 @@ msgstr "Lehe ülaserv"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Ülemine parem lahter"
 
@@ -8003,6 +9146,9 @@ msgid "Total Row"
 msgstr "Kokkuvõtterida"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8060,6 +9206,9 @@ msgid "Triple Integral with Limits"
 msgstr ""
 
 msgid "Triple Integral with Stacked Limits"
+msgstr ""
+
+msgid "TrueType"
 msgstr ""
 
 msgid "Trust Center"
@@ -8212,6 +9361,12 @@ msgstr ""
 msgid "Unions and Intersections"
 msgstr ""
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Ühendkuningriik"
 
@@ -8223,6 +9378,9 @@ msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "tundmatu dekoratiivteksti laad `{id}`"
 
+msgid "Unlink Citations"
+msgstr ""
+
 msgid "Unlink Fields"
 msgstr "Eemalda väljade link"
 
@@ -8232,13 +9390,34 @@ msgstr "Eemalda\nviidete seosed"
 msgid "Unlock Fields"
 msgstr "Ava väljade lukk"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr ""
 
 msgid "Up one level"
 msgstr "Taseme võrra üles"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8249,6 +9428,9 @@ msgstr "Värskenda välju enne printimist"
 
 msgid "Update Index"
 msgstr "Uuenda registrit"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Uuenda stiil valiku järgi"
@@ -8271,6 +9453,9 @@ msgstr "Uuenda valiku järgi"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr ""
 
@@ -8279,6 +9464,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguay"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr ""
@@ -8319,6 +9507,9 @@ msgstr "Kasutajanimi:"
 msgid "User templates:"
 msgstr "Kasutaja mallid:"
 
+msgid "Variable"
+msgstr ""
+
 msgid "Vector A"
 msgstr ""
 
@@ -8344,6 +9535,9 @@ msgid "Vertical Bars"
 msgstr ""
 
 msgid "Vertical Dots"
+msgstr ""
+
+msgid "Vertical guide"
 msgstr ""
 
 msgid "Vietnamese"
@@ -8376,6 +9570,9 @@ msgstr ""
 msgid "Views"
 msgstr "Vaated"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Visuaalefektid"
 
@@ -8402,6 +9599,9 @@ msgstr "Ootan salvestamise lõppu…"
 
 msgid "Waiting for Zotero…"
 msgstr "Zotero ootel…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Soe üleminek kontuuriga"
@@ -8433,6 +9633,9 @@ msgstr "kõmri"
 msgid "West"
 msgstr "Lääs"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Millal dokument loodi"
 
@@ -8441,6 +9644,9 @@ msgstr "Millal dokument viimati prinditi"
 
 msgid "When this document was most recently saved"
 msgstr "Millal dokument viimati salvestati"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Tühimärk"
@@ -8462,6 +9668,9 @@ msgstr "Kogu tabel"
 
 msgid "Whole words"
 msgstr "Terved sõnad"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Lai"
@@ -8529,6 +9738,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Ainult sõnad"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Mähi tekst"
 
@@ -8548,6 +9760,9 @@ msgid "Writer's block? I find staring at the cursor helps. It's been blinking at
 msgstr "Kirjutamisblokk? Mind aitab kursori jõllitamine. See on mulle aastaid vilkunud."
 
 msgid "x bar"
+msgstr ""
+
+msgid "Yards"
 msgstr ""
 
 msgid "Year"
@@ -8586,6 +9801,9 @@ msgstr "Süsteemis on animatsiooniefektid sisse lülitatud."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8601,6 +9819,24 @@ msgstr "{added}; {count} ei õnnestunud lugeda: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} jäeti vahele (piir {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8610,8 +9846,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Tabel {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Kaastöötajaid: {contributors} · commite: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "Esile tõstetud: {count}"
@@ -8621,6 +9863,27 @@ msgstr "Prinditakse {count} lehekülge {total}-st"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Ühendatavaid adressaate: {count} / {total}."
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8657,6 +9920,12 @@ msgstr "Lingi avamiseks {key}+klõps"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (vaikimisi)"
@@ -8697,32 +9966,107 @@ msgstr "{name}   {height} × {width} tolli"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} on juba olemas. Selle asendamiseks vali uuesti Salvesta."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} on kaitstud parooliga."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
+msgstr ""
+
+msgid "{name} vertical"
 msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} ei leitud."
 
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
+
 msgid "{n} entries marked."
 msgstr "Märgitud kirjeid: {n}."
 
+msgid "{n} ft"
+msgstr ""
+
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "Ridu: {n}"
 
+msgid "{n} lpcm"
+msgstr ""
+
+msgid "{n} lpi"
+msgstr ""
+
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
+msgstr ""
+
+msgid "{n} mm"
+msgstr ""
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
+msgid "{n} ppcm"
+msgstr ""
+
+msgid "{n} ppi"
 msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} px"
+msgstr ""
+
+msgid "{n} yd"
+msgstr ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8736,10 +10080,25 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "Sõnu: {words}; valitud: {selected}"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8760,8 +10119,17 @@ msgstr "Sõnu: {words}! Viskaksin konfetit, aga siis peaksin selle ise ära kori
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "Sõnu: {words}. See on {words} rohkem, kui mina täna kirjutanud olen."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) ei ole arv."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr ""

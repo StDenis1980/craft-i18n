@@ -28,14 +28,26 @@ msgstr "(imatge o objecte)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 o més caràcters"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Restriccions de format"
 
 msgid "1.5 Line Spacing"
 msgstr "Interlineat 1,5"
+
+msgid "1.5 lines"
+msgstr ""
 
 msgid "1/4 Em Space"
 msgstr "Espai d'1/4 llarg"
@@ -85,6 +97,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Inicia l'aplicació"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Matriu buida 3×1"
 
@@ -107,6 +122,27 @@ msgid "<< Remove"
 msgstr "<< Elimina"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +168,14 @@ msgstr "Un processador de textos lliure i de codi obert escrit des de zero en Ru
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "un grup amb tinta de Word encara no es pot desagrupar"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Un camp de combinació de correspondència"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Una seqüència numerada (figures, taules…)"
@@ -141,11 +183,20 @@ msgstr "Una seqüència numerada (figures, taules…)"
 msgid "A password is required to open this document."
 msgstr "Cal una contrasenya per obrir aquest document."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Una taula de continguts"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +218,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Quant a WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Sobre el gràfic"
@@ -243,6 +297,9 @@ msgstr "Afegeix una taula"
 msgid "Add at least one field."
 msgstr "Afegiu almenys un camp."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Afegeix un element de gràfic"
 
@@ -263,6 +320,9 @@ msgstr "Afegeix numeració de línies"
 
 msgid "Add New Source…"
 msgstr "Afegeix una font nova…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Afegeix l'objecte a la selecció"
@@ -311,6 +371,12 @@ msgstr "Afegeix a la galeria d'estils"
 
 msgid "Add whether it is above or below"
 msgstr "Indica si és a sobre o a sota"
+
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
 
 msgid "Add/Edit\nBibliography"
 msgstr "Afegeix/edita\nbibliografia"
@@ -372,11 +438,29 @@ msgstr ""
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Després:"
 
 msgid "Agents"
 msgstr "Agents"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -392,6 +476,9 @@ msgstr "Ah, el llatí. La llengua dels terminis."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ah, la fase d'edició. La meva preferida. Molt decidida."
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr ""
@@ -438,10 +525,16 @@ msgstr "Totes les vores"
 msgid "All caps"
 msgstr "Tot majúscules"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Totes les ordres"
 
 msgid "All documents based on the Normal template?"
+msgstr ""
+
+msgid "All done. We made {n} replacements."
 msgstr ""
 
 msgid "All Fonts"
@@ -456,11 +549,20 @@ msgstr "Totes les marques"
 msgid "All pages in the range"
 msgstr "Totes les pàgines de l'interval"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Tots els conjunts de símbols"
 
 msgid "All system fonts are already available."
 msgstr "Tots els tipus de lletra del sistema ja estan disponibles."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Permet la puntuació penjant"
@@ -496,6 +598,15 @@ msgid "an agent"
 msgstr "un agent"
 
 msgid "An installed Language pack is used after this folder."
+msgstr ""
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
 msgstr ""
 
 msgid "And"
@@ -546,8 +657,17 @@ msgstr "Qualsevol dígit"
 msgid "Any field"
 msgstr "Qualsevol camp"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Qualsevol lletra"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Qualsevol pot obrir aquest document. Xifreu-lo amb una contrasenya per mantenir-lo privat."
@@ -598,11 +718,17 @@ msgstr ""
 msgid "Armenian"
 msgstr ""
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "Organitza-ho\ntot"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Article I."
@@ -625,11 +751,17 @@ msgstr "Tipus de lletra per a text asiàtic:"
 msgid "Asian Typography"
 msgstr "Tipografia asiàtica"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Suggeriments de l'Assistent"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Com a mínim"
@@ -657,6 +789,9 @@ msgstr ""
 
 msgid "Auto orientation"
 msgstr "Orientació automàtica"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "Correcció automàtica"
@@ -751,11 +886,29 @@ msgstr "El desament automàtic escriu els canvis al fitxer un moment després qu
 msgid "AutoText"
 msgstr "Text automàtic"
 
+msgid "B4 (JIS)"
+msgstr ""
+
 msgid "B4 (JIS)   10.12\" × 14.33\""
 msgstr "B4 (JIS)   10,12\" × 14,33\""
 
+msgid "B5 (JIS)"
+msgstr ""
+
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
 
 msgid "Balloons"
 msgstr "Globus"
@@ -805,6 +958,9 @@ msgstr "Regla de Bayes"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Abans:"
 
@@ -829,6 +985,9 @@ msgstr "Sota el text"
 msgid "Below the item"
 msgstr "Sota l'element"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Entre"
 
@@ -847,6 +1006,9 @@ msgstr "Coeficient binomial amb claudàtors angulars"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Desenvolupament binomial de (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "En blanc"
 
@@ -858,6 +1020,9 @@ msgstr "Document en blanc"
 
 msgid "Blank Page"
 msgstr "Pàgina en blanc"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Bloqueja\nautors"
@@ -919,6 +1084,9 @@ msgstr "Vores i ombrejat"
 msgid "Borders and Shading…"
 msgstr "Vores i ombrejat…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr ""
 
@@ -931,6 +1099,9 @@ msgstr "Les dues cares"
 msgid "Bottom Border"
 msgstr "Vora inferior"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Cel·la inferior esquerra"
 
@@ -939,6 +1110,9 @@ msgstr "Marge inferior"
 
 msgid "Bottom of Page"
 msgstr "Peu de pàgina"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Cel·la inferior dreta"
@@ -1021,8 +1195,14 @@ msgstr "Biblioteca de pics"
 msgid "Bullets"
 msgstr "Pics"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Per autor"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr ""
@@ -1051,6 +1231,9 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Membre del llenç"
 
@@ -1072,6 +1255,9 @@ msgstr "Posa en majúscula els noms dels dies"
 msgid "Capitalize the first word of a sentence"
 msgstr "Posa en majúscula la primera paraula d'una frase"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Numeració de llegendes"
 
@@ -1090,8 +1276,14 @@ msgstr "Compte, una mica més enrere i desfarem la invenció del paper."
 msgid "Caret Character"
 msgstr "Caràcter de circumflex"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Canvis de majúscules"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Casos (tres condicions)"
@@ -1132,8 +1324,17 @@ msgstr "Marges\nde cel·la"
 msgid "Center Glow"
 msgstr "Resplendor central"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Centrat com a grup"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Canvia el tipus de gràfic"
@@ -1204,6 +1405,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Canvia el tipus\nde gràfic"
 
@@ -1264,6 +1468,9 @@ msgstr "Caràcters (sense espais)"
 msgid "Characters (with spaces)"
 msgstr "Caràcters (amb espais)"
 
+msgid "Characters per line"
+msgstr ""
+
 msgid "Characters per line:"
 msgstr "Caràcters per línia:"
 
@@ -1312,6 +1519,9 @@ msgstr "Comprova si hi ha errors"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Revisa l'ortografia mentre s'escriu"
 
@@ -1356,6 +1566,9 @@ msgstr "Trieu una ordre"
 
 msgid "Choose a shortcut"
 msgstr "Trieu una drecera"
+
+msgid "Choose a workspace"
+msgstr ""
 
 msgid "Choose date"
 msgstr ""
@@ -1405,8 +1618,17 @@ msgstr "Esborra l'estil de caràcter"
 msgid "Clear Formatting Level"
 msgstr "Esborra el nivell de format"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Esborra el format de paràgraf"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Feu clic a la vora entre dues cel·les per combinar-les. Esc s'atura."
@@ -1420,6 +1642,9 @@ msgstr "Feu clic al nivell per modificar:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Feu clic al quadre de text buit on ha de continuar el text (Esc cancel·la)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Feu clic per tornar a inserir"
 
@@ -1431,6 +1656,9 @@ msgstr "Elements del porta-retalls"
 
 msgid "Clipboard Pane"
 msgstr "Tauler del porta-retalls"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1447,6 +1675,15 @@ msgstr "Tanca la vista d'esquema"
 msgid "Close Outline\nView"
 msgstr "Tanca la vista\nd'esquema"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1462,8 +1699,26 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Núm. col.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Redueix la selecció"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Intercala les còpies"
@@ -1482,6 +1737,9 @@ msgstr "Model de color:"
 
 msgid "Color only"
 msgstr "Només color"
+
+msgid "color, colour"
+msgstr ""
 
 msgid "Color: {color}"
 msgstr "Color: {color}"
@@ -1652,6 +1910,9 @@ msgstr "Integral de contorn amb límits apilats"
 msgid "Contour Integrals"
 msgstr "Integrals de contorn"
 
+msgid "Control Port"
+msgstr ""
+
 msgid "Controls"
 msgstr "Controls"
 
@@ -1754,13 +2015,22 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "No s'ha pogut fer de WordCraft l'aplicació predeterminada: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "No s'ha pogut obrir {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
@@ -1774,6 +2044,9 @@ msgstr "Compta per:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Compta les paraules dels quadres de text i les notes"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Tractament"
@@ -1796,11 +2069,20 @@ msgstr "Crea un gràfic"
 msgid "Create Link"
 msgstr "Crea un enllaç"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Crea un estil nou"
 
 msgid "Create Source"
 msgstr "Crea una font"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Croat"
@@ -1967,6 +2249,9 @@ msgstr "Dia"
 msgid "Decimal"
 msgstr "Decimal"
 
+msgid "Decorative"
+msgstr ""
+
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Els objectes decoratius només afegeixen interès visual: els lectors de pantalla els ometen."
 
@@ -1983,6 +2268,9 @@ msgid "Deep"
 msgstr "Profund"
 
 msgid "Default (field language)"
+msgstr ""
+
+msgid "Default font"
 msgstr ""
 
 msgid "Default format saved."
@@ -2015,6 +2303,9 @@ msgstr "Defineix un format de número nou"
 msgid "Deflate"
 msgstr "Desinfla"
 
+msgid "Degrees"
+msgstr ""
+
 msgid "Delete All Comments in Document"
 msgstr ""
 
@@ -2028,6 +2319,9 @@ msgid "Delete Back in Equation"
 msgstr "Suprimeix enrere a l'equació"
 
 msgid "Delete Blank Paragraphs"
+msgstr ""
+
+msgid "Delete Blank Paragraphs in the Whole Document"
 msgstr ""
 
 msgid "Delete Bookmark"
@@ -2044,6 +2338,9 @@ msgstr "Suprimeix les columnes"
 
 msgid "Delete Comment"
 msgstr "Suprimeix el comentari"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Suprimeix a l'equació"
@@ -2090,6 +2387,9 @@ msgstr "Abaixa de nivell"
 msgid "Demote to Body Text"
 msgstr "Rebaixa a cos del text"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "La derivada com a límit"
 
@@ -2110,6 +2410,9 @@ msgstr "Desvincula la plantilla"
 
 msgid "Detect language automatically"
 msgstr "Detecta l'idioma automàticament"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Desenvolupador"
@@ -2234,8 +2537,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Final del document"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Format del document"
@@ -2249,11 +2561,20 @@ msgstr "Informació del document"
 msgid "Document name"
 msgstr "Nom del document"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Propietat del document"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Inici del document"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Plantilla del document:"
@@ -2290,6 +2611,12 @@ msgstr "No facis partició de mots"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "No llegeixis citacions ni bibliografies de Zotero, Mendeley o EndNote"
+
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
 
 msgid "Don't show me this tip again"
 msgstr "No tornis a mostrar aquest consell"
@@ -2393,6 +2720,12 @@ msgstr "ESBORRANY"
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Arrossegueu un rectangle per dibuixar una taula, o una línia a través de cel·les per dividir-les. Esc s'atura."
 
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
+
 msgid "Draw Ink"
 msgstr "Dibuixa amb tinta"
 
@@ -2432,13 +2765,25 @@ msgstr "Caigut"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Elimina tot el format i enganxa text sense format."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
+msgstr ""
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
 msgstr ""
 
 msgid "E-mail Messages"
 msgstr "Missatges de correu electrònic"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
 msgstr ""
 
 msgid "Ecuador"
@@ -2467,6 +2812,9 @@ msgstr "Edita el peu de pàgina"
 
 msgid "Edit Header"
 msgstr "Edita la capçalera"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Edita documents individuals…"
@@ -2546,6 +2894,9 @@ msgstr "Xifra amb contrasenya"
 msgid "Encrypt with Password…"
 msgstr "Xifra amb contrasenya…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Final del document"
 
@@ -2554,6 +2905,9 @@ msgstr "Final de la secció"
 
 msgid "End of Word"
 msgstr "Final de paraula"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Referència de nota final"
@@ -2684,8 +3038,20 @@ msgstr ""
 msgid "Erase Ink"
 msgstr "Esborra la tinta"
 
+msgid "Error Reports"
+msgstr ""
+
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Errors ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr ""
@@ -2729,6 +3095,9 @@ msgstr "Excepcions (opcional)"
 msgid "Exceptions…"
 msgstr "Excepcions…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2741,8 +3110,20 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Expandeix o redueix l'encapçalament"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Exponencial"
@@ -2765,14 +3146,29 @@ msgstr "Amplia la selecció per unitats"
 msgid "Extra space"
 msgstr "Espai addicional"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr "F4 repeteix l'última acció. Donar format a deu encapçalaments passa a ser un clic i nou tocs."
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr "F7 revisa l'ortografia i la gramàtica de tot el document."
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Més ràpid: {command} és {key} al teclat."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2810,6 +3206,9 @@ msgstr "Camp…"
 msgid "Figure"
 msgstr "Figura"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Ubicacions de fitxers"
 
@@ -2821,6 +3220,9 @@ msgstr ""
 
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Fitxer › Nou mostra aquí les plantilles .dotx i .dotm a Personal; Desa com a plantilla de Word comença aquí."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Color d'emplenament:"
@@ -2834,6 +3236,9 @@ msgstr "Pel·lícula"
 msgid "Filter and Sort"
 msgstr "Filtra i ordena"
 
+msgid "Filter by class"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtra els destinataris"
 
@@ -2843,11 +3248,17 @@ msgstr "Cerca a la llista:"
 msgid "Find Next Editable Region"
 msgstr "Cerca la regió editable següent"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Cerca l'anterior"
 
 msgid "Find Recipient"
 msgstr "Cerca un destinatari"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Expressió a cercar"
@@ -2857,6 +3268,9 @@ msgstr "Text a cercar"
 
 msgid "Find what:"
 msgstr "Cerca:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Cerca «{text}» al document"
@@ -2918,11 +3332,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Terra"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Després del número:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Color del tipus de lletra"
@@ -2936,6 +3362,21 @@ msgstr "Color de la lletra:"
 msgid "Font Dialog"
 msgstr "Diàleg de tipus de lletra"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Tipus de lletra: {font}"
 
@@ -2948,8 +3389,14 @@ msgstr "Tipus de lletra…"
 msgid "Footer"
 msgstr "Peu de pàgina"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Nota al peu i nota final"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Referència de nota al peu"
@@ -3062,6 +3509,9 @@ msgstr "De {name}"
 msgid "From:"
 msgstr "De:"
 
+msgid "Fuchsia"
+msgstr ""
+
 msgid "Full page of the same label"
 msgstr "Pàgina completa de la mateixa etiqueta"
 
@@ -3098,6 +3548,9 @@ msgstr "Alemany (Alemanya)"
 msgid "Germany"
 msgstr ""
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3114,6 +3567,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr ""
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3176,10 +3632,16 @@ msgstr "Greu"
 msgid "Gray 0%"
 msgstr "Gris 0%"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3236,11 +3698,29 @@ msgstr ""
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "Al:"
 
+msgid "Ha"
+msgstr ""
+
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Sagnat francès"
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3253,6 +3733,9 @@ msgstr "Capçalera"
 
 msgid "Header & Footer"
 msgstr "Capçalera i peu de pàgina"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Fila de capçalera"
@@ -3287,8 +3770,14 @@ msgstr "Text de l'encapçalament"
 msgid "Heading {n}"
 msgstr "Encapçalament {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Hebreu"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3302,8 +3791,14 @@ msgstr "Marcadors ocults"
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "Amaga els codis"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Amaga de les llistes d'estils"
@@ -3313,6 +3808,9 @@ msgstr "Amaga la tinta"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Amaga la barra d'accés ràpid"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Amaga l'espai en blanc"
@@ -3325,6 +3823,12 @@ msgstr "Jerarquia"
 
 msgid "Highlight"
 msgstr "Ressalta"
+
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
 
 msgid "Highlight Merge Fields"
 msgstr "Ressalta els camps de combinació"
@@ -3339,6 +3843,12 @@ msgctxt "numerals"
 msgid "Hindi"
 msgstr "Hindis"
 
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
+
 msgid "Home folder"
 msgstr "Carpeta d'inici"
 
@@ -3346,6 +3856,9 @@ msgid "Honduras"
 msgstr ""
 
 msgid "Hong Kong SAR"
+msgstr ""
+
+msgid "Horizontal guide"
 msgstr ""
 
 msgid "Horizontal Line"
@@ -3411,6 +3924,9 @@ msgstr "Opcions de partició de mots…"
 msgid "Hyphenation zone:"
 msgstr "Zona de partició:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Guionets (--) com a guions (—)"
 
@@ -3444,6 +3960,9 @@ msgstr "Matrius identitat"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Si…Aleshores…Si no"
 
@@ -3470,6 +3989,9 @@ msgstr "Ignora les paraules amb números"
 
 msgid "Illustrations"
 msgstr "Il·lustracions"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Immersiu"
@@ -3525,6 +4047,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Sagnat des de l'esquerra:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Sagnat"
 
@@ -3537,6 +4062,9 @@ msgstr "Sagnats"
 msgid "Indents and Spacing"
 msgstr "Sagnats i espaiat"
 
+msgid "Indents to Leading Spaces"
+msgstr ""
+
 msgid "Index and Tables"
 msgstr "Índex i taules"
 
@@ -3547,6 +4075,9 @@ msgid "Index {n}"
 msgstr "Índex {n}"
 
 msgid "India"
+msgstr ""
+
+msgid "Indigo"
 msgstr ""
 
 msgid "Indonesian"
@@ -3561,8 +4092,14 @@ msgstr "Inicials:"
 msgid "Ink"
 msgstr "Tinta"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Reproducció de tinta"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Tinta a forma"
@@ -3747,6 +4284,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3891,6 +4431,9 @@ msgstr ""
 msgid "Jamaica"
 msgstr ""
 
+msgid "Join Lines"
+msgstr ""
+
 msgid "Join the ArtCraft community on Discord"
 msgstr "Uniu-vos a la comunitat d'ArtCraft a Discord"
 
@@ -3911,6 +4454,12 @@ msgstr "Justificació d'una equació de visualització"
 
 msgid "Justified"
 msgstr "Justificat"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr ""
@@ -3987,6 +4536,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Operador\ngran"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Només el més gran"
 
@@ -4002,11 +4554,17 @@ msgstr "Última columna"
 msgid "Last Name"
 msgstr "Cognom"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Últim registre"
 
 msgid "Last, First; Last, First"
 msgstr "Cognom, Nom; Cognom, Nom"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Tipus de lletra per a text llatí:"
@@ -4098,6 +4656,9 @@ msgstr "Arpó cap a l'esquerra a sobre"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Numeració d'estil legal"
 
@@ -4119,6 +4680,9 @@ msgstr "Carta"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Carta   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Encapçalaments de lletra"
@@ -4154,6 +4718,12 @@ msgid "Levels:"
 msgstr "Nivells:"
 
 msgid "Licence: {licence}. Source: {source}"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
 msgstr ""
 
 msgid "Liechtenstein"
@@ -4255,17 +4825,32 @@ msgstr "Línies i caràcters"
 msgid "Lines only"
 msgstr "Només línies"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Línies per pàgina:"
 
 msgid "Lines to drop:"
 msgstr "Línies que ocupa:"
 
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
+
 msgid "Link entries to their headings"
 msgstr "Enllaça les entrades amb els encapçalaments"
 
 msgid "Link level to style:"
 msgstr "Enllaça el nivell amb l'estil:"
+
+msgid "Link Text Box"
+msgstr ""
 
 msgid "Link to Previous"
 msgstr "Enllaça amb l'anterior"
@@ -4321,6 +4906,9 @@ msgstr "Carrega els tipus de lletra instal·lats al sistema…"
 msgid "Loaded {count} system fonts."
 msgstr "S'han carregat {count} tipus de lletra del sistema."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "El vostre navegador no admet l'accés als tipus de lletra locals."
 
@@ -4338,6 +4926,9 @@ msgstr "Bloqueja la relació d'aspecte"
 
 msgid "Lock Fields"
 msgstr "Bloqueja els camps"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4359,6 +4950,9 @@ msgstr "O lògic"
 
 msgid "Logical OR with Limits"
 msgstr "O lògic amb límits"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: perquè les paraules de veritat encara són a la cafeteria."
@@ -4402,6 +4996,9 @@ msgstr "Fes de WordCraft l'aplicació predeterminada per als documents de Word�
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Fa més grans o més petits la cinta, els menús i els diàlegs. Automàtic segueix l'escalat de pantalla del sistema; 100% és un píxel de pantalla per punt. El zoom del document és independent."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr ""
 
@@ -4413,6 +5010,9 @@ msgstr "Gestiona els estils"
 
 msgid "Manage Styles…"
 msgstr "Gestiona els estils…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Partició manual de mots"
@@ -4468,6 +5068,9 @@ msgstr "Marca la\ncitació"
 msgid "Mark\nEntry"
 msgstr "Marca\nl'entrada"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4475,6 +5078,9 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
 msgstr ""
 
 msgid "Match case"
@@ -4510,6 +5116,12 @@ msgstr "Mesurat per"
 msgid "Measurement units:"
 msgstr "Unitats de mesura:"
 
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
+
 msgid "Merge cells before split"
 msgstr "Combina les cel·les abans de dividir"
 
@@ -4519,8 +5131,17 @@ msgstr "Combina el format"
 msgid "Merge Record #"
 msgstr "Núm. de registre combinat"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mesosfera"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr ""
@@ -4528,8 +5149,17 @@ msgstr ""
 msgid "Midline Dots"
 msgstr "Punts al mig de la línia"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Menys igual"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Sagnats simètrics"
@@ -4548,6 +5178,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team i els col·laboradors de WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4576,14 +5209,23 @@ msgstr "dl."
 msgid "Monaco"
 msgstr ""
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr ""
 
 msgid "Month"
 msgstr "Mes"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Més >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Més colors…"
@@ -4624,6 +5266,9 @@ msgstr ""
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Mou a l'equació"
 
@@ -4631,6 +5276,15 @@ msgid "Move or Resize"
 msgstr "Mou o canvia la mida"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4647,6 +5301,9 @@ msgstr "Salta la\ncitació"
 
 msgid "Move Selected Ink"
 msgstr "Mou la tinta seleccionada"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Mou la taula arrossegant"
@@ -4680,6 +5337,9 @@ msgstr "Llista multinivell"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteca de llistes multinivell"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Diverses pàgines"
@@ -4804,6 +5464,12 @@ msgstr "Nota al peu següent"
 msgid "Next Record"
 msgstr "Registre següent"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Secció següent"
 
@@ -4843,14 +5509,26 @@ msgstr "No hi ha cap document obert. Primer creeu o obriu un document."
 msgid "no equation at the caret"
 msgstr "no hi ha cap equació al cursor"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "No s'han trobat errors: tots els camps de combinació són a la llista de destinataris."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Sense emplenament"
 
 msgid "No fill"
 msgstr "Sense farciment"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Sense resplendor"
@@ -4863,6 +5541,9 @@ msgstr "Sense quadrícula"
 
 msgid "No header row"
 msgstr "Sense fila de capçalera"
+
+msgid "No history"
+msgstr ""
 
 msgid "No icons match your search."
 msgstr "Cap icona coincideix amb la cerca."
@@ -4882,6 +5563,15 @@ msgstr ""
 msgid "No Markup"
 msgstr "Sense marques"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "En aquesta còpia no s'han inclòs crèdits de models."
 
@@ -4900,6 +5590,9 @@ msgstr "Sense espai entre paràgrafs"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "No s'ha trobat cap impressora. Configureu una impressora del sistema o exporteu un PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "No hi ha còpies de recuperació."
 
@@ -4911,6 +5604,9 @@ msgstr "Sense escalat"
 
 msgid "No Shadow"
 msgstr "Sense ombra"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Sense vores suaus"
@@ -4996,7 +5692,16 @@ msgstr "no s'està editant cap equació"
 msgid "Not equal to"
 msgstr "No igual a"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5023,11 +5728,20 @@ msgstr "No definit: les ubicacions habituals del sistema"
 msgid "Not used by any command"
 msgstr "No l'utilitza cap ordre"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "No {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Res"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Encara no s'ha recollit res. Els elements que copieu o retalleu apareixen aquí."
@@ -5058,6 +5772,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Nombre de columnes:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5113,6 +5830,12 @@ msgstr "Files amb bandes senars"
 msgid "Odd Page"
 msgstr "Pàgina senar"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Office"
 
@@ -5155,6 +5878,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Tecles de menú antigues: Alt, {keys}. Continueu escrivint o premeu Esc per cancel·lar."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,17 +5908,32 @@ msgstr "Una pàgina"
 msgid "One-sided"
 msgstr "Una cara"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Permet només aquest tipus d'edició:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Només es poden afegir comentaris, excepte a les regions marcades com a editables."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Només per al text seleccionat"
 
 msgid "Only form fields can be filled in."
 msgstr "Només es poden emplenar els camps de formulari."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "només a la vista d'esquema"
@@ -5218,6 +5959,9 @@ msgstr "Només es poden seguir enllaços web (http, https) i de correu (mailto)"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5228,6 +5972,12 @@ msgstr "Obre primer un document"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Obre un fitxer amb el navegador propi de WordCraft quan no aparegui el diàleg de fitxers del sistema."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Text OpenDocument (*.odt)"
 
@@ -5236,6 +5986,9 @@ msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "S'està obrint el diàleg d'impressió…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "A partir d'ara obre amb WordCraft els fitxers .docx, .doc, .rtf i .odt i les plantilles de Word."
@@ -5299,6 +6052,9 @@ msgstr "Altres:"
 
 msgid "Otherwise insert:"
 msgstr "Si no, insereix:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Nivell d'esquema"
@@ -5411,6 +6167,9 @@ msgstr "Pàgina on cau un passatge amb marcador"
 msgid "Page Setup"
 msgstr "Configuració de pàgina"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Títol de la pàgina"
 
@@ -5428,6 +6187,9 @@ msgstr "Pàgina X de Y"
 
 msgid "Page {page}"
 msgstr "Pàgina {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Vores\nde pàgina"
@@ -5454,6 +6216,15 @@ msgid "Panama"
 msgstr ""
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5507,6 +6278,9 @@ msgstr "Parèntesis"
 msgid "Parentheses with Separator"
 msgstr "Parèntesis amb separador"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Diferencial parcial"
 
@@ -5543,6 +6317,9 @@ msgstr "Enganxa: mantén només el text"
 msgid "Paste: Merge Formatting"
 msgstr "Enganxa: combina el format"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Enganxa la imatge del porta-retalls."
 
@@ -5557,6 +6334,9 @@ msgstr "Plomes"
 
 msgid "People"
 msgstr "Persones"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Publicació periòdica"
@@ -5591,13 +6371,22 @@ msgstr "Pi sobre 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Trieu un grup personalitzat (Grup nou en crea un)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Trieu un camp de la llista"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5635,6 +6424,27 @@ msgstr "Imatges"
 
 msgid "Pie"
 msgstr "Circular"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Lloc d'aquest document"
@@ -5681,6 +6491,21 @@ msgstr "Codi postal"
 msgid "Power series of (1+x)ⁿ"
 msgstr "Sèrie de potències de (1+x)ⁿ"
 
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
+
 msgid "Preferred width"
 msgstr ""
 
@@ -5695,6 +6520,12 @@ msgstr "Degradats predefinits"
 
 msgid "Press a key combination"
 msgstr "Premeu una combinació de tecles"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Previsualitza els resultats"
@@ -5713,6 +6544,12 @@ msgstr "Camp anterior"
 
 msgid "Previous Record"
 msgstr "Registre anterior"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Secció anterior"
@@ -5882,6 +6719,9 @@ msgstr "Radicals"
 msgid "Raised/lowered"
 msgstr "Elevat/rebaixat"
 
+msgid "Rating of {name}"
+msgstr ""
+
 msgid "Read Aloud"
 msgstr "Llegeix en veu alta"
 
@@ -5929,6 +6769,9 @@ msgstr "Llegeix el contingut web del porta-retalls i en conserva el format."
 
 msgid "Recent documents to show:"
 msgstr "Documents recents per mostrar:"
+
+msgid "Recent file"
+msgstr ""
 
 msgid "Recently Used Fonts"
 msgstr "Tipus de lletra utilitzats recentment"
@@ -5990,6 +6833,9 @@ msgstr "Tipus de referència:"
 msgid "References"
 msgstr "Referències"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Reflex"
 
@@ -6023,11 +6869,17 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Rebutja el canvi"
 
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Relació"
 
 msgid "Relative to original picture size"
 msgstr "Relatiu a la mida original de la imatge"
+
+msgid "Release Notes"
+msgstr ""
 
 msgid "Remove Added Font"
 msgstr "Elimina el tipus de lletra afegit"
@@ -6045,6 +6897,9 @@ msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Voleu eliminar totes les pestanyes i grups personalitzats i tornar a mostrar totes les pestanyes?"
 
 msgid "Remove Extra Spaces"
+msgstr ""
+
+msgid "Remove Extra Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove field"
@@ -6071,7 +6926,13 @@ msgstr ""
 msgid "Remove Leading Spaces"
 msgstr ""
 
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove Line Breaks"
+msgstr ""
+
+msgid "Remove Link"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6107,6 +6968,12 @@ msgstr "Elimina l'espai abans de la puntuació"
 msgid "Remove Watermark"
 msgstr "Elimina la marca d'aigua"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6115,6 +6982,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Canvia el nom del document"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Torna a obrir"
@@ -6134,6 +7004,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Control de contingut de secció repetida"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Substitueix-ho tot"
 
@@ -6143,11 +7016,20 @@ msgstr "Substitueix mentre s'escriu"
 msgid "Replace Document Text"
 msgstr "Substitueix el text del document"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Substitueix el text mentre escrius"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Substitueix per:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Torna a reproduir"
@@ -6164,6 +7046,9 @@ msgstr "L'Investigador necessita un servei en línia; WordCraft manté els docum
 msgid "Reset All…"
 msgstr "Restableix-ho tot…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Restableix el format de caràcter"
 
@@ -6176,14 +7061,26 @@ msgstr ""
 msgid "Reset Graphic"
 msgstr "Restableix el gràfic"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Restableix el format de paràgraf"
 
 msgid "Reset Picture"
 msgstr "Restableix la imatge"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Restableix els consells"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Restableix a Normal"
@@ -6214,6 +7111,9 @@ msgstr "Reinicia a cada secció"
 
 msgid "Restart list after:"
 msgstr "Reinicia la llista després de:"
+
+msgid "Restart to Update"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "Restaura obre una còpia no desada. El fitxer original no canvia."
@@ -6256,6 +7156,9 @@ msgstr "Cinta"
 
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Cinta i barra d'accés ràpid:"
+
+msgid "Ribbon menu"
+msgstr ""
 
 msgid "Ribbon tabs"
 msgstr "Pestanyes de la cinta"
@@ -6335,6 +7238,9 @@ msgstr "Gira 90° a la dreta"
 msgid "Rotate with shape"
 msgstr "Gira amb la forma"
 
+msgid "rotate, turn, spin"
+msgstr ""
+
 msgid "Rounded"
 msgstr "Arrodonit"
 
@@ -6371,6 +7277,15 @@ msgstr "Currículum"
 msgid "SAMPLE"
 msgstr "MOSTRA"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sat:"
 
@@ -6379,6 +7294,9 @@ msgstr "Saturació i recoloració"
 
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Deseu una còpia en un altre format. La impressió passa per un PDF que podeu imprimir des de qualsevol visor."
+
+msgid "Save and Update"
+msgstr ""
 
 msgid "Save as Word Template…"
 msgstr "Desa com a plantilla de Word…"
@@ -6404,6 +7322,9 @@ msgstr "Desat. Desat de nou. Encara desat. Està molt desat."
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Desa una plantilla .dotx a la carpeta de plantilles. Apareix a Fitxer › Nou, a Personal."
 
+msgid "Saving your work…"
+msgstr ""
+
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "S'ha cancel·lat el desament de {name}, així que continua obert i no s'ha perdut res."
 
@@ -6421,6 +7342,9 @@ msgstr ""
 
 msgid "Scale to paper size"
 msgstr "Escala a la mida del paper"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "Dispersió"
@@ -6443,8 +7367,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Script"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Desplaça la cinta a l'esquerra"
@@ -6455,11 +7388,23 @@ msgstr "Desplaça la cinta a la dreta"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Cerca ordres"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Cerca ordres i ajuda"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search document"
 msgstr "Cerca al document"
@@ -6470,10 +7415,19 @@ msgstr "Cerca plantilles"
 msgid "Search icons"
 msgstr "Cerca icones"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Opcions de cerca"
 
+msgid "Search settings"
+msgstr ""
+
 msgid "Search:"
+msgstr ""
+
+msgid "Searching… {s}/{p}"
 msgstr ""
 
 msgid "Secant Function"
@@ -6490,6 +7444,9 @@ msgstr "Salts de secció"
 
 msgid "Section Character"
 msgstr "Caràcter de secció"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Direcció de la secció:"
@@ -6632,6 +7589,9 @@ msgstr "primer seleccioneu dues o més imatges o formes (Maj+clic)"
 msgid "Select Word"
 msgstr "Selecciona la paraula"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Selecciona els\ndestinataris"
 
@@ -6645,6 +7605,9 @@ msgid "Selection Pane"
 msgstr "Tauler de selecció"
 
 msgid "Semitransparent"
+msgstr ""
+
+msgid "Send My Words Automatically"
 msgstr ""
 
 msgid "Send the document straight to the system print dialog, or save a copy in another format below."
@@ -6685,6 +7648,9 @@ msgstr "Nom de la sèrie"
 
 msgid "Series {n}"
 msgstr "Sèrie {n}"
+
+msgid "Serif"
+msgstr ""
 
 msgid "Set As Default"
 msgstr "Estableix com a predeterminat"
@@ -6732,6 +7698,9 @@ msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6803,11 +7772,26 @@ msgstr "Mostra els documents amb els colors invertits, com Visualització › Ca
 msgid "Show every bibliography field"
 msgstr "Mostra tots els camps bibliogràfics"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Mostra només la primera línia"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Mostra a la galeria d'estils"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Mostra el número de llista"
@@ -6820,6 +7804,9 @@ msgstr "Mostra el número amb tots els nivells superiors"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Mostra les indicacions de tecles (Alt o F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Mostra el nivell"
@@ -6854,6 +7841,9 @@ msgstr "Mostra el nivell 9"
 msgid "Show Markup"
 msgstr "Mostra les marques"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Mostra les notes"
 
@@ -6869,8 +7859,17 @@ msgstr "Mostra o amaga l'estil"
 msgid "Show Quick Access Toolbar"
 msgstr "Mostra la barra d'accés ràpid"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Mostra les revisions als globus"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Mostra el format del text"
@@ -6898,6 +7897,12 @@ msgstr "Mostra la pantalla d'inici quan s'inicia WordCraft"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Mostra els consells que heu demanat no tornar a veure."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -7052,11 +8057,20 @@ msgstr "Omet el registre si"
 msgid "Skip Record If…"
 msgstr "Omet el registre si…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Inclinat cap avall"
 
 msgid "Slant Up"
 msgstr "Inclinat cap amunt"
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr ""
@@ -7064,11 +8078,17 @@ msgstr ""
 msgid "Slovenian"
 msgstr ""
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Versaletes"
 
 msgid "Small change"
 msgstr "Canvi petit"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Cometes tipogràfiques en lloc de cometes rectes"
@@ -7094,6 +8114,12 @@ msgstr "Vores suaus"
 msgid "Soft Glow"
 msgstr "Resplendor suau"
 
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
+
 msgid "Solid Accent"
 msgstr "Èmfasi sòlid"
 
@@ -7101,6 +8127,9 @@ msgid "Solid fill"
 msgstr "Emplenament sòlid"
 
 msgid "Solid line"
+msgstr ""
+
+msgid "Some preferences were reset"
 msgstr ""
 
 msgid "Sometimes"
@@ -7153,6 +8182,12 @@ msgstr "Espai abans: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Espaiat (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr ""
@@ -7208,6 +8243,9 @@ msgstr "Acumulador"
 msgid "Split Cells"
 msgstr "Divideix les cel·les"
 
+msgid "Split Lines into Paragraphs"
+msgstr ""
+
 msgid "Split Table"
 msgstr "Divideix la taula"
 
@@ -7259,6 +8297,9 @@ msgstr "Inici"
 msgid "State"
 msgstr "Estat/província"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7269,6 +8310,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7316,6 +8360,9 @@ msgstr "Estructures"
 msgid "Studio cover"
 msgstr "Coberta d'estudi"
 
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr "Manual de l'estudi (mostra)"
 
@@ -7355,11 +8402,17 @@ msgstr "Estils:"
 msgid "Subentry:"
 msgstr "Subentrada:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Envia el treball d'impressió"
 
 msgid "Submitting print job…"
 msgstr "S'està enviant el treball d'impressió…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Subíndex i superíndex"
@@ -7376,8 +8429,17 @@ msgstr "Èmfasi subtil"
 msgid "Subtle Reference"
 msgstr "Referència subtil"
 
+msgid "Success"
+msgstr ""
+
+msgid "Suggest My Words"
+msgstr ""
+
 msgid "Suggested"
 msgstr "Suggerit"
+
+msgid "Suggested Words"
+msgstr ""
 
 msgid "Suggestions"
 msgstr ""
@@ -7432,6 +8494,9 @@ msgstr ""
 
 msgid "Swap footnotes and endnotes"
 msgstr "Intercanvia les notes al peu i les notes finals"
+
+msgid "swatch, palette"
+msgstr ""
 
 msgid "Swedish"
 msgstr "Suec"
@@ -7533,6 +8598,9 @@ msgstr "Propietats de la taula"
 msgid "Table Properties…"
 msgstr "Propietats de la taula…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Alçada de fila de la taula"
 
@@ -7541,6 +8609,9 @@ msgstr "Mida de la taula"
 
 msgid "Table Style Options"
 msgstr "Opcions d'estil de taula"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Estils de taula"
@@ -7591,6 +8662,9 @@ msgid "Technology"
 msgstr "Tecnologia"
 
 msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Telugu"
 msgstr ""
 
 msgid "Template"
@@ -7680,6 +8754,12 @@ msgstr ""
 msgid "Text Wrapping"
 msgstr "Ajust del text"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Quadre\nde text"
 
@@ -7696,6 +8776,9 @@ msgid "That password isn't right. Check it (passwords are case-sensitive) and tr
 msgstr "La contrasenya no és correcta. Comproveu-la (les contrasenyes distingeixen majúscules i minúscules) i torneu-ho a provar."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7731,6 +8814,18 @@ msgstr "El document es desarà amb contrasenya. Deseu-lo per protegir-lo."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "El document que editeu conserva els noms i les dates; només el fitxer desat els omet."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Els marges no caben en una pàgina d'aquesta mida; primer feu els marges més petits."
 
@@ -7739,6 +8834,9 @@ msgstr "La mesura ha d'estar entre {min} i {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "L'estil nou pren el format del paràgraf actual."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr ""
@@ -7761,7 +8859,16 @@ msgstr "La contrasenya és opcional; sense ella, qualsevol pot aturar la protecc
 msgid "The password is removed. Save the document to keep the change."
 msgstr "S'ha eliminat la contrasenya. Deseu el document per conservar el canvi."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7791,8 +8898,20 @@ msgstr "El diàleg de fitxers del sistema no està disponible, així que WordCra
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "El text al punt d'inserció està marcat com a No revisis l'ortografia ni la gramàtica."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "L'hora d'ara"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7842,6 +8961,12 @@ msgstr "Aquestes marques es mostren fins i tot quan Mostra/amaga ¶ està desact
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Aquests camps de combinació no són a la llista de destinataris:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Aquesta configuració s'utilitzarà per als documents nous."
 
@@ -7884,11 +9009,17 @@ msgstr ""
 msgid "This field has no options."
 msgstr "Aquest camp no té opcions."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "No es pot llegir aquesta carpeta: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Aquest tipus de lletra no té caràcters per mostrar."
+
+msgid "This is not a valid regular expression"
+msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "aquest element ja és al nivell superior"
@@ -7917,6 +9048,9 @@ msgstr "aquest SmartArt es va fer amb un altre programa: WordCraft el mostra per
 msgid "this text box is already linked: break the link first"
 msgstr "aquest quadre de text ja està enllaçat: primer trenqueu l'enllaç"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Tres"
 
@@ -7928,6 +9062,9 @@ msgstr "Ajustat"
 
 msgid "Tilde"
 msgstr "Titlla"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Consell"
@@ -7984,6 +9121,9 @@ msgstr "A dalt i a baix"
 msgid "Top Border"
 msgstr "Vora superior"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Cel·la superior esquerra"
 
@@ -7996,6 +9136,9 @@ msgstr "Part superior de la pàgina"
 msgid "Top of the Document"
 msgstr "Inici del document"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Cel·la superior dreta"
 
@@ -8003,6 +9146,9 @@ msgid "Total Row"
 msgstr "Fila de total"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8061,6 +9207,9 @@ msgstr "Integral triple amb límits"
 
 msgid "Triple Integral with Stacked Limits"
 msgstr "Integral triple amb límits apilats"
+
+msgid "TrueType"
+msgstr ""
 
 msgid "Trust Center"
 msgstr "Centre de confiança"
@@ -8212,6 +9361,12 @@ msgstr "Unió amb límits de subíndex i superíndex"
 msgid "Unions and Intersections"
 msgstr "Unions i interseccions"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr ""
 
@@ -8223,6 +9378,9 @@ msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr ""
 
+msgid "Unlink Citations"
+msgstr ""
+
 msgid "Unlink Fields"
 msgstr "Desvincula els camps"
 
@@ -8232,13 +9390,34 @@ msgstr "Desvincula\nles citacions"
 msgid "Unlock Fields"
 msgstr "Desbloqueja els camps"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Punts en diagonal cap amunt"
 
 msgid "Up one level"
 msgstr "Un nivell amunt"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8249,6 +9428,9 @@ msgstr "Actualitza els camps abans d'imprimir"
 
 msgid "Update Index"
 msgstr "Actualitza l'índex"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Actualitza l'estil perquè coincideixi amb la selecció"
@@ -8271,6 +9453,9 @@ msgstr "Actualitza perquè coincideixi amb la selecció"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "URGENT"
 
@@ -8278,6 +9463,9 @@ msgid "URL"
 msgstr "URL"
 
 msgid "Uruguay"
+msgstr ""
+
+msgid "US Business Card"
 msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
@@ -8319,6 +9507,9 @@ msgstr "Nom d'usuari:"
 msgid "User templates:"
 msgstr "Plantilles d'usuari:"
 
+msgid "Variable"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vector A"
 
@@ -8345,6 +9536,9 @@ msgstr "Barres verticals"
 
 msgid "Vertical Dots"
 msgstr "Punts verticals"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr ""
@@ -8376,6 +9570,9 @@ msgstr ""
 msgid "Views"
 msgstr "Visualitzacions"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Efectes visuals"
 
@@ -8402,6 +9599,9 @@ msgstr "S'està esperant que acabi el desament…"
 
 msgid "Waiting for Zotero…"
 msgstr "S'està esperant Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Degradat càlid amb contorn"
@@ -8433,6 +9633,9 @@ msgstr ""
 msgid "West"
 msgstr "Oest"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Quan es va crear aquest document"
 
@@ -8441,6 +9644,9 @@ msgstr "Quan es va imprimir aquest document per última vegada"
 
 msgid "When this document was most recently saved"
 msgstr "Quan es va desar aquest document per última vegada"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Espai en blanc"
@@ -8462,6 +9668,9 @@ msgstr "Tota la taula"
 
 msgid "Whole words"
 msgstr "Paraules senceres"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Ample"
@@ -8529,6 +9738,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Només paraules"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Ajusta el text"
 
@@ -8549,6 +9761,9 @@ msgstr "Bloqueig d'escriptor? A mi em va bé mirar el cursor. Fa anys que em fa 
 
 msgid "x bar"
 msgstr "x amb barra"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Any"
@@ -8586,6 +9801,9 @@ msgstr "El sistema té els efectes d'animació activats."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8601,6 +9819,24 @@ msgstr "{added}; no s'han pogut llegir {count}: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} omesos (límit {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8610,8 +9846,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Taula de {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} col·laboradors · {commits} confirmacions"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} elements ressaltats"
@@ -8621,6 +9863,27 @@ msgstr "S'imprimiran {count} de {total} pàgines"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Es combinaran {count} de {total} destinataris."
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8657,6 +9920,12 @@ msgstr "{key}+clic per seguir l'enllaç"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr ""
@@ -8697,32 +9966,107 @@ msgstr "{name}   {height} × {width} polz."
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} ja existeix. Torneu a triar Desa per substituir-lo."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} està protegit amb contrasenya."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Opcions de {name}"
+
+msgid "{name} vertical"
+msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "No s'ha trobat {name}."
 
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
+
 msgid "{n} entries marked."
 msgstr "{n} entrades marcades."
 
+msgid "{n} ft"
+msgstr ""
+
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} línies"
 
+msgid "{n} lpcm"
+msgstr ""
+
+msgid "{n} lpi"
+msgstr ""
+
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
+msgstr ""
+
+msgid "{n} mm"
+msgstr ""
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
+msgid "{n} ppcm"
+msgstr ""
+
+msgid "{n} ppi"
 msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} px"
+msgstr ""
+
+msgid "{n} yd"
+msgstr ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
@@ -8736,10 +10080,25 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} de {words} paraules"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8760,8 +10119,17 @@ msgstr "{words} paraules! Llançaria confeti, però després l'hauria d'escombra
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} paraules. Són {words} més de les que he escrit jo avui."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "«{text}» ({row}, {series}) no és un número."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Cap"
