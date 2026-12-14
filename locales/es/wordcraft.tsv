@@ -2535,3 +2535,604 @@ preview	Title	Título
 @msg	a diagram holds at most {MAX_ITEMS} items	un diagrama admite como máximo {MAX_ITEMS} elementos
 @msg	unknown decorative text style `{id}`	estilo de texto decorativo desconocido `{id}`
 	select a shape or decorative text first	selecciona primero una forma o texto decorativo
+# Rows the interface report listed as missing (Preview 5 testing).
+	+Bin	+Bin
+	+LOC	+LOC
+	0 picks a free port; AI apps find it by themselves	0 elige un puerto libre; las aplicaciones de IA lo encuentran solas
+	1.5 lines	1,5 líneas
+	3D Models	Modelos 3D
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} líneas (Δ {delta}), +{binAdded} / −{binDeleted} recursos binarios, {first} – {last}
+	A ( needs a closing )	Un ( necesita un ) de cierre
+	A ) has no ( before it	Hay un ) sin ( antes
+	A [ needs a closing ]	Un [ necesita un ] de cierre
+	A \\ must be followed by a character it can escape	Una \\ debe ir seguida de un carácter que se pueda escapar
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Un archivo de diccionario de palabras personalizadas (.dic o texto sin formato) que se usa junto con el diccionario principal. Si está vacío, se usa custom-dictionary.txt.
+	A group name must be a word, used once	El nombre de un grupo debe ser una palabra y usarse una sola vez
+	A number between {low} and {high} is required. Closest value inserted.	Se requiere un número entre {low} y {high}. Se ha insertado el valor más cercano.
+	A range of a [ ] class must go up, as in [a-z]	Un intervalo de una clase [ ] debe ser ascendente, como en [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Un recuento de repetición es un número, un número y una coma, o dos números con el primero no mayor que el segundo
+	A value between {low} and {high} is required. Closest value inserted.	Se requiere un valor entre {low} y {high}. Se ha insertado el valor más cercano.
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Aplicaciones de IA como Claude pueden abrir, editar y guardar documentos en esta ventana mientras esté activado ArtCraft Launcher › Configuración › Agentes de IA › Permitir que los agentes de IA usen las aplicaciones de Craft. Solo pueden conectarse programas de este equipo.
+	About {app}	Acerca de {app}
+	Above/below	Encima/debajo
+	Accept and Move to Next	Aceptar y pasar a la siguiente
+	Accessibility findings	Resultados de accesibilidad
+	Add Blank Paragraphs Between	Agregar párrafos en blanco entre
+	Add Note	Agregar nota
+	Add/Edit Bibliography	Agregar o editar bibliografía
+	Add/Edit Citation	Agregar o editar cita
+	Advanced Properties…	Propiedades avanzadas…
+	After	Después
+	After text	Después del texto
+	Agents can connect on 127.0.0.1:{port}.	Los agentes pueden conectarse en 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Los agentes no pueden conectarse: Permitir control de agentes está desactivado en el archivo de preferencias.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	Los agentes no pueden conectarse: el puerto de control {port} está fuera del intervalo de 0 a 65535.
+	Agents can't connect: the token file could not be written: {error}	Los agentes no pueden conectarse: no se pudo escribir el archivo de token: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	Los agentes no pueden conectarse: {app} no tiene carpeta de configuración (no hay carpeta de usuario).
+	All Classes	Todas las clases
+	All Scripts	Todas las escrituras
+	All done. We made {n} replacements.	Listo. Se hicieron {n} reemplazos.
+	All releases are listed at	Todas las versiones están en
+	Allow Agent Control	Permitir control de agentes
+	An integer between {low} and {high} is required. Closest value inserted.	Se requiere un entero entre {low} y {high}. Se ha insertado el valor más cercano.
+	An opening brace needs a closing brace	Una llave de apertura necesita una de cierre
+	An opening bracket needs a closing bracket	Un corchete de apertura necesita uno de cierre
+	Any Kind	Cualquier tipo
+	Any Number of Characters	Cualquier número de caracteres
+	Any Single Character	Cualquier carácter
+	Around	Alrededor
+	Ask to open {app}	Preguntar para abrir {app}
+	At	En
+	Auto-Collapse Iconic Panels	Contraer automáticamente los paneles de iconos
+	B4 (JIS)	B4 (JIS)
+	B5 (JIS)	B5 (JIS)
+	Back	Atrás
+	Back-references (\\1) work in Replace with, not in Find what	Las referencias inversas (\\1) funcionan en Reemplazar con, no en Buscar
+	Back-references and look-around are not supported	No se admiten las referencias inversas ni las aserciones de contexto
+	Before	Antes
+	Before text	Antes del texto
+	Bengali	Bengalí
+	Blackletter	Gótica
+	Block Authors	Bloquear autores
+	Bookmark:	Marcador:
+	Bookmarks	Marcadores
+	Borders:	Bordes:
+	Bottom left	Abajo a la izquierda
+	Bottom right	Abajo a la derecha
+	By	Por
+	Cannot auto-update this installation type. Please download manually.	No se puede actualizar automáticamente este tipo de instalación. Descárguela manualmente.
+	Caps Only	Solo mayúsculas
+	Case	Mayúsculas y minúsculas
+	Case-sensitive	Distinguir mayúsculas y minúsculas
+	Centimetres	Centímetros
+	Centre	Centro
+	Change view	Cambiar vista
+	Characters per line	Caracteres por línea
+	Chart data	Datos del gráfico
+	Chart types	Tipos de gráfico
+	Check Again	Comprobar de nuevo
+	Check Now	Comprobar ahora
+	Check for\nUpdates…	Buscar\nactualizaciones…
+	Checking for updates…	Buscando actualizaciones…
+	Choose a workspace	Elegir un espacio de trabajo
+	Citation Provider	Proveedor de citas
+	Clear Highlighting	Borrar resaltado
+	Clear Similar Fonts	Borrar fuentes similares
+	Clear search	Borrar búsqueda
+	Click to sort.	Haga clic para ordenar.
+	Clipped to the layer below	Recortado a la capa inferior
+	Close\nOutline View	Cerrar\nvista Esquema
+	Close Document	Cerrar documento
+	Close panel window	Cerrar ventana del panel
+	Close {name}	Cerrar {name}
+	Close {tab}	Cerrar {tab}
+	Collapse (Alt-click: all groups)	Contraer (Alt+clic: todos los grupos)
+	Collapse Class and Tag List	Contraer lista de clases y etiquetas
+	Collapse column to icons	Contraer la columna a iconos
+	Collapse the Ribbon	Contraer la cinta de opciones
+	Collapse to Icons	Contraer a iconos
+	Collapse {row}	Contraer {row}
+	Content controls	Controles de contenido
+	Context Menu	Menú contextual
+	Control Port	Puerto de control
+	Convert Indents to Spaces	Convertir sangrías en espacios
+	Convert Line Breaks to Paragraphs	Convertir saltos de línea en párrafos
+	Convert Spaces to Indentation	Convertir espacios en sangría
+	Corporate Author	Autor corporativo
+	Couldn't listen on 127.0.0.1:{port}: {error}	No se pudo escuchar en 127.0.0.1:{port}: {error}
+	Couldn't publish the agent connection: {error}	No se pudo publicar la conexión del agente: {error}
+	Couldn't save preferences: {error}. Retrying…	No se pudieron guardar las preferencias: {error}. Reintentando…
+	Counts go up to {max}	Los recuentos llegan hasta {max}
+	Create New Document from Current State	Crear un documento nuevo desde el estado actual
+	Create New Snapshot	Crear instantánea nueva
+	Created	Creado
+	Cross-reference text:	Texto de la referencia cruzada:
+	Decorative	Decorativa
+	Default font	Fuente predeterminada
+	Degrees	Grados
+	Delete Blank Paragraphs	Eliminar párrafos en blanco
+	Delete Blank Paragraphs in the Whole Document	Eliminar párrafos en blanco en todo el documento
+	Delete Current State	Eliminar el estado actual
+	Delete Previous Sentence	Eliminar la frase anterior
+	Density:	Densidad:
+	Devanagari	Devanagari
+	Dictionary file:	Archivo de diccionario:
+	Document Fonts	Fuentes del documento
+	Document Preferences	Preferencias del documento
+	Document Setup	Configuración del documento
+	Document Tabs	Pestañas de documentos
+	Document background	Fondo del documento
+	Document fitted to 1 page (font: -2.0 pt, spacing: 88%).	Documento ajustado a 1 página (fuente: −2,0 pt, espaciado: 88 %).
+	Don't Replace	No reemplazar
+	Don't show again	No volver a mostrar
+	Don't show this again	No volver a mostrar este mensaje
+	Drag its edge to resize it.	Arrastre su borde para cambiar el tamaño.
+	Drag to move the column.	Arrastre para mover la columna.
+	E-mail Address	Dirección de correo electrónico
+	E-mail address:	Dirección de correo electrónico:
+	East Asian	Asia oriental
+	Edit Hyperlink	Modificar hipervínculo
+	Emphasis Mark	Marca de énfasis
+	End	Fin
+	Endnote Mark	Marca de nota al final
+	Equation frame	Marco de ecuación
+	Error Reports	Informes de errores
+	Error! Bookmark not defined.	¡Error! Marcador no definido.
+	Error! Reference source not found.	¡Error! No se encuentra el origen de la referencia.
+	Escape	Esc
+	Executive	Ejecutivo
+	Exit Focus	Salir del modo de concentración
+	Exit Focus (Esc)	Salir del modo de concentración (Esc)
+	Expand (Alt-click: all groups)	Expandir (Alt+clic: todos los grupos)
+	Expand Panels	Expandir paneles
+	Expand column	Expandir la columna
+	Expand {row}	Expandir {row}
+	Facing Pages	Páginas opuestas
+	Favorite {row}	Favorito {row}
+	Feet	Pies
+	Feet & Inches	Pies y pulgadas
+	Figures	Cifras
+	Files you open show here.	Los archivos que abra aparecerán aquí.
+	Filter by class	Filtrar por clase
+	Find options	Opciones de búsqueda
+	Find text	Buscar texto
+	Find whole words only	Buscar solo palabras completas
+	Find “{text}” in the document	Buscar «{text}» en el documento
+	Fit\nOne Page	Ajustar\nuna página
+	Fit One Page	Ajustar a una página
+	Flat OpenDocument Text (*.fodt)	Texto OpenDocument plano (*.fodt)
+	Float	Flotante
+	Folder agents can open from	Carpeta desde la que los agentes pueden abrir
+	Folder agents can save to	Carpeta en la que los agentes pueden guardar
+	Folder unavailable	Carpeta no disponible
+	Font Preview Size	Tamaño de la vista previa de fuentes
+	Font Technology	Tecnología de fuente
+	Font information is loading.	Se está cargando la información de la fuente.
+	Font preview: {family}	Vista previa de la fuente: {family}
+	Footer Margin	Margen del pie de página
+	Footnote Mark	Marca de nota al pie
+	For which item:	Para qué elemento:
+	Fuchsia	Fucsia
+	Get Add-ins	Obtener complementos
+	Get the Missing Fonts	Obtener las fuentes que faltan
+	GitHub's request limit was reached. Try again later.	Se alcanzó el límite de solicitudes de GitHub. Inténtelo de nuevo más tarde.
+	Grid Table 4 – Blue	Tabla con cuadrícula 4 – Azul
+	Grid Table 4 – Green	Tabla con cuadrícula 4 – Verde
+	Grid Table 4 – Orange	Tabla con cuadrícula 4 – Naranja
+	Grid Table 4 – Purple	Tabla con cuadrícula 4 – Morado
+	Gujarati	Guyaratí
+	Gurmukhi	Gurmukhi
+	Gutter	Medianil
+	Ha	Ha
+	Handwritten	Manuscrita
+	Hanging	Francesa
+	Hardness:	Dureza:
+	Header Margin	Margen del encabezado
+	Heading	Título
+	Heading text	Texto del título
+	Heavy	Pesada
+	Hex color	Color hexadecimal
+	Hide Font Classes	Ocultar clases de fuentes
+	Hide bar	Ocultar barra
+	Hide styles	Ocultar estilos
+	Highlight All	Resaltar todo
+	Highlight click	Resaltar al hacer clic
+	History Brush Source	Origen del pincel de historial
+	Hold {chord}	Mantenga {chord}
+	Horizontal guide	Guía horizontal
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Los archivos .aff y .dic de Hunspell de esta carpeta (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) se usan antes que los del sistema.\nUn paquete de idioma instalado se usa después de esta carpeta.
+	Hyphens	Guiones
+	If you have the font file, add it with Add Font… at the end of this list.	Si tiene el archivo de la fuente, agréguelo con Agregar fuente… al final de esta lista.
+	Ignore Once	Omitir una vez
+	Indent Leading Spaces	Sangrar espacios iniciales
+	Indent from left	Sangría desde la izquierda
+	Indents to Leading Spaces	Sangrías en espacios iniciales
+	Indigo	Índigo
+	Ink Equation	Ecuación manuscrita
+	Ink to Math	Escritura a mano a ecuación
+	Insert Blank Paragraphs Between	Insertar párrafos en blanco entre
+	Insert reference to:	Insertar referencia a:
+	Install Language Pack	Instalar paquete de idioma
+	Installed	Instalado
+	Installing…	Instalando…
+	Inverse	Invertido
+	Item Color	Color del elemento
+	Join Lines	Unir líneas
+	Journal article	Artículo de revista
+	Justify low	Justificar abajo
+	Kannada	Canarés
+	Language Packs	Paquetes de idioma
+	Language data	Datos de idioma
+	Language packs aren't available in the browser	Los paquetes de idioma no están disponibles en el navegador
+	Language packs need the font store folder, and there is none on this computer.	Los paquetes de idioma necesitan la carpeta de fuentes, y este equipo no tiene ninguna.
+	Larger Thumbnails	Miniaturas más grandes
+	Last Opened	Último abierto
+	Latin	Latina
+	Legal - Half	Legal - Mitad
+	Letter - Half	Carta - Mitad
+	License	Licencia
+	Licenses	Licencias
+	Lines per page	Líneas por página
+	Lines/Centimetre	Líneas/centímetro
+	Lines/Inch	Líneas/pulgada
+	Lining	Alineadas
+	Link Text Box	Vincular cuadro de texto
+	List Table 3 – Blue	Tabla de lista 3 – Azul
+	List Table 3 – Green	Tabla de lista 3 – Verde
+	List Table 3 – Orange	Tabla de lista 3 – Naranja
+	List Table 3 – Purple	Tabla de lista 3 – Morado
+	Loading fonts…	Cargando fuentes…
+	Lock {row}	Bloquear {row}
+	Looking for files…	Buscando archivos…
+	Macro name:	Nombre de la macro:
+	Malayalam	Malayalam
+	Managed by the launch options (--control).	Administrado por las opciones de inicio (--control).
+	Markdown	Markdown
+	Markdown Source	Código Markdown
+	Markdown Source Text	Texto de código Markdown
+	Menu	Menú
+	Menu bar	Barra de menús
+	Merge to New Document	Combinar en un documento nuevo
+	Merge to Printer	Combinar en la impresora
+	Metres	Metros
+	Millimetres	Milímetros
+	Milliseconds	Milisegundos
+	Minutes	Minutos
+	Missing Fonts	Fuentes que faltan
+	Mixed	Mixto
+	Monospace	Monoespaciada
+	More ({row})	Más ({row})
+	More actions	Más acciones
+	More options	Más opciones
+	Mouse wheel scroll speed:	Velocidad de desplazamiento de la rueda del ratón:
+	Move Panel To	Mover panel a
+	Move bar	Mover barra
+	Move panel column	Mover columna de paneles
+	Move panel window	Mover ventana del panel
+	Move tab group	Mover grupo de pestañas
+	Multiple	Múltiple
+	Navigation views	Vistas de navegación
+	Next Screen	Pantalla siguiente
+	Next row	Fila siguiente
+	No errors	Sin errores
+	No favorite fonts yet: click the star beside a font to add it.	Aún no hay fuentes favoritas: haga clic en la estrella junto a una fuente para agregarla.
+	No files	Sin archivos
+	No findings	Sin resultados
+	No history	Sin historial
+	No matches	Sin coincidencias
+	No matches found.	No se encontraron coincidencias.
+	No matching settings	No hay opciones que coincidan
+	No properties	Sin propiedades
+	No similar fonts: the current font doesn't say what it looks like.	No hay fuentes similares: la fuente actual no indica cómo es.
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Ninguna de las fuentes que faltan en este documento se puede descargar gratis desde su editor.
+	Not in Dictionary	No está en el diccionario
+	Not installed	No instalado
+	Note	Nota
+	Nothing before the repeat (*, +, ? or a count)	No hay nada antes de la repetición (*, +, ? o un recuento)
+	Nothing of this type in the document.	No hay nada de este tipo en el documento.
+	Number of Pages	Número de páginas
+	Number of columns	Número de columnas
+	Number of rows	Número de filas
+	Object frame	Marco de objeto
+	Odia	Odia
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Desactivado: active los agentes de IA en ArtCraft Launcher › Configuración › Agentes de IA.
+	Oldstyle	Estilo antiguo
+	Online Pictures	Imágenes en línea
+	Online Video	Vídeo en línea
+	Open path	Abrir ruta
+	Open {app}	Abrir {app}
+	OpenDocument Text Template (*.ott)	Plantilla de texto OpenDocument (*.ott)
+	Opening {name}…	Abriendo {name}…
+	Order	Orden
+	Outline edges	Bordes del contorno
+	Own name and code	Nombre y código propios
+	Page color	Color de página
+	Page number	Número de página
+	Page text	Texto de la página
+	Page {page} of {count}	Página {page} de {count}
+	Pane options	Opciones del panel
+	Panel Menu	Menú del panel
+	Paper size	Tamaño del papel
+	Paragraph\nTools	Herramientas\nde párrafo
+	Paragraph Tools	Herramientas de párrafo
+	Part of	Parte de
+	Paste as Nested Table	Pegar como tabla anidada
+	Pasteboard	Mesa de trabajo
+	Per Inch	Por pulgada
+	Pick a date	Elegir una fecha
+	Pick a template on the desktop app	Elija una plantilla en la aplicación de escritorio
+	Pick by	Elegir por
+	Pin Folder…	Anclar carpeta…
+	Pin bar position	Posición de la barra anclada
+	Pin the folders you open often.	Ancle las carpetas que abre con frecuencia.
+	Pinned Folders	Carpetas ancladas
+	Pinned folder	Carpeta anclada
+	Pixels/Centimetre	Píxeles/centímetro
+	Pixels/Inch	Píxeles/pulgada
+	Preferences can't be saved	No se pueden guardar las preferencias
+	Preferences saved	Preferencias guardadas
+	Preferences were reset; the unreadable file was kept as {path}.	Se restablecieron las preferencias; el archivo ilegible se conservó como {path}.
+	Preferences won't be saved: {reason}	No se guardarán las preferencias: {reason}
+	Preferred width	Ancho preferido
+	Prev	Ant.
+	Preview failed	Error en la vista previa
+	Previous Screen	Pantalla anterior
+	Previous row	Fila anterior
+	Provider	Proveedor
+	Rating of {name}	Valoración de {name}
+	Reading Page Color	Color de la página de lectura
+	Recent file	Archivo reciente
+	Record	Registro
+	Records	Registros
+	Record…	Registro…
+	Reference type:	Tipo de referencia:
+	Reject and Move to Next	Rechazar y pasar a la siguiente
+	Release Notes	Notas de la versión
+	Remove Extra Spaces	Quitar espacios adicionales
+	Remove Extra Spaces in the Whole Document	Quitar espacios adicionales en todo el documento
+	Remove Language Pack	Quitar paquete de idioma
+	Remove Leading Spaces	Quitar espacios iniciales
+	Remove Leading Spaces in the Whole Document	Quitar espacios iniciales en todo el documento
+	Remove Line Breaks	Quitar saltos de línea
+	Remove Link	Quitar vínculo
+	Remove {name} from Recent	Quitar {name} de recientes
+	Rendering…	Representando…
+	Replace & Find	Reemplazar y buscar
+	Replace Fonts	Reemplazar fuentes
+	Replace With	Reemplazar con
+	Replace…	Reemplazar…
+	Reset Interface Size	Restablecer el tamaño de la interfaz
+	Reset Section	Restablecer sección
+	Reset bar position	Restablecer posición de la barra
+	Reset to default	Restablecer valor predeterminado
+	Reset to default: {value}	Restablecer valor predeterminado: {value}
+	Restart to Update	Reiniciar para actualizar
+	Ribbon menu	Menú de la cinta de opciones
+	Row height is	La altura de fila es
+	Run	Ejecutar
+	Sample	Muestra
+	Sample Text	Texto de muestra
+	Sans Serif	Sin serifa
+	Save and Update	Guardar y actualizar
+	Saving your work…	Guardando su trabajo…
+	Scale Font Sizes	Escalar tamaños de fuente
+	Screen Paper Color	Color del papel en pantalla
+	Screen Text Smoothing	Suavizado del texto en pantalla
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Solo en pantalla. Los fondos de los documentos, la impresión y las exportaciones conservan sus colores. La página oscura y los colores explícitos del modo de lectura tienen prioridad.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Solo en pantalla. El suavizado de subpíxeles afina los bordes del texto de la página en horizontal, con un tenue color en ellos, y tarda más en dibujarse. La impresión y las exportaciones no cambian.
+	Screen paper color:	Color del papel en pantalla:
+	Screen text smoothing:	Suavizado del texto en pantalla:
+	ScreenTip:	Información en pantalla:
+	Screenshot	Captura de pantalla
+	Scroll bars	Barras de desplazamiento
+	Scrolling	Desplazamiento
+	Seafoam	Verde mar
+	Search and select fonts	Buscar y seleccionar fuentes
+	Search commands	Buscar comandos
+	Search commands, tools and panels…	Buscar comandos, herramientas y paneles…
+	Search menus	Buscar en los menús
+	Search settings	Buscar opciones
+	Searching… {s}/{p}	Buscando… {s}/{p}
+	Section direction	Dirección de la sección
+	Select Canvas Member	Seleccionar miembro del lienzo
+	Select a place in this document:	Seleccione un lugar de este documento:
+	Select a shape, text box or drawing canvas to format it.	Seleccione una forma, un cuadro de texto o un lienzo de dibujo para darle formato.
+	Select {name}	Seleccionar {name}
+	Send My Words Automatically	Enviar mis palabras automáticamente
+	Separate Paragraphs	Separar párrafos
+	Separate text with	Separar el texto con
+	Sepia	Sepia
+	Serif	Con serifa
+	Set the colors in the Text Pane to use custom colors.	Establezca los colores en el panel de texto para usar colores personalizados.
+	Set {row} as History Brush Source	Establecer {row} como origen del pincel de historial
+	Shape color	Color de la forma
+	Show Font Classes	Mostrar clases de fuentes
+	Show Variable Fonts	Mostrar fuentes variables
+	Show favorite fonts	Mostrar fuentes favoritas
+	Show fonts similar to {row}	Mostrar fuentes similares a {row}
+	Show in one column	Mostrar en una columna
+	Show in two columns	Mostrar en dos columnas
+	Show less	Mostrar menos
+	Show more	Mostrar más
+	Show replace	Mostrar reemplazar
+	Show similar fonts	Mostrar fuentes similares
+	Show styles	Mostrar estilos
+	Show variable fonts	Mostrar fuentes variables
+	Skip Tour	Omitir el recorrido
+	Slab Serif	Serifa de losa
+	Slider	Control deslizante
+	Slow	Lenta
+	Smaller Thumbnails	Miniaturas más pequeñas
+	Soft gray	Gris suave
+	Soft green	Verde suave
+	Some preferences were reset	Se restablecieron algunas preferencias
+	Spacing after	Espaciado posterior
+	Spacing before	Espaciado anterior
+	Spanish (Latin America)	Español (Latinoamérica)
+	Spanish (Uruguay)	Español (Uruguay)
+	Specify height	Especificar alto
+	Split Lines into Paragraphs	Dividir líneas en párrafos
+	Statement	Declaración
+	Status bar	Barra de estado
+	Status bar count:	Recuento de la barra de estado:
+	Status count	Recuento de estado
+	Still rendering…	Aún se está representando…
+	Strict Export Report	Informe de exportación estricta
+	Studio handbook	Manual del estudio
+	Style Color	Color del estilo
+	Style Sets	Conjuntos de estilos
+	Styles Pane Position	Posición del panel de estilos
+	Subject:	Asunto:
+	Subpixel (LCD)	Subpíxel (LCD)
+	Success	Correcto
+	Suggest My Words	Sugerir mis palabras
+	Suggested Words	Palabras sugeridas
+	Suggestions	Sugerencias
+	Table Row Border	Borde de fila de tabla
+	Table direction	Dirección de la tabla
+	Table style preview	Vista previa del estilo de tabla
+	Task Panes	Paneles de tareas
+	Tell me when a document's missing fonts can be downloaded	Avisarme cuando se puedan descargar las fuentes que faltan en un documento
+	Telugu	Telugu
+	Text Size	Tamaño del texto
+	Text box frame	Marco del cuadro de texto
+	Text cursor	Cursor de texto
+	Text wrapping	Ajuste de texto
+	The Find what text is longer than {max} characters	El texto de Buscar tiene más de {max} caracteres
+	The app	La aplicación
+	The expression is too big	La expresión es demasiado grande
+	The file is missing	Falta el archivo
+	The font list is ready.	La lista de fuentes está lista.
+	The newest {shown} of {total}	Los {shown} más recientes de {total}
+	The picture could not be made	No se pudo crear la imagen
+	The picture could not be read	No se pudo leer la imagen
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	El archivo de preferencias tenía valores que {app} no puede leer en {paths}. Esas opciones han vuelto a sus valores predeterminados; el resto de sus preferencias se cargó.
+	The thumbnail could not be made	No se pudo crear la miniatura
+	The update check failed.	Error al buscar actualizaciones.
+	The update could not be installed: {reason}	No se pudo instalar la actualización: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	La actualización está instalada. Cierre {app} para terminar; se reiniciará solo.
+	There are no macros yet. Record one to add it here.	Aún no hay macros. Grabe una para agregarla aquí.
+	These settings aren't available yet.	Estas opciones aún no están disponibles.
+	These settings can't be applied yet.	Estas opciones aún no se pueden aplicar.
+	This flag is not supported	Este indicador no se admite
+	This is not a valid regular expression	No es una expresión regular válida
+	This wildcard pattern can't be searched for	No se puede buscar este patrón con comodines
+	Times	Times
+	Top left	Arriba a la izquierda
+	Top of the Document	Principio del documento
+	Top right	Arriba a la derecha
+	TrueType	TrueType
+	Type a size in any unit, such as 3 cm or 300 px.	Escriba un tamaño en cualquier unidad, como 3 cm o 300 px.
+	US Business Card	Tarjeta de visita (EE. UU.)
+	Unit	Unidad
+	Unlink Citations	Desvincular citas
+	Unpin	Desanclar
+	Unpin {name}	Desanclar {name}
+	Unreadable	Ilegible
+	Update and Restart	Actualizar y reiniciar
+	Update automatically	Actualizar automáticamente
+	Update available	Actualización disponible
+	Update checks are turned off in {app}.	Las comprobaciones de actualizaciones están desactivadas en {app}.
+	Update ready. Close {app} to install it.	Actualización lista. Cierre {app} para instalarla.
+	Updates have not been checked yet.	Aún no se han buscado actualizaciones.
+	Variable	Variable
+	Vertical alignment	Alineación vertical
+	Vertical guide	Guía vertical
+	View and edit the document's custom properties.	Ver y modificar las propiedades personalizadas del documento.
+	Visibility {row}	Visibilidad de {row}
+	Warm cream	Crema cálido
+	What's New	Novedades
+	When {app} is closed	Cuando se cierre {app}
+	Whole words only	Solo palabras completas
+	Work without a window	Trabajar sin ventana
+	Yards	Yardas
+	You can also right-click the count in the status bar to change it.	También puede hacer clic con el botón derecho en el recuento de la barra de estado para cambiarlo.
+	Zoom to	Ampliar a
+	[ ] needs at least one character	[ ] necesita al menos un carácter
+	[{from}-{to}] is not in ascending order	[{from}-{to}] no está en orden ascendente
+	a shape inside a drawing canvas is placed by the canvas	una forma dentro de un lienzo de dibujo la coloca el lienzo
+	artboard, canvas	mesa de trabajo, lienzo
+	background, bg	fondo, fondo de página
+	by {developer}	por {developer}
+	center, centre	centrar, centro
+	color, colour	color, tinte
+	duplicate, clone	duplicar, clonar
+	eyedropper, dropper	cuentagotas, selector de color
+	font '{family}' is not installed; text may render using a fallback face	la fuente '{family}' no está instalada; el texto puede mostrarse con una fuente alternativa
+	font, typeface	fuente, tipo de letra
+	gray, grey	gris, grises
+	grayscale, greyscale	escala de grises, grises
+	image, picture, photo, img, bitmap	imagen, foto, fotografía, img, mapa de bits
+	not in Read Mode	no en el modo de lectura
+	not in a protected document	no en un documento protegido
+	not with tracked changes	no con cambios de control de cambios
+	only floating connectors in the body text can be glued	solo se pueden pegar conectores flotantes del texto principal
+	only for Markdown (.md) files	solo para archivos Markdown (.md)
+	only in Markdown Source	solo en el código Markdown
+	only the desktop app has several windows	solo la aplicación de escritorio tiene varias ventanas
+	opacity, transparency	opacidad, transparencia
+	picked	elegido
+	preferences, settings, prefs	preferencias, configuración, opciones
+	reflect, flip	reflejar, voltear
+	rejected	rechazado
+	remove, delete, erase, clear	quitar, eliminar, borrar, limpiar
+	rotate, turn, spin	girar, rotar, voltear
+	scale, resize	escalar, cambiar tamaño
+	set your name in File › Options	escriba su nombre en Archivo › Opciones
+	swatch, palette	muestra de color, paleta
+	text, type	texto, escribir
+	trace, vectorize	trazar, vectorizar
+	turn on View Side by Side first	active primero Ver en paralelo
+	unite, combine	unir, combinar
+	zoom, magnify	zoom, ampliar
+	{app} can't find “{text}”.	{app} no encuentra «{text}».
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} sigue reintentando; hasta que se guarde correctamente, los cambios de preferencias se perderán al cerrar.
+	{app} updated to {version}.	{app} se actualizó a la versión {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} sigue la versión elegida en el iniciador, por lo que no se actualiza por sí mismo.
+	{app} {running} is the newest version.	{app} {running} es la versión más reciente.
+	{app} {version} is available with the latest features and bug fixes.	{app} {version} está disponible con las últimas funciones y correcciones de errores.
+	{columns}x{rows} Table	Tabla de {columns}x{rows}
+	{count} is not a valid count	{count} no es un recuento válido
+	{c} of {n}{more}	{c} de {n}{more}
+	{distance} above centre	{distance} por encima del centro
+	{distance} below centre	{distance} por debajo del centro
+	{distance} left of centre	{distance} a la izquierda del centro
+	{distance} right of centre	{distance} a la derecha del centro
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} no está instalada en este equipo, por lo que su texto se muestra en {face}. Los saltos de línea y el número de páginas pueden diferir de los del lugar donde se creó el documento.
+	{field} must be from {min} to {max}	{field} debe estar entre {min} y {max}
+	{label} label	Etiqueta {label}
+	{label} options	Opciones de {label}
+	{name}  {size} all	{name}  {size} todo
+	{name} in degrees	{name} en grados
+	{name} margins	Márgenes de {name}
+	{name} opacity	Opacidad de {name}
+	{name} options	Opciones de {name}
+	{name} vertical	{name} vertical
+	{n} cm	{n} cm
+	{n} col	{n} col.
+	{n} ft	{n} ft
+	{n} hyphens	{n} guiones
+	{n} in	{n} in
+	{n} letters	{n} letras
+	{n} lpcm	{n} lpcm
+	{n} lpi	{n} lpi
+	{n} match	{n} coincidencia
+	{n} matches	{n} coincidencias
+	{n} min	{n} min
+	{n} mm	{n} mm
+	{n} ms	{n} ms
+	{n} of {total}	{n} de {total}
+	{n} pica	{n} picas
+	{n} ppcm	{n} ppcm
+	{n} ppi	{n} ppi
+	{n} px	{n} px
+	{n} yd	{n} yd
+	{n}/in	{n}/pulg.
+	{shown} of {n} results. Keep typing to narrow them.	{shown} de {n} resultados. Siga escribiendo para acotarlos.
+	{tab}, modified	{tab}, modificado
+	{title} settings	Configuración de {title}
+	{title} — Edited	{title} — Editado
+	{width} × {height} at {x}, {y}	{width} × {height} en {x}, {y}
+	ΔLOC	ΔLOC
+	…and {n} more	…y {n} más
+	−LOC	−LOC
