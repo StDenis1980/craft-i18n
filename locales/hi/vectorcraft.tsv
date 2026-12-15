@@ -1438,12 +1438,12 @@ file-filter	Flattener presets	फ़्लैटनर प्रीसेट्�
 	Graphics Processor	ग्राफ़िक्स प्रोसेसर
 	Graphics: {adapter}	ग्राफ़िक्स: {adapter}
 	Gravity	गुरुत्व
-	Grays	धूसर
-	Grays and Neutrals	धूसर और न्यूट्रल
+	Grays	ग्रे
+	Grays and Neutrals	ग्रे और न्यूट्रल
 	Grayscale images	ग्रेस्केल इमेज
 	Greek & Cyrillic	ग्रीक और सिरिलिक
 	Greeting Card	शुभकामना कार्ड
-	Grey	धूसर
+	Grey	ग्रे
 	Grid by Column	कॉलम के अनुसार ग्रिड
 	Grid by Row	पंक्ति के अनुसार ग्रिड
 	Grid Color & Opacity	ग्रिड रंग और अपारदर्शिता
@@ -1952,7 +1952,6 @@ lighting	Light	प्रकाश
 	Minimum must not exceed Desired, nor Desired Maximum.	न्यूनतम वांछित से ज़्यादा नहीं होना चाहिए, न ही वांछित अधिकतम से।
 	Minus Back	पीछे वाला घटाएँ
 	Minus Front	आगे वाला घटाएँ
-	Mirror	मिरर
 	Mirror & Cut	मिरर और कट
 	Mirror & Cut Tool	मिरर और कट टूल
 	Mirror Repeat	मिरर रिपीट
@@ -2492,7 +2491,7 @@ imageTrace	Outline	आउटलाइन
 	Pattern Options	पैटर्न विकल्प
 	Pattern options are available in pattern editing mode.	पैटर्न विकल्प पैटर्न एडिटिंग मोड में उपलब्ध हैं।
 	Pattern Swatches	पैटर्न स्वॉच
-@msg	patterns nested too deeply are filled with mid-grey	बहुत गहराई तक नेस्ट पैटर्न मध्यम धूसर से भरे जाते हैं
+@msg	patterns nested too deeply are filled with mid-grey	बहुत गहराई तक नेस्ट पैटर्न मध्यम ग्रे से भरे जाते हैं
 	PDF 1.3 files have no transparency: the preset flattens it.	PDF 1.3 फ़ाइलों में पारदर्शिता नहीं होती: प्रीसेट इसे फ़्लैटन करता है।
 	PDF File	PDF फ़ाइल
 	PDF Info	PDF जानकारी
@@ -2613,7 +2612,6 @@ effect	Points	पॉइंट्स
 	Preset name:	प्रीसेट का नाम:
 	Preset {number}	प्रीसेट {number}
 	Preset {}	प्रीसेट {}
-	Presets	प्रीसेट्स
 	Presets you save with the Save Preset button appear here.	प्रीसेट सहेजें बटन से सहेजे गए प्रीसेट यहाँ दिखते हैं।
 	Press a key…	कोई कुंजी दबाएँ…
 	Press Quality	प्रेस गुणवत्ता
@@ -2841,7 +2839,6 @@ effect	Regular	सामान्य
 	Reorder Appearance	स्वरूप का क्रम बदलें
 	Reorder Appearance Item	स्वरूप आइटम का क्रम बदलें
 	Reorder Artboards	आर्टबोर्ड का क्रम बदलें
-	Repeat	दोहराएँ
 	Repeat Options	रिपीट विकल्प
 	Repeat Pathfinder	पाथफ़ाइंडर दोहराएँ
 	Repeat Tab	टैब दोहराएँ
@@ -2935,7 +2932,6 @@ effect	Regular	सामान्य
 	Right-click an item to move it into this group.	किसी आइटम को इस ग्रुप में ले जाने के लिए उस पर राइट-क्लिक करें।
 	Right-Justified Tab	दाएँ-संरेखित टैब
 	Right-to-Left Paragraph Direction	दाएँ-से-बाएँ अनुच्छेद दिशा
-	Right:	दाएँ:
 	Rings	छल्ले
 	Ripple Magnitude	लहर का परिमाण
 	Ripple Size	लहर का आकार
@@ -3010,7 +3006,6 @@ effect	Regular	सामान्य
 	Save PDF Preset	PDF प्रीसेट सहेजें
 	Save Perspective Grid Preset	परिप्रेक्ष्य ग्रिड प्रीसेट सहेजें
 	Save Preset	प्रीसेट सहेजें
-	Save Preset…	प्रीसेट सहेजें…
 	Save Print Preset	प्रिंट प्रीसेट सहेजें
 	Save Recovery Data	रिकवरी डेटा सहेजें
 	Save Save for Web Preset	वेब के लिए सहेजें प्रीसेट सहेजें
@@ -3118,7 +3113,6 @@ effect	Regular	सामान्य
 	Scatter:	बिखराव:
 	Scissors	कैंची
 	Scissors Tool	कैंची टूल
-	Screen	स्क्रीन
 	Screen (72 ppi)	स्क्रीन (72 ppi)
 	Screen Mode Controls	स्क्रीन मोड नियंत्रण
 	Screens	स्क्रीन
@@ -3176,7 +3170,6 @@ effect	Regular	सामान्य
 	Select Freeform Point	फ़्रीफ़ॉर्म पॉइंट चुनें
 	Select Gradient Stop	ग्रेडिएंट स्टॉप चुनें
 	Select Guides	गाइड्स चुनें
-	Select Objects	ऑब्जेक्ट्स चुनें
 	Select objects to see their CSS, or Generate CSS for the whole document.	उनकी CSS देखने के लिए ऑब्जेक्ट्स चुनें, या पूरे दस्तावेज़ के लिए CSS बनाएँ।
 @msg	select objects, not layers	ऑब्जेक्ट्स चुनें, लेयर्स नहीं
 @msg	select one path, or give its `id`	एक पाथ चुनें, या उसका `id` दें
@@ -3214,7 +3207,6 @@ effect	Regular	सामान्य
 	Selection & Anchor Display	चयन और एंकर प्रदर्शन
 @msg	selection has no bounds	चयन की कोई सीमाएँ नहीं हैं
 	Selection Only	केवल चयन
-	Send to Back	सबसे पीछे भेजें
 	Send to Current Layer	वर्तमान लेयर पर भेजें
 	Sends messages to other apps	दूसरे ऐप को संदेश भेजता है
 @msg	Sent to {_1}	{_1} को भेजा गया
@@ -3244,7 +3236,7 @@ effect	Regular	सामान्य
 	Set Zoom	ज़ूम सेट करें
 	Setup…	सेटअप…
 	Shades	शेड
-	Shades of Gray	धूसर के शेड
+	Shades of Gray	ग्रे के शेड
 	Shading	छायांकन
 @msg	shadings of an unknown type were left out	अज्ञात प्रकार की शेडिंग छोड़ दी गईं
 @msg	shadings of more than 4096 patches or triangles were left out	4096 से ज़्यादा पैच या त्रिभुजों वाली शेडिंग छोड़ दी गईं
@@ -3260,7 +3252,6 @@ effect	Regular	सामान्य
 	Shape Properties:	आकृति गुण:
 	Shaper	शेपर
 	Shaper Tool	शेपर टूल
-	Sharpen	शार्प करें
 	Shear	शियर
 	Shear Tool	शियर टूल
 	Shear:	तिरछापन:
@@ -3400,7 +3391,6 @@ effect	Regular	सामान्य
 	Social Square Post 1080×1080	सोशल स्क्वेयर पोस्ट 1080×1080
 	Social Story 1080×1920	सोशल स्टोरी 1080×1920
 	Social Tall Post 1000×1500	सोशल लंबी पोस्ट 1000×1500
-	Soft	मुलायम
 effect	Soft	मुलायम
 	Solid	ठोस
 3d	Solid	ठोस
@@ -3492,7 +3482,6 @@ effect	Soft	मुलायम
 	Style Attributes (Entity References)	स्टाइल एट्रिब्यूट्स (एंटिटी रेफ़रेंस)
 	Style Name:	शैली का नाम:
 	Styling:	स्टाइलिंग:
-	Stylize	शैलीबद्ध करें
 	Subsample	सबसैंपल
 	Subscript (on the roadmap)	सबस्क्रिप्ट (रोडमैप पर)
 	Subscript:	सबस्क्रिप्ट:
@@ -3773,7 +3762,6 @@ file-filter	Templates	टेम्पलेट
 	Top Right:	ऊपर दायाँ:
 	Top to Bottom	ऊपर से नीचे
 	Top-to-Top Leading	ऊपर-से-ऊपर लीडिंग
-	Top:	ऊपर:
 	Total Width:	कुल चौड़ाई:
 	Touch Type	टच टाइप
 	Touch Type Tool	टच टाइप टूल
@@ -4302,7 +4290,7 @@ swatch	Espresso	एस्प्रेसो
 	Geometric Guides	ज्यामितीय गाइड्स
 	Graphic Pen	ग्राफ़िक पेन
 	Graphic Pen…	ग्राफ़िक पेन…
-swatch	Grays	धूसर
+swatch	Grays	ग्रे
 swatch	Green	हरा
 	Hide Live Paint Gaps	लाइव पेंट गैप छिपाएँ
 	Highlight:	हाइलाइट:
