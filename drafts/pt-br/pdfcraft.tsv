@@ -1,0 +1,82 @@
+# Draft rows in locales/pt-br/pdfcraft.tsv. Not read by the apps.
+	A CMap maps a character code to a CID above 65535
+	A graphics state has a halftone phase (HTP)
+	A graphics state has a rendering intent that isn't a name
+	A graphics state has a transfer function (TR)
+	A graphics state has a transfer function (TR2) other than Default
+	A graphics state has the rendering intent {}, which isn't a standard one
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define
+	A halftone has a HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have
+	A halftone has type {}: only types 1 and 5 are allowed
+	A halftone's HalftoneType is missing or isn't an integer
+	A name is longer than 127 bytes
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸
+	A script edited here can be at most 256 KiB long; that change wasn't made.
+	A string is longer than 32767 bytes
+	Accept or reject the OCR review of the other document before running OCR here
+	Add 3D model
+	An integer is outside the 32-bit range
+	Cancel re-read
+	Check for updates when PdfCraft starts
+	Columns and rows must each be 1 to 99.
+	Creep:
+	Custom calculation script:
+	Detecting paper…
+	Detecting…
+	Discard embedded search index
+	Discard external cross-references
+	Edit attachment description
+	Edit description
+	Esc leaves full screen
+	Full screen fills the screen with one page at a time
+	Import bookmarks
+	Inherit Zoom
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.
+	No printers match.
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.
+	Open web and email addresses written in the page text
+	Optimizing… reading page {d} of {t}
+	Optimizing… reading the pages
+	Page Setup…
+	Page setup dialog is not available on this system.
+	Page {} has a boundary smaller than 3 or larger than 14400 units
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent
+	Paste bookmarks
+	PdfCraft's checks found no problems for {level}. This is not a validator result.
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.
+	Prepare grouped text
+	Re-reading the page…
+	Re-reading the region…
+	Reading the drawing for snapping…
+	Search printers
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…
+	Separation colour spaces named {} differ in their alternate space or tint transform
+	Show tab numbers
+	Some content could not be read for device colour
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry
+	The XMP property {property} in metadata stream {object} should have the value type {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.
+	The document changed. Reopen Document Properties to edit the current version.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line
+	The file header isn't followed by a comment of four bytes above 127
+	The file identifier (ID) in the trailer isn't two non-empty strings
+	The halftone for the colorant {} has no transfer function
+	The re-read was cancelled; the words are unchanged
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary
+	The trailer has no file identifier (ID)
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.
+	by
+	locked field
+	the range selects more than {limit} pages

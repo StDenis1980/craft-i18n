@@ -544,3 +544,14 @@ ko, nl, pl, pt-br, ru, sr-latn, tr, uk, vi, zh-hans and zh-hant (sr.tsv became s
 They were written with a coding agent from the plain meaning of the English (the tool was
 not recorded); no native-speaker review has been recorded. Other locales have no rows for
 these keys yet.
+
+## Brazilian Portuguese gaps for WordCraft and PdfCraft (Tinta Office fork)
+
+Denys Mishchenko (@StDenis1980) added 617 missing `pt-br` rows: none in `common.tsv`
+534 in `wordcraft.tsv` and 83 in `pdfcraft.tsv` (2026-12). They fill the keys other
+catalogs already have (the largest catalog or at least two other locales) and `pt-br` lacked,
+mostly the preferences/agent-control texts, font and panel UI, search keywords, unit labels and
+PDF/A, XMP and halftone check messages. They are AI-generated with Claude Code from the plain
+meaning of the English, in Brazilian usage and with the wording of the existing `pt-br` rows, and
+**not reviewed by a native speaker**; they are listed as Drafts in `drafts/pt-br/`. No other
+product's localisation was consulted.
