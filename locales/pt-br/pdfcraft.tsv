@@ -4565,3 +4565,85 @@ document scrollbar width	Wide	Larga
 	−LOC	−LOC
 	This document's script is asking	O script deste documento está perguntando
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Esta solicitação vem do documento, não do PdfCraft. Digite uma senha somente se você confiar neste documento.
+	A CMap maps a character code to a CID above 65535	Um CMap mapeia um código de caractere para um CID acima de 65535
+	A graphics state has a halftone phase (HTP)	Um estado gráfico tem uma fase de meio-tom (HTP)
+	A graphics state has a rendering intent that isn't a name	Um estado gráfico tem uma intenção de renderização que não é um nome
+	A graphics state has a transfer function (TR)	Um estado gráfico tem uma função de transferência (TR)
+	A graphics state has a transfer function (TR2) other than Default	Um estado gráfico tem uma função de transferência (TR2) diferente de Default
+	A graphics state has the rendering intent {}, which isn't a standard one	Um estado gráfico tem a intenção de renderização {}, que não é uma das padrão
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	Um estado gráfico usa o modo de mesclagem {}, que a ISO 32000-1 não define
+	A halftone has a HalftoneName	Um meio-tom tem um HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Um meio-tom tem uma função de transferência, que só o meio-tom de um corante não primário pode ter
+	A halftone has type {}: only types 1 and 5 are allowed	Um meio-tom tem o tipo {}: só os tipos 1 e 5 são permitidos
+	A halftone's HalftoneType is missing or isn't an integer	O HalftoneType de um meio-tom está ausente ou não é um número inteiro
+	A name is longer than 127 bytes	Um nome tem mais de 127 bytes
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Um número real está fora de ±3,403 × 10³⁸, ou é diferente de zero mas está dentro de ±1,175 × 10⁻³⁸
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Um script editado aqui pode ter no máximo 256 KiB; essa alteração não foi feita.
+	A string is longer than 32767 bytes	Uma string tem mais de 32767 bytes
+	Accept or reject the OCR review of the other document before running OCR here	Aceite ou rejeite a revisão do OCR do outro documento antes de executar o OCR aqui
+	Add 3D model	Adicionar modelo 3D
+	An integer is outside the 32-bit range	Um número inteiro está fora do intervalo de 32 bits
+	Cancel re-read	Cancelar a releitura
+	Check for updates when PdfCraft starts	Procurar atualizações quando o PdfCraft for iniciado
+	Columns and rows must each be 1 to 99.	Colunas e linhas devem ter cada uma de 1 a 99.
+	Creep:	Deslocamento:
+	Custom calculation script:	Script de cálculo personalizado:
+	Detecting paper…	Detectando o papel…
+	Detecting…	Detectando…
+	Discard embedded search index	Descartar o índice de pesquisa incorporado
+	Discard external cross-references	Descartar referências cruzadas externas
+	Edit attachment description	Editar descrição do anexo
+	Edit description	Editar descrição
+	Esc leaves full screen	Esc sai da tela cheia
+	Full screen fills the screen with one page at a time	A tela cheia preenche a tela com uma página por vez
+	Import bookmarks	Importar marcadores
+	Inherit Zoom	Herdar zoom
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	O fluxo de metadados {object} grava o namespace {namespace} com o prefixo {written}, não {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	O fluxo de metadados {object} grava o namespace {namespace} sem prefixo, não com {prefix}
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Desloca as páginas de cada folha em direção à dobra por esta quantidade a mais do que a folha externa, para que as margens coincidam depois que o livreto for dobrado e aparado.
+	No printers match.	Nenhuma impressora corresponde.
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Só endereços da web (http, https) e de e-mail são abertos, e o PdfCraft pergunta antes, como nos outros links.
+	Open web and email addresses written in the page text	Abrir endereços da web e de e-mail escritos no texto da página
+	Optimizing… reading page {d} of {t}	Otimizando… lendo a página {d} de {t}
+	Optimizing… reading the pages	Otimizando… lendo as páginas
+	Page Setup…	Configurar página…
+	Page setup dialog is not available on this system.	A caixa de diálogo de configuração de página não está disponível neste sistema.
+	Page {} has a boundary smaller than 3 or larger than 14400 units	A página {} tem um limite menor que 3 ou maior que 14400 unidades
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	A página {} tem transparência, mas não tem espaço de cores de mesclagem independente de dispositivo nem intenção de saída PDF/A
+	Paste bookmarks	Colar marcadores
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	As verificações do PdfCraft não encontraram problemas para {level}. Isto não é um resultado de validador.
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	As verificações do PdfCraft agora não encontram problemas para {level}. Isto não é um resultado de validador. Salve para manter as alterações.
+	Prepare grouped text	Preparar texto agrupado
+	Re-reading the page…	Relendo a página…
+	Re-reading the region…	Relendo a região…
+	Reading the drawing for snapping…	Lendo o desenho para o ajuste…
+	Search printers	Pesquisar impressoras
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Seleciona o tamanho e a orientação do papel no driver da impressora. Para a bandeja de papel, a qualidade de impressão ou outros padrões do driver, use Propriedades…
+	Separation colour spaces named {} differ in their alternate space or tint transform	Espaços de cores Separation chamados {} diferem no espaço alternativo ou na transformação de tom
+	Show tab numbers	Mostrar números das guias
+	Some content could not be read for device colour	Parte do conteúdo não pôde ser lida para a cor do dispositivo
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	O contêiner do esquema de extensão XMP no fluxo de metadados {object} não contém nenhum rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	O contêiner do esquema de extensão XMP no fluxo de metadados {object} contém {found}, não um rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	O esquema de extensão XMP {schema} no fluxo de metadados {object} descreve {item} com uma entrada {entry} vazia
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	O esquema de extensão XMP {schema} no fluxo de metadados {object} descreve {item} sem uma entrada {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	O esquema de extensão XMP {schema} no fluxo de metadados {object} tem uma entrada {entry} vazia
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	O esquema de extensão XMP {schema} no fluxo de metadados {object} não tem uma entrada {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	A propriedade XMP {property} no fluxo de metadados {object} deveria ter o tipo de valor {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	A propriedade XMP {property} no fluxo de metadados {object}, escrita como {written}, deveria ter o tipo de valor {type}
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	O deslocamento move as páginas da folha mais interna longe demais para esta quantidade de páginas. Reduza o deslocamento.
+	The document changed. Reopen Document Properties to edit the current version.	O documento mudou. Reabra as Propriedades do documento para editar a versão atual.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	O arquivo não começa com uma linha de cabeçalho %PDF-1.0 a %PDF-1.7
+	The file header isn't followed by a comment of four bytes above 127	O cabeçalho do arquivo não é seguido por um comentário de quatro bytes acima de 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	O identificador do arquivo (ID) no trailer não são duas strings não vazias
+	The halftone for the colorant {} has no transfer function	O meio-tom do corante {} não tem função de transferência
+	The re-read was cancelled; the words are unchanged	A releitura foi cancelada; as palavras não mudaram
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	A cor especial {} de um espaço de cores DeviceN não está no dicionário Colorants
+	The trailer has no file identifier (ID)	O trailer não tem identificador de arquivo (ID)
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Este script é longo demais para ser editado aqui ({kib} KiB); o início é exibido. Ele é mantido como está.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Esta assinatura traz permissões de certificação, mas o documento não a indica como sua certificação, então ela é verificada como assinatura de aprovação.
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Desative para que só Ctrl+L (⌘L no macOS) saia da tela cheia, como em uma tela de quiosque.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Desative para manter a exibição de página, como a rolagem contínua, na tela cheia.
+	by	por
+	locked field	campo bloqueado
+	the range selects more than {limit} pages	o intervalo seleciona mais de {limit} páginas
+	AutoSave	Salvamento automático
