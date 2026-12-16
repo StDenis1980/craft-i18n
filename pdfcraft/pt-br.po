@@ -205,8 +205,9 @@ msgstr "Um botão"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Um aplicativo PDF de código aberto e clean-room escrito em Rust. MIT OU Apache-2.0."
 
+#, fuzzy
 msgid "A CMap maps a character code to a CID above 65535"
-msgstr ""
+msgstr "Um CMap mapeia um código de caractere para um CID acima de 65535"
 
 msgid "A colour image is drawn at {} ppi"
 msgstr "Uma imagem colorida é desenhada a {} ppi"
@@ -271,20 +272,25 @@ msgstr "Um XObject de formulário faz referência a uma página de outro arquivo
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr "Um XObject de formulário com conteúdo marcado (MCIDs) é desenhado {n} vezes"
 
+#, fuzzy
 msgid "A graphics state has a halftone phase (HTP)"
-msgstr ""
+msgstr "Um estado gráfico tem uma fase de meio-tom (HTP)"
 
+#, fuzzy
 msgid "A graphics state has a rendering intent that isn't a name"
-msgstr ""
+msgstr "Um estado gráfico tem uma intenção de renderização que não é um nome"
 
+#, fuzzy
 msgid "A graphics state has a transfer function (TR)"
-msgstr ""
+msgstr "Um estado gráfico tem uma função de transferência (TR)"
 
+#, fuzzy
 msgid "A graphics state has a transfer function (TR2) other than Default"
-msgstr ""
+msgstr "Um estado gráfico tem uma função de transferência (TR2) diferente de Default"
 
+#, fuzzy
 msgid "A graphics state has the rendering intent {}, which isn't a standard one"
-msgstr ""
+msgstr "Um estado gráfico tem a intenção de renderização {}, que não é uma das padrão"
 
 msgid "A graphics state sets an opacity below 1"
 msgstr "Um estado gráfico define uma opacidade abaixo de 1"
@@ -292,8 +298,9 @@ msgstr "Um estado gráfico define uma opacidade abaixo de 1"
 msgid "A graphics state uses a soft mask"
 msgstr "Um estado gráfico usa uma máscara suave"
 
+#, fuzzy
 msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
-msgstr ""
+msgstr "Um estado gráfico usa o modo de mesclagem {}, que a ISO 32000-1 não define"
 
 msgid "A graphics state uses the {} blend mode"
 msgstr "Um estado gráfico usa o modo de mesclagem {}"
@@ -301,17 +308,21 @@ msgstr "Um estado gráfico usa o modo de mesclagem {}"
 msgid "A gray image is drawn at {} ppi"
 msgstr "Uma imagem em cinza é desenhada a {} ppi"
 
+#, fuzzy
 msgid "A halftone has a HalftoneName"
-msgstr ""
+msgstr "Um meio-tom tem um HalftoneName"
 
+#, fuzzy
 msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
-msgstr ""
+msgstr "Um meio-tom tem uma função de transferência, que só o meio-tom de um corante não primário pode ter"
 
+#, fuzzy
 msgid "A halftone has type {}: only types 1 and 5 are allowed"
-msgstr ""
+msgstr "Um meio-tom tem o tipo {}: só os tipos 1 e 5 são permitidos"
 
+#, fuzzy
 msgid "A halftone's HalftoneType is missing or isn't an integer"
-msgstr ""
+msgstr "O HalftoneType de um meio-tom está ausente ou não é um número inteiro"
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
 msgstr "uma célula de cabeçalho sem Scope, em uma tabela que não usa Headers"
@@ -340,8 +351,9 @@ msgstr "Um logotipo ou nome à esquerda das abas, onde uma barra de título o mo
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "As cores de um sombreamento de malha mudam bruscamente demais entre os vértices para serem convertidas exatamente para CMYK"
 
+#, fuzzy
 msgid "A name is longer than 127 bytes"
-msgstr ""
+msgstr "Um nome tem mais de 127 bytes"
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
 msgstr "Uma contagem de páginas para o alimentador após essas folhas. Cancelar encerra a transferência mais cedo; as páginas já recebidas permanecem no documento."
@@ -376,14 +388,16 @@ msgstr "Um arquivo PNG ou SVG. Ele é lido deste local sempre que o PdfCraft é 
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr "Uma anotação PrinterMark se sobrepõe à TrimBox ou à ArtBox"
 
+#, fuzzy
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
-msgstr ""
+msgstr "Um número real está fora de ±3,403 × 10³⁸, ou é diferente de zero mas está dentro de ±1,175 × 10⁻³⁸"
 
 msgid "A script"
 msgstr "Um script"
 
+#, fuzzy
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
-msgstr ""
+msgstr "Um script editado aqui pode ter no máximo 256 KiB; essa alteração não foi feita."
 
 msgid "a second {} in its table"
 msgstr "um segundo {} na sua tabela"
@@ -424,8 +438,9 @@ msgstr "Um fluxo usa compressão JBIG2"
 msgid "A stream uses LZW compression"
 msgstr "Um fluxo usa compactação LZW"
 
+#, fuzzy
 msgid "A string is longer than 32767 bytes"
-msgstr ""
+msgstr "Uma string tem mais de 32767 bytes"
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Um resumo descreve o propósito e o layout da tabela. Adicione um atributo Summary a cada tabela."
@@ -481,8 +496,9 @@ msgstr "Aceitar"
 msgid "Accept entire page"
 msgstr "Aceitar a página inteira"
 
+#, fuzzy
 msgid "Accept or reject the OCR review of the other document before running OCR here"
-msgstr ""
+msgstr "Aceite ou rejeite a revisão do OCR do outro documento antes de executar o OCR aqui"
 
 msgid "Accepted"
 msgstr "Aceito"
@@ -547,8 +563,9 @@ msgstr "Tamanho real"
 msgid "Actual text"
 msgstr "Texto real"
 
+#, fuzzy
 msgid "Add 3D model"
-msgstr ""
+msgstr "Adicionar modelo 3D"
 
 msgid "Add a bookmark for each file"
 msgstr "Adicionar um marcador para cada arquivo"
@@ -1072,8 +1089,9 @@ msgstr "A tabela de um espaço de cor indexado é curta demais para ser converti
 msgid "An inline image uses {} colour"
 msgstr "Uma imagem embutida usa cor {}"
 
+#, fuzzy
 msgid "An integer is outside the 32-bit range"
-msgstr ""
+msgstr "Um número inteiro está fora do intervalo de 32 bits"
 
 msgid "An object has additional actions (/AA)"
 msgstr "Um objeto tem ações adicionais (/AA)"
@@ -1588,8 +1606,9 @@ msgstr "Estilo do botão:"
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Botões com o mesmo nome e valor são selecionados em conjunto"
 
+#, fuzzy
 msgid "by"
-msgstr ""
+msgstr "por"
 
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Pelas fórmulas padrão de dispositivo; perfis não são aplicados."
@@ -1630,8 +1649,9 @@ msgstr "Cancelar posicionamento da legenda"
 msgid "Cancel drawing"
 msgstr "Cancelar o desenho"
 
+#, fuzzy
 msgid "Cancel re-read"
-msgstr ""
+msgstr "Cancelar a releitura"
 
 msgid "Cancel reverse sides"
 msgstr "Cancelar os versos"
@@ -1849,8 +1869,9 @@ msgstr "Verificar acessibilidade"
 msgid "Check for accessibility…"
 msgstr "Verificar acessibilidade…"
 
+#, fuzzy
 msgid "Check for updates when PdfCraft starts"
-msgstr ""
+msgstr "Procurar atualizações quando o PdfCraft for iniciado"
 
 msgid "Check for updates…"
 msgstr "Verificar atualizações…"
@@ -2281,8 +2302,9 @@ msgstr "Larguras das colunas"
 msgid "Column {n}"
 msgstr "Coluna {n}"
 
+#, fuzzy
 msgid "Columns and rows must each be 1 to 99."
-msgstr ""
+msgstr "Colunas e linhas devem ter cada uma de 1 a 99."
 
 msgid "Comb of"
 msgstr "Caixas para"
@@ -2908,8 +2930,9 @@ msgstr "Criador"
 msgid "Credit Cards"
 msgstr "Cartões de crédito"
 
+#, fuzzy
 msgid "Creep:"
-msgstr ""
+msgstr "Deslocamento:"
 
 msgid "CRL Signing"
 msgstr "Assinatura de CRL"
@@ -2957,8 +2980,9 @@ msgstr "Coordenadas do cursor"
 msgid "Cursor coordinates"
 msgstr "Coordenadas do cursor"
 
+#, fuzzy
 msgid "Custom calculation script:"
-msgstr ""
+msgstr "Script de cálculo personalizado:"
 
 msgid "Custom Color"
 msgstr "Cor personalizada"
@@ -3277,11 +3301,13 @@ msgstr "1 campo de formulário detectado"
 msgid "Detected {n} form fields"
 msgstr "{n} campos de formulário detectados"
 
+#, fuzzy
 msgid "Detecting paper…"
-msgstr ""
+msgstr "Detectando o papel…"
 
+#, fuzzy
 msgid "Detecting…"
-msgstr ""
+msgstr "Detectando…"
 
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "A cor do dispositivo foi usada, mas não há intenção de saída PDF/A"
@@ -3361,11 +3387,13 @@ msgstr "Descartar miniaturas de páginas incorporadas"
 msgid "Discard embedded print settings"
 msgstr "Descartar configurações de impressão incorporadas"
 
+#, fuzzy
 msgid "Discard embedded search index"
-msgstr ""
+msgstr "Descartar o índice de pesquisa incorporado"
 
+#, fuzzy
 msgid "Discard external cross-references"
-msgstr ""
+msgstr "Descartar referências cruzadas externas"
 
 msgid "Discard hidden layer content"
 msgstr "Descartar conteúdo de camadas ocultas"
@@ -3806,8 +3834,9 @@ msgstr "Editar um PDF"
 msgid "Edit Action"
 msgstr "Editar ação"
 
+#, fuzzy
 msgid "Edit attachment description"
-msgstr ""
+msgstr "Editar descrição do anexo"
 
 msgid "Edit comment"
 msgstr "Editar comentário"
@@ -3818,8 +3847,9 @@ msgstr "Editar conteúdo"
 msgid "Edit content"
 msgstr "Editar conteúdo"
 
+#, fuzzy
 msgid "Edit description"
-msgstr ""
+msgstr "Editar descrição"
 
 msgid "Edit document JavaScript"
 msgstr "Editar JavaScript do documento"
@@ -4027,8 +4057,9 @@ msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
 
+#, fuzzy
 msgid "Esc leaves full screen"
-msgstr ""
+msgstr "Esc sai da tela cheia"
 
 msgid "Estimated size: about {size}"
 msgstr "Tamanho estimado: cerca de {size}"
@@ -4957,8 +4988,9 @@ msgstr "Frentes digitalizadas: {n}. Vire a pilha de modo que a última folha fiq
 msgid "Full area"
 msgstr "Área inteira"
 
+#, fuzzy
 msgid "Full screen fills the screen with one page at a time"
-msgstr ""
+msgstr "A tela cheia preenche a tela com uma página por vez"
 
 msgid "Full screen mode"
 msgstr "Modo de tela cheia"
@@ -5300,8 +5332,9 @@ msgstr "Imagens e texto (convertidos para PDF)"
 msgid "Images on dark pages"
 msgstr "Imagens em páginas escuras"
 
+#, fuzzy
 msgid "Import bookmarks"
-msgstr ""
+msgstr "Importar marcadores"
 
 msgid "Import Certificates"
 msgstr "Importar certificados"
@@ -5369,8 +5402,9 @@ msgstr "Aumentar recuo"
 msgid "Information"
 msgstr "Informações"
 
+#, fuzzy
 msgid "Inherit Zoom"
-msgstr ""
+msgstr "Herdar zoom"
 
 msgid "Initial View"
 msgstr "Visualização inicial"
@@ -6016,8 +6050,9 @@ msgstr "Fixar agora"
 msgid "Lock your signature into the page?"
 msgstr "Fixar sua assinatura na página?"
 
+#, fuzzy
 msgid "locked field"
-msgstr ""
+msgstr "campo bloqueado"
 
 msgid "Logical Reading Order"
 msgstr "Ordem lógica de leitura"
@@ -6294,11 +6329,13 @@ msgstr "A mesclagem de arquivos de dados requer o aplicativo para desktop"
 msgid "metadata"
 msgstr "metadados"
 
+#, fuzzy
 msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
-msgstr ""
+msgstr "O fluxo de metadados {object} grava o namespace {namespace} com o prefixo {written}, não {prefix}"
 
+#, fuzzy
 msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
-msgstr ""
+msgstr "O fluxo de metadados {object} grava o namespace {namespace} sem prefixo, não com {prefix}"
 
 msgid "Metres"
 msgstr "Metros"
@@ -6475,8 +6512,9 @@ msgstr "Mover para cima"
 msgid "Moved page"
 msgstr "Página movida"
 
+#, fuzzy
 msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
-msgstr ""
+msgstr "Desloca as páginas de cada folha em direção à dobra por esta quantidade a mais do que a folha externa, para que as margens coincidam depois que o livreto for dobrado e aparado."
 
 msgid "Moves only what must move"
 msgstr "Move só o que precisa mudar"
@@ -6826,8 +6864,9 @@ msgstr "Nenhum plug-in instalado. Um plug-in é um único arquivo .wasm; instale
 msgid "No preview"
 msgstr "Sem pré-visualização"
 
+#, fuzzy
 msgid "No printers match."
-msgstr ""
+msgstr "Nenhuma impressora corresponde."
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Nenhuma impressora encontrada. Verifique se a impressora está instalada e se o spooler de impressão está em execução e abra Imprimir novamente."
@@ -7227,8 +7266,9 @@ msgstr "Apenas o conteúdo da página é alterado: links, comentários, campos d
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Somente os destinatários podem abrir o documento, cada um com a chave privada do próprio certificado."
 
+#, fuzzy
 msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
-msgstr ""
+msgstr "Só endereços da web (http, https) e de e-mail são abertos, e o PdfCraft pergunta antes, como nos outros links."
 
 msgid "Open a document first"
 msgstr "Abra um documento primeiro"
@@ -7332,8 +7372,9 @@ msgstr "abra para ver o que será incluído"
 msgid "Open Units and guides"
 msgstr "Abrir Unidades e guias"
 
+#, fuzzy
 msgid "Open web and email addresses written in the page text"
-msgstr ""
+msgstr "Abrir endereços da web e de e-mail escritos no texto da página"
 
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Aberto a partir de um envelope de assinatura CAdES — somente leitura."
@@ -7401,11 +7442,13 @@ msgstr "Otimizando… mesclando objetos idênticos"
 msgid "Optimizing… merging image fragments"
 msgstr "Otimizando… mesclando fragmentos de imagem"
 
+#, fuzzy
 msgid "Optimizing… reading page {d} of {t}"
-msgstr ""
+msgstr "Otimizando… lendo a página {d} de {t}"
 
+#, fuzzy
 msgid "Optimizing… reading the pages"
-msgstr ""
+msgstr "Otimizando… lendo as páginas"
 
 msgid "Optimizing… removing user data"
 msgstr "Otimizando… removendo dados do usuário"
@@ -7590,11 +7633,13 @@ msgstr "Intervalo de páginas"
 msgid "Page Range Options"
 msgstr "Opções de intervalo de páginas"
 
+#, fuzzy
 msgid "Page setup dialog is not available on this system."
-msgstr ""
+msgstr "A caixa de diálogo de configuração de página não está disponível neste sistema."
 
+#, fuzzy
 msgid "Page Setup…"
-msgstr ""
+msgstr "Configurar página…"
 
 msgid "Page size"
 msgstr "Tamanho da página"
@@ -7689,14 +7734,16 @@ msgstr "Página {p}: {n} item de conteúdo sem tag"
 msgid "Page {p}: {n} untagged content items"
 msgstr "Página {p}: {n} itens de conteúdo sem tag"
 
+#, fuzzy
 msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
-msgstr ""
+msgstr "A página {} tem um limite menor que 3 ou maior que 14400 unidades"
 
 msgid "Page {} has additional actions"
 msgstr "A página {} tem ações adicionais"
 
+#, fuzzy
 msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
-msgstr ""
+msgstr "A página {} tem transparência, mas não tem espaço de cores de mesclagem independente de dispositivo nem intenção de saída PDF/A"
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr "A TrimBox, a BleedBox e a CropBox da página {} não se sobrepõem"
@@ -7818,8 +7865,9 @@ msgstr "Colar depois"
 msgid "Paste an OpenRouter key"
 msgstr "Colar uma chave OpenRouter"
 
+#, fuzzy
 msgid "Paste bookmarks"
-msgstr ""
+msgstr "Colar marcadores"
 
 msgid "Paste comments"
 msgstr "Colar comentários"
@@ -7935,11 +7983,13 @@ msgstr "O PdfCraft {c} está atualizado."
 msgid "PdfCraft {v} is available."
 msgstr "O PdfCraft {v} está disponível."
 
+#, fuzzy
 msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
-msgstr ""
+msgstr "As verificações do PdfCraft não encontraram problemas para {level}. Isto não é um resultado de validador."
 
+#, fuzzy
 msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
-msgstr ""
+msgstr "As verificações do PdfCraft agora não encontram problemas para {level}. Isto não é um resultado de validador. Salve para manter as alterações."
 
 msgid "PdfCraft's own"
 msgstr "O do PdfCraft"
@@ -8127,8 +8177,9 @@ msgstr "Preparar para distribuição"
 msgid "Prepare for distribution…"
 msgstr "Preparar para distribuição…"
 
+#, fuzzy
 msgid "Prepare grouped text"
-msgstr ""
+msgstr "Preparar texto agrupado"
 
 msgid "Preparing form detection…"
 msgstr "Preparando a detecção de formulários…"
@@ -8398,11 +8449,13 @@ msgstr "Reconhecer a página inteira novamente"
 msgid "Re-OCR this region"
 msgstr "Reconhecer esta região novamente"
 
+#, fuzzy
 msgid "Re-reading the page…"
-msgstr ""
+msgstr "Relendo a página…"
 
+#, fuzzy
 msgid "Re-reading the region…"
-msgstr ""
+msgstr "Relendo a região…"
 
 msgid "Re-type Password"
 msgstr "Redigite a senha"
@@ -8461,8 +8514,9 @@ msgstr "Preferências de leitura"
 msgid "Reading preferences…"
 msgstr "Preferências de leitura…"
 
+#, fuzzy
 msgid "Reading the drawing for snapping…"
-msgstr ""
+msgstr "Lendo o desenho para o ajuste…"
 
 msgid "Reading the printer's settings…"
 msgstr "Lendo as configurações da impressora…"
@@ -9700,8 +9754,9 @@ msgstr "Pesquisa concluída."
 msgid "Search panel"
 msgstr "Painel de pesquisa"
 
+#, fuzzy
 msgid "Search printers"
-msgstr ""
+msgstr "Pesquisar impressoras"
 
 msgid "Search results"
 msgstr "Resultados da pesquisa"
@@ -9862,8 +9917,9 @@ msgstr "Unidade selecionada"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Selecionar um resultado aplica esta consulta à busca do documento de destino."
 
+#, fuzzy
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
-msgstr ""
+msgstr "Seleciona o tamanho e a orientação do papel no driver da impressora. Para a bandeja de papel, a qualidade de impressão ou outros padrões do driver, use Propriedades…"
 
 msgid "Self-signed"
 msgstr "Autoassinado"
@@ -9929,8 +9985,9 @@ msgstr "Unidades verticais separadas"
 msgid "Separating page {n}…"
 msgstr "Separando a página {n}…"
 
+#, fuzzy
 msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
-msgstr ""
+msgstr "Espaços de cores Separation chamados {} diferem no espaço alternativo ou na transformação de tom"
 
 msgid "Separator style:"
 msgstr "Estilo do separador:"
@@ -10192,8 +10249,9 @@ msgstr "Mostrar senha"
 msgid "Show Report"
 msgstr "Exibir relatório"
 
+#, fuzzy
 msgid "Show tab numbers"
-msgstr ""
+msgstr "Mostrar números das guias"
 
 msgid "Show template {name}"
 msgstr "Mostrar o modelo {name}"
@@ -10514,8 +10572,9 @@ msgstr "Alguns marcadores não são mostrados aqui: o painel lista um número li
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Parte do conteúdo não pôde ser classificada de forma confiável e foi mantida na contagem."
 
+#, fuzzy
 msgid "Some content could not be read for device colour"
-msgstr ""
+msgstr "Parte do conteúdo não pôde ser lida para a cor do dispositivo"
 
 msgid "Some names are built as it runs"
 msgstr "Alguns nomes são montados durante a execução"
@@ -11144,8 +11203,9 @@ msgstr "Os comentários copiados são maiores que esta página; foram colocados 
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Não foi possível gravar a cópia a anexar: {e}"
 
+#, fuzzy
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
-msgstr ""
+msgstr "O deslocamento move as páginas da folha mais interna longe demais para esta quantidade de páginas. Reduza o deslocamento."
 
 msgid "The default optional content configuration (D) has no Name"
 msgstr "A configuração padrão de conteúdo opcional (D) não tem Name"
@@ -11180,8 +11240,9 @@ msgstr "O documento mudou enquanto você escolhia um arquivo, então nada foi al
 msgid "The document changed while you were editing field properties."
 msgstr "O documento mudou enquanto você editava as propriedades dos campos."
 
+#, fuzzy
 msgid "The document changed. Reopen Document Properties to edit the current version."
-msgstr ""
+msgstr "O documento mudou. Reabra as Propriedades do documento para editar a versão atual."
 
 msgid "The document couldn't be prepared"
 msgstr "Não foi possível preparar o documento"
@@ -11357,17 +11418,20 @@ msgstr "O campo {name} não existe mais."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Os campos que esta assinatura bloqueava ({names}) poderão ser alterados de novo."
 
+#, fuzzy
 msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
-msgstr ""
+msgstr "O arquivo não começa com uma linha de cabeçalho %PDF-1.0 a %PDF-1.7"
 
 msgid "The file has a reference XObject (Ref)"
 msgstr "O arquivo tem um XObject de referência (Ref)"
 
+#, fuzzy
 msgid "The file header isn't followed by a comment of four bytes above 127"
-msgstr ""
+msgstr "O cabeçalho do arquivo não é seguido por um comentário de quatro bytes acima de 127"
 
+#, fuzzy
 msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
-msgstr ""
+msgstr "O identificador do arquivo (ID) no trailer não são duas strings não vazias"
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
 msgstr "O arquivo está criptografado, mas seu dicionário de criptografia não tem permissões (P)"
@@ -11420,8 +11484,9 @@ msgstr "A finalidade do formulário e seus campos (nomes, tipos, ordem de tabula
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "As frentes já digitalizadas foram mantidas para a passagem dos versos."
 
+#, fuzzy
 msgid "The halftone for the colorant {} has no transfer function"
-msgstr ""
+msgstr "O meio-tom do corante {} não tem função de transferência"
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr "A altura acompanha o texto. Amplie o quadro ou use uma linha para reduzi-la."
@@ -11696,8 +11761,9 @@ msgstr "A resposta da impressora não pôde ser entendida"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "A página do provedor não voltou a tempo. Tente de novo."
 
+#, fuzzy
 msgid "the range selects more than {limit} pages"
-msgstr ""
+msgstr "o intervalo seleciona mais de {limit} páginas"
 
 msgid "The raw text was truncated to what fits."
 msgstr "O texto original foi truncado."
@@ -11705,8 +11771,9 @@ msgstr "O texto original foi truncado."
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "A releitura não encontrou texto; as palavras existentes ficam inalteradas"
 
+#, fuzzy
 msgid "The re-read was cancelled; the words are unchanged"
-msgstr ""
+msgstr "A releitura foi cancelada; as palavras não mudaram"
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "A ocultação não cabe na página {page}; nenhuma página foi marcada."
@@ -11975,8 +12042,9 @@ msgstr "Os arquivos divididos não são protegidos: as configurações de segura
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr "A cor especial {} tem uma alternativa que ainda não pode ser convertida para CMYK"
 
+#, fuzzy
 msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
-msgstr ""
+msgstr "A cor especial {} de um espaço de cores DeviceN não está no dicionário Colorants"
 
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "As fontes padrão não conseguem desenhar “{c}” ({code}). Por enquanto, apenas caracteres da Europa Ocidental podem ser adicionados como texto."
@@ -12059,8 +12127,9 @@ msgstr "A senha (PIN) do token está incorreta."
 msgid "The token PIN is locked. PUK is required."
 msgstr "O PIN do token está bloqueado (PUK necessário)."
 
+#, fuzzy
 msgid "The trailer has no file identifier (ID)"
-msgstr ""
+msgstr "O trailer não tem identificador de arquivo (ID)"
 
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr "A chave Trapped e o pdf:Trapped dos metadados não coincidem"
@@ -12095,29 +12164,37 @@ msgstr "Não foi possível listar os IDs digitais do repositório do Windows: {e
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr "O formulário XFA exige renderização dinâmica (dynamicRender)"
 
+#, fuzzy
 msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
-msgstr ""
+msgstr "O contêiner do esquema de extensão XMP no fluxo de metadados {object} não contém nenhum rdf:Bag"
 
+#, fuzzy
 msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
-msgstr ""
+msgstr "O contêiner do esquema de extensão XMP no fluxo de metadados {object} contém {found}, não um rdf:Bag"
 
+#, fuzzy
 msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
-msgstr ""
+msgstr "O esquema de extensão XMP {schema} no fluxo de metadados {object} descreve {item} com uma entrada {entry} vazia"
 
+#, fuzzy
 msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
-msgstr ""
+msgstr "O esquema de extensão XMP {schema} no fluxo de metadados {object} descreve {item} sem uma entrada {entry}"
 
+#, fuzzy
 msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
-msgstr ""
+msgstr "O esquema de extensão XMP {schema} no fluxo de metadados {object} tem uma entrada {entry} vazia"
 
+#, fuzzy
 msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
-msgstr ""
+msgstr "O esquema de extensão XMP {schema} no fluxo de metadados {object} não tem uma entrada {entry}"
 
+#, fuzzy
 msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
-msgstr ""
+msgstr "A propriedade XMP {property} no fluxo de metadados {object} deveria ter o tipo de valor {type}"
 
+#, fuzzy
 msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
-msgstr ""
+msgstr "A propriedade XMP {property} no fluxo de metadados {object}, escrita como {written}, deveria ter o tipo de valor {type}"
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr "O espaço de cor {} não é permitido: o PDF/X-1a permite apenas CMYK, cinza e cores especiais"
@@ -12470,14 +12547,16 @@ msgstr "O driver desta impressora não aceita configurações de frente e verso 
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Esta solicitação vem do documento, não do PdfCraft. Digite uma senha somente se você confiar neste documento."
 
+#, fuzzy
 msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
-msgstr ""
+msgstr "Este script é longo demais para ser editado aqui ({kib} KiB); o início é exibido. Ele é mantido como está."
 
 msgid "this signature can't be removed on its own"
 msgstr "esta assinatura não pode ser removida sozinha"
 
+#, fuzzy
 msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
-msgstr ""
+msgstr "Esta assinatura traz permissões de certificação, mas o documento não a indica como sua certificação, então ela é verificada como assinatura de aprovação."
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr "Esta assinatura usa uma chave RSA menor que 2048 bits, que já não é considerada forte o suficiente para assinaturas. Ela ainda é validada, mas não se deve confiar nela."
@@ -12669,11 +12748,13 @@ msgstr "Converter imagens JPEG XL de volta nos JPEGs de origem"
 msgid "Turn off continuous scrolling"
 msgstr "Desativar rolagem contínua"
 
+#, fuzzy
 msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
-msgstr ""
+msgstr "Desative para que só Ctrl+L (⌘L no macOS) saia da tela cheia, como em uma tela de quiosque."
 
+#, fuzzy
 msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
-msgstr ""
+msgstr "Desative para manter a exibição de página, como a rolagem contínua, na tela cheia."
 
 msgid "Turn on continuous scrolling"
 msgstr "Ativar rolagem contínua"
