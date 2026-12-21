@@ -555,3 +555,12 @@ PDF/A, XMP and halftone check messages. They are AI-generated with Claude Code f
 meaning of the English, in Brazilian usage and with the wording of the existing `pt-br` rows, and
 **not reviewed by a native speaker**; they are listed as Drafts in `drafts/pt-br/`. No other
 product's localisation was consulted.
+
+## Unsaved-changes dialog question (2026-12-21)
+
+Three shared rows (`common.tsv`, 15 locales): the "save the changes … before closing / before
+quitting" question and the "Revert … to the last saved version" question that the craft framework's
+unsaved-changes dialog shows. Rows that photocraft.tsv already carried for cs, de, es, fr, it, pl,
+pt-br, ro and uk moved to `common.tsv` unchanged. New in ca, ca-valencia, eu, gl, lt and pt-pt:
+AI-generated with Claude Code from the plain meaning of the English and the Save/Close/Exit words of
+the same catalog, **not reviewed by a native speaker**. No other product's localisation was consulted.
