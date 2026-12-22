@@ -569,3 +569,13 @@ the same catalog, **not reviewed by a native speaker**. No other product's local
 
 `uk` and `es` `tintapartitura.tsv`, for StDenis1980/tintapartitura#1: AI-translated with Claude Code from the plain
 meaning of the English, **not reviewed by a native speaker**. No other product's localisation was consulted.
+
+## Keyboard shortcuts and settings export (2026-12-22)
+
+Up to 38 shared rows per locale in `common.tsv` (15 locales: ca, ca-valencia, cs, de, es, eu, fr, gl, it, lt,
+pl, pt-br, pt-pt, ro, uk) for the window that changes keyboard shortcuts and for exporting and importing
+settings (buttons, file errors, status lines, find and page keys in the document view). Rows an app catalog
+already carried with the same translation (66, in pdfcraft, texturecraft, vectorcraft, anicraft, photocraft,
+wordcraft and tintapartitura) moved to `common.tsv` unchanged. The new translations are AI-generated with
+Claude Code from the plain meaning of the English, using each locale's existing wording for Save, Search, Reset
+and Cancel, and **not reviewed by a native speaker**. No other product's localisation was consulted.
