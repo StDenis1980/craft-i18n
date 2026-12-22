@@ -11,7 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 	Save as PDF…	Зберегти як PDF…
-	Open a MusicXML score, or drop one here.	Відкрийте партитуру MusicXML або перетягніть її сюди.
+	Create a new score, open a MusicXML file, or drop one here.	Створіть партитуру, відкрийте файл MusicXML або перетягніть його сюди.
 	Not shown from this file: {list}	Не показано з цього файлу: {list}
 	Could not open the file: {error}	Не вдалося відкрити файл: {error}
 	Saved {path}	Збережено: {path}
@@ -32,7 +32,7 @@
 	Octave down	На октаву вниз
 	Half step up	На півтону вгору
 	Half step down	На півтону вниз
-	Could not change the note: {error}	Не вдалося змінити ноту: {error}
+	Could not change the score: {error}	Не вдалося змінити партитуру: {error}
 	Save the changes to this score?	Зберегти зміни в цій партитурі?
 	Note {pitch}	Нота {pitch}
 	measure {n}	такт {n}
@@ -52,3 +52,34 @@
 	Delete note	Видалити ноту
 	Type A–G to write notes.	Набирайте A–G, щоб писати ноти.
 	Rest	Пауза
+	New score…	Нова партитура…
+	New score	Нова партитура
+	Title	Назва
+	Composer	Композитор
+	Instruments	Інструменти
+	Add instrument	Додати інструмент
+	Remove {name}	Прибрати: {name}
+	Move {name} up	Підняти вище: {name}
+	Time signature	Розмір
+	Beats in a measure	Долей у такті
+	Key signature	Тональність
+	Measures	Тактів
+	More are added as you write.	Нові додаються, коли пишете далі.
+	Untitled score	Партитура без назви
+	Add measure	Додати такт
+	Remove last measure	Прибрати останній такт
+	Piano	Фортепіано
+	Flute	Флейта
+	Oboe	Гобой
+	Clarinet in B♭	Кларнет in B♭
+	Alto Saxophone	Альт-саксофон
+	Tenor Saxophone	Тенор-саксофон
+	Trumpet in B♭	Труба in B♭
+	Horn in F	Валторна in F
+	Trombone	Тромбон
+	Violin	Скрипка
+	Viola	Альт
+	Cello	Віолончель
+	Double Bass	Контрабас
+	Guitar	Гітара
+	Bass Guitar	Бас-гітара
