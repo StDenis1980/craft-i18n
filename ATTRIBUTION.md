@@ -572,10 +572,11 @@ meaning of the English, **not reviewed by a native speaker**. No other product's
 
 ## Keyboard shortcuts and settings export (2026-12-22)
 
-Up to 38 shared rows per locale in `common.tsv` (15 locales: ca, ca-valencia, cs, de, es, eu, fr, gl, it, lt,
+Up to 37 shared rows per locale in `common.tsv` (15 locales: ca, ca-valencia, cs, de, es, eu, fr, gl, it, lt,
 pl, pt-br, pt-pt, ro, uk) for the window that changes keyboard shortcuts and for exporting and importing
 settings (buttons, file errors, status lines, find and page keys in the document view). Rows an app catalog
-already carried with the same translation (66, in pdfcraft, texturecraft, vectorcraft, anicraft, photocraft,
+already carried with the same translation (54, in pdfcraft, texturecraft, vectorcraft, anicraft, photocraft,
 wordcraft and tintapartitura) moved to `common.tsv` unchanged. The new translations are AI-generated with
 Claude Code from the plain meaning of the English, using each locale's existing wording for Save, Search, Reset
 and Cancel, and **not reviewed by a native speaker**. No other product's localisation was consulted.
+"Reset all" stays in each app's own catalog (new in gridcraft for es, cs, fr, de, pt-br), because a shared row of it would turn the ar and fa VectorCraft draft rows into overrides of a shared string.
