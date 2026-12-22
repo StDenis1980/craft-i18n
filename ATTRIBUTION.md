@@ -567,5 +567,5 @@ the same catalog, **not reviewed by a native speaker**. No other product's local
 
 ## Tinta Partitura: first Ukrainian and Spanish rows (2026-12-22)
 
-`uk` and `es` `tintapartitura.tsv`, for StDenis1980/tintapartitura#1: AI-translated with Claude Code from the plain
+`uk` and `es` `tintapartitura.tsv`, for StDenis1980/tintapartitura#1 and the editing rows that followed in #2: AI-translated with Claude Code from the plain
 meaning of the English, **not reviewed by a native speaker**. No other product's localisation was consulted.
