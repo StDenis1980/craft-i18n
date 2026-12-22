@@ -503,8 +503,14 @@ msgstr "Canvia"
 msgid "Change All"
 msgstr "Canvia-ho tot"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Canvia qualsevol drecera de teclat. Guarda la configuració en un fitxer per a restaurar-la després de reinstal·lar; les contrasenyes i les dades d'inici de sessió mai es guarden."
+
 msgid "Change Case"
 msgstr "Canvia majúscules/minúscules"
+
+msgid "Change keyboard shortcuts"
+msgstr "Canvia les dreceres de teclat"
 
 msgid "Change Panel Layout"
 msgstr "Canvia la disposició dels taulers"
@@ -568,6 +574,9 @@ msgstr "Esborra l'historial"
 
 msgid "Clear Recent Files"
 msgstr "Esborra els fitxers recents"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Fes clic en Canvia i prem les tecles que vulgues. Esc cancel·la."
 
 msgid "Clipboard"
 msgstr "Porta-retalls"
@@ -1228,6 +1237,9 @@ msgstr "Desplega"
 msgid "Export"
 msgstr "Exporta"
 
+msgid "Export and import settings"
+msgstr "Exportació i importació de la configuració"
+
 msgid "Export As"
 msgstr "Exporta com a"
 
@@ -1239,6 +1251,12 @@ msgstr "Opcions d'exportació"
 
 msgid "Export PDF"
 msgstr "Exporta a PDF"
+
+msgid "Export Settings…"
+msgstr "Exporta la configuració…"
+
+msgid "Export settings…"
+msgstr "Exporta la configuració…"
 
 msgid "Export to"
 msgstr "Exporta a"
@@ -1344,6 +1362,9 @@ msgstr "Acaba"
 
 msgid "First"
 msgstr "Primera"
+
+msgid "First / last page"
+msgstr "Primera / última pàgina"
 
 msgid "First commit"
 msgstr "Primera contribució"
@@ -1567,6 +1588,9 @@ msgstr "Mà"
 msgid "Hand Tool"
 msgstr "Eina de mà"
 
+msgid "Hand tool while held"
+msgstr "Eina Mà mentres es manté premuda"
+
 msgid "Hard"
 msgstr "Dur"
 
@@ -1687,6 +1711,12 @@ msgstr "Imatges"
 msgid "Import"
 msgstr "Importa"
 
+msgid "Import Settings…"
+msgstr "Importa la configuració…"
+
+msgid "Import settings…"
+msgstr "Importa la configuració…"
+
 msgid "Import…"
 msgstr "Importa…"
 
@@ -1801,7 +1831,13 @@ msgstr "Conserva:"
 msgid "Kerning"
 msgstr "Interlletratge"
 
+msgid "Keyboard and settings"
+msgstr "Teclat i configuració"
+
 msgid "Keyboard Shortcuts"
+msgstr "Dreceres de teclat"
+
+msgid "Keyboard shortcuts"
 msgstr "Dreceres de teclat"
 
 msgid "Keyboard Shortcuts…"
@@ -2308,6 +2344,9 @@ msgstr "Cap document"
 msgid "No document open"
 msgstr "No hi ha cap document obert"
 
+msgid "No key"
+msgstr "Cap tecla"
+
 msgid "No limit"
 msgstr "Sense límit"
 
@@ -2665,6 +2704,9 @@ msgstr "Valors predefinits:"
 msgid "Press keys…"
 msgstr "Premeu les tecles…"
 
+msgid "Press the new keys…"
+msgstr "Prem les tecles noves…"
+
 msgid "Pressure"
 msgstr "Pressió"
 
@@ -2673,6 +2715,9 @@ msgstr "Visualització prèvia"
 
 msgid "Previous"
 msgstr "Anterior"
+
+msgid "Previous / next page"
+msgstr "Pàgina anterior / següent"
 
 msgid "Previous Change"
 msgstr "Canvi anterior"
@@ -3019,6 +3064,9 @@ msgstr "Guarda la selecció"
 msgid "Save Selection…"
 msgstr "Guarda la selecció…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Guarda la configuració, incloses les dreceres de teclat, en un fitxer i carrega-la després de reinstal·lar. Les contrasenyes i les dades d'inici de sessió mai es guarden."
+
 msgid "Saved"
 msgstr "Guardat"
 
@@ -3048,6 +3096,9 @@ msgstr "Mode de pantalla"
 
 msgid "Scripts"
 msgstr "Scripts"
+
+msgid "scroll"
+msgstr "desplaçament"
 
 msgid "Search"
 msgstr "Cerca"
@@ -3108,6 +3159,15 @@ msgstr "Conjunt:"
 
 msgid "Settings"
 msgstr "Configuració"
+
+msgid "Settings loaded."
+msgstr "Configuració carregada."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Configuració carregada; {n} valors no encaixaven i s'han deixat tal com eren."
+
+msgid "Settings saved to {file}."
+msgstr "Configuració guardada a {file}."
 
 msgid "Settings:"
 msgstr "Configuració:"
@@ -3487,6 +3547,12 @@ msgstr "Textura"
 msgid "The passwords don't match."
 msgstr "Les contrasenyes no coincideixen."
 
+msgid "The settings could not be saved: {error}"
+msgstr "No s'ha pogut guardar la configuració: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "No s'ha carregat la configuració: {error}"
+
 msgid "Theme"
 msgstr "Tema"
 
@@ -3495,6 +3561,18 @@ msgstr "Gruix"
 
 msgid "This document has no bookmarks."
 msgstr "Este document no té marcadors."
+
+msgid "This file is too large to be a settings file."
+msgstr "Este fitxer és massa gran per a ser un fitxer de configuració."
+
+msgid "This is not a settings file."
+msgstr "Este no és un fitxer de configuració."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Este fitxer de configuració és d'una versió més recent de l'aplicació."
+
+msgid "This settings file is from another app."
+msgstr "Este fitxer de configuració és d'una altra aplicació."
 
 msgid "Threshold"
 msgstr "Llindar"
@@ -3661,8 +3739,14 @@ msgstr "Actualitzacions"
 msgid "UPPERCASE"
 msgstr "MAJÚSCULES"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Utilitza una combinació de tecles amb Ctrl, Alt o una tecla de funció."
+
 msgid "Use Default"
 msgstr "Utilitza el predeterminat"
+
+msgid "Use it here"
+msgstr "Utilitza-la ací"
 
 msgid "User"
 msgstr "Usuari"
@@ -3814,6 +3898,9 @@ msgstr "Els canvis es perdran si no els guardes."
 msgid "Zoom"
 msgstr "Zoom"
 
+msgid "Zoom (also pinch)"
+msgstr "Zoom (també amb pessic)"
+
 msgid "Zoom In"
 msgstr "Amplia"
 
@@ -3828,6 +3915,9 @@ msgstr "Allunya"
 
 msgid "Zoom Tool"
 msgstr "Eina de zoom"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} ja pertany a {action}."
 
 msgctxt "unit"
 msgid "{n} B"

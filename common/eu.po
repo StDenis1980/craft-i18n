@@ -503,8 +503,14 @@ msgstr "Aldatu"
 msgid "Change All"
 msgstr "Aldatu guztiak"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Aldatu edozein lasterbide. Gorde ezarpenak fitxategi batean berriro instalatu ondoren berreskuratzeko; pasahitzak eta saioa hasteko datuak ez dira inoiz gordetzen."
+
 msgid "Change Case"
 msgstr "Aldatu maiuskulak/minuskulak"
+
+msgid "Change keyboard shortcuts"
+msgstr "Aldatu teklatu-lasterbideak"
 
 msgid "Change Panel Layout"
 msgstr "Aldatu panelen diseinua"
@@ -568,6 +574,9 @@ msgstr "Garbitu historia"
 
 msgid "Clear Recent Files"
 msgstr "Garbitu azken fitxategiak"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Egin klik Aldatu botoian eta sakatu nahi dituzun teklak. Esc-k bertan behera uzten du."
 
 msgid "Clipboard"
 msgstr "Arbela"
@@ -1228,6 +1237,9 @@ msgstr "Zabaldu"
 msgid "Export"
 msgstr "Esportatu"
 
+msgid "Export and import settings"
+msgstr "Ezarpenak esportatu eta inportatu"
+
 msgid "Export As"
 msgstr "Esportatu honela"
 
@@ -1239,6 +1251,12 @@ msgstr "Esportazio-aukerak"
 
 msgid "Export PDF"
 msgstr "Esportatu PDFra"
+
+msgid "Export Settings…"
+msgstr "Esportatu ezarpenak…"
+
+msgid "Export settings…"
+msgstr "Esportatu ezarpenak…"
 
 msgid "Export to"
 msgstr "Esportatu hona"
@@ -1344,6 +1362,9 @@ msgstr "Amaitu"
 
 msgid "First"
 msgstr "Lehena"
+
+msgid "First / last page"
+msgstr "Lehen / azken orria"
 
 msgid "First commit"
 msgstr "Lehen konfirmazioa"
@@ -1567,6 +1588,9 @@ msgstr "Eskua"
 msgid "Hand Tool"
 msgstr "Esku-tresna"
 
+msgid "Hand tool while held"
+msgstr "Esku tresna sakatuta dagoen bitartean"
+
 msgid "Hard"
 msgstr "Gogorra"
 
@@ -1687,6 +1711,12 @@ msgstr "Irudiak"
 msgid "Import"
 msgstr "Inportatu"
 
+msgid "Import Settings…"
+msgstr "Inportatu ezarpenak…"
+
+msgid "Import settings…"
+msgstr "Inportatu ezarpenak…"
+
 msgid "Import…"
 msgstr "Inportatu…"
 
@@ -1801,8 +1831,14 @@ msgstr "Mantendu:"
 msgid "Kerning"
 msgstr "Kerning-a"
 
+msgid "Keyboard and settings"
+msgstr "Teklatua eta ezarpenak"
+
 msgid "Keyboard Shortcuts"
 msgstr "Laster-teklak"
+
+msgid "Keyboard shortcuts"
+msgstr "Teklatu-lasterbideak"
 
 msgid "Keyboard Shortcuts…"
 msgstr "Laster-teklak…"
@@ -2308,6 +2344,9 @@ msgstr "Dokumenturik ez"
 msgid "No document open"
 msgstr "Ez dago dokumentu irekirik"
 
+msgid "No key"
+msgstr "Tekla gabe"
+
 msgid "No limit"
 msgstr "Mugarik gabe"
 
@@ -2665,6 +2704,9 @@ msgstr "Aurrezarpenak:"
 msgid "Press keys…"
 msgstr "Sakatu teklak…"
 
+msgid "Press the new keys…"
+msgstr "Sakatu tekla berriak…"
+
 msgid "Pressure"
 msgstr "Presioa"
 
@@ -2673,6 +2715,9 @@ msgstr "Aurrebista"
 
 msgid "Previous"
 msgstr "Aurrekoa"
+
+msgid "Previous / next page"
+msgstr "Aurreko / hurrengo orria"
 
 msgid "Previous Change"
 msgstr "Aurreko aldaketa"
@@ -3019,6 +3064,9 @@ msgstr "Gorde hautapena"
 msgid "Save Selection…"
 msgstr "Gorde hautapena…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Gorde zure ezarpenak, lasterbideak barne, fitxategi batean eta kargatu berriro instalatu ondoren. Pasahitzak eta saioa hasteko datuak ez dira inoiz gordetzen."
+
 msgid "Saved"
 msgstr "Gordeta"
 
@@ -3048,6 +3096,9 @@ msgstr "Pantaila-modua"
 
 msgid "Scripts"
 msgstr "Scriptak"
+
+msgid "scroll"
+msgstr "korritu"
 
 msgid "Search"
 msgstr "Bilatu"
@@ -3108,6 +3159,15 @@ msgstr "Multzoa:"
 
 msgid "Settings"
 msgstr "Ezarpenak"
+
+msgid "Settings loaded."
+msgstr "Ezarpenak kargatu dira."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Ezarpenak kargatu dira; {n} balio ez ziren egokiak eta lehengoan utzi dira."
+
+msgid "Settings saved to {file}."
+msgstr "Ezarpenak hemen gorde dira: {file}."
 
 msgid "Settings:"
 msgstr "Ezarpenak:"
@@ -3487,6 +3547,12 @@ msgstr "Testura"
 msgid "The passwords don't match."
 msgstr "Pasahitzak ez datoz bat."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Ezin izan dira ezarpenak gorde: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Ezarpenak ez dira kargatu: {error}"
+
 msgid "Theme"
 msgstr "Gaia"
 
@@ -3495,6 +3561,18 @@ msgstr "Lodiera"
 
 msgid "This document has no bookmarks."
 msgstr "Dokumentu honek ez du laster-markarik."
+
+msgid "This file is too large to be a settings file."
+msgstr "Fitxategi hau handiegia da ezarpen-fitxategia izateko."
+
+msgid "This is not a settings file."
+msgstr "Hau ez da ezarpen-fitxategi bat."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Ezarpen-fitxategi hau aplikazioaren bertsio berriago batekoa da."
+
+msgid "This settings file is from another app."
+msgstr "Ezarpen-fitxategi hau beste aplikazio batekoa da."
 
 msgid "Threshold"
 msgstr "Atalasea"
@@ -3661,8 +3739,14 @@ msgstr "Eguneratzeak"
 msgid "UPPERCASE"
 msgstr "MAIUSKULAK"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Erabili Ctrl, Alt edo funtzio-tekla duen tekla-konbinazio bat."
+
 msgid "Use Default"
 msgstr "Erabili lehenetsia"
+
+msgid "Use it here"
+msgstr "Erabili hemen"
 
 msgid "User"
 msgstr "Erabiltzailea"
@@ -3814,6 +3898,9 @@ msgstr "Gordetzen ez badituzu, aldaketak galduko dira."
 msgid "Zoom"
 msgstr "Zooma"
 
+msgid "Zoom (also pinch)"
+msgstr "Zooma (atximurkadarekin ere)"
+
 msgid "Zoom In"
 msgstr "Handiagotu"
 
@@ -3828,6 +3915,9 @@ msgstr "Txikiagotu"
 
 msgid "Zoom Tool"
 msgstr "Zoom-tresna"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} dagoeneko {action} ekintzarena da."
 
 msgctxt "unit"
 msgid "{n} B"

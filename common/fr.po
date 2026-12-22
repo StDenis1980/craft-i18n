@@ -503,8 +503,14 @@ msgstr "Modifier"
 msgid "Change All"
 msgstr "Tout modifier"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Modifiez n'importe quel raccourci clavier. Enregistrez vos paramètres dans un fichier pour les restaurer après une réinstallation ; les mots de passe et les données de connexion ne sont jamais enregistrés."
+
 msgid "Change Case"
 msgstr "Modifier la casse"
+
+msgid "Change keyboard shortcuts"
+msgstr "Modifier les raccourcis clavier"
 
 msgid "Change Panel Layout"
 msgstr "Modifier la disposition des panneaux"
@@ -568,6 +574,9 @@ msgstr "Effacer l’historique"
 
 msgid "Clear Recent Files"
 msgstr "Effacer les fichiers récents"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Cliquez sur Modifier, puis appuyez sur les touches voulues. Échap annule."
 
 msgid "Clipboard"
 msgstr "Presse-papiers"
@@ -1228,6 +1237,9 @@ msgstr "Développer"
 msgid "Export"
 msgstr "Exporter"
 
+msgid "Export and import settings"
+msgstr "Exporter et importer les paramètres"
+
 msgid "Export As"
 msgstr "Exporter sous"
 
@@ -1239,6 +1251,12 @@ msgstr "Options d'exportation"
 
 msgid "Export PDF"
 msgstr "Exporter en PDF"
+
+msgid "Export Settings…"
+msgstr "Exporter les paramètres…"
+
+msgid "Export settings…"
+msgstr "Exporter les paramètres…"
 
 msgid "Export to"
 msgstr "Exporter vers"
@@ -1344,6 +1362,9 @@ msgstr "Terminer"
 
 msgid "First"
 msgstr "Premier"
+
+msgid "First / last page"
+msgstr "Première / dernière page"
 
 msgid "First commit"
 msgstr "Premier commit"
@@ -1567,6 +1588,9 @@ msgstr "Main"
 msgid "Hand Tool"
 msgstr "Outil Main"
 
+msgid "Hand tool while held"
+msgstr "Outil Main tant que la touche est maintenue"
+
 msgid "Hard"
 msgstr "Dur"
 
@@ -1687,6 +1711,12 @@ msgstr "Images"
 msgid "Import"
 msgstr "Importer"
 
+msgid "Import Settings…"
+msgstr "Importer les paramètres…"
+
+msgid "Import settings…"
+msgstr "Importer les paramètres…"
+
 msgid "Import…"
 msgstr "Importer…"
 
@@ -1801,7 +1831,13 @@ msgstr "Conserver :"
 msgid "Kerning"
 msgstr "Crénage"
 
+msgid "Keyboard and settings"
+msgstr "Clavier et paramètres"
+
 msgid "Keyboard Shortcuts"
+msgstr "Raccourcis clavier"
+
+msgid "Keyboard shortcuts"
 msgstr "Raccourcis clavier"
 
 msgid "Keyboard Shortcuts…"
@@ -2308,6 +2344,9 @@ msgstr "Aucun document"
 msgid "No document open"
 msgstr "Aucun document ouvert"
 
+msgid "No key"
+msgstr "Aucune touche"
+
 msgid "No limit"
 msgstr "Aucune limite"
 
@@ -2665,6 +2704,9 @@ msgstr "Paramètres prédéfinis :"
 msgid "Press keys…"
 msgstr "Appuyez sur les touches…"
 
+msgid "Press the new keys…"
+msgstr "Appuyez sur les nouvelles touches…"
+
 msgid "Pressure"
 msgstr "Pression"
 
@@ -2673,6 +2715,9 @@ msgstr "Aperçu"
 
 msgid "Previous"
 msgstr "Précédent"
+
+msgid "Previous / next page"
+msgstr "Page précédente / suivante"
 
 msgid "Previous Change"
 msgstr "Modification précédente"
@@ -3019,6 +3064,9 @@ msgstr "Enregistrer la sélection"
 msgid "Save Selection…"
 msgstr "Enregistrer la sélection…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Enregistrez vos paramètres, y compris les raccourcis clavier, dans un fichier et chargez-les après une réinstallation. Les mots de passe et les données de connexion ne sont jamais enregistrés."
+
 msgid "Saved"
 msgstr "Enregistré"
 
@@ -3048,6 +3096,9 @@ msgstr "Mode d’affichage"
 
 msgid "Scripts"
 msgstr "Scripts"
+
+msgid "scroll"
+msgstr "défilement"
 
 msgid "Search"
 msgstr "Rechercher"
@@ -3108,6 +3159,15 @@ msgstr "Jeu :"
 
 msgid "Settings"
 msgstr "Réglages"
+
+msgid "Settings loaded."
+msgstr "Paramètres chargés."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Paramètres chargés ; {n} valeurs ne convenaient pas et sont restées telles quelles."
+
+msgid "Settings saved to {file}."
+msgstr "Paramètres enregistrés dans {file}."
 
 msgid "Settings:"
 msgstr "Paramètres :"
@@ -3487,6 +3547,12 @@ msgstr "Texture"
 msgid "The passwords don't match."
 msgstr "Les mots de passe ne correspondent pas."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Impossible d'enregistrer les paramètres : {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Les paramètres n'ont pas été chargés : {error}"
+
 msgid "Theme"
 msgstr "Thème"
 
@@ -3495,6 +3561,18 @@ msgstr "Épaisseur"
 
 msgid "This document has no bookmarks."
 msgstr "Ce document ne contient aucun signet."
+
+msgid "This file is too large to be a settings file."
+msgstr "Ce fichier est trop volumineux pour être un fichier de paramètres."
+
+msgid "This is not a settings file."
+msgstr "Ce n'est pas un fichier de paramètres."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Ce fichier de paramètres provient d'une version plus récente de l'application."
+
+msgid "This settings file is from another app."
+msgstr "Ce fichier de paramètres provient d'une autre application."
 
 msgid "Threshold"
 msgstr "Seuil"
@@ -3661,8 +3739,14 @@ msgstr "Mises à jour"
 msgid "UPPERCASE"
 msgstr "MAJUSCULES"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Utilisez une combinaison de touches avec Ctrl, Alt ou une touche de fonction."
+
 msgid "Use Default"
 msgstr "Utiliser la valeur par défaut"
+
+msgid "Use it here"
+msgstr "L'utiliser ici"
 
 msgid "User"
 msgstr "Utilisateur"
@@ -3814,6 +3898,9 @@ msgstr "Vos modifications seront perdues si vous ne les enregistrez pas."
 msgid "Zoom"
 msgstr "Zoom"
 
+msgid "Zoom (also pinch)"
+msgstr "Zoom (aussi par pincement)"
+
 msgid "Zoom In"
 msgstr "Zoom avant"
 
@@ -3828,6 +3915,9 @@ msgstr "Zoom arrière"
 
 msgid "Zoom Tool"
 msgstr "Outil Zoom"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} est déjà attribué à {action}."
 
 msgctxt "unit"
 msgid "{n} B"

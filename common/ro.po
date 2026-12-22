@@ -456,7 +456,7 @@ msgid "Calculate"
 msgstr "Calcul"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Anulează"
 
 msgid "Canvas"
 msgstr "Pânză"
@@ -498,13 +498,19 @@ msgid "Chamfer"
 msgstr ""
 
 msgid "Change"
-msgstr ""
+msgstr "Schimbă"
 
 msgid "Change All"
 msgstr "Modificare toate"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Schimbați orice comandă rapidă de la tastatură. Salvați setările într-un fișier pentru a le restaura după reinstalare; parolele și datele de autentificare nu se salvează niciodată."
+
 msgid "Change Case"
 msgstr ""
+
+msgid "Change keyboard shortcuts"
+msgstr "Schimbă comenzile rapide"
 
 msgid "Change Panel Layout"
 msgstr ""
@@ -568,6 +574,9 @@ msgstr ""
 
 msgid "Clear Recent Files"
 msgstr "Golire listă fișiere recente"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Faceți clic pe Schimbă, apoi apăsați tastele dorite. Esc anulează."
 
 msgid "Clipboard"
 msgstr ""
@@ -1228,6 +1237,9 @@ msgstr ""
 msgid "Export"
 msgstr ""
 
+msgid "Export and import settings"
+msgstr "Exportul și importul setărilor"
+
 msgid "Export As"
 msgstr ""
 
@@ -1239,6 +1251,12 @@ msgstr ""
 
 msgid "Export PDF"
 msgstr ""
+
+msgid "Export Settings…"
+msgstr "Exportă setările…"
+
+msgid "Export settings…"
+msgstr "Exportă setările…"
 
 msgid "Export to"
 msgstr "Exportare în"
@@ -1344,6 +1362,9 @@ msgstr ""
 
 msgid "First"
 msgstr ""
+
+msgid "First / last page"
+msgstr "Prima / ultima pagină"
 
 msgid "First commit"
 msgstr ""
@@ -1567,6 +1588,9 @@ msgstr ""
 msgid "Hand Tool"
 msgstr "Instrumentul Mână"
 
+msgid "Hand tool while held"
+msgstr "Instrumentul Mână cât timp tasta este apăsată"
+
 msgid "Hard"
 msgstr ""
 
@@ -1687,6 +1711,12 @@ msgstr "Imagini"
 msgid "Import"
 msgstr "Importare"
 
+msgid "Import Settings…"
+msgstr "Importă setările…"
+
+msgid "Import settings…"
+msgstr "Importă setările…"
+
 msgid "Import…"
 msgstr ""
 
@@ -1801,11 +1831,17 @@ msgstr ""
 msgid "Kerning"
 msgstr ""
 
+msgid "Keyboard and settings"
+msgstr "Tastatură și setări"
+
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Comenzi rapide de la tastatură"
+
+msgid "Keyboard shortcuts"
+msgstr "Comenzi rapide de la tastatură"
 
 msgid "Keyboard Shortcuts…"
-msgstr ""
+msgstr "Comenzi rapide de la tastatură…"
 
 msgid "Keywords"
 msgstr ""
@@ -2308,6 +2344,9 @@ msgstr ""
 msgid "No document open"
 msgstr ""
 
+msgid "No key"
+msgstr "Nicio tastă"
+
 msgid "No limit"
 msgstr ""
 
@@ -2665,6 +2704,9 @@ msgstr ""
 msgid "Press keys…"
 msgstr ""
 
+msgid "Press the new keys…"
+msgstr "Apăsați noile taste…"
+
 msgid "Pressure"
 msgstr ""
 
@@ -2673,6 +2715,9 @@ msgstr ""
 
 msgid "Previous"
 msgstr ""
+
+msgid "Previous / next page"
+msgstr "Pagina anterioară / următoare"
 
 msgid "Previous Change"
 msgstr ""
@@ -2834,7 +2879,7 @@ msgid "Reload"
 msgstr "Reîncărcare"
 
 msgid "Remove"
-msgstr ""
+msgstr "Elimină"
 
 msgid "Remove Background"
 msgstr ""
@@ -2876,7 +2921,7 @@ msgid "Reselect"
 msgstr ""
 
 msgid "Reset"
-msgstr ""
+msgstr "Resetează"
 
 msgid "Reset Preferences"
 msgstr ""
@@ -3019,6 +3064,9 @@ msgstr ""
 msgid "Save Selection…"
 msgstr ""
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Salvați setările, inclusiv comenzile rapide de la tastatură, într-un fișier și încărcați-le după reinstalare. Parolele și datele de autentificare nu se salvează niciodată."
+
 msgid "Saved"
 msgstr ""
 
@@ -3049,8 +3097,11 @@ msgstr ""
 msgid "Scripts"
 msgstr ""
 
+msgid "scroll"
+msgstr "derulare"
+
 msgid "Search"
-msgstr ""
+msgstr "Căutare"
 
 msgid "Security"
 msgstr "Securitate"
@@ -3108,6 +3159,15 @@ msgstr ""
 
 msgid "Settings"
 msgstr "Setări"
+
+msgid "Settings loaded."
+msgstr "Setări încărcate."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Setări încărcate; {n} valori nu s-au potrivit și au rămas neschimbate."
+
+msgid "Settings saved to {file}."
+msgstr "Setările au fost salvate în {file}."
 
 msgid "Settings:"
 msgstr ""
@@ -3487,6 +3547,12 @@ msgstr ""
 msgid "The passwords don't match."
 msgstr ""
 
+msgid "The settings could not be saved: {error}"
+msgstr "Setările nu au putut fi salvate: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Setările nu au fost încărcate: {error}"
+
 msgid "Theme"
 msgstr "Temă"
 
@@ -3495,6 +3561,18 @@ msgstr ""
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+msgid "This file is too large to be a settings file."
+msgstr "Acest fișier este prea mare pentru a fi un fișier de setări."
+
+msgid "This is not a settings file."
+msgstr "Acesta nu este un fișier de setări."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Acest fișier de setări provine dintr-o versiune mai nouă a aplicației."
+
+msgid "This settings file is from another app."
+msgstr "Acest fișier de setări provine din altă aplicație."
 
 msgid "Threshold"
 msgstr ""
@@ -3661,8 +3739,14 @@ msgstr ""
 msgid "UPPERCASE"
 msgstr ""
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Folosiți o combinație de taste cu Ctrl, Alt sau o tastă funcțională."
+
 msgid "Use Default"
 msgstr ""
+
+msgid "Use it here"
+msgstr "Folosește aici"
 
 msgid "User"
 msgstr ""
@@ -3814,6 +3898,9 @@ msgstr ""
 msgid "Zoom"
 msgstr ""
 
+msgid "Zoom (also pinch)"
+msgstr "Zoom (și prin ciupire)"
+
 msgid "Zoom In"
 msgstr ""
 
@@ -3828,6 +3915,9 @@ msgstr "Micșorare"
 
 msgid "Zoom Tool"
 msgstr ""
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} aparține deja acțiunii {action}."
 
 msgctxt "unit"
 msgid "{n} B"

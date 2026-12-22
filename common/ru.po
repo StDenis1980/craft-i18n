@@ -503,8 +503,14 @@ msgstr "Изменить"
 msgid "Change All"
 msgstr "Изменить все"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Change Case"
 msgstr "Изменить регистр"
+
+msgid "Change keyboard shortcuts"
+msgstr ""
 
 msgid "Change Panel Layout"
 msgstr "Изменить расположение панелей"
@@ -568,6 +574,9 @@ msgstr "Очистить историю"
 
 msgid "Clear Recent Files"
 msgstr "Очистить список недавних файлов"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr ""
 
 msgid "Clipboard"
 msgstr "Буфер обмена"
@@ -1228,6 +1237,9 @@ msgstr "Развернуть"
 msgid "Export"
 msgstr "Экспорт"
 
+msgid "Export and import settings"
+msgstr ""
+
 msgid "Export As"
 msgstr "Экспортировать как"
 
@@ -1239,6 +1251,12 @@ msgstr "Параметры экспорта"
 
 msgid "Export PDF"
 msgstr "Экспортировать PDF"
+
+msgid "Export Settings…"
+msgstr ""
+
+msgid "Export settings…"
+msgstr ""
 
 msgid "Export to"
 msgstr "Экспортировать в"
@@ -1344,6 +1362,9 @@ msgstr "Завершение"
 
 msgid "First"
 msgstr "Первый"
+
+msgid "First / last page"
+msgstr ""
 
 msgid "First commit"
 msgstr "Первый коммит"
@@ -1567,6 +1588,9 @@ msgstr "Рука"
 msgid "Hand Tool"
 msgstr "Инструмент «Рука»"
 
+msgid "Hand tool while held"
+msgstr ""
+
 msgid "Hard"
 msgstr "Строгий"
 
@@ -1687,6 +1711,12 @@ msgstr "Изображения"
 msgid "Import"
 msgstr "Импорт"
 
+msgid "Import Settings…"
+msgstr ""
+
+msgid "Import settings…"
+msgstr ""
+
 msgid "Import…"
 msgstr "Импорт…"
 
@@ -1801,8 +1831,14 @@ msgstr "Сохранять:"
 msgid "Kerning"
 msgstr "Кернинг"
 
+msgid "Keyboard and settings"
+msgstr ""
+
 msgid "Keyboard Shortcuts"
 msgstr "Комбинации клавиш"
+
+msgid "Keyboard shortcuts"
+msgstr ""
 
 msgid "Keyboard Shortcuts…"
 msgstr "Сочетания клавиш…"
@@ -2308,6 +2344,9 @@ msgstr "Нет документа"
 msgid "No document open"
 msgstr "Документ не открыт"
 
+msgid "No key"
+msgstr ""
+
 msgid "No limit"
 msgstr "Без ограничения"
 
@@ -2665,6 +2704,9 @@ msgstr "Наборы:"
 msgid "Press keys…"
 msgstr "Нажмите клавиши…"
 
+msgid "Press the new keys…"
+msgstr ""
+
 msgid "Pressure"
 msgstr "Нажим"
 
@@ -2673,6 +2715,9 @@ msgstr "Предварительный просмотр"
 
 msgid "Previous"
 msgstr "Назад"
+
+msgid "Previous / next page"
+msgstr ""
 
 msgid "Previous Change"
 msgstr "Предыдущее изменение"
@@ -3019,6 +3064,9 @@ msgstr "Сохранить выделение"
 msgid "Save Selection…"
 msgstr "Сохранить выделение…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Saved"
 msgstr "Сохранено"
 
@@ -3048,6 +3096,9 @@ msgstr "Режим экрана"
 
 msgid "Scripts"
 msgstr "Сценарии"
+
+msgid "scroll"
+msgstr ""
 
 msgid "Search"
 msgstr "Поиск"
@@ -3108,6 +3159,15 @@ msgstr "Набор:"
 
 msgid "Settings"
 msgstr "Настройки"
+
+msgid "Settings loaded."
+msgstr ""
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr ""
+
+msgid "Settings saved to {file}."
+msgstr ""
 
 msgid "Settings:"
 msgstr "Наборы:"
@@ -3487,6 +3547,12 @@ msgstr "Текстура"
 msgid "The passwords don't match."
 msgstr "Пароли не совпадают."
 
+msgid "The settings could not be saved: {error}"
+msgstr ""
+
+msgid "The settings were not loaded: {error}"
+msgstr ""
+
 msgid "Theme"
 msgstr "Тема"
 
@@ -3495,6 +3561,18 @@ msgstr "Толщина"
 
 msgid "This document has no bookmarks."
 msgstr "В этом документе нет закладки."
+
+msgid "This file is too large to be a settings file."
+msgstr ""
+
+msgid "This is not a settings file."
+msgstr ""
+
+msgid "This settings file is from a newer version of the app."
+msgstr ""
+
+msgid "This settings file is from another app."
+msgstr ""
 
 msgid "Threshold"
 msgstr "Порог"
@@ -3661,8 +3739,14 @@ msgstr "Обновления"
 msgid "UPPERCASE"
 msgstr "ПРОПИСНЫЕ"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
+
 msgid "Use Default"
 msgstr "Использовать по умолчанию"
+
+msgid "Use it here"
+msgstr ""
 
 msgid "User"
 msgstr "Пользователь"
@@ -3814,6 +3898,9 @@ msgstr "Если не сохранить, изменения будут поте
 msgid "Zoom"
 msgstr "Масштаб"
 
+msgid "Zoom (also pinch)"
+msgstr ""
+
 msgid "Zoom In"
 msgstr "Увеличить"
 
@@ -3828,6 +3915,9 @@ msgstr "Уменьшить"
 
 msgid "Zoom Tool"
 msgstr "Инструмент «Масштаб»"
+
+msgid "{key} already belongs to {action}."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"

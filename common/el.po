@@ -503,8 +503,14 @@ msgstr "Αλλαγή"
 msgid "Change All"
 msgstr "Αλλαγή όλων"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Change Case"
 msgstr "Αλλαγή πεζών/κεφαλαίων"
+
+msgid "Change keyboard shortcuts"
+msgstr ""
 
 msgid "Change Panel Layout"
 msgstr "Αλλαγή διάταξης πάνελ"
@@ -568,6 +574,9 @@ msgstr "Εκκαθάριση ιστορικού"
 
 msgid "Clear Recent Files"
 msgstr "Εκκαθάριση πρόσφατων αρχείων"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr ""
 
 msgid "Clipboard"
 msgstr "Πρόχειρο"
@@ -1228,6 +1237,9 @@ msgstr "Επέκταση"
 msgid "Export"
 msgstr "Εξαγωγή"
 
+msgid "Export and import settings"
+msgstr ""
+
 msgid "Export As"
 msgstr "Εξαγωγή ως"
 
@@ -1239,6 +1251,12 @@ msgstr "Επιλογές εξαγωγής"
 
 msgid "Export PDF"
 msgstr "Εξαγωγή PDF"
+
+msgid "Export Settings…"
+msgstr ""
+
+msgid "Export settings…"
+msgstr ""
 
 msgid "Export to"
 msgstr "Εξαγωγή σε"
@@ -1344,6 +1362,9 @@ msgstr "Τέλος"
 
 msgid "First"
 msgstr "Πρώτο"
+
+msgid "First / last page"
+msgstr ""
 
 msgid "First commit"
 msgstr "Πρώτη καταχώριση"
@@ -1567,6 +1588,9 @@ msgstr "Χέρι"
 msgid "Hand Tool"
 msgstr "Χέρι (Hand Tool)"
 
+msgid "Hand tool while held"
+msgstr ""
+
 msgid "Hard"
 msgstr "Σκληρό"
 
@@ -1687,6 +1711,12 @@ msgstr "Εικόνες"
 msgid "Import"
 msgstr "Εισαγωγή"
 
+msgid "Import Settings…"
+msgstr ""
+
+msgid "Import settings…"
+msgstr ""
+
 msgid "Import…"
 msgstr "Εισαγωγή…"
 
@@ -1801,8 +1831,14 @@ msgstr "Διατήρηση:"
 msgid "Kerning"
 msgstr "Διαγραμμάτωση"
 
+msgid "Keyboard and settings"
+msgstr ""
+
 msgid "Keyboard Shortcuts"
 msgstr "Συντομεύσεις πληκτρολογίου"
+
+msgid "Keyboard shortcuts"
+msgstr ""
 
 msgid "Keyboard Shortcuts…"
 msgstr "Συντομεύσεις πληκτρολογίου…"
@@ -2308,6 +2344,9 @@ msgstr "Δεν υπάρχει έγγραφο"
 msgid "No document open"
 msgstr "Δεν υπάρχει ανοιχτό έγγραφο"
 
+msgid "No key"
+msgstr ""
+
 msgid "No limit"
 msgstr "Χωρίς όριο"
 
@@ -2665,6 +2704,9 @@ msgstr "Προεπιλογές:"
 msgid "Press keys…"
 msgstr "Πατήστε πλήκτρα…"
 
+msgid "Press the new keys…"
+msgstr ""
+
 msgid "Pressure"
 msgstr "Πίεση"
 
@@ -2673,6 +2715,9 @@ msgstr "Προεπισκόπηση"
 
 msgid "Previous"
 msgstr "Προηγούμενο"
+
+msgid "Previous / next page"
+msgstr ""
 
 msgid "Previous Change"
 msgstr ""
@@ -3019,6 +3064,9 @@ msgstr "Αποθήκευση επιλογής"
 msgid "Save Selection…"
 msgstr "Αποθήκευση επιλογής…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Saved"
 msgstr "Αποθηκεύτηκε"
 
@@ -3048,6 +3096,9 @@ msgstr "Λειτουργία οθόνης"
 
 msgid "Scripts"
 msgstr "Δέσμες ενεργειών"
+
+msgid "scroll"
+msgstr ""
 
 msgid "Search"
 msgstr "Αναζήτηση"
@@ -3108,6 +3159,15 @@ msgstr "Σύνολο:"
 
 msgid "Settings"
 msgstr "Ρυθμίσεις"
+
+msgid "Settings loaded."
+msgstr ""
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr ""
+
+msgid "Settings saved to {file}."
+msgstr ""
 
 msgid "Settings:"
 msgstr "Ρυθμίσεις:"
@@ -3487,6 +3547,12 @@ msgstr "Υφή"
 msgid "The passwords don't match."
 msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
 
+msgid "The settings could not be saved: {error}"
+msgstr ""
+
+msgid "The settings were not loaded: {error}"
+msgstr ""
+
 msgid "Theme"
 msgstr "Θέμα"
 
@@ -3495,6 +3561,18 @@ msgstr "Πάχος"
 
 msgid "This document has no bookmarks."
 msgstr "Αυτό το έγγραφο δεν έχει σελιδοδείκτες."
+
+msgid "This file is too large to be a settings file."
+msgstr ""
+
+msgid "This is not a settings file."
+msgstr ""
+
+msgid "This settings file is from a newer version of the app."
+msgstr ""
+
+msgid "This settings file is from another app."
+msgstr ""
 
 msgid "Threshold"
 msgstr "Κατώφλι"
@@ -3661,8 +3739,14 @@ msgstr "Ενημερώσεις"
 msgid "UPPERCASE"
 msgstr "ΚΕΦΑΛΑΙΑ"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
+
 msgid "Use Default"
 msgstr "Χρήση προεπιλογής"
+
+msgid "Use it here"
+msgstr ""
 
 msgid "User"
 msgstr ""
@@ -3814,6 +3898,9 @@ msgstr "Οι αλλαγές σας θα χαθούν αν δεν τις αποθ
 msgid "Zoom"
 msgstr "Μεγέθυνση"
 
+msgid "Zoom (also pinch)"
+msgstr ""
+
 msgid "Zoom In"
 msgstr "Μεγέθυνση"
 
@@ -3828,6 +3915,9 @@ msgstr "Σμίκρυνση"
 
 msgid "Zoom Tool"
 msgstr "Μεγέθυνση (Zoom Tool)"
+
+msgid "{key} already belongs to {action}."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"

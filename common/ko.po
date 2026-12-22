@@ -503,8 +503,14 @@ msgstr "변경"
 msgid "Change All"
 msgstr "모두 변경"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Change Case"
 msgstr "대소문자 변경"
+
+msgid "Change keyboard shortcuts"
+msgstr ""
 
 msgid "Change Panel Layout"
 msgstr "패널 레이아웃 변경"
@@ -568,6 +574,9 @@ msgstr "히스토리 지우기"
 
 msgid "Clear Recent Files"
 msgstr "최근 파일 목록 지우기"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr ""
 
 msgid "Clipboard"
 msgstr "클립보드"
@@ -1228,6 +1237,9 @@ msgstr "확장"
 msgid "Export"
 msgstr "내보내기"
 
+msgid "Export and import settings"
+msgstr ""
+
 msgid "Export As"
 msgstr "다른 형식으로 내보내기"
 
@@ -1239,6 +1251,12 @@ msgstr "내보내기 옵션"
 
 msgid "Export PDF"
 msgstr "PDF 내보내기"
+
+msgid "Export Settings…"
+msgstr ""
+
+msgid "Export settings…"
+msgstr ""
 
 msgid "Export to"
 msgstr ""
@@ -1344,6 +1362,9 @@ msgstr "마침"
 
 msgid "First"
 msgstr "첫 번째"
+
+msgid "First / last page"
+msgstr ""
 
 msgid "First commit"
 msgstr "첫 번째 커밋"
@@ -1567,6 +1588,9 @@ msgstr ""
 msgid "Hand Tool"
 msgstr "손 도구"
 
+msgid "Hand tool while held"
+msgstr ""
+
 msgid "Hard"
 msgstr "강하게"
 
@@ -1687,6 +1711,12 @@ msgstr "이미지"
 msgid "Import"
 msgstr "가져오기"
 
+msgid "Import Settings…"
+msgstr ""
+
+msgid "Import settings…"
+msgstr ""
+
 msgid "Import…"
 msgstr "가져오기…"
 
@@ -1801,8 +1831,14 @@ msgstr "유지:"
 msgid "Kerning"
 msgstr "커닝"
 
+msgid "Keyboard and settings"
+msgstr ""
+
 msgid "Keyboard Shortcuts"
 msgstr "키보드 단축키"
+
+msgid "Keyboard shortcuts"
+msgstr ""
 
 msgid "Keyboard Shortcuts…"
 msgstr "키보드 단축키…"
@@ -2308,6 +2344,9 @@ msgstr "문서 없음"
 msgid "No document open"
 msgstr "열린 문서 없음"
 
+msgid "No key"
+msgstr ""
+
 msgid "No limit"
 msgstr "제한 없음"
 
@@ -2665,6 +2704,9 @@ msgstr "사전 설정:"
 msgid "Press keys…"
 msgstr "키를 누르세요…"
 
+msgid "Press the new keys…"
+msgstr ""
+
 msgid "Pressure"
 msgstr "필압"
 
@@ -2673,6 +2715,9 @@ msgstr "미리 보기"
 
 msgid "Previous"
 msgstr "이전"
+
+msgid "Previous / next page"
+msgstr ""
 
 msgid "Previous Change"
 msgstr "이전 변경 내용"
@@ -3019,6 +3064,9 @@ msgstr "선택 영역 저장"
 msgid "Save Selection…"
 msgstr "선택 영역 저장…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Saved"
 msgstr "저장됨"
 
@@ -3048,6 +3096,9 @@ msgstr "화면 모드"
 
 msgid "Scripts"
 msgstr "스크립트"
+
+msgid "scroll"
+msgstr ""
 
 msgid "Search"
 msgstr "검색"
@@ -3108,6 +3159,15 @@ msgstr "세트:"
 
 msgid "Settings"
 msgstr "설정"
+
+msgid "Settings loaded."
+msgstr ""
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr ""
+
+msgid "Settings saved to {file}."
+msgstr ""
 
 msgid "Settings:"
 msgstr "설정:"
@@ -3487,6 +3547,12 @@ msgstr "텍스처"
 msgid "The passwords don't match."
 msgstr "암호가 일치하지 않습니다."
 
+msgid "The settings could not be saved: {error}"
+msgstr ""
+
+msgid "The settings were not loaded: {error}"
+msgstr ""
+
 msgid "Theme"
 msgstr "테마"
 
@@ -3494,6 +3560,18 @@ msgid "Thickness"
 msgstr "두께"
 
 msgid "This document has no bookmarks."
+msgstr ""
+
+msgid "This file is too large to be a settings file."
+msgstr ""
+
+msgid "This is not a settings file."
+msgstr ""
+
+msgid "This settings file is from a newer version of the app."
+msgstr ""
+
+msgid "This settings file is from another app."
 msgstr ""
 
 msgid "Threshold"
@@ -3661,8 +3739,14 @@ msgstr ""
 msgid "UPPERCASE"
 msgstr "대문자"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
+
 msgid "Use Default"
 msgstr "기본값 사용"
+
+msgid "Use it here"
+msgstr ""
 
 msgid "User"
 msgstr "사용자"
@@ -3814,6 +3898,9 @@ msgstr "저장하지 않으면 변경 사항이 사라집니다."
 msgid "Zoom"
 msgstr "확대/축소"
 
+msgid "Zoom (also pinch)"
+msgstr ""
+
 msgid "Zoom In"
 msgstr "확대"
 
@@ -3828,6 +3915,9 @@ msgstr "축소"
 
 msgid "Zoom Tool"
 msgstr "확대/축소 도구"
+
+msgid "{key} already belongs to {action}."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"

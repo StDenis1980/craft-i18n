@@ -503,8 +503,14 @@ msgstr "Muuta"
 msgid "Change All"
 msgstr "Muuta kaikki"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Change Case"
 msgstr "Vaihda kirjainkoko"
+
+msgid "Change keyboard shortcuts"
+msgstr ""
 
 msgid "Change Panel Layout"
 msgstr "Muuta paneelien asettelua"
@@ -568,6 +574,9 @@ msgstr "Tyhjennä historia"
 
 msgid "Clear Recent Files"
 msgstr "Tyhjennä viimeisimmät tiedostot"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr ""
 
 msgid "Clipboard"
 msgstr ""
@@ -1228,6 +1237,9 @@ msgstr "Laajenna"
 msgid "Export"
 msgstr "Vie"
 
+msgid "Export and import settings"
+msgstr ""
+
 msgid "Export As"
 msgstr "Vie nimellä"
 
@@ -1239,6 +1251,12 @@ msgstr ""
 
 msgid "Export PDF"
 msgstr "Vie PDF"
+
+msgid "Export Settings…"
+msgstr ""
+
+msgid "Export settings…"
+msgstr ""
 
 msgid "Export to"
 msgstr ""
@@ -1344,6 +1362,9 @@ msgstr ""
 
 msgid "First"
 msgstr "Ensimmäinen"
+
+msgid "First / last page"
+msgstr ""
 
 msgid "First commit"
 msgstr "Ensimmäinen commit"
@@ -1567,6 +1588,9 @@ msgstr "Käsi"
 msgid "Hand Tool"
 msgstr "Käsityökalu"
 
+msgid "Hand tool while held"
+msgstr ""
+
 msgid "Hard"
 msgstr "Tiukka"
 
@@ -1687,6 +1711,12 @@ msgstr "Kuvat"
 msgid "Import"
 msgstr ""
 
+msgid "Import Settings…"
+msgstr ""
+
+msgid "Import settings…"
+msgstr ""
+
 msgid "Import…"
 msgstr "Tuo…"
 
@@ -1801,8 +1831,14 @@ msgstr "Säilytä:"
 msgid "Kerning"
 msgstr ""
 
+msgid "Keyboard and settings"
+msgstr ""
+
 msgid "Keyboard Shortcuts"
 msgstr "Pikanäppäimet"
+
+msgid "Keyboard shortcuts"
+msgstr ""
 
 msgid "Keyboard Shortcuts…"
 msgstr "Pikanäppäimet…"
@@ -2308,6 +2344,9 @@ msgstr "Ei asiakirjaa"
 msgid "No document open"
 msgstr "Ei avointa asiakirjaa"
 
+msgid "No key"
+msgstr ""
+
 msgid "No limit"
 msgstr ""
 
@@ -2665,6 +2704,9 @@ msgstr "Esiasetukset:"
 msgid "Press keys…"
 msgstr "Paina näppäimiä…"
 
+msgid "Press the new keys…"
+msgstr ""
+
 msgid "Pressure"
 msgstr "Paine"
 
@@ -2673,6 +2715,9 @@ msgstr "Esikatselu"
 
 msgid "Previous"
 msgstr "Edellinen"
+
+msgid "Previous / next page"
+msgstr ""
 
 msgid "Previous Change"
 msgstr ""
@@ -3019,6 +3064,9 @@ msgstr "Tallenna valinta"
 msgid "Save Selection…"
 msgstr "Tallenna valinta…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr ""
+
 msgid "Saved"
 msgstr "Tallennettu"
 
@@ -3048,6 +3096,9 @@ msgstr "Näyttötila"
 
 msgid "Scripts"
 msgstr "Komentosarjat"
+
+msgid "scroll"
+msgstr ""
 
 msgid "Search"
 msgstr "Haku"
@@ -3108,6 +3159,15 @@ msgstr "Joukko:"
 
 msgid "Settings"
 msgstr "Asetukset"
+
+msgid "Settings loaded."
+msgstr ""
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr ""
+
+msgid "Settings saved to {file}."
+msgstr ""
 
 msgid "Settings:"
 msgstr ""
@@ -3487,6 +3547,12 @@ msgstr "Tekstuuri"
 msgid "The passwords don't match."
 msgstr ""
 
+msgid "The settings could not be saved: {error}"
+msgstr ""
+
+msgid "The settings were not loaded: {error}"
+msgstr ""
+
 msgid "Theme"
 msgstr ""
 
@@ -3494,6 +3560,18 @@ msgid "Thickness"
 msgstr ""
 
 msgid "This document has no bookmarks."
+msgstr ""
+
+msgid "This file is too large to be a settings file."
+msgstr ""
+
+msgid "This is not a settings file."
+msgstr ""
+
+msgid "This settings file is from a newer version of the app."
+msgstr ""
+
+msgid "This settings file is from another app."
 msgstr ""
 
 msgid "Threshold"
@@ -3661,8 +3739,14 @@ msgstr ""
 msgid "UPPERCASE"
 msgstr "ISOT KIRJAIMET"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
+
 msgid "Use Default"
 msgstr "Käytä oletusta"
+
+msgid "Use it here"
+msgstr ""
 
 msgid "User"
 msgstr ""
@@ -3814,6 +3898,9 @@ msgstr "Muutokset menetetään, jos niitä ei tallenneta."
 msgid "Zoom"
 msgstr "Zoomaa"
 
+msgid "Zoom (also pinch)"
+msgstr ""
+
 msgid "Zoom In"
 msgstr "Lähennä"
 
@@ -3828,6 +3915,9 @@ msgstr ""
 
 msgid "Zoom Tool"
 msgstr "Zoomaustyökalu"
+
+msgid "{key} already belongs to {action}."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"

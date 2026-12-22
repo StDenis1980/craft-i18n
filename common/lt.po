@@ -503,8 +503,14 @@ msgstr "Keisti"
 msgid "Change All"
 msgstr "Keisti visus"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Pakeiskite bet kurį spartųjį klavišą. Įrašykite nustatymus į failą, kad galėtumėte juos atkurti įdiegę iš naujo; slaptažodžiai ir prisijungimo duomenys niekada neišsaugomi."
+
 msgid "Change Case"
 msgstr "Keisti raidžių dydį"
+
+msgid "Change keyboard shortcuts"
+msgstr "Keisti sparčiuosius klavišus"
 
 msgid "Change Panel Layout"
 msgstr ""
@@ -568,6 +574,9 @@ msgstr ""
 
 msgid "Clear Recent Files"
 msgstr "Išvalyti paskiausiai naudotų failų sąrašą"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Spustelėkite Keisti, tada paspauskite norimus klavišus. Esc atšaukia."
 
 msgid "Clipboard"
 msgstr "Iškarpinė"
@@ -1228,6 +1237,9 @@ msgstr "Išskleisti"
 msgid "Export"
 msgstr "Eksportuoti"
 
+msgid "Export and import settings"
+msgstr "Nustatymų eksportas ir importas"
+
 msgid "Export As"
 msgstr ""
 
@@ -1239,6 +1251,12 @@ msgstr ""
 
 msgid "Export PDF"
 msgstr "Eksportuoti PDF"
+
+msgid "Export Settings…"
+msgstr "Eksportuoti nustatymus…"
+
+msgid "Export settings…"
+msgstr "Eksportuoti nustatymus…"
 
 msgid "Export to"
 msgstr "Eksportuoti į"
@@ -1344,6 +1362,9 @@ msgstr "Baigti"
 
 msgid "First"
 msgstr "Pirmas"
+
+msgid "First / last page"
+msgstr "Pirmas / paskutinis puslapis"
 
 msgid "First commit"
 msgstr "Pirmas pakeitimų įrašas"
@@ -1567,6 +1588,9 @@ msgstr ""
 msgid "Hand Tool"
 msgstr "Rankos įrankis"
 
+msgid "Hand tool while held"
+msgstr "Rankos įrankis, kol klavišas laikomas nuspaustas"
+
 msgid "Hard"
 msgstr ""
 
@@ -1687,6 +1711,12 @@ msgstr "Paveikslėliai"
 msgid "Import"
 msgstr "Importuoti"
 
+msgid "Import Settings…"
+msgstr "Importuoti nustatymus…"
+
+msgid "Import settings…"
+msgstr "Importuoti nustatymus…"
+
 msgid "Import…"
 msgstr "Importuoti…"
 
@@ -1801,11 +1831,17 @@ msgstr ""
 msgid "Kerning"
 msgstr ""
 
+msgid "Keyboard and settings"
+msgstr "Klaviatūra ir nustatymai"
+
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Spartieji klavišai"
+
+msgid "Keyboard shortcuts"
+msgstr "Spartieji klavišai"
 
 msgid "Keyboard Shortcuts…"
-msgstr ""
+msgstr "Spartieji klavišai…"
 
 msgid "Keywords"
 msgstr "Raktažodžiai"
@@ -2308,6 +2344,9 @@ msgstr ""
 msgid "No document open"
 msgstr ""
 
+msgid "No key"
+msgstr "Nėra klavišo"
+
 msgid "No limit"
 msgstr "Neribojama"
 
@@ -2665,6 +2704,9 @@ msgstr ""
 msgid "Press keys…"
 msgstr ""
 
+msgid "Press the new keys…"
+msgstr "Paspauskite naujus klavišus…"
+
 msgid "Pressure"
 msgstr ""
 
@@ -2673,6 +2715,9 @@ msgstr "Peržiūra"
 
 msgid "Previous"
 msgstr "Ankstesnis"
+
+msgid "Previous / next page"
+msgstr "Ankstesnis / kitas puslapis"
 
 msgid "Previous Change"
 msgstr "Ankstesnis keitimas"
@@ -3019,6 +3064,9 @@ msgstr ""
 msgid "Save Selection…"
 msgstr ""
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Įrašykite nustatymus, įskaitant sparčiuosius klavišus, į failą ir įkelkite juos įdiegę iš naujo. Slaptažodžiai ir prisijungimo duomenys niekada neišsaugomi."
+
 msgid "Saved"
 msgstr "Įrašyta"
 
@@ -3048,6 +3096,9 @@ msgstr ""
 
 msgid "Scripts"
 msgstr "Scenarijai"
+
+msgid "scroll"
+msgstr "slinkimas"
 
 msgid "Search"
 msgstr "Ieškoti"
@@ -3108,6 +3159,15 @@ msgstr ""
 
 msgid "Settings"
 msgstr "Nuostatos"
+
+msgid "Settings loaded."
+msgstr "Nustatymai įkelti."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Nustatymai įkelti; {n} reikšmių netiko ir liko nepakeistos."
+
+msgid "Settings saved to {file}."
+msgstr "Nustatymai įrašyti į {file}."
 
 msgid "Settings:"
 msgstr ""
@@ -3487,6 +3547,12 @@ msgstr ""
 msgid "The passwords don't match."
 msgstr "Slaptažodžiai nesutampa."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Nepavyko įrašyti nustatymų: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Nustatymai neįkelti: {error}"
+
 msgid "Theme"
 msgstr "Tema"
 
@@ -3495,6 +3561,18 @@ msgstr "Storis"
 
 msgid "This document has no bookmarks."
 msgstr "Šiame dokumente nėra žymelių."
+
+msgid "This file is too large to be a settings file."
+msgstr "Šis failas per didelis, kad būtų nustatymų failas."
+
+msgid "This is not a settings file."
+msgstr "Tai nėra nustatymų failas."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Šis nustatymų failas sukurtas naujesnės programos versijos."
+
+msgid "This settings file is from another app."
+msgstr "Šis nustatymų failas sukurtas kitos programos."
 
 msgid "Threshold"
 msgstr ""
@@ -3661,8 +3739,14 @@ msgstr ""
 msgid "UPPERCASE"
 msgstr "DIDŽIOSIOS RAIDĖS"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Naudokite klavišų derinį su Ctrl, Alt arba funkcijų klavišą."
+
 msgid "Use Default"
 msgstr ""
+
+msgid "Use it here"
+msgstr "Naudoti čia"
 
 msgid "User"
 msgstr ""
@@ -3814,6 +3898,9 @@ msgstr "Jei pakeitimų neįrašysite, jie bus prarasti."
 msgid "Zoom"
 msgstr "Mastelis"
 
+msgid "Zoom (also pinch)"
+msgstr "Mastelis (taip pat suspaudus pirštus)"
+
 msgid "Zoom In"
 msgstr "Didinti"
 
@@ -3828,6 +3915,9 @@ msgstr "Nutolinti"
 
 msgid "Zoom Tool"
 msgstr ""
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} jau priklauso veiksmui „{action}“."
 
 msgctxt "unit"
 msgid "{n} B"

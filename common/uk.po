@@ -503,8 +503,14 @@ msgstr "Змінити"
 msgid "Change All"
 msgstr "Змінити все"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Змініть будь-яку гарячу клавішу. Збережіть налаштування у файл, щоб відновити їх після перевстановлення; паролі та дані входу ніколи не зберігаються."
+
 msgid "Change Case"
 msgstr "Змінити регістр"
+
+msgid "Change keyboard shortcuts"
+msgstr "Змінити гарячі клавіші"
 
 msgid "Change Panel Layout"
 msgstr "Змінити розташування панелей"
@@ -568,6 +574,9 @@ msgstr "Очистити історію"
 
 msgid "Clear Recent Files"
 msgstr "Очистити список нещодавніх файлів"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Натисніть «Змінити», потім потрібні клавіші. Esc скасовує."
 
 msgid "Clipboard"
 msgstr "Буфер обміну"
@@ -1228,6 +1237,9 @@ msgstr "Розгорнути"
 msgid "Export"
 msgstr "Експортувати"
 
+msgid "Export and import settings"
+msgstr "Експорт і імпорт налаштувань"
+
 msgid "Export As"
 msgstr "Експортувати як"
 
@@ -1239,6 +1251,12 @@ msgstr ""
 
 msgid "Export PDF"
 msgstr "Експортувати PDF"
+
+msgid "Export Settings…"
+msgstr "Експортувати налаштування…"
+
+msgid "Export settings…"
+msgstr "Експортувати налаштування…"
 
 msgid "Export to"
 msgstr "Експортувати в"
@@ -1344,6 +1362,9 @@ msgstr "Завершити"
 
 msgid "First"
 msgstr "Перший"
+
+msgid "First / last page"
+msgstr "Перша / остання сторінка"
 
 msgid "First commit"
 msgstr "Перший коміт"
@@ -1567,6 +1588,9 @@ msgstr "Рука"
 msgid "Hand Tool"
 msgstr "Інструмент «Рука»"
 
+msgid "Hand tool while held"
+msgstr "Інструмент «Рука», поки натиснуто"
+
 msgid "Hard"
 msgstr "Суворий"
 
@@ -1687,6 +1711,12 @@ msgstr "Зображення"
 msgid "Import"
 msgstr "Імпорт"
 
+msgid "Import Settings…"
+msgstr "Імпортувати налаштування…"
+
+msgid "Import settings…"
+msgstr "Імпортувати налаштування…"
+
 msgid "Import…"
 msgstr "Імпортувати…"
 
@@ -1801,8 +1831,14 @@ msgstr "Зберігати:"
 msgid "Kerning"
 msgstr "Кернінг"
 
+msgid "Keyboard and settings"
+msgstr "Клавіші та налаштування"
+
 msgid "Keyboard Shortcuts"
 msgstr "Клавіатурні скорочення"
+
+msgid "Keyboard shortcuts"
+msgstr "Гарячі клавіші"
 
 msgid "Keyboard Shortcuts…"
 msgstr "Клавіатурні скорочення…"
@@ -2308,6 +2344,9 @@ msgstr "Немає документа"
 msgid "No document open"
 msgstr "Немає відкритого документа"
 
+msgid "No key"
+msgstr "Немає клавіші"
+
 msgid "No limit"
 msgstr "Без обмежень"
 
@@ -2665,6 +2704,9 @@ msgstr "Набори:"
 msgid "Press keys…"
 msgstr "Натисніть клавіші…"
 
+msgid "Press the new keys…"
+msgstr "Натисніть нові клавіші…"
+
 msgid "Pressure"
 msgstr "Натиск"
 
@@ -2673,6 +2715,9 @@ msgstr "Попередній перегляд"
 
 msgid "Previous"
 msgstr "Назад"
+
+msgid "Previous / next page"
+msgstr "Попередня / наступна сторінка"
 
 msgid "Previous Change"
 msgstr "Попередня зміна"
@@ -3019,6 +3064,9 @@ msgstr "Зберегти виділення"
 msgid "Save Selection…"
 msgstr "Зберегти виділення…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Збережіть налаштування, зокрема гарячі клавіші, у файл і завантажте їх після перевстановлення. Паролі та дані входу ніколи не зберігаються."
+
 msgid "Saved"
 msgstr "Збережено"
 
@@ -3048,6 +3096,9 @@ msgstr "Режим екрану"
 
 msgid "Scripts"
 msgstr "Сценарії"
+
+msgid "scroll"
+msgstr "прокручування"
 
 msgid "Search"
 msgstr "Пошук"
@@ -3108,6 +3159,15 @@ msgstr "Набір:"
 
 msgid "Settings"
 msgstr "Налаштування"
+
+msgid "Settings loaded."
+msgstr "Налаштування завантажено."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Налаштування завантажено; значень, що не підійшли: {n}, вони лишилися без змін."
+
+msgid "Settings saved to {file}."
+msgstr "Налаштування збережено в {file}."
 
 msgid "Settings:"
 msgstr "Налаштування:"
@@ -3487,6 +3547,12 @@ msgstr "Текстура"
 msgid "The passwords don't match."
 msgstr "Паролі не збігаються."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Не вдалося зберегти налаштування: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Налаштування не завантажено: {error}"
+
 msgid "Theme"
 msgstr "Тема"
 
@@ -3495,6 +3561,18 @@ msgstr "Товщина"
 
 msgid "This document has no bookmarks."
 msgstr "Цей документ не має закладок."
+
+msgid "This file is too large to be a settings file."
+msgstr "Цей файл завеликий для файлу налаштувань."
+
+msgid "This is not a settings file."
+msgstr "Це не файл налаштувань."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Цей файл налаштувань створено новішою версією застосунку."
+
+msgid "This settings file is from another app."
+msgstr "Цей файл налаштувань створено іншим застосунком."
 
 msgid "Threshold"
 msgstr "Поріг"
@@ -3661,8 +3739,14 @@ msgstr ""
 msgid "UPPERCASE"
 msgstr "ВЕЛИКІ ЛІТЕРИ"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Використайте поєднання клавіш із Ctrl, Alt або функціональну клавішу."
+
 msgid "Use Default"
 msgstr "Використати типове значення"
+
+msgid "Use it here"
+msgstr "Використати тут"
 
 msgid "User"
 msgstr "Користувач"
@@ -3814,6 +3898,9 @@ msgstr "Якщо не зберегти зміни, їх буде втрачен�
 msgid "Zoom"
 msgstr "Масштаб"
 
+msgid "Zoom (also pinch)"
+msgstr "Масштаб (також щипком)"
+
 msgid "Zoom In"
 msgstr "Збільшити"
 
@@ -3828,6 +3915,9 @@ msgstr "Зменшити"
 
 msgid "Zoom Tool"
 msgstr "Інструмент «Масштаб»"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} уже належить дії «{action}»."
 
 msgctxt "unit"
 msgid "{n} B"

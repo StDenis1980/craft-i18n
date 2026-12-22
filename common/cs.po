@@ -503,8 +503,14 @@ msgstr "Změnit"
 msgid "Change All"
 msgstr "Změnit vše"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Změňte libovolnou klávesovou zkratku. Uložte nastavení do souboru, abyste je po přeinstalaci obnovili; hesla a přihlašovací údaje se nikdy neukládají."
+
 msgid "Change Case"
 msgstr "Změnit velikost písmen"
+
+msgid "Change keyboard shortcuts"
+msgstr "Změnit klávesové zkratky"
 
 msgid "Change Panel Layout"
 msgstr "Změnit rozložení panelů"
@@ -568,6 +574,9 @@ msgstr "Vymazat historii"
 
 msgid "Clear Recent Files"
 msgstr "Vymazat nedávné soubory"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Klikněte na Změnit a stiskněte požadované klávesy. Esc zruší."
 
 msgid "Clipboard"
 msgstr "Schránka"
@@ -1228,6 +1237,9 @@ msgstr "Rozbalit"
 msgid "Export"
 msgstr "Exportovat"
 
+msgid "Export and import settings"
+msgstr "Export a import nastavení"
+
 msgid "Export As"
 msgstr "Exportovat jako"
 
@@ -1239,6 +1251,12 @@ msgstr "Možnosti exportu"
 
 msgid "Export PDF"
 msgstr "Exportovat PDF"
+
+msgid "Export Settings…"
+msgstr "Exportovat nastavení…"
+
+msgid "Export settings…"
+msgstr "Exportovat nastavení…"
 
 msgid "Export to"
 msgstr "Exportovat do"
@@ -1344,6 +1362,9 @@ msgstr "Dokončit"
 
 msgid "First"
 msgstr "První"
+
+msgid "First / last page"
+msgstr "První / poslední stránka"
 
 msgid "First commit"
 msgstr "První commit"
@@ -1567,6 +1588,9 @@ msgstr "Ručička"
 msgid "Hand Tool"
 msgstr "Nástroj Ručička"
 
+msgid "Hand tool while held"
+msgstr "Nástroj Ruka, dokud je klávesa stisknutá"
+
 msgid "Hard"
 msgstr "Pevné"
 
@@ -1687,6 +1711,12 @@ msgstr "Obrazy"
 msgid "Import"
 msgstr "Import"
 
+msgid "Import Settings…"
+msgstr "Importovat nastavení…"
+
+msgid "Import settings…"
+msgstr "Importovat nastavení…"
+
 msgid "Import…"
 msgstr "Importovat…"
 
@@ -1801,7 +1831,13 @@ msgstr "Ponechat:"
 msgid "Kerning"
 msgstr "Kerning"
 
+msgid "Keyboard and settings"
+msgstr "Klávesnice a nastavení"
+
 msgid "Keyboard Shortcuts"
+msgstr "Klávesové zkratky"
+
+msgid "Keyboard shortcuts"
 msgstr "Klávesové zkratky"
 
 msgid "Keyboard Shortcuts…"
@@ -2308,6 +2344,9 @@ msgstr "Žádný dokument"
 msgid "No document open"
 msgstr "Není otevřen žádný dokument"
 
+msgid "No key"
+msgstr "Žádná klávesa"
+
 msgid "No limit"
 msgstr "Bez omezení"
 
@@ -2665,6 +2704,9 @@ msgstr "Přednastavení:"
 msgid "Press keys…"
 msgstr "Stiskněte klávesy…"
 
+msgid "Press the new keys…"
+msgstr "Stiskněte nové klávesy…"
+
 msgid "Pressure"
 msgstr "Tlak"
 
@@ -2673,6 +2715,9 @@ msgstr "Náhled"
 
 msgid "Previous"
 msgstr "Předchozí"
+
+msgid "Previous / next page"
+msgstr "Předchozí / další stránka"
 
 msgid "Previous Change"
 msgstr "Předchozí změna"
@@ -3019,6 +3064,9 @@ msgstr "Uložit výběr"
 msgid "Save Selection…"
 msgstr "Uložit výběr…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Uložte nastavení včetně klávesových zkratek do souboru a po přeinstalaci je načtěte. Hesla a přihlašovací údaje se nikdy neukládají."
+
 msgid "Saved"
 msgstr "Uložené"
 
@@ -3048,6 +3096,9 @@ msgstr "Režim obrazovky"
 
 msgid "Scripts"
 msgstr "Skripty"
+
+msgid "scroll"
+msgstr "posouvání"
 
 msgid "Search"
 msgstr "Hledat"
@@ -3108,6 +3159,15 @@ msgstr "Sada:"
 
 msgid "Settings"
 msgstr "Nastavení"
+
+msgid "Settings loaded."
+msgstr "Nastavení načteno."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Nastavení načteno; {n} hodnot nevyhovovalo a zůstalo beze změny."
+
+msgid "Settings saved to {file}."
+msgstr "Nastavení uloženo do {file}."
 
 msgid "Settings:"
 msgstr ""
@@ -3487,6 +3547,12 @@ msgstr "Textura"
 msgid "The passwords don't match."
 msgstr "Hesla se neshodují."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Nastavení se nepodařilo uložit: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "Nastavení nebylo načteno: {error}"
+
 msgid "Theme"
 msgstr "Motiv"
 
@@ -3495,6 +3561,18 @@ msgstr "Tloušťka"
 
 msgid "This document has no bookmarks."
 msgstr "Tento dokument nemá žádné záložky."
+
+msgid "This file is too large to be a settings file."
+msgstr "Tento soubor je příliš velký na to, aby byl souborem nastavení."
+
+msgid "This is not a settings file."
+msgstr "Toto není soubor nastavení."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Tento soubor nastavení pochází z novější verze aplikace."
+
+msgid "This settings file is from another app."
+msgstr "Tento soubor nastavení pochází z jiné aplikace."
 
 msgid "Threshold"
 msgstr "Práh"
@@ -3661,8 +3739,14 @@ msgstr "Aktualizace"
 msgid "UPPERCASE"
 msgstr "VELKÁ PÍSMENA"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Použijte kombinaci kláves s Ctrl, Alt nebo funkční klávesou."
+
 msgid "Use Default"
 msgstr "Použít výchozí"
+
+msgid "Use it here"
+msgstr "Použít zde"
 
 msgid "User"
 msgstr "Uživatel"
@@ -3814,6 +3898,9 @@ msgstr "Pokud změny neuložíte, budou ztraceny."
 msgid "Zoom"
 msgstr "Lupa"
 
+msgid "Zoom (also pinch)"
+msgstr "Zvětšení (i sevřením prstů)"
+
 msgid "Zoom In"
 msgstr "Přiblížit"
 
@@ -3828,6 +3915,9 @@ msgstr "Oddálit"
 
 msgid "Zoom Tool"
 msgstr "Nástroj Lupa"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} už patří akci {action}."
 
 msgctxt "unit"
 msgid "{n} B"

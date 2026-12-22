@@ -503,8 +503,14 @@ msgstr "Alterar"
 msgid "Change All"
 msgstr "Alterar Tudo"
 
+msgid "Change any keyboard shortcut. Save your settings to a file to restore them after reinstalling; passwords and sign-in data are never saved."
+msgstr "Altere qualquer atalho de teclado. Guarde as definições num ficheiro para as restaurar depois de reinstalar; as palavras-passe e os dados de início de sessão nunca são guardados."
+
 msgid "Change Case"
 msgstr "Alterar Maiúsculas/Minúsculas"
+
+msgid "Change keyboard shortcuts"
+msgstr "Alterar atalhos de teclado"
 
 msgid "Change Panel Layout"
 msgstr "Alterar Layout dos Painéis"
@@ -568,6 +574,9 @@ msgstr "Limpar histórico"
 
 msgid "Clear Recent Files"
 msgstr "Limpar ficheiros recentes"
+
+msgid "Click Change, then press the keys you want. Esc cancels."
+msgstr "Clique em Alterar e prima as teclas que quiser. Esc cancela."
 
 msgid "Clipboard"
 msgstr "Área de transferência"
@@ -1228,6 +1237,9 @@ msgstr "Expandir"
 msgid "Export"
 msgstr "Exportar"
 
+msgid "Export and import settings"
+msgstr "Exportar e importar definições"
+
 msgid "Export As"
 msgstr "Exportar Como"
 
@@ -1239,6 +1251,12 @@ msgstr "Opções de exportação"
 
 msgid "Export PDF"
 msgstr "Exportar PDF"
+
+msgid "Export Settings…"
+msgstr "Exportar definições…"
+
+msgid "Export settings…"
+msgstr "Exportar definições…"
 
 msgid "Export to"
 msgstr "Exportar para"
@@ -1344,6 +1362,9 @@ msgstr "Concluir"
 
 msgid "First"
 msgstr "Primeiro"
+
+msgid "First / last page"
+msgstr "Primeira / última página"
 
 msgid "First commit"
 msgstr "Primeiro commit"
@@ -1567,6 +1588,9 @@ msgstr "Mão"
 msgid "Hand Tool"
 msgstr "Ferramenta Mão"
 
+msgid "Hand tool while held"
+msgstr "Ferramenta Mão enquanto a tecla estiver premida"
+
 msgid "Hard"
 msgstr "Duro"
 
@@ -1687,6 +1711,12 @@ msgstr "Imagens"
 msgid "Import"
 msgstr "Importar"
 
+msgid "Import Settings…"
+msgstr "Importar definições…"
+
+msgid "Import settings…"
+msgstr "Importar definições…"
+
 msgid "Import…"
 msgstr "Importar…"
 
@@ -1801,7 +1831,13 @@ msgstr "Manter:"
 msgid "Kerning"
 msgstr "Kerning"
 
+msgid "Keyboard and settings"
+msgstr "Teclado e definições"
+
 msgid "Keyboard Shortcuts"
+msgstr "Atalhos de teclado"
+
+msgid "Keyboard shortcuts"
 msgstr "Atalhos de teclado"
 
 msgid "Keyboard Shortcuts…"
@@ -2308,6 +2344,9 @@ msgstr "Nenhum documento"
 msgid "No document open"
 msgstr "Nenhum documento aberto"
 
+msgid "No key"
+msgstr "Sem tecla"
+
 msgid "No limit"
 msgstr "Sem limite"
 
@@ -2665,6 +2704,9 @@ msgstr "Predefinidos:"
 msgid "Press keys…"
 msgstr "Prima as teclas…"
 
+msgid "Press the new keys…"
+msgstr "Prima as novas teclas…"
+
 msgid "Pressure"
 msgstr "Pressão"
 
@@ -2673,6 +2715,9 @@ msgstr "Pré-visualizar"
 
 msgid "Previous"
 msgstr "Anterior"
+
+msgid "Previous / next page"
+msgstr "Página anterior / seguinte"
 
 msgid "Previous Change"
 msgstr "Alteração anterior"
@@ -3019,6 +3064,9 @@ msgstr "Guardar Seleção"
 msgid "Save Selection…"
 msgstr "Guardar Seleção…"
 
+msgid "Save your settings, including keyboard shortcuts, to a file and load them after reinstalling. Passwords and sign-in data are never saved."
+msgstr "Guarde as suas definições, incluindo os atalhos de teclado, num ficheiro e carregue-as depois de reinstalar. As palavras-passe e os dados de início de sessão nunca são guardados."
+
 msgid "Saved"
 msgstr "Guardado"
 
@@ -3048,6 +3096,9 @@ msgstr "Modo de Ecrã"
 
 msgid "Scripts"
 msgstr "Scripts"
+
+msgid "scroll"
+msgstr "deslocamento"
 
 msgid "Search"
 msgstr "Pesquisar"
@@ -3108,6 +3159,15 @@ msgstr "Conjunto:"
 
 msgid "Settings"
 msgstr "Definições"
+
+msgid "Settings loaded."
+msgstr "Definições carregadas."
+
+msgid "Settings loaded; {n} values did not fit and were left as they were."
+msgstr "Definições carregadas; {n} valores não serviam e ficaram como estavam."
+
+msgid "Settings saved to {file}."
+msgstr "Definições guardadas em {file}."
 
 msgid "Settings:"
 msgstr "Definições:"
@@ -3487,6 +3547,12 @@ msgstr "Textura"
 msgid "The passwords don't match."
 msgstr "As palavras-passe não coincidem."
 
+msgid "The settings could not be saved: {error}"
+msgstr "Não foi possível guardar as definições: {error}"
+
+msgid "The settings were not loaded: {error}"
+msgstr "As definições não foram carregadas: {error}"
+
 msgid "Theme"
 msgstr "Tema"
 
@@ -3495,6 +3561,18 @@ msgstr "Espessura"
 
 msgid "This document has no bookmarks."
 msgstr "Este documento não tem marcadores."
+
+msgid "This file is too large to be a settings file."
+msgstr "Este ficheiro é demasiado grande para ser um ficheiro de definições."
+
+msgid "This is not a settings file."
+msgstr "Isto não é um ficheiro de definições."
+
+msgid "This settings file is from a newer version of the app."
+msgstr "Este ficheiro de definições é de uma versão mais recente da aplicação."
+
+msgid "This settings file is from another app."
+msgstr "Este ficheiro de definições é de outra aplicação."
 
 msgid "Threshold"
 msgstr "Limiar"
@@ -3661,8 +3739,14 @@ msgstr "Atualizações"
 msgid "UPPERCASE"
 msgstr "MAIÚSCULAS"
 
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr "Use uma combinação de teclas com Ctrl, Alt ou uma tecla de função."
+
 msgid "Use Default"
 msgstr "Usar Padrão"
+
+msgid "Use it here"
+msgstr "Usar aqui"
 
 msgid "User"
 msgstr "Utilizador"
@@ -3814,6 +3898,9 @@ msgstr "As suas alterações serão perdidas se você não as guardar."
 msgid "Zoom"
 msgstr "Zoom"
 
+msgid "Zoom (also pinch)"
+msgstr "Zoom (também com pinça)"
+
 msgid "Zoom In"
 msgstr "Ampliar"
 
@@ -3828,6 +3915,9 @@ msgstr "Diminuir zoom"
 
 msgid "Zoom Tool"
 msgstr "Ferramenta Zoom"
+
+msgid "{key} already belongs to {action}."
+msgstr "{key} já pertence a {action}."
 
 msgctxt "unit"
 msgid "{n} B"
