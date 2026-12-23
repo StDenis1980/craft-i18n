@@ -3200,3 +3200,205 @@
 	n×n Matrix	Матриця n×n
 	tOGGLE cASE	іНВЕРТУВАТИ рЕГІСТР
 	x bar	x з рискою
+	The document changed while the file dialog was open.	Документ змінився, поки було відкрите вікно вибору файлу.
+	No new sources in that file	У цьому файлі немає нових джерел
+	Imported 1 source	Імпортовано 1 джерело
+	Imported {n} sources	Імпортовано джерел: {n}
+	That is an open document. Choose another name for the embedded file.	Це відкритий документ. Виберіть іншу назву для вбудованого файлу.
+	Saved {path}	Збережено {path}
+	The document changed. Choose Export again to confirm the current document.	Документ змінився. Виберіть «Експорт» ще раз, щоб підтвердити поточний документ.
+	Word template	Шаблон Word
+	An export is still in progress. Try again when it finishes.	Експорт ще триває. Спробуйте знову, коли він завершиться.
+	The selection changed before the embedded file could be saved. Select the object and try again.	Виділення змінилося, перш ніж вбудований файл було збережено. Виділіть об’єкт і спробуйте ще раз.
+	Downloading {name}	Завантаження {name}
+	Embedded file	Вбудований файл
+	PDF	PDF
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Не вдалося прочитати орфографічний словник для мови «{language}», тому її не перевіряють. Файл: {file}. Причина: {reason}
+	Lasso selection	Виділення ласо
+	A free, open-source word processor written from scratch in Rust.	Безкоштовний текстовий редактор з відкритим кодом, написаний з нуля мовою Rust.
+	Get help and support	Отримати допомогу та підтримку
+	The picture on the clipboard couldn't be read: {error}	Не вдалося прочитати зображення в буфері обміну: {error}
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	У цьому вікні оновлення вимкнено: WordCraft запущено з налаштуваннями AppImage іншої програми. Щоб оновити WordCraft, запустіть його з власного пункту меню.
+	Update check is not supported in the web browser.	Перевірка оновлень не підтримується у вебпереглядачі.
+	The document or selection changed. Check again to continue.	Документ або виділення змінилися. Перевірте ще раз, щоб продовжити.
+	The spelling and grammar check is complete.	Перевірку правопису та граматики завершено.
+	Change…	Змінити…
+	Add to AutoCorrect	Додати до автовиправлення
+	AutoCorrect Options…	Параметри автовиправлення…
+	Change to:	Змінити на:
+	Layout & Properties	Розмітка та властивості
+	No line	Без лінії
+	Solid line	Суцільна лінія
+	Dash type	Тип штриха
+	Cap type	Тип закінчення
+	Text direction	Напрям тексту
+	Stop color	Колір опорної точки
+	Couldn't get the list of languages: {error}	Не вдалося отримати список мов: {error}
+	Couldn't install: {error}	Не вдалося встановити: {error}
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Завантаження може ввімкнути лише ви: натисніть кнопку самостійно. Після цього агенти зможуть встановлювати.
+	Couldn't turn on downloading: {error}	Не вдалося ввімкнути завантаження: {error}
+	Couldn't remove: {error}	Не вдалося вилучити: {error}
+	Install ({size})	Встановити ({size})
+	Installing… {percent}%	Встановлення… {percent}%
+	Install	Встановити
+	Getting the list of languages…	Отримання списку мов…
+	Licence: {licence}. Source: {source}	Ліцензія: {licence}. Джерело: {source}
+	Installing turns on downloading of fonts and Language packs from GitHub.	Встановлення вмикає завантаження шрифтів і мовних пакетів із GitHub.
+	Language packs come from a test source: {source}	Мовні пакети беруться з тестового джерела: {source}
+	Language packs aren't available in the browser.	У вебпереглядачі мовні пакети недоступні.
+	Languages	Мови
+	The spelling and hyphenation data WordCraft uses, and their licences.	Дані правопису й переносів, які використовує WordCraft, та їхні ліцензії.
+	Repeated word	Повторене слово
+	Old menu keys	Старі клавіші меню
+	Turning object	Поворот об’єкта
+	Picked objects	Вибрані об’єкти
+	Connection sites	Точки з’єднання
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Тут не вдалося підтвердити скасування. Драйвер принтера, можливо, ще обробляє завдання. Якщо воно з’явиться в черзі друку системи, скасуйте його там.
+	Printing cancelled. Nothing was sent to the printer.	Друк скасовано. До принтера нічого не надіслано.
+	The driver did not return settings for the selected printer.	Драйвер не повернув параметрів для вибраного принтера.
+	Could not open printer properties: {error}	Не вдалося відкрити властивості принтера: {error}
+	Printer Properties…	Властивості принтера…
+	Cancel printing	Скасувати друк
+	Pages in the range	Сторінки в діапазоні
+	Pages per sheet	Сторінок на аркуші
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Буклети: двосторонній друк за коротким краєм. Порожні сторінки додаються в кінці.
+	Scale to paper size	Масштабувати до розміру паперу
+	Fonts can't be downloaded in the browser.	У вебпереглядачі шрифти завантажити не можна.
+	The download stopped unexpectedly.	Завантаження несподівано припинилося.
+	Check your browser for the font download page.	Перевірте у браузері сторінку завантаження шрифту.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Або встановіть його для всіх програм: виберіть файли шрифту, клацніть правою кнопкою миші й виберіть «Установити», потім перезапустіть WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Або встановіть його для всіх програм: двічі клацніть кожен файл шрифту й виберіть «Установити» у «Каталозі шрифтів», потім перезапустіть WordCraft.
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Або встановіть його для всіх програм: скопіюйте файли шрифту до теки .local/share/fonts у вашій домашній теці, потім перезапустіть WordCraft.
+	Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer.	Завантаження підключається до Google Fonts лише після вашого натискання. Шрифти безкоштовні, з відкритим кодом і залишаються на цьому комп’ютері.
+	Downloading…	Завантаження…
+	Installed: {fonts}	Встановлено: {fonts}
+	The download failed: {error}	Не вдалося завантажити: {error}
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Текст відсутнім шрифтом показано іншим шрифтом, тому він може виглядати не так, як був написаний. Завантаження безкоштовні.
+	Shown as {fonts} · {publisher}	Показано як {fonts} · {publisher}
+	Its licence limits who may use it: read the terms first.	Ліцензія обмежує коло користувачів: спершу прочитайте умови.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Шрифти постачаються з ліцензійними умовами. Прочитайте умови видавця на сторінці завантаження: їх дотримання залежить від вас.
+	Then add it to WordCraft	Потім додайте його до WordCraft
+	Download the font. If it comes as a .zip file, unpack it.	Завантажте шрифт. Якщо це файл .zip, розпакуйте його.
+	Pick the font files:	Виберіть файли шрифту:
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Відкривання вбудованих файлів у цій системі поки недоступне. Збережіть копію.
+	This kind of file can only be saved, not opened from the document.	Файли такого виду можна лише зберегти, а не відкрити з документа.
+	Couldn't make a copy to open: {error}	Не вдалося створити копію для відкривання: {error}
+	Choose an app to open the file with.	Виберіть програму, якою відкрити файл.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Не вдалося показати вибір програми ({error}). Скористайтеся «Зберегти як».
+	Suggest my words	Пропонувати мої слова
+	Default local file location:	Типове розташування локальних файлів:
+	Open, and Save As for a document you have not saved yet, start in this folder.	«Відкрити» та «Зберегти як» для ще не збереженого документа починаються в цій теці.
+	Animation effects are turned off because the window is drawn using software rendering.	Ефекти анімації вимкнено, бо вікно малюється програмним способом.
+	Adjust spaces when pasting after punctuation	Виправляти пробіли під час вставлення після розділових знаків
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Увімкнено: слова, вставлені одразу після . ! чи ?, отримують пропущений перед ними пробіл. Вимкніть, щоб вставляти код, адреси чи дані точно так, як їх скопійовано.
+	Linux display server	Дисплейний сервер Linux
+	Display server:	Дисплейний сервер:
+	Applies the next time WordCraft starts.	Застосується під час наступного запуску WordCraft.
+	Touchpad scroll speed:	Швидкість прокручування сенсорною панеллю:
+	On X11, the touchpad follows the mouse wheel speed.	В X11 сенсорна панель використовує швидкість колеса миші.
+	Not set: the system's choice	Не задано: вибір системи
+	Agents can't open or save files: there is no agent folder. Choose one below.	Агенти не можуть відкривати чи зберігати файли: немає теки агентів. Виберіть її нижче.
+	Agents can't open or save files: {error}	Агенти не можуть відкривати чи зберігати файли: {error}
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Ці налаштування можете змінити лише ви: натискання чи клавіша, надіслані клієнтом автоматизації, не зараховуються.
+	Check box	Прапорець
+	Choose item	Вибрати елемент
+	Radio choice	Вибір перемикача
+	Choose date	Вибрати дату
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Обрізання на сторінці працює для неповернутих зображень: спершу задайте поворот 0° або скористайтеся полями обрізання
+	Picture source	Джерело зображення
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	У цьому документі є вміст, який Markdown не може зберегти. Зміна тексту тут його вилучить; одне «Скасувати» після цього поверне його.
+	Markdown Source takes up to 2 MB of text	Джерело Markdown вміщує до 2 МБ тексту
+	A window for “{name}” could not be opened, so that document has no window.	Не вдалося відкрити вікно для «{name}», тому цей документ не має вікна.
+	Unicode	Unicode
+	LaTeX	LaTeX
+	Suggest my words for Tinta's dictionaries	Запропонувати мої слова для словників Tinta
+	Send by email	Надіслати електронною поштою
+	Copy the list	Копіювати список
+	Clear the list	Очистити список
+	The email holds {n} of {total} words; send the rest next time, or copy the list.	У листі {n} зі {total} слів; решту надішліть наступного разу або скопіюйте список.
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Збережено. Зміни у форматованому вигляді означали повторний запис Markdown, тому його власне розташування не збереглося.
+	Removed {name} from the recent list	«{name}» вилучено зі списку нещодавніх
+	Removed {count} documents from the recent list	Вилучено документів зі списку нещодавніх: {count}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Не вдалося зберегти «{name}», тому він залишається відкритим і нічого не втрачено: {error}
+	Wait for the print job to finish submitting before closing.	Перш ніж закрити, зачекайте, доки завдання друку буде надіслано.
+	Could not save the preferences: {error}	Не вдалося зберегти налаштування: {error}
+	Frames and effects	Рамки й ефекти
+	Picture border	Межа зображення
+	Define New Bullet…	Визначити новий маркер…
+	Change to Level {n}	Змінити на рівень {n}
+	Expand Selection	Розширити виділення
+	Delete All Comments in Document	Видалити всі коментарі в документі
+	Delete All Resolved Comments	Видалити всі розв’язані коментарі
+	Accept All Changes and Stop Tracking	Прийняти всі зміни та припинити стеження
+	Reject All Changes and Stop Tracking	Відхилити всі зміни та припинити стеження
+	Comment edits paused. Reopen the comment with the draft.	Редагування коментаря призупинено. Відкрийте коментар знову з чернеткою.
+	Shown in substitute fonts. Click for details.	Показано замінними шрифтами. Натисніть, щоб дізнатися більше.
+	Missing fonts	Відсутні шрифти
+	Not installed — shown as	Не встановлено — показано як
+	Get the Missing Fonts…	Отримати відсутні шрифти…
+	Contextual	Контекстні
+	Historical	Історичні
+	Discretionary	На розсуд
+	Reopen this comment to recover its draft.	Відкрийте цей коментар знову, щоб відновити його чернетку.
+	This comment is resolved. Reopen it to save the draft.	Цей коментар розв’язано. Відкрийте його знову, щоб зберегти чернетку.
+	The comment was removed. Its draft could not be saved.	Коментар видалено. Його чернетку не вдалося зберегти.
+	Property names are 1–{max} characters.	Назви властивостей мають містити 1–{max} символів.
+	Property values are at most {max} bytes.	Значення властивостей — щонайбільше {max} байтів.
+	Only text properties can be changed.	Змінювати можна лише текстові властивості.
+	Select a property to change.	Виберіть властивість, яку потрібно змінити.
+	Custom Properties	Власні властивості
+	This document has no custom properties.	У цьому документі немає власних властивостей.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Лише текстові властивості: числові, дати й типи «так/ні» з Word не пропонуються.
+	Discard the recovery copy of {name}?	Відкинути копію відновлення «{name}»?
+	Discard recovery copy	Відкинути копію відновлення
+	This cannot be undone. Your original file stays unchanged.	Це не можна скасувати. Ваш оригінальний файл залишиться без змін.
+	Radio choices will become locked labels in the Word copy.	У копії для Word перемикачі стануть заблокованими написами.
+	Export radio choices	Експортувати перемикачі
+	Save as ODT to keep the radio groups editable.	Збережіть як ODT, щоб групи перемикачів залишалися редагованими.
+	Export copy	Експортувати копію
+	Reclaim temporary save backups?	Звільнити тимчасові резервні копії збереження?
+	Reclaim temporary save backups	Звільнити тимчасові резервні копії збереження
+	Reclaim	Звільнити
+	This object holds {name}.	Цей об’єкт містить «{name}».
+	Opening embedded files isn't available on this system yet. You can save a copy.	Відкривання вбудованих файлів у цій системі поки недоступне. Можна зберегти копію.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	«Відкрити за допомогою» показує системний список програм. «Зберегти як» зберігає копію.
+	Open With…	Відкрити за допомогою…
+	Automatically add words to list (First Letter)	Автоматично додавати слова до списку (перша літера)
+	Automatically add words to list (INitial CAps)	Автоматично додавати слова до списку (ПОдвійні ВЕликі)
+	*Bold* and _italic_ as real formatting	*Напівжирний* та _курсив_ як справжнє форматування
+	Add a period with double-space	Додавати крапку подвійним пробілом
+	Built-in Heading styles	Вбудовані стилі заголовків
+	Automatically as you type	Автоматично під час введення
+	Set left- and first-indent with tabs and backspaces	Задавати лівий відступ і відступ першого рядка табуляцією та Backspace
+	Type a page number, or +2 / -1.	Введіть номер сторінки або +2 / -1.
+	Stop recording first	Спершу зупиніть запис
+	Stop Recording	Зупинити запис
+	Symbol…	Символ…
+	Show {row}	Показати {row}
+	Field codes	Коди полів
+	Field Code	Код поля
+	Put the caret in a table first.	Спершу поставте курсор у таблицю.
+	Table styles are edited from Table Design.	Стилі таблиць редагують на вкладці «Конструктор таблиць».
+	Template	Шаблон
+	Recipients	Одержувачі
+	Hidden text is not shown unless you display it.	Прихований текст не показується, доки ви не ввімкнете його показ.
+	<<Selection in document>>	<<Виділене в документі>>
+	That place is no longer in the document.	Цього місця в документі більше немає.
+	Sheets	Аркуші
+	Address part	Частина адреси
+	Address parts	Частини адреси
+	Mark the whole document as:	Позначити весь документ як:
+	Apply to the whole document	Застосувати до всього документа
+	The number must be a divisor of {max}.	Число має бути дільником {max}.
+	Default (field language)	Типово (мова поля)
+	Default format saved.	Типовий формат збережено.
+	Current Document	Поточний документ
+	Inserted	Вставлено
+	Equation options	Параметри рівняння
+	Table gridlines	Лінії сітки таблиці
+	Comment on: {text}	Коментар до: {text}
+	Choose a paper size from the selected printer.	Виберіть розмір паперу з вибраного принтера.
+	Sheet {page} of {pages}	Аркуш {page} із {pages}
+	The preview could not be drawn	Не вдалося намалювати попередній перегляд
+	Previous sheet	Попередній аркуш
+	Next sheet	Наступний аркуш
