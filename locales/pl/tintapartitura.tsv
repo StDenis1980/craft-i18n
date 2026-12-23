@@ -1,0 +1,163 @@
+# Polski (pl) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Zapisz jako PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Utwórz partyturę, otwórz plik MusicXML albo upuść go tutaj.
+	Not shown from this file: {list}	Niewyświetlane z tego pliku: {list}
+	Could not open the file: {error}	Nie można otworzyć pliku: {error}
+	Saved {path}	Zapisano {path}
+	Page {n}	Strona {n}
+	No printer was found. Save as PDF and print the file.	Nie znaleziono drukarki. Zapisz jako PDF i wydrukuj plik.
+	Sending to the printer…	Wysyłanie do drukarki…
+	Sent to the printer	Wysłano do drukarki
+	Could not print: {error}	Nie można wydrukować: {error}
+	Settings imported	Zaimportowano ustawienia
+	Could not import the settings: {error}	Nie można zaimportować ustawień: {error}
+	Press the keys, or Esc	Naciśnij klawisze lub Esc
+	Restore Defaults	Przywróć domyślne
+	Previous note	Poprzednia nuta
+	Next note	Następna nuta
+	Staff above	Pięciolinia wyżej
+	Staff below	Pięciolinia niżej
+	Note up	Nuta wyżej
+	Note down	Nuta niżej
+	Octave up	Oktawę wyżej
+	Octave down	Oktawę niżej
+	Half step up	Pół tonu wyżej
+	Half step down	Pół tonu niżej
+	Could not change the score: {error}	Nie można zmienić partytury: {error}
+	Save the changes to this score?	Zapisać zmiany w tej partyturze?
+	Note {pitch}	Nuta {pitch}
+	measure {n}	takt {n}
+	Write C	Wpisz C
+	Write D	Wpisz D
+	Write E	Wpisz E
+	Write F	Wpisz F
+	Write G	Wpisz G
+	Write A	Wpisz A
+	Write B	Wpisz H (klawisz B)
+	Whole note	Cała nuta
+	Half note	Półnuta
+	Quarter note	Ćwierćnuta
+	Eighth note	Ósemka
+	16th note	Szesnastka
+	32nd note	Trzydziestodwójka
+	Delete note	Usuń nutę
+	Rest	Pauza
+	New score…	Nowa partytura…
+	New score	Nowa partytura
+	Composer	Kompozytor
+	Instruments	Instrumenty
+	Add instrument	Dodaj instrument
+	Remove {name}	Usuń {name}
+	Move {name} up	Przesuń wyżej: {name}
+	Time signature	Metrum
+	Beats in a measure	Liczba miar w takcie
+	Key signature	Tonacja
+	Measures	Takty
+	More are added as you write.	Kolejne dodają się podczas pisania.
+	Untitled score	Partytura bez tytułu
+	Add measure	Dodaj takt
+	Remove last measure	Usuń ostatni takt
+	Piano	Fortepian
+	Flute	Flet
+	Oboe	Obój
+	Clarinet (B♭)	Klarnet (B)
+	Alto Saxophone	Saksofon altowy
+	Tenor Saxophone	Saksofon tenorowy
+	Trumpet (B♭)	Trąbka (B)
+	Horn (F)	Waltornia (F)
+	Trombone	Puzon
+	Violin	Skrzypce
+	Viola	Altówka
+	Cello	Wiolonczela
+	Double Bass	Kontrabas
+	Guitar	Gitara
+	Bass Guitar	Gitara basowa
+	only UTF-8 files can be edited	można edytować tylko pliki UTF-8
+	there is no such note	nie ma takiej nuty
+	an unpitched note has no pitch to change	w nucie bez wysokości nie ma czego zmieniać
+	a tablature note would no longer match its string and fret	nuta tabulatury przestałaby pasować do struny i progu
+	the note cannot go further that way	dalej w tę stronę nuty nie da się przesunąć
+	there is a rest here, not a note	tu jest pauza, nie nuta
+	the length of a grace note or a tuplet note cannot be changed yet	długości przednutki ani nuty w grupie nieregularnej nie można jeszcze zmienić
+	there is no room: only rests of the same voice can be taken, within the measure	brak miejsca: można zająć tylko pauzy tego samego głosu w obrębie taktu
+	this length cannot be written here	tej długości nie da się tu zapisać
+	a measure cannot be added to this score	do tej partytury nie można dodać taktu
+	only an empty last measure can be removed	można usunąć tylko pusty ostatni takt
+	Add C to chord	Dodaj C do akordu
+	Add D to chord	Dodaj D do akordu
+	Add E to chord	Dodaj E do akordu
+	Add F to chord	Dodaj F do akordu
+	Add G to chord	Dodaj G do akordu
+	Add A to chord	Dodaj A do akordu
+	Add B to chord	Dodaj H (klawisz B) do akordu
+	Tie	Łuk przedłużający
+	a tie needs the same note or a rest right after this one	łuk przedłużający wymaga tej samej nuty lub pauzy zaraz po tej
+	A–G: notes, Shift+A–G: chord.	A–G: nuty, Shift+A–G: akord.
+	Write a rest	Wpisz pauzę
+	Triplet	Triola
+	a triplet cannot be made of this note	z tej nuty nie da się zrobić trioli
+	a triplet with notes after its first one stays	triola z nutami po pierwszej pozostaje
+	Notes	Nuty
+	not saved	niezapisane
+	Find a command…	Znajdź polecenie…
+	No command has that name.	Żadne polecenie nie ma takiej nazwy.
+	That command has nothing to act on here.	To polecenie nie ma tu na czym działać.
+	Nothing selected	Nic nie zaznaczono
+	Click a note or a rest to write there.	Kliknij nutę lub pauzę, aby tam pisać.
+	Writing after measure {n}	Pisanie po takcie {n}
+	The next letter adds a measure and writes there.	Następna litera doda takt i tam zapisze.
+	A letter writes the next note: {length}.	Litera zapisuje następną nutę: {length}.
+	Writing place: measure {n}	Miejsce pisania: takt {n}
+	A letter writes a note here: {length}.	Litera zapisuje tu nutę: {length}.
+	A letter changes its pitch, a number its length.	Litera zmienia jej wysokość, cyfra długość.
+	Parts	Partie
+	Part {n}	Partia {n}
+	Note	Nuta
+	Pitch	Wysokość
+	Parts panel	Panel partii
+	Properties panel	Panel właściwości
+	Measure map	Mapa taktów
+	Theme: Violet	Motyw: fiolet
+	Theme: Terracotta	Motyw: terakota
+	Theme: Sea	Motyw: morze
+	Theme: Olive	Motyw: oliwka
+	Theme: Azulejo	Motyw: azulejo
+	Theme: Graphite	Motyw: grafit
+	As the system	Jak w systemie
+	No sharps or flats	Bez znaków
+	Show pages	Pokaż strony
+	Show as one line	Pokaż w jednym wierszu
+	Note keys	Klawisze nut
+	Click or type the letter; with Shift it joins the chord.	Kliknij lub wpisz literę; z Shift dołącza do akordu.
+	an instrument cannot be added to this score	do tej partytury nie można dodać instrumentu
+	a score keeps at least one instrument	w partyturze zostaje co najmniej jeden instrument
+	Add an instrument	Dodaj instrument
+	Remove “{name}”	Usuń „{name}”
+	Slur	Łuk legato
+	Remove slur	Usuń łuk
+	the meter of a measure with notes cannot be changed	nie można zmienić metrum taktu z nutami
+	there is no note to slur to	nie ma nuty, do której można poprowadzić łuk
+	Dynamic pp	Dynamika pp
+	Dynamic p	Dynamika p
+	Dynamic mp	Dynamika mp
+	Dynamic mf	Dynamika mf
+	Dynamic f	Dynamika f
+	Dynamic ff	Dynamika ff
+	Lyrics	Tekst piosenki
+	Chord symbol	Symbol akordu
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Spacja: następna nuta; łącznik: następna sylaba; Enter: gotowe; Esc: anuluj
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Na przykład F#m7 lub Bb/D. Spacja: następna nuta; Enter: gotowe; Esc: anuluj
+	that is not a chord symbol this program knows	program nie zna takiego symbolu akordu
+	Dot	Kropka

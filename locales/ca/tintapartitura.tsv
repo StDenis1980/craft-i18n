@@ -1,0 +1,164 @@
+# Català (ca) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Desa com a PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Creeu una partitura, obriu un fitxer MusicXML o arrossegueu-ne un aquí.
+	Not shown from this file: {list}	No es mostra d'aquest fitxer: {list}
+	Could not open the file: {error}	No s'ha pogut obrir el fitxer: {error}
+	Saved {path}	S'ha desat {path}
+	Page {n}	Pàgina {n}
+	No printer was found. Save as PDF and print the file.	No s'ha trobat cap impressora. Deseu com a PDF i imprimiu el fitxer.
+	Sending to the printer…	S'està enviant a la impressora…
+	Sent to the printer	S'ha enviat a la impressora
+	Could not print: {error}	No s'ha pogut imprimir: {error}
+	Settings imported	S'han importat els paràmetres
+	Could not import the settings: {error}	No s'han pogut importar els paràmetres: {error}
+	Press the keys, or Esc	Premeu les tecles, o Esc
+	Restore Defaults	Restaura els valors predeterminats
+	Previous note	Nota anterior
+	Next note	Nota següent
+	Staff above	Pentagrama de dalt
+	Staff below	Pentagrama de baix
+	Note up	Puja la nota
+	Note down	Baixa la nota
+	Octave up	Puja una octava
+	Octave down	Baixa una octava
+	Half step up	Puja un semitò
+	Half step down	Baixa un semitò
+	Could not change the score: {error}	No s'ha pogut canviar la partitura: {error}
+	Save the changes to this score?	Voleu desar els canvis d'aquesta partitura?
+	Note {pitch}	Nota {pitch}
+	measure {n}	compàs {n}
+	Write C	Escriu do (C)
+	Write D	Escriu re (D)
+	Write E	Escriu mi (E)
+	Write F	Escriu fa (F)
+	Write G	Escriu sol (G)
+	Write A	Escriu la (A)
+	Write B	Escriu si (B)
+	Whole note	Rodona
+	Half note	Blanca
+	Quarter note	Negra
+	Eighth note	Corxera
+	16th note	Semicorxera
+	32nd note	Fusa
+	Delete note	Suprimeix la nota
+	Rest	Silenci
+	New score…	Partitura nova…
+	New score	Partitura nova
+	Composer	Compositor
+	Instruments	Instruments
+	Add instrument	Afegeix un instrument
+	Remove {name}	Treu {name}
+	Move {name} up	Puja {name}
+	Time signature	Indicació de compàs
+	Beats in a measure	Temps per compàs
+	Key signature	Armadura
+	Measures	Compassos
+	More are added as you write.	Se n'afegeixen més a mesura que escriviu.
+	Untitled score	Partitura sense títol
+	Add measure	Afegeix un compàs
+	Remove last measure	Treu l'últim compàs
+	Piano	Piano
+	Flute	Flauta
+	Oboe	Oboè
+	Clarinet (B♭)	Clarinet (si♭)
+	Alto Saxophone	Saxòfon alt
+	Tenor Saxophone	Saxòfon tenor
+	Trumpet (B♭)	Trompeta (si♭)
+	Horn (F)	Trompa (fa)
+	Trombone	Trombó
+	Violin	Violí
+	Viola	Viola
+	Cello	Violoncel
+	Double Bass	Contrabaix
+	Guitar	Guitarra
+	Bass Guitar	Baix elèctric
+	only UTF-8 files can be edited	només es poden editar fitxers UTF-8
+	there is no such note	aquesta nota no existeix
+	an unpitched note has no pitch to change	una nota sense altura no té res a canviar
+	a tablature note would no longer match its string and fret	la nota de tabulatura deixaria de correspondre a la corda i el trast
+	the note cannot go further that way	la nota no pot anar més enllà en aquesta direcció
+	there is a rest here, not a note	aquí hi ha un silenci, no una nota
+	the length of a grace note or a tuplet note cannot be changed yet	la durada d'una nota d'adorn o d'un grup irregular encara no es pot canviar
+	there is no room: only rests of the same voice can be taken, within the measure	no hi ha espai: només es poden ocupar silencis de la mateixa veu, dins del compàs
+	this length cannot be written here	aquesta durada no es pot escriure aquí
+	a measure cannot be added to this score	no es pot afegir un compàs a aquesta partitura
+	only an empty last measure can be removed	només es pot treure un últim compàs buit
+	Add C to chord	Afegeix do (C) a l'acord
+	Add D to chord	Afegeix re (D) a l'acord
+	Add E to chord	Afegeix mi (E) a l'acord
+	Add F to chord	Afegeix fa (F) a l'acord
+	Add G to chord	Afegeix sol (G) a l'acord
+	Add A to chord	Afegeix la (A) a l'acord
+	Add B to chord	Afegeix si (B) a l'acord
+	Tie	Lligadura d'unió
+	a tie needs the same note or a rest right after this one	per a una lligadura d'unió cal la mateixa nota o un silenci just després
+	A–G: notes, Shift+A–G: chord.	A–G: notes, Maj+A–G: acord.
+	Write a rest	Escriu un silenci
+	Triplet	Treset
+	a triplet cannot be made of this note	no es pot fer un treset amb aquesta nota
+	a triplet with notes after its first one stays	un treset amb notes després de la primera es conserva
+	Notes	Notes
+	not saved	sense desar
+	Find a command…	Cerca una ordre…
+	No command has that name.	No hi ha cap ordre amb aquest nom.
+	That command has nothing to act on here.	Aquesta ordre no té res sobre què actuar aquí.
+	Nothing selected	No hi ha res seleccionat
+	Click a note or a rest to write there.	Feu clic en una nota o un silenci per escriure-hi.
+	Writing after measure {n}	S'escriu després del compàs {n}
+	The next letter adds a measure and writes there.	La lletra següent afegeix un compàs i hi escriu.
+	A letter writes the next note: {length}.	Una lletra escriu la nota següent: {length}.
+	Writing place: measure {n}	Lloc d'escriptura: compàs {n}
+	A letter writes a note here: {length}.	Una lletra escriu una nota aquí: {length}.
+	A letter changes its pitch, a number its length.	Una lletra en canvia l'altura; un número, la durada.
+	Parts	Parts
+	Part {n}	Part {n}
+	Note	Nota
+	Pitch	Altura
+	Length	Durada
+	Parts panel	Tauler de parts
+	Properties panel	Tauler de propietats
+	Measure map	Mapa de compassos
+	Theme: Violet	Tema: violeta
+	Theme: Terracotta	Tema: terracota
+	Theme: Sea	Tema: mar
+	Theme: Olive	Tema: oliva
+	Theme: Azulejo	Tema: rajola
+	Theme: Graphite	Tema: grafit
+	As the system	Com el sistema
+	No sharps or flats	Sense sostinguts ni bemolls
+	Show pages	Mostra les pàgines
+	Show as one line	Mostra en una sola línia
+	Note keys	Tecles de notes
+	Click or type the letter; with Shift it joins the chord.	Feu clic o escriviu la lletra; amb Maj s'afegeix a l'acord.
+	an instrument cannot be added to this score	no es pot afegir un instrument a aquesta partitura
+	a score keeps at least one instrument	una partitura conserva almenys un instrument
+	Add an instrument	Afegeix un instrument
+	Remove “{name}”	Treu «{name}»
+	Slur	Lligadura
+	Remove slur	Treu la lligadura
+	the meter of a measure with notes cannot be changed	no es pot canviar el compàs d'un compàs amb notes
+	there is no note to slur to	no hi ha cap nota fins on fer la lligadura
+	Dynamic pp	Dinàmica pp
+	Dynamic p	Dinàmica p
+	Dynamic mp	Dinàmica mp
+	Dynamic mf	Dinàmica mf
+	Dynamic f	Dinàmica f
+	Dynamic ff	Dinàmica ff
+	Lyrics	Lletra
+	Chord symbol	Xifrat d'acords
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Espai: nota següent; guionet: síl·laba següent; Retorn: fet; Esc: cancel·la
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Per exemple F#m7 o Bb/D. Espai: nota següent; Retorn: fet; Esc: cancel·la
+	that is not a chord symbol this program knows	el programa no coneix aquest acord
+	Dot	Puntet

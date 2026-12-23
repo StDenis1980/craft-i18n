@@ -11,7 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 	Save as PDF…	Зберегти як PDF…
-	Open a MusicXML score, or drop one here.	Відкрийте партитуру MusicXML або перетягніть її сюди.
+	Create a new score, open a MusicXML file, or drop one here.	Створіть партитуру, відкрийте файл MusicXML або перетягніть його сюди.
 	Not shown from this file: {list}	Не показано з цього файлу: {list}
 	Could not open the file: {error}	Не вдалося відкрити файл: {error}
 	Saved {path}	Збережено: {path}
@@ -26,13 +26,15 @@
 	Restore Defaults	Відновити типові
 	Previous note	Попередня нота
 	Next note	Наступна нота
+	Staff above	Нотний стан вище
+	Staff below	Нотний стан нижче
 	Note up	Нота вгору
 	Note down	Нота вниз
 	Octave up	На октаву вгору
 	Octave down	На октаву вниз
 	Half step up	На півтону вгору
 	Half step down	На півтону вниз
-	Could not change the note: {error}	Не вдалося змінити ноту: {error}
+	Could not change the score: {error}	Не вдалося змінити партитуру: {error}
 	Save the changes to this score?	Зберегти зміни в цій партитурі?
 	Note {pitch}	Нота {pitch}
 	measure {n}	такт {n}
@@ -50,5 +52,115 @@
 	16th note	Шістнадцята нота
 	32nd note	Тридцять друга нота
 	Delete note	Видалити ноту
-	Type A–G to write notes.	Набирайте A–G, щоб писати ноти.
 	Rest	Пауза
+	New score…	Нова партитура…
+	New score	Нова партитура
+	Title	Назва
+	Composer	Композитор
+	Instruments	Інструменти
+	Add instrument	Додати інструмент
+	Remove {name}	Прибрати: {name}
+	Move {name} up	Підняти вище: {name}
+	Time signature	Розмір
+	Beats in a measure	Долей у такті
+	Key signature	Тональність
+	Measures	Тактів
+	More are added as you write.	Нові додаються, коли пишете далі.
+	Untitled score	Партитура без назви
+	Add measure	Додати такт
+	Remove last measure	Прибрати останній такт
+	Piano	Фортепіано
+	Flute	Флейта
+	Oboe	Гобой
+	Clarinet (B♭)	Кларнет (B♭)
+	Alto Saxophone	Альт-саксофон
+	Tenor Saxophone	Тенор-саксофон
+	Trumpet (B♭)	Труба (B♭)
+	Horn (F)	Валторна (F)
+	Trombone	Тромбон
+	Violin	Скрипка
+	Viola	Альт
+	Cello	Віолончель
+	Double Bass	Контрабас
+	Guitar	Гітара
+	Bass Guitar	Бас-гітара
+	only UTF-8 files can be edited	редагувати можна лише файли UTF-8
+	there is no such note	такої ноти немає
+	an unpitched note has no pitch to change	у ноти без висоти нічого міняти
+	a tablature note would no longer match its string and fret	нота табулатури перестала б відповідати струні й ладу
+	the note cannot go further that way	далі в цей бік ноту не зсунути
+	there is a rest here, not a note	тут пауза, а не нота
+	the length of a grace note or a tuplet note cannot be changed yet	тривалість форшлагу чи ноти тріолі поки не можна міняти
+	there is no room: only rests of the same voice can be taken, within the measure	немає місця: можна зайняти лише паузи того самого голосу в межах такту
+	this length cannot be written here	таку тривалість тут не записати
+	a measure cannot be added to this score	до цієї партитури такт додати не можна
+	only an empty last measure can be removed	прибрати можна лише порожній останній такт
+	Add C to chord	Додати C в акорд
+	Add D to chord	Додати D в акорд
+	Add E to chord	Додати E в акорд
+	Add F to chord	Додати F в акорд
+	Add G to chord	Додати G в акорд
+	Add A to chord	Додати A в акорд
+	Add B to chord	Додати B в акорд
+	Tie	Ліга
+	a tie needs the same note or a rest right after this one	для ліги потрібна така сама нота або пауза одразу після цієї
+	A–G: notes, Shift+A–G: chord.	A–G: ноти, Shift+A–G: акорд.
+	Write a rest	Записати паузу
+	Triplet	Тріоль
+	a triplet cannot be made of this note	з цієї ноти тріолі не зробити
+	a triplet with notes after its first one stays	тріоль із нотами після першої не прибирається
+	Notes	Ноти
+	View	Вигляд
+	not saved	не збережено
+	Find a command…	Знайти команду…
+	No command has that name.	Команди з такою назвою немає.
+	That command has nothing to act on here.	Тут цій команді нема з чим працювати.
+	Nothing selected	Нічого не виділено
+	Click a note or a rest to write there.	Клацніть ноту чи паузу, щоб писати там.
+	Writing after measure {n}	Пишемо далі, такт {n}
+	The next letter adds a measure and writes there.	Наступна літера додасть такт і напише там.
+	A letter writes the next note: {length}.	Літера пише наступну ноту: {length}.
+	Writing place: measure {n}	Місце запису: такт {n}
+	A letter writes a note here: {length}.	Літера пише ноту тут: {length}.
+	A letter changes its pitch, a number its length.	Літера міняє її висоту, цифра її тривалість.
+	Parts	Партії
+	Part {n}	Партія {n}
+	Note	Нота
+	Pitch	Висота
+	Length	Тривалість
+	Parts panel	Панель партій
+	Properties panel	Панель властивостей
+	Measure map	Такти
+	Theme: Violet	Тема: Фіалка
+	Theme: Terracotta	Тема: Теракота
+	Theme: Sea	Тема: Море
+	Theme: Olive	Тема: Оливка
+	Theme: Azulejo	Тема: Азулежу
+	Theme: Graphite	Тема: Графіт
+	As the system	Як у системі
+	Light	Світла
+	Dark	Темна
+	No sharps or flats	без знаків
+	Show pages	Сторінки
+	Show as one line	Стрічка
+	Note keys	Клавіші нот
+	Click or type the letter; with Shift it joins the chord.	Клацніть або наберіть літеру; з Shift нота додається в акорд.
+	an instrument cannot be added to this score	у цю партитуру не вдається додати інструмент
+	a score keeps at least one instrument	у партитурі лишається хоча б один інструмент
+	Add an instrument	Додати інструмент
+	Remove “{name}”	Вилучити «{name}»
+	Slur	Легато
+	Remove slur	Прибрати легато
+	the meter of a measure with notes cannot be changed	розмір такту з нотами змінити не можна
+	there is no note to slur to	немає ноти, до якої провести легато
+	Dynamic pp	Динаміка pp
+	Dynamic p	Динаміка p
+	Dynamic mp	Динаміка mp
+	Dynamic mf	Динаміка mf
+	Dynamic f	Динаміка f
+	Dynamic ff	Динаміка ff
+	Lyrics	Слова пісні
+	Chord symbol	Літерний акорд
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Пробіл: наступна нота, дефіс: наступний склад, Enter: готово, Esc: скасувати
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Наприклад, F#m7 або Bb/D. Пробіл: наступна нота, Enter: готово, Esc: скасувати
+	that is not a chord symbol this program knows	такого літерного акорду програма не знає

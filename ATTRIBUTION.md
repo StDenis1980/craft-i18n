@@ -580,3 +580,7 @@ wordcraft and tintapartitura) moved to `common.tsv` unchanged. The new translati
 Claude Code from the plain meaning of the English, using each locale's existing wording for Save, Search, Reset
 and Cancel, and **not reviewed by a native speaker**. No other product's localisation was consulted.
 "Reset all" stays in each app's own catalog (new in gridcraft for es, cs, fr, de, pt-br), because a shared row of it would turn the ar and fa VectorCraft draft rows into overrides of a shared string.
+
+`tintapartitura.tsv` for `ca`, `ca-valencia`, `cs`, `de`, `eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-br`, `pt-pt` and `ro`
+(2026-12-23): AI-translated with Claude Code from the English source (Valencian from the Catalan and
+Brazilian Portuguese from the European Portuguese rows). Not yet reviewed by a native speaker.

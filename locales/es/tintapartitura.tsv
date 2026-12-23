@@ -11,7 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 	Save as PDF…	Guardar como PDF…
-	Open a MusicXML score, or drop one here.	Abra una partitura MusicXML o arrástrela aquí.
+	Create a new score, open a MusicXML file, or drop one here.	Cree una partitura, abra un archivo MusicXML o arrástrelo aquí.
 	Not shown from this file: {list}	No se muestra de este archivo: {list}
 	Could not open the file: {error}	No se ha podido abrir el archivo: {error}
 	Saved {path}	Guardado: {path}
@@ -26,13 +26,15 @@
 	Restore Defaults	Restaurar valores predeterminados
 	Previous note	Nota anterior
 	Next note	Nota siguiente
+	Staff above	Pentagrama superior
+	Staff below	Pentagrama inferior
 	Note up	Subir la nota
 	Note down	Bajar la nota
 	Octave up	Subir una octava
 	Octave down	Bajar una octava
 	Half step up	Subir un semitono
 	Half step down	Bajar un semitono
-	Could not change the note: {error}	No se pudo cambiar la nota: {error}
+	Could not change the score: {error}	No se pudo cambiar la partitura: {error}
 	Save the changes to this score?	¿Guardar los cambios de esta partitura?
 	Note {pitch}	Nota {pitch}
 	measure {n}	compás {n}
@@ -50,5 +52,113 @@
 	16th note	Semicorchea
 	32nd note	Fusa
 	Delete note	Borrar la nota
-	Type A–G to write notes.	Escriba de A a G para anotar.
 	Rest	Silencio
+	New score…	Nueva partitura…
+	New score	Nueva partitura
+	Composer	Compositor
+	Instruments	Instrumentos
+	Add instrument	Añadir instrumento
+	Remove {name}	Quitar {name}
+	Move {name} up	Subir {name}
+	Time signature	Compás
+	Beats in a measure	Tiempos por compás
+	Key signature	Armadura
+	Measures	Compases
+	More are added as you write.	Se añaden más al seguir escribiendo.
+	Untitled score	Partitura sin título
+	Add measure	Añadir compás
+	Remove last measure	Quitar el último compás
+	Piano	Piano
+	Flute	Flauta
+	Oboe	Oboe
+	Clarinet (B♭)	Clarinete en si♭
+	Alto Saxophone	Saxofón alto
+	Tenor Saxophone	Saxofón tenor
+	Trumpet (B♭)	Trompeta en si♭
+	Horn (F)	Trompa en fa
+	Trombone	Trombón
+	Violin	Violín
+	Viola	Viola
+	Cello	Violonchelo
+	Double Bass	Contrabajo
+	Guitar	Guitarra
+	Bass Guitar	Bajo eléctrico
+	only UTF-8 files can be edited	solo se pueden editar archivos UTF-8
+	there is no such note	no existe esa nota
+	an unpitched note has no pitch to change	una nota sin altura no tiene altura que cambiar
+	a tablature note would no longer match its string and fret	la nota de tablatura dejaría de coincidir con su cuerda y traste
+	the note cannot go further that way	la nota no puede ir más allá
+	there is a rest here, not a note	aquí hay un silencio, no una nota
+	the length of a grace note or a tuplet note cannot be changed yet	todavía no se puede cambiar la duración de una apoyatura o de una nota de grupo irregular
+	there is no room: only rests of the same voice can be taken, within the measure	no hay sitio: solo se pueden ocupar silencios de la misma voz dentro del compás
+	this length cannot be written here	esa duración no se puede escribir aquí
+	a measure cannot be added to this score	no se puede añadir un compás a esta partitura
+	only an empty last measure can be removed	solo se puede quitar un último compás vacío
+	Add C to chord	Añadir C al acorde
+	Add D to chord	Añadir D al acorde
+	Add E to chord	Añadir E al acorde
+	Add F to chord	Añadir F al acorde
+	Add G to chord	Añadir G al acorde
+	Add A to chord	Añadir A al acorde
+	Add B to chord	Añadir B al acorde
+	Tie	Ligadura
+	a tie needs the same note or a rest right after this one	una ligadura necesita la misma nota o un silencio justo después
+	A–G: notes, Shift+A–G: chord.	A–G: notas, Mayús+A–G: acorde.
+	Write a rest	Escribir un silencio
+	Triplet	Tresillo
+	a triplet cannot be made of this note	no se puede hacer un tresillo con esta nota
+	a triplet with notes after its first one stays	un tresillo con notas después de la primera se mantiene
+	Notes	Notas
+	View	Ver
+	Dot	Puntillo
+	not saved	sin guardar
+	Find a command…	Buscar un comando…
+	No command has that name.	No hay ningún comando con ese nombre.
+	That command has nothing to act on here.	Ese comando no tiene sobre qué actuar aquí.
+	Nothing selected	Nada seleccionado
+	Click a note or a rest to write there.	Haga clic en una nota o un silencio para escribir ahí.
+	Writing after measure {n}	Escribiendo, compás {n}
+	The next letter adds a measure and writes there.	La siguiente letra añade un compás y escribe en él.
+	A letter writes the next note: {length}.	Una letra escribe la siguiente nota: {length}.
+	Writing place: measure {n}	Punto de escritura: compás {n}
+	A letter writes a note here: {length}.	Una letra escribe aquí una nota: {length}.
+	A letter changes its pitch, a number its length.	Una letra cambia su altura; un número, su duración.
+	Parts	Partes
+	Part {n}	Parte {n}
+	Note	Nota
+	Pitch	Altura
+	Length	Duración
+	Parts panel	Panel de partes
+	Properties panel	Panel de propiedades
+	Measure map	Compases
+	Theme: Violet	Tema: Violeta
+	Theme: Terracotta	Tema: Terracota
+	Theme: Sea	Tema: Mar
+	Theme: Olive	Tema: Oliva
+	Theme: Azulejo	Tema: Azulejo
+	Theme: Graphite	Tema: Grafito
+	As the system	Como el sistema
+	No sharps or flats	Sin alteraciones
+	Show pages	Páginas
+	Show as one line	Tira continua
+	Note keys	Teclas de notas
+	Click or type the letter; with Shift it joins the chord.	Haga clic o escriba la letra; con Mayús se añade al acorde.
+	an instrument cannot be added to this score	no se puede añadir un instrumento a esta partitura
+	a score keeps at least one instrument	la partitura conserva al menos un instrumento
+	Add an instrument	Añadir instrumento
+	Remove “{name}”	Quitar «{name}»
+	Slur	Ligadura de expresión
+	Remove slur	Quitar ligadura de expresión
+	the meter of a measure with notes cannot be changed	no se puede cambiar el compás de un compás con notas
+	there is no note to slur to	no hay nota hasta la que ligar
+	Dynamic pp	Dinámica pp
+	Dynamic p	Dinámica p
+	Dynamic mp	Dinámica mp
+	Dynamic mf	Dinámica mf
+	Dynamic f	Dinámica f
+	Dynamic ff	Dinámica ff
+	Lyrics	Letra
+	Chord symbol	Cifrado
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Espacio: nota siguiente, guion: sílaba siguiente, Intro: listo, Esc: cancelar
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Por ejemplo F#m7 o Bb/D. Espacio: nota siguiente, Intro: listo, Esc: cancelar
+	that is not a chord symbol this program knows	el programa no conoce ese cifrado

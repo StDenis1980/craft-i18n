@@ -1,0 +1,165 @@
+# Lietuvių (lt) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Įrašyti kaip PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Sukurkite partitūrą, atverkite MusicXML failą arba nutempkite jį čia.
+	Not shown from this file: {list}	Iš šio failo nerodoma: {list}
+	Could not open the file: {error}	Nepavyko atverti failo: {error}
+	Saved {path}	Įrašyta: {path}
+	Page {n}	{n} puslapis
+	No printer was found. Save as PDF and print the file.	Spausdintuvas nerastas. Įrašykite kaip PDF ir išspausdinkite failą.
+	Sending to the printer…	Siunčiama į spausdintuvą…
+	Sent to the printer	Nusiųsta į spausdintuvą
+	Could not print: {error}	Nepavyko išspausdinti: {error}
+	Settings imported	Nuostatos importuotos
+	Could not import the settings: {error}	Nepavyko importuoti nuostatų: {error}
+	Press the keys, or Esc	Paspauskite klavišus arba Esc
+	Restore Defaults	Atkurti numatytuosius
+	Previous note	Ankstesnė nata
+	Next note	Kita nata
+	Staff above	Penklinė aukščiau
+	Staff below	Penklinė žemiau
+	Note up	Nata aukštyn
+	Note down	Nata žemyn
+	Octave up	Oktava aukštyn
+	Octave down	Oktava žemyn
+	Half step up	Pustoniu aukštyn
+	Half step down	Pustoniu žemyn
+	Could not change the score: {error}	Nepavyko pakeisti partitūros: {error}
+	Save the changes to this score?	Įrašyti šios partitūros pakeitimus?
+	Note {pitch}	Nata {pitch}
+	measure {n}	{n} taktas
+	Write C	Įrašyti do (C)
+	Write D	Įrašyti re (D)
+	Write E	Įrašyti mi (E)
+	Write F	Įrašyti fa (F)
+	Write G	Įrašyti sol (G)
+	Write A	Įrašyti la (A)
+	Write B	Įrašyti si (B)
+	Whole note	Sveikoji nata
+	Half note	Pusinė nata
+	Quarter note	Ketvirtinė nata
+	Eighth note	Aštuntinė nata
+	16th note	Šešioliktinė nata
+	32nd note	Trisdešimt antrinė nata
+	Delete note	Šalinti natą
+	Rest	Pauzė
+	New score…	Nauja partitūra…
+	New score	Nauja partitūra
+	Composer	Kompozitorius
+	Instruments	Instrumentai
+	Add instrument	Pridėti instrumentą
+	Remove {name}	Šalinti {name}
+	Move {name} up	Perkelti aukštyn: {name}
+	Time signature	Metras
+	Beats in a measure	Dalių skaičius takte
+	Key signature	Raktiniai ženklai
+	Measures	Taktai
+	More are added as you write.	Rašant pridedama daugiau.
+	Untitled score	Partitūra be pavadinimo
+	Add measure	Pridėti taktą
+	Remove last measure	Šalinti paskutinį taktą
+	Piano	Fortepijonas
+	Flute	Fleita
+	Oboe	Obojus
+	Clarinet (B♭)	Klarnetas (B)
+	Alto Saxophone	Alto saksofonas
+	Tenor Saxophone	Tenoro saksofonas
+	Trumpet (B♭)	Trimitas (B)
+	Horn (F)	Valtorna (F)
+	Trombone	Trombonas
+	Violin	Smuikas
+	Viola	Altas
+	Cello	Violončelė
+	Double Bass	Kontrabosas
+	Guitar	Gitara
+	Bass Guitar	Bosinė gitara
+	only UTF-8 files can be edited	redaguoti galima tik UTF-8 failus
+	there is no such note	tokios natos nėra
+	an unpitched note has no pitch to change	natoje be aukščio nėra ką keisti
+	a tablature note would no longer match its string and fret	tabulatūros nata nebeatitiktų stygos ir padalos
+	the note cannot go further that way	toliau šia kryptimi natos pastumti negalima
+	there is a rest here, not a note	čia pauzė, ne nata
+	the length of a grace note or a tuplet note cannot be changed yet	foršlago ar netaisyklingos grupės natos trukmės dar negalima pakeisti
+	there is no room: only rests of the same voice can be taken, within the measure	nėra vietos: galima užimti tik to paties balso pauzes, neperžengiant takto
+	this length cannot be written here	šios trukmės čia užrašyti negalima
+	a measure cannot be added to this score	prie šios partitūros takto pridėti negalima
+	only an empty last measure can be removed	pašalinti galima tik tuščią paskutinį taktą
+	Add C to chord	Pridėti do (C) prie akordo
+	Add D to chord	Pridėti re (D) prie akordo
+	Add E to chord	Pridėti mi (E) prie akordo
+	Add F to chord	Pridėti fa (F) prie akordo
+	Add G to chord	Pridėti sol (G) prie akordo
+	Add A to chord	Pridėti la (A) prie akordo
+	Add B to chord	Pridėti si (B) prie akordo
+	Tie	Sujungimo lygė
+	a tie needs the same note or a rest right after this one	sujungimo lygei reikia tokios pat natos arba pauzės iškart po šios
+	A–G: notes, Shift+A–G: chord.	A–G: natos, Shift+A–G: akordas.
+	Write a rest	Įrašyti pauzę
+	Triplet	Triolė
+	a triplet cannot be made of this note	iš šios natos triolės padaryti negalima
+	a triplet with notes after its first one stays	triolė su natomis po pirmosios lieka
+	Notes	Natos
+	View	Rodymas
+	not saved	neįrašyta
+	Find a command…	Rasti komandą…
+	No command has that name.	Nėra komandos tokiu pavadinimu.
+	That command has nothing to act on here.	Šiai komandai čia nėra su kuo dirbti.
+	Nothing selected	Nieko nepažymėta
+	Click a note or a rest to write there.	Spustelėkite natą ar pauzę, kad ten rašytumėte.
+	Writing after measure {n}	Rašoma po {n} takto
+	The next letter adds a measure and writes there.	Kita raidė pridės taktą ir rašys jame.
+	A letter writes the next note: {length}.	Raidė įrašo kitą natą: {length}.
+	Writing place: measure {n}	Rašymo vieta: {n} taktas
+	A letter writes a note here: {length}.	Raidė čia įrašo natą: {length}.
+	A letter changes its pitch, a number its length.	Raidė keičia aukštį, skaičius trukmę.
+	Parts	Partijos
+	Part {n}	{n} partija
+	Note	Nata
+	Pitch	Aukštis
+	Length	Trukmė
+	Parts panel	Partijų skydelis
+	Properties panel	Savybių skydelis
+	Measure map	Taktų žemėlapis
+	Theme: Violet	Tema: violetinė
+	Theme: Terracotta	Tema: terakota
+	Theme: Sea	Tema: jūra
+	Theme: Olive	Tema: alyvuogių
+	Theme: Azulejo	Tema: azulejo
+	Theme: Graphite	Tema: grafitas
+	As the system	Kaip sistemoje
+	No sharps or flats	Be diezų ir bemolių
+	Show pages	Rodyti puslapius
+	Show as one line	Rodyti vienoje eilutėje
+	Note keys	Natų klavišai
+	Click or type the letter; with Shift it joins the chord.	Spustelėkite arba įveskite raidę; su Shift ji prisijungia prie akordo.
+	an instrument cannot be added to this score	prie šios partitūros instrumento pridėti negalima
+	a score keeps at least one instrument	partitūroje lieka bent vienas instrumentas
+	Add an instrument	Pridėti instrumentą
+	Remove “{name}”	Šalinti „{name}“
+	Slur	Legato lygė
+	Remove slur	Šalinti lygę
+	the meter of a measure with notes cannot be changed	takto su natomis metro pakeisti negalima
+	there is no note to slur to	nėra natos, iki kurios vesti lygę
+	Dynamic pp	Dinamika pp
+	Dynamic p	Dinamika p
+	Dynamic mp	Dinamika mp
+	Dynamic mf	Dinamika mf
+	Dynamic f	Dinamika f
+	Dynamic ff	Dinamika ff
+	Lyrics	Dainos žodžiai
+	Chord symbol	Akordo žymuo
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Tarpas: kita nata; brūkšnelis: kitas skiemuo; Enter: baigta; Esc: atšaukti
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Pavyzdžiui, F#m7 arba Bb/D. Tarpas: kita nata; Enter: baigta; Esc: atšaukti
+	that is not a chord symbol this program knows	tokio akordo žymens programa nežino
+	Dynamics	Dinamika
