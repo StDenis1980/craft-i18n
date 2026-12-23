@@ -1,0 +1,165 @@
+# Português (Portugal) (pt-pt) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Guardar como PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Crie uma partitura, abra um ficheiro MusicXML ou largue-o aqui.
+	Not shown from this file: {list}	Não mostrado deste ficheiro: {list}
+	Could not open the file: {error}	Não foi possível abrir o ficheiro: {error}
+	Saved {path}	Guardado {path}
+	Page {n}	Página {n}
+	No printer was found. Save as PDF and print the file.	Não foi encontrada nenhuma impressora. Guarde como PDF e imprima o ficheiro.
+	Sending to the printer…	A enviar para a impressora…
+	Sent to the printer	Enviado para a impressora
+	Could not print: {error}	Não foi possível imprimir: {error}
+	Settings imported	Definições importadas
+	Could not import the settings: {error}	Não foi possível importar as definições: {error}
+	Press the keys, or Esc	Prima as teclas, ou Esc
+	Restore Defaults	Repor predefinições
+	Previous note	Nota anterior
+	Next note	Nota seguinte
+	Staff above	Pauta acima
+	Staff below	Pauta abaixo
+	Note up	Subir a nota
+	Note down	Descer a nota
+	Octave up	Uma oitava acima
+	Octave down	Uma oitava abaixo
+	Half step up	Meio-tom acima
+	Half step down	Meio-tom abaixo
+	Could not change the score: {error}	Não foi possível alterar a partitura: {error}
+	Save the changes to this score?	Guardar as alterações desta partitura?
+	Note {pitch}	Nota {pitch}
+	measure {n}	compasso {n}
+	Write C	Escrever dó (C)
+	Write D	Escrever ré (D)
+	Write E	Escrever mi (E)
+	Write F	Escrever fá (F)
+	Write G	Escrever sol (G)
+	Write A	Escrever lá (A)
+	Write B	Escrever si (B)
+	Whole note	Semibreve
+	Half note	Mínima
+	Quarter note	Semínima
+	Eighth note	Colcheia
+	16th note	Semicolcheia
+	32nd note	Fusa
+	Delete note	Eliminar a nota
+	Rest	Pausa
+	New score…	Nova partitura…
+	New score	Nova partitura
+	Composer	Compositor
+	Instruments	Instrumentos
+	Add instrument	Adicionar instrumento
+	Remove {name}	Remover {name}
+	Move {name} up	Subir {name}
+	Time signature	Fórmula de compasso
+	Beats in a measure	Tempos por compasso
+	Key signature	Armação de clave
+	Measures	Compassos
+	More are added as you write.	São acrescentados mais à medida que escreve.
+	Untitled score	Partitura sem título
+	Add measure	Adicionar compasso
+	Remove last measure	Remover o último compasso
+	Piano	Piano
+	Flute	Flauta
+	Oboe	Oboé
+	Clarinet (B♭)	Clarinete (si♭)
+	Alto Saxophone	Saxofone alto
+	Tenor Saxophone	Saxofone tenor
+	Trumpet (B♭)	Trompete (si♭)
+	Horn (F)	Trompa (fá)
+	Trombone	Trombone
+	Violin	Violino
+	Viola	Viola
+	Cello	Violoncelo
+	Double Bass	Contrabaixo
+	Guitar	Guitarra
+	Bass Guitar	Baixo elétrico
+	only UTF-8 files can be edited	só é possível editar ficheiros UTF-8
+	there is no such note	essa nota não existe
+	an unpitched note has no pitch to change	uma nota sem altura não tem nada para alterar
+	a tablature note would no longer match its string and fret	a nota de tablatura deixaria de corresponder à corda e ao trasto
+	the note cannot go further that way	a nota não pode ir mais longe nessa direção
+	there is a rest here, not a note	aqui há uma pausa, não uma nota
+	the length of a grace note or a tuplet note cannot be changed yet	ainda não é possível alterar a duração de um ornamento ou de uma nota de um grupo irregular
+	there is no room: only rests of the same voice can be taken, within the measure	não há espaço: só se podem ocupar pausas da mesma voz, dentro do compasso
+	this length cannot be written here	não é possível escrever aqui esta duração
+	a measure cannot be added to this score	não é possível adicionar um compasso a esta partitura
+	only an empty last measure can be removed	só se pode remover um último compasso vazio
+	Add C to chord	Adicionar dó (C) ao acorde
+	Add D to chord	Adicionar ré (D) ao acorde
+	Add E to chord	Adicionar mi (E) ao acorde
+	Add F to chord	Adicionar fá (F) ao acorde
+	Add G to chord	Adicionar sol (G) ao acorde
+	Add A to chord	Adicionar lá (A) ao acorde
+	Add B to chord	Adicionar si (B) ao acorde
+	Tie	Ligadura de prolongação
+	a tie needs the same note or a rest right after this one	uma ligadura de prolongação precisa da mesma nota ou de uma pausa logo a seguir
+	A–G: notes, Shift+A–G: chord.	A–G: notas, Shift+A–G: acorde.
+	Write a rest	Escrever uma pausa
+	Triplet	Tercina
+	a triplet cannot be made of this note	não é possível fazer uma tercina com esta nota
+	a triplet with notes after its first one stays	uma tercina com notas depois da primeira mantém-se
+	Notes	Notas
+	View	Ver
+	not saved	não guardado
+	Find a command…	Procurar um comando…
+	No command has that name.	Nenhum comando tem esse nome.
+	That command has nothing to act on here.	Esse comando não tem aqui sobre o que agir.
+	Nothing selected	Nada selecionado
+	Click a note or a rest to write there.	Clique numa nota ou pausa para escrever aí.
+	Writing after measure {n}	A escrever depois do compasso {n}
+	The next letter adds a measure and writes there.	A próxima letra acrescenta um compasso e escreve aí.
+	A letter writes the next note: {length}.	Uma letra escreve a nota seguinte: {length}.
+	Writing place: measure {n}	Local de escrita: compasso {n}
+	A letter writes a note here: {length}.	Uma letra escreve aqui uma nota: {length}.
+	A letter changes its pitch, a number its length.	Uma letra muda a altura; um número, a duração.
+	Parts	Partes
+	Part {n}	Parte {n}
+	Note	Nota
+	Pitch	Altura
+	Length	Duração
+	Parts panel	Painel das partes
+	Properties panel	Painel de propriedades
+	Measure map	Mapa de compassos
+	Theme: Violet	Tema: violeta
+	Theme: Terracotta	Tema: terracota
+	Theme: Sea	Tema: mar
+	Theme: Olive	Tema: azeitona
+	Theme: Azulejo	Tema: azulejo
+	Theme: Graphite	Tema: grafite
+	As the system	Como o sistema
+	No sharps or flats	Sem sustenidos nem bemóis
+	Show pages	Mostrar as páginas
+	Show as one line	Mostrar numa só linha
+	Note keys	Teclas das notas
+	Click or type the letter; with Shift it joins the chord.	Clique ou escreva a letra; com Shift junta-se ao acorde.
+	an instrument cannot be added to this score	não é possível adicionar um instrumento a esta partitura
+	a score keeps at least one instrument	uma partitura mantém pelo menos um instrumento
+	Add an instrument	Adicionar um instrumento
+	Remove “{name}”	Remover «{name}»
+	Slur	Ligadura de expressão
+	Remove slur	Remover a ligadura
+	the meter of a measure with notes cannot be changed	não é possível mudar o compasso de um compasso com notas
+	there is no note to slur to	não há nota até onde ligar
+	Dynamic pp	Dinâmica pp
+	Dynamic p	Dinâmica p
+	Dynamic mp	Dinâmica mp
+	Dynamic mf	Dinâmica mf
+	Dynamic f	Dinâmica f
+	Dynamic ff	Dinâmica ff
+	Lyrics	Letra
+	Chord symbol	Cifra do acorde
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Espaço: nota seguinte; hífen: sílaba seguinte; Enter: concluído; Esc: cancelar
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Por exemplo F#m7 ou Bb/D. Espaço: nota seguinte; Enter: concluído; Esc: cancelar
+	that is not a chord symbol this program knows	o programa não conhece essa cifra
+	Dot	Ponto de aumentação

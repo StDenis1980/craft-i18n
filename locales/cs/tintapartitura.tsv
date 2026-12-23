@@ -1,0 +1,162 @@
+# Čeština (cs) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Uložit jako PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Vytvořte partituru, otevřete soubor MusicXML nebo ho sem přetáhněte.
+	Not shown from this file: {list}	Z tohoto souboru se nezobrazuje: {list}
+	Could not open the file: {error}	Soubor nelze otevřít: {error}
+	Saved {path}	Uloženo: {path}
+	Page {n}	Strana {n}
+	No printer was found. Save as PDF and print the file.	Nebyla nalezena žádná tiskárna. Uložte jako PDF a soubor vytiskněte.
+	Sending to the printer…	Odesílání na tiskárnu…
+	Sent to the printer	Odesláno na tiskárnu
+	Could not print: {error}	Nelze tisknout: {error}
+	Settings imported	Nastavení importováno
+	Could not import the settings: {error}	Nastavení nelze importovat: {error}
+	Press the keys, or Esc	Stiskněte klávesy, nebo Esc
+	Restore Defaults	Obnovit výchozí
+	Previous note	Předchozí nota
+	Next note	Další nota
+	Staff above	Osnova nad
+	Staff below	Osnova pod
+	Note up	Nota výš
+	Note down	Nota níž
+	Octave up	O oktávu výš
+	Octave down	O oktávu níž
+	Half step up	O půltón výš
+	Half step down	O půltón níž
+	Could not change the score: {error}	Partituru nelze změnit: {error}
+	Save the changes to this score?	Uložit změny v této partituře?
+	Note {pitch}	Nota {pitch}
+	measure {n}	takt {n}
+	Write C	Zapsat C
+	Write D	Zapsat D
+	Write E	Zapsat E
+	Write F	Zapsat F
+	Write G	Zapsat G
+	Write A	Zapsat A
+	Write B	Zapsat H (klávesa B)
+	Whole note	Celá nota
+	Half note	Půlová nota
+	Quarter note	Čtvrťová nota
+	Eighth note	Osminová nota
+	16th note	Šestnáctinová nota
+	32nd note	Dvaatřicetinová nota
+	Delete note	Smazat notu
+	Rest	Pomlka
+	New score…	Nová partitura…
+	New score	Nová partitura
+	Composer	Skladatel
+	Instruments	Nástroje
+	Add instrument	Přidat nástroj
+	Remove {name}	Odebrat {name}
+	Move {name} up	Posunout výš: {name}
+	Time signature	Označení taktu
+	Beats in a measure	Počet dob v taktu
+	Key signature	Předznamenání
+	Measures	Takty
+	More are added as you write.	Další přibývají při psaní.
+	Untitled score	Partitura bez názvu
+	Add measure	Přidat takt
+	Remove last measure	Odebrat poslední takt
+	Piano	Klavír
+	Flute	Flétna
+	Oboe	Hoboj
+	Clarinet (B♭)	Klarinet (B)
+	Alto Saxophone	Altsaxofon
+	Tenor Saxophone	Tenorsaxofon
+	Trumpet (B♭)	Trubka (B)
+	Horn (F)	Lesní roh (F)
+	Trombone	Pozoun
+	Violin	Housle
+	Viola	Viola
+	Cello	Violoncello
+	Double Bass	Kontrabas
+	Guitar	Kytara
+	Bass Guitar	Baskytara
+	only UTF-8 files can be edited	upravovat lze jen soubory UTF-8
+	there is no such note	taková nota neexistuje
+	an unpitched note has no pitch to change	u noty bez výšky není co měnit
+	a tablature note would no longer match its string and fret	nota v tabulatuře by přestala odpovídat struně a pražci
+	the note cannot go further that way	dál tímto směrem notu posunout nelze
+	there is a rest here, not a note	tady je pomlka, ne nota
+	the length of a grace note or a tuplet note cannot be changed yet	délku přírazu nebo noty v nepravidelné skupině zatím nelze změnit
+	there is no room: only rests of the same voice can be taken, within the measure	není místo: lze obsadit jen pomlky téhož hlasu v rámci taktu
+	this length cannot be written here	tuto délku sem nelze zapsat
+	a measure cannot be added to this score	do této partitury nelze přidat takt
+	only an empty last measure can be removed	odebrat lze jen prázdný poslední takt
+	Add C to chord	Přidat C do akordu
+	Add D to chord	Přidat D do akordu
+	Add E to chord	Přidat E do akordu
+	Add F to chord	Přidat F do akordu
+	Add G to chord	Přidat G do akordu
+	Add A to chord	Přidat A do akordu
+	Add B to chord	Přidat H (klávesa B) do akordu
+	Tie	Ligatura
+	a tie needs the same note or a rest right after this one	ligatura potřebuje hned po této notě stejnou notu nebo pomlku
+	A–G: notes, Shift+A–G: chord.	A–G: noty, Shift+A–G: akord.
+	Write a rest	Zapsat pomlku
+	Triplet	Triola
+	a triplet cannot be made of this note	z této noty nelze udělat triolu
+	a triplet with notes after its first one stays	triola s notami po první zůstává
+	Notes	Noty
+	not saved	neuloženo
+	Find a command…	Najít příkaz…
+	No command has that name.	Žádný příkaz se tak nejmenuje.
+	That command has nothing to act on here.	Tento příkaz tu nemá s čím pracovat.
+	Nothing selected	Nic není vybráno
+	Click a note or a rest to write there.	Klikněte na notu nebo pomlku a pište tam.
+	Writing after measure {n}	Píše se za taktem {n}
+	The next letter adds a measure and writes there.	Další písmeno přidá takt a zapíše do něj.
+	A letter writes the next note: {length}.	Písmeno zapíše další notu: {length}.
+	Writing place: measure {n}	Místo zápisu: takt {n}
+	A letter writes a note here: {length}.	Písmeno sem zapíše notu: {length}.
+	A letter changes its pitch, a number its length.	Písmeno mění výšku, číslice délku.
+	Parts	Party
+	Part {n}	Part {n}
+	Note	Nota
+	Pitch	Výška
+	Parts panel	Panel partů
+	Properties panel	Panel vlastností
+	Measure map	Mapa taktů
+	Theme: Violet	Motiv: fialová
+	Theme: Terracotta	Motiv: terakota
+	Theme: Sea	Motiv: moře
+	Theme: Olive	Motiv: olivová
+	Theme: Azulejo	Motiv: azulejo
+	Theme: Graphite	Motiv: grafit
+	As the system	Podle systému
+	No sharps or flats	Bez křížků a béček
+	Show pages	Zobrazit stránky
+	Show as one line	Zobrazit na jednom řádku
+	Note keys	Klávesy not
+	Click or type the letter; with Shift it joins the chord.	Klikněte nebo napište písmeno; se Shiftem se přidá do akordu.
+	an instrument cannot be added to this score	do této partitury nelze přidat nástroj
+	a score keeps at least one instrument	v partituře zůstává aspoň jeden nástroj
+	Add an instrument	Přidat nástroj
+	Remove “{name}”	Odebrat „{name}“
+	Slur	Oblouček legato
+	Remove slur	Odebrat oblouček
+	the meter of a measure with notes cannot be changed	označení taktu s notami nelze změnit
+	there is no note to slur to	není nota, ke které by oblouček vedl
+	Dynamic pp	Dynamika pp
+	Dynamic p	Dynamika p
+	Dynamic mp	Dynamika mp
+	Dynamic mf	Dynamika mf
+	Dynamic f	Dynamika f
+	Dynamic ff	Dynamika ff
+	Lyrics	Text písně
+	Chord symbol	Akordová značka
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Mezerník: další nota; spojovník: další slabika; Enter: hotovo; Esc: zrušit
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Například F#m7 nebo Bb/D. Mezerník: další nota; Enter: hotovo; Esc: zrušit
+	that is not a chord symbol this program knows	tuto akordovou značku program nezná

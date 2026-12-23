@@ -1,0 +1,188 @@
+# Română (ro) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Salvează ca PDF…
+	Create a new score, open a MusicXML file, or drop one here.	Creați o partitură, deschideți un fișier MusicXML sau trageți unul aici.
+	Not shown from this file: {list}	Nu se afișează din acest fișier: {list}
+	Could not open the file: {error}	Fișierul nu a putut fi deschis: {error}
+	Saved {path}	S-a salvat {path}
+	Page {n}	Pagina {n}
+	No printer was found. Save as PDF and print the file.	Nu s-a găsit nicio imprimantă. Salvați ca PDF și imprimați fișierul.
+	Sending to the printer…	Se trimite la imprimantă…
+	Sent to the printer	Trimis la imprimantă
+	Could not print: {error}	Nu s-a putut imprima: {error}
+	Settings imported	Setări importate
+	Could not import the settings: {error}	Setările nu au putut fi importate: {error}
+	Press the keys, or Esc	Apăsați tastele sau Esc
+	Restore Defaults	Restabilește valorile implicite
+	Previous note	Nota anterioară
+	Next note	Nota următoare
+	Staff above	Portativul de sus
+	Staff below	Portativul de jos
+	Note up	Urcă nota
+	Note down	Coboară nota
+	Octave up	O octavă mai sus
+	Octave down	O octavă mai jos
+	Half step up	Un semiton mai sus
+	Half step down	Un semiton mai jos
+	Could not change the score: {error}	Partitura nu a putut fi modificată: {error}
+	Save the changes to this score?	Salvați modificările acestei partituri?
+	Note {pitch}	Nota {pitch}
+	measure {n}	măsura {n}
+	Write C	Scrie do (C)
+	Write D	Scrie re (D)
+	Write E	Scrie mi (E)
+	Write F	Scrie fa (F)
+	Write G	Scrie sol (G)
+	Write A	Scrie la (A)
+	Write B	Scrie si (B)
+	Whole note	Notă întreagă
+	Half note	Doime
+	Quarter note	Pătrime
+	Eighth note	Optime
+	16th note	Șaisprezecime
+	32nd note	Treizecidoime
+	Delete note	Șterge nota
+	Rest	Pauză
+	New score…	Partitură nouă…
+	New score	Partitură nouă
+	Title	Titlu
+	Composer	Compozitor
+	Instruments	Instrumente
+	Add instrument	Adaugă un instrument
+	Remove {name}	Elimină {name}
+	Move {name} up	Mută mai sus {name}
+	Time signature	Indicația de măsură
+	Beats in a measure	Timpi într-o măsură
+	Key signature	Armură
+	Measures	Măsuri
+	More are added as you write.	Se adaugă altele pe măsură ce scrieți.
+	Untitled score	Partitură fără titlu
+	Add measure	Adaugă o măsură
+	Remove last measure	Elimină ultima măsură
+	Piano	Pian
+	Flute	Flaut
+	Oboe	Oboi
+	Clarinet (B♭)	Clarinet (si♭)
+	Alto Saxophone	Saxofon alto
+	Tenor Saxophone	Saxofon tenor
+	Trumpet (B♭)	Trompetă (si♭)
+	Horn (F)	Corn (fa)
+	Trombone	Trombon
+	Violin	Vioară
+	Viola	Violă
+	Cello	Violoncel
+	Double Bass	Contrabas
+	Guitar	Chitară
+	Bass Guitar	Chitară bas
+	only UTF-8 files can be edited	se pot edita doar fișiere UTF-8
+	there is no such note	nu există o astfel de notă
+	an unpitched note has no pitch to change	o notă fără înălțime nu are ce să se schimbe
+	a tablature note would no longer match its string and fret	nota din tabulatură nu ar mai corespunde corzii și tastei
+	the note cannot go further that way	nota nu poate merge mai departe în acea direcție
+	there is a rest here, not a note	aici este o pauză, nu o notă
+	the length of a grace note or a tuplet note cannot be changed yet	durata unei apogiaturi sau a unei note dintr-un grup neregulat nu se poate schimba încă
+	there is no room: only rests of the same voice can be taken, within the measure	nu este loc: se pot ocupa doar pauze ale aceleiași voci, în cadrul măsurii
+	this length cannot be written here	această durată nu se poate scrie aici
+	a measure cannot be added to this score	nu se poate adăuga o măsură la această partitură
+	only an empty last measure can be removed	se poate elimina doar o ultimă măsură goală
+	Add C to chord	Adaugă do (C) la acord
+	Add D to chord	Adaugă re (D) la acord
+	Add E to chord	Adaugă mi (E) la acord
+	Add F to chord	Adaugă fa (F) la acord
+	Add G to chord	Adaugă sol (G) la acord
+	Add A to chord	Adaugă la (A) la acord
+	Add B to chord	Adaugă si (B) la acord
+	Tie	Legato de prelungire
+	a tie needs the same note or a rest right after this one	legato de prelungire cere aceeași notă sau o pauză imediat după
+	A–G: notes, Shift+A–G: chord.	A–G: note, Shift+A–G: acord.
+	Write a rest	Scrie o pauză
+	Triplet	Triolet
+	a triplet cannot be made of this note	din această notă nu se poate face un triolet
+	a triplet with notes after its first one stays	un triolet cu note după prima rămâne
+	Notes	Note
+	View	Vizualizare
+	not saved	nesalvat
+	Find a command…	Caută o comandă…
+	No command has that name.	Nicio comandă nu are acest nume.
+	That command has nothing to act on here.	Comanda nu are aici asupra a ce să acționeze.
+	Nothing selected	Nimic selectat
+	Click a note or a rest to write there.	Dați clic pe o notă sau o pauză pentru a scrie acolo.
+	Writing after measure {n}	Se scrie după măsura {n}
+	The next letter adds a measure and writes there.	Următoarea literă adaugă o măsură și scrie acolo.
+	A letter writes the next note: {length}.	O literă scrie nota următoare: {length}.
+	Writing place: measure {n}	Locul scrierii: măsura {n}
+	A letter writes a note here: {length}.	O literă scrie aici o notă: {length}.
+	A letter changes its pitch, a number its length.	O literă îi schimbă înălțimea, o cifră durata.
+	Parts	Partide
+	Part {n}	Partida {n}
+	Note	Notă
+	Pitch	Înălțime
+	Length	Durată
+	Parts panel	Panoul partidelor
+	Properties panel	Panoul proprietăților
+	Measure map	Harta măsurilor
+	Theme: Violet	Temă: violet
+	Theme: Terracotta	Temă: teracotă
+	Theme: Sea	Temă: mare
+	Theme: Olive	Temă: măslină
+	Theme: Azulejo	Temă: azulejo
+	Theme: Graphite	Temă: grafit
+	As the system	Ca sistemul
+	Light	Luminoasă
+	Dark	Întunecată
+	No sharps or flats	Fără diezi sau bemoli
+	Show pages	Arată paginile
+	Show as one line	Arată pe un singur rând
+	Note keys	Tastele notelor
+	Click or type the letter; with Shift it joins the chord.	Dați clic sau tastați litera; cu Shift intră în acord.
+	an instrument cannot be added to this score	nu se poate adăuga un instrument la această partitură
+	a score keeps at least one instrument	o partitură păstrează cel puțin un instrument
+	Add an instrument	Adaugă un instrument
+	Remove “{name}”	Elimină „{name}”
+	Slur	Legato
+	Remove slur	Elimină legato
+	the meter of a measure with notes cannot be changed	indicația unei măsuri cu note nu se poate schimba
+	there is no note to slur to	nu există o notă până la care să se lege
+	Dynamic pp	Nuanță pp
+	Dynamic p	Nuanță p
+	Dynamic mp	Nuanță mp
+	Dynamic mf	Nuanță mf
+	Dynamic f	Nuanță f
+	Dynamic ff	Nuanță ff
+	Lyrics	Versuri
+	Chord symbol	Simbol de acord
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Spațiu: nota următoare; cratimă: silaba următoare; Enter: gata; Esc: anulează
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	De exemplu F#m7 sau Bb/D. Spațiu: nota următoare; Enter: gata; Esc: anulează
+	that is not a chord symbol this program knows	programul nu cunoaște acest simbol de acord
+	Dot	Punct
+	Zoom	Zoom
+	Save	Salvează
+	Help	Ajutor
+	Printer	Imprimantă
+	Right	Dreapta
+	Undo	Anulează
+	Home	Pornire
+	Redo	Refă
+	Copies	Copii
+	File	Fișier
+	Delete	Șterge
+	Properties	Proprietăți
+	Print	Imprimă
+	Up	Sus
+	Create	Creează
+	Close	Închide
+	Dynamics	Nuanțe
+	Down	Jos
+	Left	Stânga
+	Don't Save	Nu salva

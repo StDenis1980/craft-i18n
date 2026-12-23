@@ -1,0 +1,163 @@
+# Euskara (eu) interface catalog for Tinta Partitura.
+# AI-made (2026-12-23); not yet reviewed by a native speaker.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Save as PDF…	Gorde PDF gisa…
+	Create a new score, open a MusicXML file, or drop one here.	Sortu partitura bat, ireki MusicXML fitxategi bat edo askatu hemen.
+	Not shown from this file: {list}	Fitxategi honetatik erakusten ez dena: {list}
+	Could not open the file: {error}	Ezin izan da fitxategia ireki: {error}
+	Saved {path}	{path} gordeta
+	Page {n}	{n}. orrialdea
+	No printer was found. Save as PDF and print the file.	Ez da inprimagailurik aurkitu. Gorde PDF gisa eta inprimatu fitxategia.
+	Sending to the printer…	Inprimagailura bidaltzen…
+	Sent to the printer	Inprimagailura bidalita
+	Could not print: {error}	Ezin izan da inprimatu: {error}
+	Settings imported	Ezarpenak inportatu dira
+	Could not import the settings: {error}	Ezin izan dira ezarpenak inportatu: {error}
+	Press the keys, or Esc	Sakatu teklak, edo Esc
+	Restore Defaults	Berrezarri lehenetsiak
+	Previous note	Aurreko nota
+	Next note	Hurrengo nota
+	Staff above	Goiko pentagrama
+	Staff below	Beheko pentagrama
+	Note up	Igo nota
+	Note down	Jaitsi nota
+	Octave up	Zortzidun bat gora
+	Octave down	Zortzidun bat behera
+	Half step up	Tonuerdi bat gora
+	Half step down	Tonuerdi bat behera
+	Could not change the score: {error}	Ezin izan da partitura aldatu: {error}
+	Save the changes to this score?	Partitura honetako aldaketak gorde?
+	Note {pitch}	{pitch} nota
+	measure {n}	{n}. konpasa
+	Write C	Idatzi do (C)
+	Write D	Idatzi re (D)
+	Write E	Idatzi mi (E)
+	Write F	Idatzi fa (F)
+	Write G	Idatzi sol (G)
+	Write A	Idatzi la (A)
+	Write B	Idatzi si (B)
+	Whole note	Biribila
+	Half note	Zuria
+	Quarter note	Beltza
+	Eighth note	Kortxea
+	16th note	Kortxea erdia
+	32nd note	Fusa
+	Delete note	Ezabatu nota
+	Rest	Isilunea
+	New score…	Partitura berria…
+	New score	Partitura berria
+	Composer	Konpositorea
+	Instruments	Instrumentuak
+	Add instrument	Gehitu instrumentua
+	Remove {name}	Kendu {name}
+	Move {name} up	Igo {name}
+	Time signature	Konpas-adierazlea
+	Beats in a measure	Konpaseko denborak
+	Key signature	Armadura
+	Measures	Konpasak
+	More are added as you write.	Gehiago gehitzen dira idatzi ahala.
+	Untitled score	Izenbururik gabeko partitura
+	Add measure	Gehitu konpasa
+	Remove last measure	Kendu azken konpasa
+	Piano	Pianoa
+	Flute	Flauta
+	Oboe	Oboea
+	Clarinet (B♭)	Klarinetea (si♭)
+	Alto Saxophone	Saxofoi altua
+	Tenor Saxophone	Saxofoi tenorea
+	Trumpet (B♭)	Tronpeta (si♭)
+	Horn (F)	Tronpa (fa)
+	Trombone	Tronboia
+	Violin	Biolina
+	Viola	Biola
+	Cello	Biolontxeloa
+	Double Bass	Kontrabaxua
+	Guitar	Gitarra
+	Bass Guitar	Baxu elektrikoa
+	only UTF-8 files can be edited	UTF-8 fitxategiak bakarrik editatu daitezke
+	there is no such note	ez dago nota hori
+	an unpitched note has no pitch to change	altuerarik gabeko notak ez du aldatzeko ezer
+	a tablature note would no longer match its string and fret	tablaturako nota ez litzateke bere soka eta trasteari egokituko
+	the note cannot go further that way	nota ezin da norabide horretan urrunago joan
+	there is a rest here, not a note	hemen isilune bat dago, ez nota bat
+	the length of a grace note or a tuplet note cannot be changed yet	apaingarri-noten eta talde irregularren iraupena ezin da oraindik aldatu
+	there is no room: only rests of the same voice can be taken, within the measure	ez dago lekurik: konpasaren barruko ahots bereko isiluneak bakarrik har daitezke
+	this length cannot be written here	iraupen hori ezin da hemen idatzi
+	a measure cannot be added to this score	partitura honi ezin zaio konpasik gehitu
+	only an empty last measure can be removed	azken konpasa hutsik badago bakarrik ken daiteke
+	Add C to chord	Gehitu do (C) akordeari
+	Add D to chord	Gehitu re (D) akordeari
+	Add E to chord	Gehitu mi (E) akordeari
+	Add F to chord	Gehitu fa (F) akordeari
+	Add G to chord	Gehitu sol (G) akordeari
+	Add A to chord	Gehitu la (A) akordeari
+	Add B to chord	Gehitu si (B) akordeari
+	Tie	Lotura
+	a tie needs the same note or a rest right after this one	loturak nota bera edo isilune bat behar du jarraian
+	A–G: notes, Shift+A–G: chord.	A–G: notak, Maius+A–G: akordea.
+	Write a rest	Idatzi isilunea
+	Triplet	Hirukotea
+	a triplet cannot be made of this note	nota honekin ezin da hirukoterik egin
+	a triplet with notes after its first one stays	lehenengoaren ondoren notak dituen hirukotea mantendu egiten da
+	Notes	Notak
+	not saved	gorde gabe
+	Find a command…	Bilatu komando bat…
+	No command has that name.	Ez dago izen hori duen komandorik.
+	That command has nothing to act on here.	Komando horrek ez du hemen zertan eragin.
+	Nothing selected	Ez dago ezer hautatuta
+	Click a note or a rest to write there.	Egin klik nota edo isilune batean han idazteko.
+	Writing after measure {n}	{n}. konpasaren ondoren idazten
+	The next letter adds a measure and writes there.	Hurrengo letrak konpas bat gehitu eta han idazten du.
+	A letter writes the next note: {length}.	Letra batek hurrengo nota idazten du: {length}.
+	Writing place: measure {n}	Idazteko lekua: {n}. konpasa
+	A letter writes a note here: {length}.	Letra batek nota bat idazten du hemen: {length}.
+	A letter changes its pitch, a number its length.	Letrak altuera aldatzen du; zenbakiak, iraupena.
+	Parts	Parteak
+	Part {n}	{n}. partea
+	Note	Nota
+	Pitch	Altuera
+	Length	Iraupena
+	Parts panel	Parteen panela
+	Properties panel	Propietateen panela
+	Measure map	Konpasen mapa
+	Theme: Violet	Gaia: bioleta
+	Theme: Terracotta	Gaia: terrakota
+	Theme: Sea	Gaia: itsasoa
+	Theme: Olive	Gaia: oliba
+	Theme: Azulejo	Gaia: azulejoa
+	Theme: Graphite	Gaia: grafitoa
+	As the system	Sistemaren arabera
+	No sharps or flats	Diesirik eta bemolik gabe
+	Show pages	Erakutsi orrialdeak
+	Show as one line	Erakutsi lerro bakarrean
+	Note keys	Noten teklak
+	Click or type the letter; with Shift it joins the chord.	Egin klik edo idatzi letra; Maius sakatuta akordera batzen da.
+	an instrument cannot be added to this score	partitura honi ezin zaio instrumenturik gehitu
+	a score keeps at least one instrument	partiturak gutxienez instrumentu bat mantentzen du
+	Add an instrument	Gehitu instrumentu bat
+	Remove “{name}”	Kendu «{name}»
+	Slur	Legatoa
+	Remove slur	Kendu legatoa
+	the meter of a measure with notes cannot be changed	notak dituen konpas baten konpas-adierazlea ezin da aldatu
+	there is no note to slur to	ez dago legatoa eramateko notarik
+	Dynamic pp	pp dinamika
+	Dynamic p	p dinamika
+	Dynamic mp	mp dinamika
+	Dynamic mf	mf dinamika
+	Dynamic f	f dinamika
+	Dynamic ff	ff dinamika
+	Lyrics	Hitzak
+	Chord symbol	Akorde-zifratua
+	Space: next note, hyphen: next syllable, Enter: done, Esc: cancel	Zuriunea: hurrengo nota; marratxoa: hurrengo silaba; Sartu: eginda; Esc: utzi
+	For example F#m7 or Bb/D. Space: next note, Enter: done, Esc: cancel	Adibidez F#m7 edo Bb/D. Zuriunea: hurrengo nota; Sartu: eginda; Esc: utzi
+	that is not a chord symbol this program knows	programak ez du akorde hori ezagutzen
