@@ -279,7 +279,7 @@ file-filter	All readable files	Усі файли, які можна прочит
 @msg	an image whose data is cut short was left out	зображення з обрізаними даними пропущено
 @msg	an object can't be read	об’єкт не може бути прочитаний
 @msg	an object in perspective would leave the edited grid	об’єкт у перспективі вийшов би за межі сітки, що редагується
-@msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Об'єкт може мати лише один 3D-ефект. Змініть параметри наявного ефекту або спершу вилучіть його.
+@msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Об’єкт може мати лише один 3D-ефект. Змініть параметри наявного ефекту або спершу вилучіть його.
 @msg	anchor must name a registered panel	anchor має вказувати зареєстровану панель
 	Anchor Point	Опорна точка
 	Anchor Point Tool	Інструмент «Опорна точка»
@@ -410,7 +410,7 @@ file-filter	All readable files	Усі файли, які можна прочит
 	Begin Undo Group	Почати групу скасування
 @msg	below and above must name a panel floating in another group	below і above мають називати панель, що плаває в іншій групі
 	Best	Найкраще
-	Between Line and Object	Між лінією та об'єктом
+	Between Line and Object	Між лінією та об’єктом
 	Bevel	Скіс
 3d	Bevel	Фаска
 	Bevel both sides	Фаска з обох боків
@@ -418,7 +418,7 @@ file-filter	All readable files	Усі файли, які можна прочит
 	Bevel Join	Скошене з’єднання
 	Bevel Shape	Форма фаски
 	Binary assets added	Додані бінарні ресурси
-	Bind Variable	Прив'язати змінну
+	Bind Variable	Прив’язати змінну
 	Black and White	Чорно-білий
 	Black and White Logo	Чорно-білий логотип
 	BLANK DOCUMENT PRESETS	НАБОРИ ПОРОЖНІХ ДОКУМЕНТІВ
@@ -1735,7 +1735,7 @@ mark-style	Japanese	Японський
 	Ligatures are off while the text is tracked.	Лігатури вимкнено, поки для тексту заданий трекінг.
 3d	Light	Світло
 lighting	Light	Світло
-	Light behind the object	Світло позаду об'єкта
+	Light behind the object	Світло позаду об’єкта
 	Lighten Grout	Освітлення швів
 	Lights	Джерела світла
 	Limit Color Guide to Library	Обмежити колірний гід бібліотекою
@@ -2228,7 +2228,6 @@ lighting	Light	Світло
 	Number of Recent Fonts	Кількість останніх шрифтів
 	Number:	Кількість:
 	Numbers Without Units Are Points	Числа без одиниць – це пункти
-	Object	Об’єкт
 @msg	object has no weighted stroke	об’єкт не має обведення з допустимою додатною товщиною
 	Object Highlighting	Підсвічування об’єктів
 @msg	object ids are non-negative integers, not {v}	ідентифікатори об’єктів — невід’ємні цілі числа, а не {v}
@@ -2262,7 +2261,6 @@ lighting	Light	Світло
 	Offset Path…	Зміщення контуру…
 	Offset X	Зміщення X
 	Ogee	Гусик
-	OK	ОК
 	On	Увімк.
 	On Both Sides	З обох боків
 	On Copy	При копіюванні
@@ -3062,7 +3060,6 @@ diagnostics	render	відмальовування
 	Select a text object to edit its character attributes.	Виберіть текстовий об’єкт, щоб редагувати атрибути символів.
 	Select a text object to edit its paragraph attributes.	Виберіть текстовий об’єкт, щоб редагувати атрибути абзацу.
 	Select a text object to set its tab stops.	Виберіть текстовий об’єкт, щоб встановити його табуляцію.
-	Select All	Виділити все
 	Select All Art on Layer	Виділити весь малюнок на шарі
 	Select All Assets	Виділити всі ресурси
 	Select All Bound Objects	Вибрати всі пов’язані об’єкти
@@ -3633,7 +3630,6 @@ file-filter	Templates	Шаблони
 	Toolbar: Reset	Панель інструментів: скинути
 	Toolbar: Show Controls	Панель інструментів: Показати елементи керування
 	Toolbar: Single/Double Column	Панель інструментів: один/два стовпці
-	Tools	Інструменти
 	Tools take a single key (optionally with Shift)	Інструментам призначається одна клавіша (можна із Shift)
 	Top	Вгорі
 	Top in Front	Верхній спереду
@@ -3710,7 +3706,7 @@ file-filter	Templates	Шаблони
 diagnostics	ui	інтерфейс
 	UI Brightness	Яскравість інтерфейсу
 	UI Scaling	Масштаб інтерфейсу
-	Unbind Variable	Відв'язати змінну
+	Unbind Variable	Відв’язати змінну
 	Undo {name}	Скасувати {name}
 	Undo {}	Скасувати {}
 	Unembed	Витягти
@@ -3881,7 +3877,7 @@ axis	Vertical	Вертикальна
 	View:	Перегляд:
 	Viewing Angle:	Кут огляду:
 	Viewing Distance:	Відстань огляду:
-	Volume	Об'єм
+	Volume	Об’єм
 	Warp Options	Параметри деформації
 	Warp Tool	Інструмент «Деформація»
 	Web 1920×1080	Web 1920×1080
