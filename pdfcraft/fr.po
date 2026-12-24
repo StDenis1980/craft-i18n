@@ -103,6 +103,9 @@ msgstr "1 page sélectionnée."
 msgid "1 page was scanned."
 msgstr "1 page a été numérisée."
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 degrés"
 
@@ -208,6 +211,9 @@ msgstr "Une application PDF open source, en salle blanche, écrite en Rust. MIT 
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr "Une CMap associe un code de caractère à un CID supérieur à 65535"
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "Une image couleur est dessinée à {} ppp"
 
@@ -247,6 +253,9 @@ msgstr "un document doit conserver au moins une page"
 msgid "A document needs at least one page: copy instead"
 msgstr "Un document doit contenir au moins une page : copiez plutôt"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Un horodatage du document couvre tout le fichier et n'est la signature de personne : il ne peut donc pas être supprimé seul."
 
@@ -261,6 +270,9 @@ msgstr "Une police n'est pas incorporée"
 
 msgid "A form field has additional actions"
 msgstr "Un champ de formulaire contient des actions supplémentaires"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr "Un XObject de formulaire est un groupe de transparence"
@@ -337,6 +349,9 @@ msgstr "Un modèle local n'est pas un modèle de pointe du cloud : il peut se tr
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "Un logo ou un nom à gauche des onglets, là où une barre de titre l'afficherait : celui de PdfCraft ou celui de votre entreprise."
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "Les couleurs d'un ombrage de maillage changent trop brusquement entre ses coins pour être converties exactement en CMJN"
 
@@ -379,11 +394,26 @@ msgstr "Une annotation PrinterMark chevauche la TrimBox ou l'ArtBox"
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr "Un nombre réel est en dehors de ±3,403 × 10³⁸, ou est non nul mais compris dans ±1,175 × 10⁻³⁸"
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Un script"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
 msgstr "Un script modifié ici ne peut pas dépasser 256 Kio ; cette modification n'a pas été effectuée."
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr "un deuxième {} dans son tableau"
@@ -438,6 +468,9 @@ msgstr "un tableau a de 1 à {max} lignes"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Un tableau qui s'étend sur plusieurs pages reste d'un seul tenant ; les pages se suivent vers le bas de la feuille."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "Une action {} n'est pas autorisée"
@@ -511,6 +544,9 @@ msgstr "L'indicateur d'autorisation d'accessibilité est activé"
 msgid "Accessibility Report"
 msgstr "Rapport d'accessibilité"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr "Acres"
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 et versions ultérieures (AES 128 bits)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X et versions ultérieures (AES 256 bits)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Nom de l'action :"
@@ -607,6 +649,9 @@ msgstr "Ajouter une zone de texte"
 msgid "Add a text field"
 msgstr "Ajouter un champ de texte"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "Ajouter un texte de remplacement"
 
@@ -633,6 +678,9 @@ msgstr "Ajouter un arrière-plan"
 
 msgid "Add background…"
 msgstr "Ajouter un arrière-plan…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Ajouter une numérotation Bates…"
@@ -799,6 +847,12 @@ msgstr "Ajouter une note"
 msgid "Add strikethrough"
 msgstr "Ajouter un barré"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Ajouter du texte"
 
@@ -813,6 +867,9 @@ msgstr "Ajoutez les choix proposés."
 
 msgid "Add the files to combine"
 msgstr "Ajoutez les fichiers à combiner"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "Ajoutez les PDF à combiner"
@@ -858,6 +915,9 @@ msgstr "Ajouté plusieurs fois"
 
 msgid "Added text"
 msgstr "Texte ajouté"
+
+msgid "Added text frame"
+msgstr ""
 
 msgid "Added the first {n} files in {folder}"
 msgstr "Les {n} premiers fichiers de {folder} ont été ajoutés"
@@ -906,6 +966,9 @@ msgstr "Avancé…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Après Signer, saisissez le code OTT de l'app mSzafir dans la fenêtre de CloudSigner et approuvez la signature dans l'app. Avec le code OTT persistant activé dans CloudSigner, le code n'est demandé qu'une fois toutes les quelques minutes."
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "Assistant IA"
@@ -1066,6 +1129,9 @@ msgstr "Une image ou un formulaire possède des informations OPI"
 msgid "An image uses {} colour"
 msgstr "Une image utilise la couleur {}"
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr "La table d'un espace colorimétrique indexé est trop courte pour la conversion"
 
@@ -1077,6 +1143,9 @@ msgstr "Un entier est en dehors de la plage 32 bits"
 
 msgid "An object has additional actions (/AA)"
 msgstr "Un objet possède des actions supplémentaires (/AA)"
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Un atelier PDF open source — local, privé et automatisable."
@@ -1107,6 +1176,9 @@ msgstr "Une autre boîte de dialogue de fichier est encore ouverte. Terminez d'a
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
 msgstr "Une autre demande de lien attend votre autorisation. Répondez-y, puis réessayez d’ouvrir le document."
+
+msgid "Answer"
+msgstr ""
 
 msgid "Any except extracting pages"
 msgstr "Tout sauf extraire des pages"
@@ -1190,6 +1262,12 @@ msgstr "Masque arbitraire"
 msgid "Archive documents"
 msgstr "Archiver des documents"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr "Unité de surface"
 
@@ -1201,6 +1279,9 @@ msgstr "Zone…"
 
 msgid "Arrange image"
 msgstr "Organiser l'image"
+
+msgid "Artwork"
+msgstr ""
 
 msgid "As declared in the PDF"
 msgstr "Tel que déclaré dans le PDF"
@@ -1261,6 +1342,9 @@ msgstr "Au moins une signature n'est pas valide."
 
 msgid "At most"
 msgstr "Au plus"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "Avec la résolution actuelle de {ppi} ppp, cette ligne devrait mesurer {length} {unit}."
@@ -1429,6 +1513,9 @@ msgstr "Avant le nombre"
 msgid "Behind text and images"
 msgstr "Derrière le texte et les images"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "Idéal pour : un cran de plus en qualité, toujours léger"
 
@@ -1489,11 +1576,17 @@ msgstr "Fusionner avec le contenu de la page"
 msgid "bold"
 msgstr "gras"
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Livret"
 
 msgid "Booklet subset:"
 msgstr "Sous-ensemble du livret :"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Options des signets"
@@ -1534,6 +1627,9 @@ msgstr "Les deux moteurs, combinés selon la stratégie choisie"
 msgid "Bottom left"
 msgstr "En bas à gauche"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "En bas à droite"
 
@@ -1548,6 +1644,9 @@ msgstr "Point de limite"
 
 msgid "Box"
 msgstr "Zone"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "Tout ramener au premier plan"
@@ -1591,6 +1690,9 @@ msgstr "Les boutons de même nom et de même valeur sont sélectionnés ensemble
 msgid "by"
 msgstr "par"
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Selon les formules standard des périphériques ; aucun profil n'est appliqué."
 
@@ -1603,8 +1705,14 @@ msgstr "Signature CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Enveloppe de signature CAdES"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Ordre de calcul"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Étalonner à partir de deux points"
@@ -1617,6 +1725,9 @@ msgstr "Calibrer…"
 
 msgid "Callout"
 msgstr "Légende"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "Illisible : {e}"
@@ -1653,6 +1764,9 @@ msgstr "Pilote de la carte (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "Code PIN de la carte"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "Respecter la casse"
@@ -1692,6 +1806,12 @@ msgstr "Certificat"
 
 msgid "Certificate authority"
 msgstr "Autorité de certification"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Le chiffrement par certificat sera appliqué à l'enregistrement"
@@ -1912,6 +2032,9 @@ msgstr "Vérification de l’installation de l’OCR hongrois…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Options de vérification ({on} sur 32 dans toutes les catégories)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Vérification des pages…"
 
@@ -1936,6 +2059,9 @@ msgstr "Vérifications réussies"
 msgid "Chinese (Simplified) and English"
 msgstr "Chinois (simplifié) et anglais"
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr "Choisissez un point de contrôle dans la zone de visualisation."
 
@@ -1953,6 +2079,9 @@ msgstr "Choisissez un dossier pour les fichiers exportés"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Choisissez un dossier pour les pages extraites"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Choisissez un dossier pour les résultats"
@@ -1974,6 +2103,9 @@ msgstr "Choisissez une disposition :"
 
 msgid "Choose a logo"
 msgstr "Choisir un logo"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Choisissez une image PNG ou JPEG (jusqu’à 4 Mio). La transparence est conservée."
@@ -2007,6 +2139,9 @@ msgstr "Choisir une image"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "Choisissez un autre fichier : l'original reste tel quel et la version sans la signature est enregistrée à côté."
+
+msgid "Choose at least one page."
+msgstr ""
 
 msgid "Choose background image…"
 msgstr "Choisir l'image d'arrière-plan…"
@@ -2059,6 +2194,9 @@ msgstr "Choisissez les deux extrémités."
 msgid "Choose three points on the circle."
 msgstr "Choisissez trois points sur le cercle."
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Choisissez où enregistrer le fichier signé. Le service le signe dès que c'est fait."
 
@@ -2076,6 +2214,9 @@ msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] "Numérisation nettoyée sur {n} page."
 msgstr[1] "Numérisations nettoyées sur {n} pages."
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr "Nettoie les images numérisées sur place : le texte reconnu, les commentaires et les liens sur les pages restent tels quels."
@@ -2170,6 +2311,9 @@ msgstr "Fermer la fenêtre du commentaire"
 msgid "Close file"
 msgstr "Fermer le fichier"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr "Fermer le menu"
 
@@ -2218,8 +2362,14 @@ msgstr "CMJN"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr "La couleur CMJN nécessite une condition d'impression CMJN"
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
 msgstr "Code envoyé"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Tout réduire"
@@ -2284,6 +2434,9 @@ msgstr "Colonne {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr "Les colonnes et les lignes doivent chacune être comprises entre 1 et 99."
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Peigne de"
 
@@ -2329,6 +2482,9 @@ msgstr "Commenter et réviser"
 msgid "Comment list"
 msgstr "Liste des commentaires"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Commentaires"
 
@@ -2350,6 +2506,9 @@ msgstr "Commentaires et champs de formulaire"
 msgid "Comments and markups"
 msgstr "Commentaires et marquages"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "Commentaires seulement"
 
@@ -2361,6 +2520,9 @@ msgstr "Commentaires à envoyer"
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Les commentaires, liens et champs doivent figurer dans l'arbre des balises pour être annoncés. Balisez les annotations."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr "Commentaires : {n}"
@@ -2545,6 +2707,9 @@ msgstr "Copié : {what}"
 msgid "Copied!"
 msgstr "Copié !"
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Le nombre de copies, l'impression recto verso et la couleur se choisissent dans la boîte de dialogue d'impression du navigateur."
 
@@ -2572,6 +2737,15 @@ msgstr "Copier l'image"
 msgid "Copy Image in Original Format"
 msgstr "Copier l'image au format d'origine"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "Copiez ou coupez d'abord des pages"
 
@@ -2595,6 +2769,12 @@ msgstr "Copier les pages avec une correspondance sous forme de liste, par exempl
 
 msgid "Copy to clipboard"
 msgstr "Copier dans le presse-papiers"
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
+msgstr ""
 
 msgid "Copyright info URL"
 msgstr "URL des informations de copyright"
@@ -2620,8 +2800,14 @@ msgstr "corrigé"
 msgid "Corrected scan"
 msgstr "Numérisation corrigée"
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
 msgstr "Texte corrigé (Entrée valide)"
+
+msgid "could not be read"
+msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr "Impossible de copier la sélection, car le texte de toutes les pages n’a pas pu être lu"
@@ -2631,6 +2817,9 @@ msgstr "Impossible de marquer la sélection, car le texte de toutes les pages n�
 
 msgid "Could not save: {e}"
 msgstr "Impossible d'enregistrer : {e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "Impossible d'ajouter {name} : {e}"
@@ -2686,6 +2875,9 @@ msgstr "Impossible d’importer l’image de la signature : {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr "Impossible d'insérer depuis le presse-papiers : {e}"
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Impossible d'ouvrir la révision {n} : {e}"
 
@@ -2703,6 +2895,9 @@ msgstr "Impossible d'ouvrir la version signée : {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Impossible d’ouvrir les paramètres Windows des applications par défaut : {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "Impossible d'optimiser le fichier"
@@ -2724,6 +2919,9 @@ msgstr "Impossible de lire le profil ICC {name} : {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Impossible de lire {name} : {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Impossible de récupérer {name} : {e}"
@@ -2851,6 +3049,9 @@ msgstr "Créer un PDF à partir du presse-papiers"
 msgid "Create PDF from file…"
 msgstr "Créer un PDF à partir d'un fichier…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Créer un PDF à partir d'images"
 
@@ -2969,6 +3170,9 @@ msgstr "Police personnalisée"
 msgid "Custom page…"
 msgstr "Page personnalisée…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr "Rôle personnalisé"
 
@@ -2984,14 +3188,26 @@ msgstr "Sélection personnalisée"
 msgid "Custom size"
 msgstr "Taille personnalisée"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Les tampons personnalisés arriveront sur le web avec les sélecteurs de fichiers d'images"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Texte personnalisé :"
 
 msgid "Custom theme"
 msgstr "Thème personnalisé"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "Personnalisé :"
@@ -3187,6 +3403,9 @@ msgstr "Supprimer la page"
 msgid "Delete page {label}"
 msgstr "Supprimer la page {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Supprimer des pages"
 
@@ -3304,6 +3523,9 @@ msgstr "DeviceRGB est utilisé, mais l'intention de sortie PDF/A n'est pas un pr
 msgid "Diagnostic details"
 msgstr "Détails du diagnostic"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "ID numérique"
 
@@ -3312,6 +3534,9 @@ msgstr "Mot de passe de l'ID numérique"
 
 msgid "Digital ID required"
 msgstr "ID numérique requis"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Signature numérique"
@@ -3502,6 +3727,9 @@ msgstr "Horodatage du document"
 msgid "Document title is showing in title bar"
 msgstr "Le titre du document s'affiche dans la barre de titre"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Document : {name}"
 
@@ -3550,6 +3778,9 @@ msgstr "Taille du téléchargement : {size}"
 msgid "Download with Ollama"
 msgstr "Télécharger avec Ollama"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "{name} téléchargé"
 
@@ -3579,6 +3810,9 @@ msgstr "Sous-échantillonner les images"
 
 msgid "Downsample to"
 msgstr "Sous-échantillonner à"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "Les PPP déterminent la taille de la page imprimée sans rééchantillonner l'image."
@@ -3691,6 +3925,12 @@ msgstr "Déposez des PDF ou des dossiers ici, ou choisissez-les."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Déposez ici des PDF, des images, des fichiers texte ou des dossiers, ou choisissez-les."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Liste déroulante"
 
@@ -3705,6 +3945,12 @@ msgstr "Le recto verso n’est pas proposé."
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "Dupliquer «{name}» sur :"
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "Dupliquer le champ"
@@ -3729,6 +3975,9 @@ msgstr "Dupliquer des pages — champs renommés"
 
 msgid "Duplicate Tab"
 msgstr "Dupliquer l’onglet"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Formulaire XFA dynamique mis en page à partir de son modèle : {pages}, {fields}."
@@ -3857,6 +4106,9 @@ msgstr "Modifier le texte…"
 msgid "Edit this PDF"
 msgstr "Modifier ce PDF"
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr "Modifier la formule de {field}"
 
@@ -3978,6 +4230,9 @@ msgstr "Saisissez une échelle comme 1:50."
 msgid "Enter a URL"
 msgstr "Saisissez une URL"
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr "Passer en mode plein écran"
 
@@ -4004,6 +4259,9 @@ msgstr "Saisissez le mot de passe des autorisations pour permettre de le combine
 
 msgid "Enter token PIN"
 msgstr "Saisir le code PIN du jeton"
+
+msgid "Enter valid page numbers"
+msgstr ""
 
 msgid "Entire page"
 msgstr "Page entière"
@@ -4246,6 +4504,9 @@ msgstr "{name} exporté"
 msgid "Exported {n} images"
 msgstr "{n} images exportées"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Exportation… {d} sur {t}"
 
@@ -4371,6 +4632,9 @@ msgstr "Champ : {field} à la page {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Champs à réinitialiser (séparés par des virgules ; vide : tous)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Figure {i} sur {n}{page}"
 
@@ -4412,6 +4676,9 @@ msgstr "Fichiers pour {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Les fichiers que vous ouvrez dans PdfCraft apparaissent ici. Déposez un PDF n'importe où pour l'ouvrir."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Remplir et signer"
@@ -4487,6 +4754,9 @@ msgstr "Remplir {name}"
 
 msgid "Fill opacity"
 msgstr "Opacité du fond"
+
+msgid "Fill: cover the size, hiding what overflows"
+msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Remplir des champs de formulaire et signer des champs de signature existants"
@@ -4598,6 +4868,9 @@ msgstr "Ajuster au contenu visible"
 
 msgid "Fit Width"
 msgstr "Ajuster à la largeur"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr "Convient à cette machine"
@@ -4818,6 +5091,9 @@ msgstr "Les polices doivent associer leurs caractères à Unicode pour que le te
 msgid "Fonts not embedded"
 msgstr "Polices non incorporées"
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "pour les images au-dessus de"
 
@@ -4865,6 +5141,9 @@ msgstr "remplissage de formulaire"
 
 msgid "Form fill-in and digital signatures"
 msgstr "Remplissage de formulaire et signatures numériques"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Formulaire envoyé à {url} (HTTP {status})."
@@ -4927,6 +5206,9 @@ msgstr "À partir d'une couleur"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Depuis le Finder : sélectionnez des fichiers, puis clic droit > Actions rapides > “Combine files in PdfCraft”. Absent ? Activez-le une fois dans Actions rapides > Personnaliser."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "Depuis le scanner…"
 
@@ -4975,6 +5257,9 @@ msgstr "Général et interface"
 msgid "Generate styled PDF"
 msgstr "Générer le PDF mis en forme"
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr "Géographique"
 
@@ -4986,6 +5271,12 @@ msgstr "Carte géospatiale"
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Obtenez de l'aide, partagez vos retours et suivez le développement sur Discord."
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr "Aller"
@@ -5041,6 +5332,9 @@ msgstr "Décalage de la grille par rapport au bord gauche"
 msgid "Grid offset from top edge"
 msgstr "Décalage de la grille par rapport au bord supérieur"
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Sélection de groupe"
 
@@ -5086,6 +5380,9 @@ msgstr "Contient des actions JavaScript (exécutées dans M6)"
 msgid "Header and footer"
 msgstr "En-tête et pied de page"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Les cellules d'en-tête (TH) indiquent ce que contient chaque colonne ou ligne. Marquez les cellules d'en-tête."
 
@@ -5115,6 +5412,12 @@ msgstr "Espacement vertical entre les lignes"
 
 msgid "Held by the printer"
 msgstr "Retenu par l'imprimante"
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
+msgstr ""
 
 msgid "Help…"
 msgstr "Aide…"
@@ -5203,6 +5506,9 @@ msgstr "Surligner la couverture au-delà de"
 msgid "Highlight fields"
 msgstr "Surligner les champs"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Style de surbrillance :"
 
@@ -5233,6 +5539,9 @@ msgstr "Début / Fin"
 
 msgid "Horizontal coordinates"
 msgstr "Coordonnées horizontales"
+
+msgid "Horizontal offset from centre"
+msgstr ""
 
 msgid "Horizontal reversed"
 msgstr "Horizontal inversé"
@@ -5270,6 +5579,9 @@ msgstr "Profil ICC : {name}"
 msgid "ICP-Brasil Seal"
 msgstr "Sceau ICP-Brasil"
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "Identité"
 
@@ -5279,11 +5591,26 @@ msgstr "Image (PNG)"
 msgid "Image field"
 msgstr "Champ d'image"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Image collée"
 
 msgid "Image resolution"
 msgstr "Résolution de l'image"
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
+msgstr ""
 
 msgid "Image-only PDF"
 msgstr "PDF image seule"
@@ -5324,6 +5651,12 @@ msgstr "Importer {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "L'importation de données arrivera sur le web avec les sélecteurs de fichiers de données"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "Dans plusieurs fichiers"
 
@@ -5338,6 +5671,9 @@ msgstr "Dans les flux qui utilisent le codage LZW, utiliser Flate à la place"
 
 msgid "In tab order"
 msgstr "Dans l'ordre des onglets"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "Dans ce fichier"
@@ -5486,6 +5822,9 @@ msgstr "Polices installées…"
 msgid "Installed version: {v}"
 msgstr "Version installée : {v}"
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr "Instruction"
 
@@ -5595,6 +5934,9 @@ msgstr "elle était encore dans le document après la suppression, la modificati
 msgid "italic"
 msgstr "italique"
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Liste d'éléments"
 
@@ -5603,6 +5945,9 @@ msgstr "Élément :"
 
 msgid "Items marked Ready work today."
 msgstr "Les éléments marqués Prêt fonctionnent déjà."
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "son texte de remplacement est contenu dans celui d'un autre élément et ne sera jamais lu"
@@ -5621,6 +5966,12 @@ msgstr "Son script lit aussi des champs dont il construit les noms à l'exécuti
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Ses paramètres de sécurité n'autorisent pas la copie des pages"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "janvier"
@@ -5776,6 +6127,9 @@ msgstr "Texte plus grand"
 msgid "Larger than 512 MiB"
 msgstr "Plus de 512 Mio"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Agrandir les vignettes"
 
@@ -5839,6 +6193,9 @@ msgstr "Texte de l'en-tête gauche"
 msgid "Left image"
 msgstr "Image de gauche"
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Ignorés : {names}"
 
@@ -5853,6 +6210,9 @@ msgstr "Encodage de texte hérité"
 
 msgid "less than a minute left"
 msgstr "moins d'une minute restante"
+
+msgid "Let AI agents use this window"
+msgstr ""
 
 msgid "Level {n}"
 msgstr "Niveau {n}"
@@ -5875,6 +6235,9 @@ msgstr "Éclaircit les ombres le long des bords de la numérisation, comme la re
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Comme macOS (traits plus pleins, placement au sous-pixel)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Limite de"
 
@@ -5887,11 +6250,20 @@ msgstr "Couleur de ligne"
 msgid "Line ending"
 msgstr "Extrémité de ligne"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Opacité de la ligne"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Style de ligne :"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Épaisseur de ligne"
@@ -5922,6 +6294,9 @@ msgstr "Apparence du lien"
 
 msgid "Link Properties"
 msgstr "Propriétés du lien"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Type de lien :"
@@ -5997,6 +6372,9 @@ msgstr "Lieu : "
 
 msgid "Lock and save"
 msgstr "Intégrer et enregistrer"
+
+msgid "Lock aspect ratio"
+msgstr ""
 
 msgid "Lock comment"
 msgstr "Verrouiller le commentaire"
@@ -6167,6 +6545,9 @@ msgstr "Marquer un intervalle de pages"
 msgid "Mark pages for redaction"
 msgstr "Marquer des pages pour biffure"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Marquer cette page comme vérifiée (Ctrl+T)"
 
@@ -6175,6 +6556,9 @@ msgstr "Marquer d'une coche"
 
 msgid "Marked"
 msgstr "Marqué"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr "MarkInfo Suspects est à true : les balises sont signalées comme peu fiables"
@@ -6199,6 +6583,9 @@ msgstr "Zoom par sélection"
 
 msgid "Mask:"
 msgstr "Masque :"
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr "Uniformiser la taille des champs"
@@ -6260,6 +6647,9 @@ msgstr "Accrochage de la mesure"
 
 msgid "Measuring tool"
 msgstr "Outil de mesure"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "MOYENNE (70-89 %)"
@@ -6334,6 +6724,9 @@ msgstr "Modèle :"
 msgid "Modern print"
 msgstr "Texte imprimé moderne"
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "Modifier la page"
 
@@ -6348,6 +6741,9 @@ msgstr "Plus d'options"
 
 msgid "More options:"
 msgstr "Plus d'options :"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr "plusieurs titres H dans celui-ci"
@@ -6448,6 +6844,9 @@ msgstr "Déplacer la balise plus tard"
 msgid "Move the format bar"
 msgstr "Déplacer la barre de mise en forme"
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Déplacer vers un groupe"
 
@@ -6492,6 +6891,9 @@ msgstr "Plusieurs mots ou expressions"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Multiplie l’arrière-plan avec la page : les zones blanches le montrent et le texte reste foncé."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N ou {row} est le numéro de ligne, {col} le numéro de colonne, {seq} le numéro de cellule. Sans aucun d'eux, le numéro de ligne est ajouté à la fin."
@@ -6589,11 +6991,20 @@ msgstr "Les nouveaux champs de ce type auront cette apparence"
 msgid "New file only"
 msgstr "Nouveau fichier seul"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "Nouveau fichier :"
 
 msgid "New file: {name}"
 msgstr "Nouveau fichier : {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Nouvelle balise"
@@ -6727,6 +7138,9 @@ msgstr "Les pages ne font référence à aucune police."
 msgid "No form fields were detected"
 msgstr "Aucun champ de formulaire n'a été détecté"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr "Aucun jeu de repères n'a le raccourci {n}"
 
@@ -6763,6 +7177,9 @@ msgstr "Aucune correspondance"
 msgid "No matches to replace"
 msgstr "Aucune correspondance à remplacer"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "Aucun outil correspondant"
 
@@ -6772,17 +7189,29 @@ msgstr "Cette copie ne contient aucun crédit de modèle."
 msgid "No model installed yet — see the Models tab."
 msgstr "Aucun modèle installé pour l'instant — voir l'onglet Modèles."
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Aucune police sous licence libre trouvée. Chargez un fichier de police."
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Aucun ordre ne peut corriger une boucle. Modifiez l'une des formules."
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr ""
+
 msgid "no output folder was chosen"
 msgstr "aucun dossier de sortie choisi"
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr "Aucune page ne contient de texte : le document semble être constitué d'images de pages"
+
+msgid "No page matches what you typed"
+msgstr ""
 
 msgid "No pages match those choices"
 msgstr "Aucune page ne correspond à ces choix"
@@ -6819,6 +7248,9 @@ msgstr "Aucun plugin installé. Un plugin est un seul fichier .wasm ; installez-
 
 msgid "No preview"
 msgstr "Aucun aperçu"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr "Aucune imprimante ne correspond."
@@ -6897,6 +7329,9 @@ msgstr "Aucune suggestion"
 
 msgid "no summary"
 msgstr "pas de résumé"
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr "Aucun outil affiché. Choisissez-les dans les Préférences."
@@ -7052,6 +7487,9 @@ msgstr "Rien à annuler"
 msgid "nothing to undo"
 msgstr "rien à annuler"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "novembre"
 
@@ -7074,11 +7512,17 @@ msgstr "Numéroter les pages"
 msgid "Number pages…"
 msgstr "Numéroter les pages…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Liste numérotée"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR terminé — aucun texte reconnu sur cette page."
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "Résultats OCR rejetés."
@@ -7179,6 +7623,9 @@ msgstr "Un fichier {f} par page, nommé d'après le document."
 msgid "One-time code (OTP)"
 msgstr "Code à usage unique (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "N'autorisez cette action que si vous faites confiance au document source."
 
@@ -7208,6 +7655,9 @@ msgstr "Envoyez uniquement si vous faites confiance à ce document et à la dest
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "N’envoyez ces données que si vous faites confiance au document et à la destination. Les valeurs du formulaire quittent cet ordinateur."
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Seul le propriétaire du document peut modifier sa protection (ouvrez-le avec le mot de passe d'autorisations)"
@@ -7359,6 +7809,9 @@ msgstr "Ouvre les préférences du pilote d'imprimante. Elles sont enregistrées
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr "Les programmes de police OpenType nécessitent PDF 1.6, une version plus récente que celle autorisée par {}"
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Résolution optique {x} × {y} dpi."
 
@@ -7382,6 +7835,9 @@ msgstr "Optimiser les documents numérisés"
 
 msgid "Optimize scanned documents…"
 msgstr "Optimiser les documents numérisés…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "Optimisation… nettoyage"
@@ -7446,6 +7902,9 @@ msgstr "Original (sans perte)"
 msgid "Original: replace pages"
 msgstr "Original : remplacer les pages"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "autres modifications"
 
@@ -7503,6 +7962,9 @@ msgstr "Les intentions de sortie avec des profils ne partagent pas toutes un mê
 msgid "Output preview"
 msgstr "Aperçu de la sortie"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Mot de passe propriétaire (aucune restriction)"
 
@@ -7511,6 +7973,9 @@ msgstr "Paquet : {name}"
 
 msgid "PAGE"
 msgstr "PAGE"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "Arrière-plan de la page"
@@ -7523,6 +7988,9 @@ msgstr "Arrière-plan de la page : {mode} (cliquer pour alterner, clic droit pou
 
 msgid "Page Content"
 msgstr "Contenu de la page"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "contenu de la page"
@@ -7548,14 +8016,29 @@ msgstr "Étiquettes de page"
 msgid "Page layout"
 msgstr "Présentation de page"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Maximum de la page : {n} %"
 
 msgid "Page navigation"
 msgstr "Navigation dans les pages"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Numéro de page"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Page seule"
@@ -7589,6 +8072,9 @@ msgstr "La boîte de dialogue de mise en page n'est pas disponible sur ce systè
 
 msgid "Page Setup…"
 msgstr "Mise en page…"
+
+msgid "Page similarity"
+msgstr ""
 
 msgid "Page size"
 msgstr "Taille de page"
@@ -7626,6 +8112,9 @@ msgstr "Page Y"
 msgid "Page {label}"
 msgstr "Page {label}"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr "Page {n}"
 
@@ -7638,6 +8127,9 @@ msgstr "Page {n} sur {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Page {old} → page {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "La page {pages} a changé après l'ajout de l'arrière-plan, son propre remplissage blanc reste donc désactivé. Elle paraît identique sur papier blanc."
 
@@ -7646,6 +8138,15 @@ msgstr "La page {pages} a son propre remplissage blanc, qui masquerait l'arrièr
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "La page {page} contient plus de contenu que PdfCraft ne peut en lire : une partie n’est pas dessinée, et seule une partie de son texte peut être recherchée ou copiée."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Page {p}"
@@ -7734,6 +8235,9 @@ msgstr "Les pages qui utilisent des polices Type 3 s'impriment comme des images,
 msgid "Pages to Print"
 msgstr "Pages à imprimer"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Pages dont le texte n'a pas pu être lu : {n}. Les correspondances qu'elles contiennent ne sont pas listées."
 
@@ -7745,6 +8249,12 @@ msgstr "Les pages avec du texte affichable sont laissées telles quelles et sign
 
 msgid "Pages without a TrimBox"
 msgstr "Pages sans TrimBox"
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
+msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
 msgstr "Les pages {pages} ont changé après l'ajout de l'arrière-plan, leurs propres remplissages blancs restent donc désactivés. Elles paraissent identiques sur papier blanc."
@@ -7784,6 +8294,9 @@ msgstr "Espacement des paragraphes"
 
 msgid "Part of"
 msgstr "Partie de"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Une partie de cette page n'est pas affichée : son contenu dépasse le maximum que PdfCraft dessine pour une page."
@@ -7881,11 +8394,17 @@ msgstr "PDF, images et texte"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, images, texte et documents Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "Conseils PDF/A et normes"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr "PDF/A intègre le profil ICC de l'intention de sortie : choisissez un fichier de profil"
+
+msgid "PDF/A problems"
+msgstr ""
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -7965,6 +8484,15 @@ msgstr "Choisissez un outil dans la barre rapide, ou saisissez du texte ci-dessu
 msgid "Pick page position"
 msgstr "Choisir une position sur la page"
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Des images couvrent les pages {pages} (des numérisations ?), l'arrière-plan n'y sera donc pas visible."
 
@@ -7997,6 +8525,9 @@ msgstr "Épingler un outil…"
 
 msgid "Pin folder to Home…"
 msgstr "Épingler un dossier à l'Accueil…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Épingler à l'Accueil"
@@ -8208,6 +8739,9 @@ msgstr "Imprimer la zone…"
 msgid "Print as image"
 msgstr "Imprimer comme image"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Imprimer en niveaux de gris"
 
@@ -8270,6 +8804,9 @@ msgstr "Condition d'impression :"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "Imprime uniquement la zone que vous avez tracée sur la page, ajustée à la feuille sans étirement."
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 msgid "Privacy"
 msgstr "Confidentialité"
@@ -8476,6 +9013,9 @@ msgstr "Lit {name}, qui est calculé plus tard : il affiche donc une ancienne va
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Lit {name}, qui n'existe pas dans le formulaire : aucune valeur n'en provient."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr "Longueur réelle"
 
@@ -8542,6 +9082,9 @@ msgstr "{w} mots reconnus dans 1 fichier"
 msgid "Recognized {w} words in {n} files"
 msgstr "{w} mots reconnus dans {n} fichiers"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Reconnaissance du texte… fichier {d} sur {t}"
 
@@ -8577,6 +9120,9 @@ msgstr "Biffer des pages…"
 
 msgid "Redact text and images"
 msgstr "Biffer du texte et des images"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Couleur de remplissage de la zone biffée :"
@@ -8718,6 +9264,9 @@ msgstr "Supprimer le recadrage"
 
 msgid "Remove crop"
 msgstr "Supprimer le recadrage"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr "Retirer de la barre d'outils rapide"
@@ -8920,6 +9469,9 @@ msgstr "Remplacer l'image"
 msgid "Replace Image…"
 msgstr "Remplacer l'image…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Remplacer la page"
 
@@ -8966,6 +9518,9 @@ msgstr "Remplacement : pages de {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Remplace celui qui existe déjà sur ces pages."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Remplacer…"
@@ -9138,6 +9693,9 @@ msgstr "Texte du pied de page droit"
 msgid "Right Header Text"
 msgstr "Texte de l'en-tête droit"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr "De droite à gauche (RTL)"
 
@@ -9234,6 +9792,9 @@ msgstr "Pivoter l'affichage vers la droite (⇧⌘+)"
 msgid "Rotate view counterclockwise"
 msgstr "Pivoter l'affichage vers la gauche"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr "Arrondi"
 
@@ -9257,6 +9818,9 @@ msgstr "Nom de la règle"
 
 msgid "Rulers, guides and grid"
 msgstr "Règles, repères et grille"
+
+msgid "Rules"
+msgstr ""
 
 msgid "Run"
 msgstr "Exécuter"
@@ -9391,8 +9955,14 @@ msgstr "Enregistrer la pièce jointe…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Enregistrer les modifications de «{name}» avant de fermer ?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Enregistrer les modifications ?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr "Enregistrer le brouillon d’e-mail…"
@@ -9411,6 +9981,9 @@ msgstr "Enregistrer l'image"
 
 msgid "Save Image As…"
 msgstr "Enregistrer l'image sous…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr "Enregistrer d’abord les initiales"
@@ -9472,8 +10045,14 @@ msgstr "Les mesures enregistrées conservent leur échelle d’origine."
 msgid "Saved measurements."
 msgstr "Mesures enregistrées."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Paramètres enregistrés"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "PDF prêt pour l'impression enregistré dans {path}"
@@ -9526,8 +10105,14 @@ msgstr "Description de l’échelle"
 msgid "Scale object"
 msgstr "Redimensionner l’objet"
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "Échelle relative à la page cible"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "Numériser"
@@ -9622,6 +10207,9 @@ msgstr "La numérisation a été arrêtée"
 msgid "Scanning…"
 msgstr "Numérisation…"
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr "Écran / e-mail"
 
@@ -9687,6 +10275,9 @@ msgstr "Rechercher dans les commentaires"
 
 msgid "Search complete."
 msgstr "Recherche terminée."
+
+msgid "Search for"
+msgstr ""
 
 msgid "Search panel"
 msgstr "Panneau de recherche"
@@ -9757,6 +10348,9 @@ msgstr "La protection sera retirée à l'enregistrement"
 msgid "Select (V)"
 msgstr "Sélectionner (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "Sélectionnez d'abord un fichier"
 
@@ -9787,6 +10381,9 @@ msgstr "Tout sélectionner"
 msgid "Select all pages (Organize)"
 msgstr "Sélectionner toutes les pages (Organiser)"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr "Sélectionnez au moins une autre page."
 
@@ -9805,6 +10402,9 @@ msgstr "Choisir la catégorie de format :"
 msgid "Select Icon"
 msgstr "Sélectionner une icône"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Sélectionner la page {label}"
 
@@ -9814,11 +10414,17 @@ msgstr "Sélectionner des pages"
 msgid "Select text on one page to use this action"
 msgstr "Sélectionnez du texte sur une seule page pour utiliser cette action"
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr "Sélectionnez d'abord du texte, une zone de texte ou une image"
 
 msgid "Select the items to remove from this document."
 msgstr "Sélectionnez les éléments à retirer de ce document."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Sélectionner les {n} pages avec une correspondance, pour extraire, imprimer ou supprimer"
@@ -9843,6 +10449,15 @@ msgstr "Zone sélectionnée (page {page}, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "Fichiers d'image sélectionnés : {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr "Points sélectionnés : {n}"
@@ -10062,6 +10677,9 @@ msgstr "Dégradés"
 msgid "Shared Field Properties"
 msgstr "Propriétés communes des champs"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "Feuille {s} sur {n}"
 
@@ -10095,6 +10713,9 @@ msgstr "Maj-clic pour sélectionner plusieurs objets. Faites glisser dans un esp
 
 msgid "ships in milestone {m}"
 msgstr "arrivera dans le jalon {m}"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Afficher une barre de titre simple pour les boutons de la fenêtre au lieu de la barre d’onglets. GNOME ne dessine pas de barre de titre pour les applications : celle-ci ne suit donc pas son thème."
@@ -10300,6 +10921,12 @@ msgstr "Signature intégrée à la page."
 msgid "Signature panel"
 msgstr "Panneau des signatures"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr "Signature valide"
 
@@ -10429,6 +11056,9 @@ msgstr "Ignorer les pages qui contiennent déjà du texte"
 msgid "Skip Rule"
 msgstr "Ignorer la règle"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "Ignorée"
 
@@ -10450,6 +11080,9 @@ msgstr "Pages plus petites"
 
 msgid "Smaller text"
 msgstr "Texte plus petit"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smaller thumbnails"
 msgstr "Réduire les vignettes"
@@ -10480,6 +11113,9 @@ msgstr "Aimanter aux points et aux lignes (Alt l'ignore)"
 
 msgid "Snapping"
 msgstr "Accrochage"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "Numéro de sécurité sociale"
@@ -10551,6 +11187,9 @@ msgstr "L'espacement, le décalage, les subdivisions, la couleur et l'épaisseur
 msgid "spans two paragraphs"
 msgstr "s'étend sur deux paragraphes"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "Vitesse :"
 
@@ -10569,6 +11208,9 @@ msgstr "Les marques orthographiques ne modifient pas le document. Faites un clic
 msgid "Spelling suggestions"
 msgstr "Suggestions orthographiques"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Fractionner le document"
 
@@ -10583,6 +11225,9 @@ msgstr "Fractionner en fichiers…"
 
 msgid "Split right"
 msgstr "Fractionner à droite"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr "Couleur directe {}"
@@ -10658,8 +11303,14 @@ msgstr "Démarrer"
 msgid "Start Checking"
 msgstr "Lancer la vérification"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Numéro de page de départ"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Étapes"
@@ -10718,6 +11369,9 @@ msgstr "Redresser la page"
 msgid "Straightens skewed text lines before reading"
 msgstr "Redresse les lignes de texte penchées avant la lecture"
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "Robustesse : {s}"
 
@@ -10768,6 +11422,9 @@ msgstr "Arrière-plan subtil"
 msgid "Success"
 msgstr "Succès"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Suggérer des modifications"
 
@@ -10792,6 +11449,12 @@ msgstr "Résumer avec l'IA"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Résumé : {errors} erreurs, {warnings} avertissements, {info} informations"
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr "Surfaces"
 
@@ -10810,6 +11473,12 @@ msgstr "Éteignez puis rallumez le scanner et attendez qu’il soit prêt, puis 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Éteignez puis rallumez le scanner et attendez qu’il soit prêt, puis choisissez « Réessayer »."
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Passez à la vue en liste pour modifier les pages prises."
 
@@ -10824,6 +11493,9 @@ msgstr "Police du système"
 
 msgid "System print dialog…"
 msgstr "Boîte de dialogue d'impression du système…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr "Ordre de tabulation"
@@ -10855,6 +11527,9 @@ msgstr "Ordre de tabulation : déplacez un champ avec ses flèches."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab : la cible suivante sous le pointeur"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Les cellules d'un tableau appartiennent à une ligne. Corrigez les balises du tableau."
 
@@ -10881,6 +11556,9 @@ msgstr "Baliser le contenu comme {type}"
 
 msgid "Tag form fields"
 msgstr "Baliser les champs de formulaire"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Type de balise"
@@ -10936,6 +11614,9 @@ msgstr "Le texte et les éléments ajoutés ne peuvent pas être supprimés avec
 msgid "Text box"
 msgstr "Zone de texte"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr "Largeur de la zone de texte"
 
@@ -10947,6 +11628,9 @@ msgstr "Couleur du texte :"
 
 msgid "Text direction"
 msgstr "Direction du texte"
+
+msgid "Text drawn as a clipping mask"
+msgstr ""
 
 msgid "Text editing line"
 msgstr "Ligne de modification du texte"
@@ -11072,6 +11756,9 @@ msgstr "Le fond perdu est de {} mm sur son côté le plus étroit"
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Les signets n'ont pas de langue : le document n'en définit aucune (Lang)"
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Le moteur intégré (Rust pur)"
 
@@ -11135,8 +11822,17 @@ msgstr "Les commentaires copiés sont plus grands que cette page ; ils ont été
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "La copie à joindre n'a pas pu être écrite : {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
 msgstr "La chasse décale trop les pages de la feuille la plus intérieure pour ce nombre de pages. Réduisez « Chasse »."
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
+msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
 msgstr "La configuration par défaut du contenu optionnel (D) n'a pas de nom"
@@ -11261,6 +11957,9 @@ msgstr "Le document est maintenant conforme à {level} ; enregistrez-le pour con
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Le document s'ouvre sans mot de passe ; ce mot de passe est nécessaire pour modifier les restrictions. Il est appliqué à l'enregistrement."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr "Le document ne définit aucune langue (Lang), et ses balises non plus"
 
@@ -11288,6 +11987,9 @@ msgstr "Les informations de révocation incorporées au document montrent que le
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "La langue du document (Lang) {} n'est pas une balise de langue"
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Les paramètres de protection du document n'autorisent pas la copie de texte et d'images"
 
@@ -11299,6 +12001,9 @@ msgstr "Les paramètres de protection du document n'autorisent pas l'impression"
 
 msgid "The document's security settings don't allow this change"
 msgstr "Les paramètres de protection du document n'autorisent pas cette modification"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "Le brouillon contient des pièces jointes PDF. Ouvrez-le avec une application de messagerie prenant en charge les brouillons .eml ; dans Outlook.com, créez un message et joignez vous-même les PDF enregistrés."
@@ -11342,6 +12047,9 @@ msgstr "Les propriétés des champs n'ont pas pu être modifiées."
 msgid "The field properties dialog is no longer open."
 msgstr "La boîte de dialogue des propriétés des champs n'est plus ouverte."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Le champ {name} n'existe plus."
 
@@ -11353,6 +12061,9 @@ msgstr "Le fichier ne commence pas par une ligne d'en-tête %PDF-1.0 à %PDF-1.7
 
 msgid "The file has a reference XObject (Ref)"
 msgstr "Le fichier contient un XObject de référence (Ref)"
+
+msgid "the file has no content"
+msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
 msgstr "L'en-tête du fichier n'est pas suivi d'un commentaire de quatre octets supérieurs à 127"
@@ -11372,11 +12083,20 @@ msgstr "Le fichier est un PDF {}"
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr "Le fichier est un PDF {}, plus récent que ce que le profil autorise"
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr "Le trailer du fichier n'a pas d'ID de document"
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "le premier titre est un H{n} ; les niveaux de titre ne doivent pas être sautés"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "le numéro de la première ligne peut être au maximum {max}"
@@ -11507,8 +12227,14 @@ msgstr "La zone du modèle est trop étroite pour l’affichage."
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr "Les jetons du module ne contiennent aucun ID numérique avec lequel PdfCraft peut signer."
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "le nom n'est pas un simple nom de fichier"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Le nouveau fichier ne contient plus aucune signature, ni de révision précédente qui la conserve."
@@ -11516,8 +12242,17 @@ msgstr "Le nouveau fichier ne contient plus aucune signature, ni de révision pr
 msgid "The newest {n} of {total} PDFs"
 msgstr "Les {n} PDF les plus récents sur {total}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
 msgstr "Les objets sont déjà alignés."
+
+msgid "The opacity of this image can't be read."
+msgstr ""
 
 msgid "The operation failed."
 msgstr "L'opération a échoué."
@@ -11558,6 +12293,9 @@ msgstr "Le profil de l'intention de sortie n'est pas un profil de sortie (imprim
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr "Le profil de sortie ne peut pas convertir la couleur en CMJN ({})"
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr "Impossible de séparer la page : {error}"
 
@@ -11593,6 +12331,12 @@ msgstr "Les mots de la page ont été effacés (annulation dans le panneau)"
 
 msgid "The pages already scanned were kept in the document."
 msgstr "Les pages déjà numérisées ont été conservées dans le document."
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr ""
 
 msgid "The pages use {} spot colours"
 msgstr "Les pages utilisent {} tons directs"
@@ -11636,6 +12380,9 @@ msgstr "L'intention de sortie PDF/X n'a pas de profil incorporé (DestOutputProf
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr "L'intention de sortie PDF/X n'a pas d'OutputConditionIdentifier"
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "Le code PIN n'est transmis qu'à la carte ; PdfCraft ne le conserve pas."
 
@@ -11644,6 +12391,9 @@ msgstr "Le code PIN est incorrect."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Impossible de lister les identités numériques des jetons PKCS #11 : {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "L’aperçu n’a pas pu être affiché."
@@ -11680,6 +12430,9 @@ msgstr "L'imprimante a refusé la demande"
 
 msgid "The printer stopped the job"
 msgstr "L'imprimante a arrêté le travail"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "La réponse de l'imprimante n'a pas pu être comprise"
@@ -11978,6 +12731,9 @@ msgstr "La norme à respecter et la destination du fichier"
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr "Le type de structure standard {} est mappé vers un type qui n'est pas standard"
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr "Le type de structure {} n'est pas standard et n'est pas mappé vers un type standard"
 
@@ -11992,6 +12748,12 @@ msgstr "Le programme tesseract, exécuté comme processus externe"
 
 msgid "The text is the same"
 msgstr "Le texte est identique"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "les modèles de reconnaissance de texte ne sont pas installés (réinstallez PdfCraft, ou définissez PDFCRAFT_MODELS sur le dossier qui les contient)"
@@ -12143,6 +12905,9 @@ msgstr "il n'y a aucune marque de biffure à appliquer"
 msgid "There is more than one PDF/X output intent"
 msgstr "Il y a plus d'une intention de sortie PDF/X"
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr "Il n'y a aucun dossier où enregistrer l'ID numérique."
 
@@ -12151,6 +12916,9 @@ msgstr "Il n'y a aucune intention de sortie PDF/X (GTS_PDFX)"
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
 msgstr "Cette page ne contient aucun texte sélectionnable. S'il s'agit d'une numérisation ou d'une image de texte, reconnaissez son texte pour pouvoir le sélectionner."
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
+msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "Ces fichiers sont illisibles ; ils ne figureront pas dans le PDF combiné :"
@@ -12224,8 +12992,17 @@ msgstr "Ce document ne permet pas d’ajouter des champs de formulaire"
 msgid "This document does not allow measurement edits."
 msgstr "Ce document n’autorise pas la modification des mesures."
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "Ce document ne contient aucune pièce jointe."
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "Ce document ne contient aucun commentaire à aplatir"
@@ -12235,6 +13012,9 @@ msgstr "Ce document ne contient aucun script au niveau du document."
 
 msgid "This document has no editable structure tags."
 msgstr "Ce document ne contient aucune balise de structure modifiable."
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "Ce document ne contient aucun champ de formulaire à aplatir"
@@ -12314,6 +13094,9 @@ msgstr "Ce document n'est pas encore dans un dossier : enregistrez-le d'abord"
 msgid "This document isn't password-protected"
 msgstr "Ce document n'est pas protégé par mot de passe"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "Le script de ce document demande"
 
@@ -12322,6 +13105,9 @@ msgstr "Ce dessin dépasse la limite d'accrochage ; seuls les premiers tracés s
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Ce champ est verrouillé. Déverrouillez-le pour modifier ses propriétés."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "La police de ce champ ne peut pas afficher « {c} » ({code}) : PdfCraft affiche ? à sa place. La valeur est enregistrée, et les autres lecteurs PDF redessinent le champ à partir de celle-ci."
@@ -12337,6 +13123,9 @@ msgstr "Ce fichier a été modifié sur le disque. Rechargez-le pour voir la nou
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "Ce fichier a été modifié sur le disque. Recharger affiche la nouvelle version et abandonne vos modifications non enregistrées ; Enregistrer la remplace par cette version."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "Ce fichier est déjà aussi petit que possible ({size}). Aucune copie n'a été enregistrée."
@@ -12406,6 +13195,9 @@ msgstr "Cette machine : {ram} Go de RAM, {disk} Go libres"
 
 msgid "This measurement needs at least {n} points."
 msgstr "Cette mesure nécessite au moins {n} points."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "Cette page contient des objets qui ne peuvent pas être sélectionnés ensemble."
@@ -12488,6 +13280,9 @@ msgstr "Cet onglet est déjà le premier"
 msgid "This tab is already last"
 msgstr "Cet onglet est déjà le dernier"
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "Le code PIN de ce jeton est verrouillé. La signature ne fonctionnera pas jusqu'à son déverrouillage."
 
@@ -12529,6 +13324,9 @@ msgstr "à"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "Pour modifier les champs verrouillés, réglez aussi « Verrouillé » sur « Non »."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "Pour imprimer ce fichier volumineux, chargez-le d'abord entièrement avec « Charger pour modifier »."
@@ -12575,6 +13373,9 @@ msgstr "Trop de fenêtres pour ce document"
 msgid "Took too long to read"
 msgstr "Lecture trop longue"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr "Taille de la barre d'outils"
 
@@ -12592,6 +13393,9 @@ msgstr "Info-bulle :"
 
 msgid "Top left"
 msgstr "En haut à gauche"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "En haut à droite"
@@ -12686,6 +13490,9 @@ msgstr "Remet droites les pages scannées de travers ou à l'envers avant la lec
 
 msgid "two cells would both be named {name}"
 msgstr "deux cellules porteraient le nom {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Affichage sur deux pages"
@@ -12805,11 +13612,17 @@ msgstr "Déverrouillé : le fichier combiné ne sera pas protégé par mot de pa
 msgid "Unlock…"
 msgstr "Déverrouiller…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "Désépingler"
 
 msgid "Unpin from Home"
 msgstr "Désépingler de l'Accueil"
+
+msgid "Unpin tab"
+msgstr ""
 
 msgid "Unpin tool"
 msgstr "Désépingler l'outil"
@@ -12840,6 +13653,9 @@ msgstr "Non spécifié"
 
 msgid "Unsupported measurements"
 msgstr "Mesures non prises en charge"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Contenu non balisé"
@@ -12903,6 +13719,9 @@ msgstr "Utiliser un dispositif de création de signature (module PKCS #11 : cart
 
 msgid "Use a smart card or token"
 msgstr "Utiliser une carte à puce ou un jeton"
+
+msgid "Use an existing scale that matches"
+msgstr ""
 
 msgid "Use basic detection"
 msgstr "Utiliser la détection de base"
@@ -13044,6 +13863,9 @@ msgstr "validation : valide"
 msgid "validated: validity unknown"
 msgstr "validation : validité inconnue"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Fin de validité"
 
@@ -13109,6 +13931,9 @@ msgstr "Coordonnées verticales"
 
 msgid "Vertical layout"
 msgstr "Mise en page verticale"
+
+msgid "Vertical offset from centre"
+msgstr ""
 
 msgid "Vertical resolution"
 msgstr "Résolution verticale"
@@ -13234,6 +14059,9 @@ msgstr "Ce que vous voulez obtenir (ordre, extraire, diviser, fusionner)"
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "La destination du fichier et ce qui compte (taille, qualité, compatibilité)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Blanc sur noir"
 
@@ -13291,6 +14119,9 @@ msgstr "Mots ou expressions à biffer"
 
 msgid "Work, Personal, a name…"
 msgstr "Travail, Personnel, un nom…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Modes d'espace de travail"
@@ -13417,6 +14248,9 @@ msgstr "Zoom — saisissez un pourcentage et appuyez sur Entrée"
 
 msgid "{0}: {1}"
 msgstr "{0} : {1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 1 champ renommé"
@@ -13556,6 +14390,9 @@ msgstr "Champ {kind}"
 msgid "{kind} Properties"
 msgstr "Propriétés de {kind}"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · page {p}"
 
@@ -13576,6 +14413,9 @@ msgstr "{label} ({n} problèmes)"
 
 msgid "{label} failed: {e}"
 msgstr "{label} a échoué : {e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} octets)"
@@ -13601,8 +14441,14 @@ msgstr "{names} certifie ce document, et supprimer une signature n'est pas une m
 msgid "{name} (default)"
 msgstr "{name} (par défaut)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (vous)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "Impossible de combiner {name} : {why}"
@@ -13610,8 +14456,17 @@ msgstr "Impossible de combiner {name} : {why}"
 msgid "{name} has no action"
 msgstr "{name} n'a pas d'action"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} est en lecture seule"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} est trop volumineux pour une liste de mots (1 Mo au maximum)."
@@ -13628,6 +14483,12 @@ msgstr "{name}, {date} et {time} deviennent votre nom, la date et l’heure."
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name} : le choix d'images arrivera sur le web avec les sélecteurs de fichiers d'images"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name} : l'action {other} n'est pas encore prise en charge"
 
@@ -13636,6 +14497,9 @@ msgstr "{name} : {n} mot(s) peu sûr(s) aux pages {pages}"
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_sans_signature.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13769,6 +14633,9 @@ msgstr "{n} pages et aucun signet"
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Impossible de rechercher dans {n} pages ; les résultats sont incomplets."
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} pages contiennent plus de contenu que PdfCraft ne peut en lire, la page {page} en premier : certaines parties ne sont pas dessinées, et seule une partie de leur texte peut être recherchée ou copiée."
 
@@ -13823,14 +14690,26 @@ msgstr "{n} mot(s) à vérifier"
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
 msgstr "{page} n'est ni un numéro de page ni une étiquette de page"
+
+msgid "{ppi} ppi"
+msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr "{program} ne peut pas recevoir de fichier de PdfCraft."
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr "{signers} signataires ; les détails du premier sont affichés"
@@ -13867,6 +14746,9 @@ msgstr "{verb} l'en-tête et le pied de page"
 
 msgid "{verb} Watermark"
 msgstr "{verb} le filigrane"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}. {file} enregistré et vérifié : il se rouvre avec toutes ses pages. {history}"

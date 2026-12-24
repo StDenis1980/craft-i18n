@@ -162,6 +162,9 @@ msgstr "полотно для рисования нельзя поместить
 msgid "A file dialog is already open."
 msgstr "Окно выбора файла уже открыто."
 
+msgid "A free, open-source word processor written from scratch in Rust."
+msgstr ""
+
 msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
 msgstr "Бесплатный текстовый процессор с открытым исходным кодом, написанный с нуля на Rust.\nВходит в Crafting Apps от команды ArtCraft."
 
@@ -423,6 +426,9 @@ msgstr "Адрес:"
 msgid "Address\nBlock"
 msgstr "Блок\nадреса"
 
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Расширенный поиск"
 
@@ -596,6 +602,9 @@ msgstr "Замещающий\nтекст"
 
 msgid "an agent"
 msgstr "агент"
+
+msgid "An export is still in progress. Try again when it finishes."
+msgstr ""
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Установленный языковой пакет используется после этой папки."
@@ -1528,6 +1537,9 @@ msgstr "Проверять орфографию при вводе"
 msgid "Check spelling as you type"
 msgstr "Проверять орфографию при вводе"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Проверить\nдоступность"
 
@@ -1564,10 +1576,16 @@ msgstr "Китайский (традиционный)"
 msgid "Choose a command"
 msgstr "Выберите команду"
 
+msgid "Choose a paper size from the selected printer."
+msgstr ""
+
 msgid "Choose a shortcut"
 msgstr "Выберите сочетание клавиш"
 
 msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
 msgstr ""
 
 msgid "Choose date"
@@ -1628,6 +1646,9 @@ msgid "Clear search"
 msgstr ""
 
 msgid "Clear Similar Fonts"
+msgstr ""
+
+msgid "Clear the list"
 msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
@@ -1777,6 +1798,9 @@ msgstr "Запятые"
 msgid "Comment edits paused. Reopen the comment with the draft."
 msgstr ""
 
+msgid "Comment on: {text}"
+msgstr ""
+
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "Примечания рядом с каждой страницей и отслеживаемые изменения в PDF, при печати и в изображениях; список примечаний в конце веб-страниц, Markdown и текста."
 
@@ -1883,6 +1907,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1967,6 +1994,9 @@ msgstr "Копия текста закладки"
 msgid "Copy Styles"
 msgstr "Копировать стили"
 
+msgid "Copy the list"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Копировать в"
 
@@ -2003,6 +2033,9 @@ msgstr "Котангенс"
 msgid "Could not check for updates:\n{error}"
 msgstr ""
 
+msgid "Could not open printer properties: {error}"
+msgstr ""
+
 msgid "Could not save the preferences: {error}"
 msgstr ""
 
@@ -2016,6 +2049,9 @@ msgid "Couldn't install: {error}"
 msgstr ""
 
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
 msgstr ""
 
 msgid "Couldn't make WordCraft the default: {error}"
@@ -2034,6 +2070,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2279,6 +2318,9 @@ msgstr ""
 msgid "Default formatting"
 msgstr "Форматирование по умолчанию"
 
+msgid "Default local file location:"
+msgstr ""
+
 msgid "Default Paragraph Font"
 msgstr "Шрифт абзаца по умолчанию"
 
@@ -2485,6 +2527,9 @@ msgstr ""
 
 msgid "Discord community"
 msgstr "Сообщество в Discord"
+
+msgid "Discretionary"
+msgstr ""
 
 msgid "Display for Review"
 msgstr "Отображение исправлений"
@@ -2705,10 +2750,16 @@ msgstr ""
 msgid "Download the font. If it comes as a .zip file, unpack it."
 msgstr ""
 
+msgid "Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer."
+msgstr ""
+
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
 msgstr "Загрузка отключена. Щелчок по «Добавить язык…» или «Установить» включает её: тогда WordCraft скачивает языковые пакеты и шрифты с GitHub."
 
 msgid "Downloading the {language} dictionary…"
+msgstr ""
+
+msgid "Downloading {name}"
 msgstr ""
 
 msgid "Downloading…"
@@ -2872,6 +2923,9 @@ msgstr "Уголковая линия со стрелкой"
 
 msgid "Elbow Connector"
 msgstr "Уголковая соединительная линия"
+
+msgid "Embedded file"
+msgstr ""
 
 msgid "Emphasis"
 msgstr "Выделение"
@@ -3122,6 +3176,9 @@ msgstr "Развернуть или свернуть заголовок"
 msgid "Expand Panels"
 msgstr ""
 
+msgid "Expand Selection"
+msgstr ""
+
 msgid "Expand {row}"
 msgstr ""
 
@@ -3134,8 +3191,14 @@ msgstr "Ряд для экспоненты"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Экспортировать копию, чтобы поделиться (PDF, документ Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Экспортировать страницу в PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Расширить выделение"
@@ -3380,6 +3443,9 @@ msgstr ""
 msgid "Font: {font}"
 msgstr "Шрифт: {font}"
 
+msgid "Fonts can't be downloaded in the browser."
+msgstr ""
+
 msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
 msgstr ""
 
@@ -3549,6 +3615,9 @@ msgid "Germany"
 msgstr "Германия"
 
 msgid "Get Add-ins"
+msgstr ""
+
+msgid "Get help and support"
 msgstr ""
 
 msgid "Get the list of languages again"
@@ -3841,6 +3910,9 @@ msgstr "Маркер"
 
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4281,6 +4353,9 @@ msgstr "Установить орфографию ({size})"
 msgid "Installed"
 msgstr ""
 
+msgid "Installed: {fonts}"
+msgstr ""
+
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
@@ -4562,6 +4637,9 @@ msgstr "Последняя запись"
 
 msgid "Last, First; Last, First"
 msgstr "Фамилия, Имя; Фамилия, Имя"
+
+msgid "LaTeX"
+msgstr ""
 
 msgid "Latin"
 msgstr ""
@@ -5722,6 +5800,9 @@ msgstr "Ещё не сохранено"
 msgid "Not set"
 msgstr "Не задано"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Не задана: стандартные расположения в системе"
 
@@ -5890,6 +5971,9 @@ msgstr "Вкл.: при вводе текста и нажатии клавиш �
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Вкл.: WordCraft открывается на странице Файл › Главная с пустым документом, шаблонами и недавними документами. Выкл.: открывается пустой документ."
 
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
+
 msgid "One"
 msgstr "Одна"
 
@@ -5956,6 +6040,9 @@ msgstr "несколько окон есть только в настольно�
 msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "Переходить можно только по веб-ссылкам (http, https) и ссылкам на электронную почту (mailto)"
 
+msgid "Only you can change these settings: a click or key an automation client sends doesn't count."
+msgstr ""
+
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
@@ -5975,13 +6062,28 @@ msgstr "Открыть файл во встроенном обозревател
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
 msgstr ""
 
 msgid "OpenDocument Text (*.odt)"
 msgstr "Текст OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6326,6 +6428,9 @@ msgstr "Вставляет рисунок из буфера обмена."
 msgid "Paused"
 msgstr "Приостановлено"
 
+msgid "PDF"
+msgstr ""
+
 msgid "PDF document (*.pdf)"
 msgstr "Документ PDF (*.pdf)"
 
@@ -6608,6 +6713,9 @@ msgstr "По умолчанию принтера"
 msgid "Printer discovery failed."
 msgstr "Не удалось найти принтеры."
 
+msgid "Printer Properties…"
+msgstr ""
+
 msgid "Printing cancelled. Nothing was sent to the printer."
 msgstr ""
 
@@ -6716,6 +6824,12 @@ msgstr "Радикал со степенью"
 msgid "Radicals"
 msgstr "Радикалы"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Смещение вверх/вниз"
 
@@ -6790,6 +6904,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Получателей: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Перекрасить одноцветный рисунок, например значок"
@@ -7298,6 +7421,9 @@ msgstr "Сохраните копию в другом формате. Печат
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Сохранить как шаблон Word…"
 
@@ -7312,6 +7438,9 @@ msgstr "Сохраните документ, чтобы включить авт�
 
 msgid "Save these pages as PDF…"
 msgstr "Сохранить эти страницы как PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -7606,6 +7735,9 @@ msgstr "Область выделения"
 
 msgid "Semitransparent"
 msgstr "Полупрозрачный"
+
+msgid "Send by email"
+msgstr ""
 
 msgid "Send My Words Automatically"
 msgstr ""
@@ -8435,6 +8567,12 @@ msgstr ""
 msgid "Suggest My Words"
 msgstr ""
 
+msgid "Suggest my words"
+msgstr ""
+
+msgid "Suggest my words for Tinta's dictionaries"
+msgstr ""
+
 msgid "Suggested"
 msgstr "Предлагаемые"
 
@@ -8772,6 +8910,9 @@ msgstr "Тайский"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Этот формат сохраняет не всё, поэтому документ остаётся открытым. Чтобы продолжить, сохраните его как документ Word (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Неверный пароль. Проверьте его (регистр букв важен) и попробуйте снова."
 
@@ -8796,6 +8937,12 @@ msgstr "курсор не в таблице"
 msgid "The date it is today"
 msgstr "Сегодняшняя дата"
 
+msgid "The document changed while the file dialog was open."
+msgstr ""
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
+
 msgid "The document has no bookmarks yet."
 msgstr "В документе пока нет закладок."
 
@@ -8813,6 +8960,18 @@ msgstr "Документ будет сохранён с паролем. Сохр
 
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Редактируемый документ сохраняет имена и даты; их не будет только в сохранённом файле."
+
+msgid "The download failed: {error}"
+msgstr ""
+
+msgid "The download stopped unexpectedly."
+msgstr ""
+
+msgid "The driver did not return settings for the selected printer."
+msgstr ""
+
+msgid "The email holds {n} of {total} words; send the rest next time, or copy the list."
+msgstr ""
 
 msgid "The expression is too big"
 msgstr ""
@@ -8879,6 +9038,9 @@ msgstr "Принтер, двусторонняя печать и число ст
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Поле списка получателей, которое заполняет каждую часть блока адреса и строки приветствия."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Проверка правописания завершена."
@@ -9023,6 +9185,12 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "этот элемент уже на верхнем уровне"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Эта страница"
@@ -9342,6 +9510,9 @@ msgstr "Отменить, отменить, отменить… мы уже пу
 
 msgid "Unformatted Text"
 msgstr "Неформатированный текст"
+
+msgid "Unicode"
+msgstr ""
 
 msgid "Union of intersections"
 msgstr "Объединение пересечений"
@@ -9861,6 +10032,9 @@ msgstr "Будет напечатано страниц: {count} из {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Получателей для слияния: {count} из {total}."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -9883,6 +10057,9 @@ msgid "{field} must be from {min} to {max}"
 msgstr ""
 
 msgid "{field}, record {n}"
+msgstr ""
+
+msgid "{fonts} · {size} MB"
 msgstr ""
 
 msgid "{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list."
@@ -9966,6 +10143,9 @@ msgstr "{name}   {height} × {width} мм"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} уже существует. Чтобы заменить его, снова выберите «Сохранить»."
 
@@ -9989,6 +10169,12 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} не найден."
+
+msgid "{name}, {folder}, {column} {date}"
+msgstr ""
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10056,6 +10242,9 @@ msgstr ""
 msgid "{n} pt"
 msgstr "{n} пт"
 
+msgid "{n} pt and above"
+msgstr ""
+
 msgid "{n} px"
 msgstr ""
 
@@ -10093,6 +10282,9 @@ msgid "{title} settings"
 msgstr ""
 
 msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} at {x}, {y}"

@@ -103,6 +103,9 @@ msgstr "Выделена 1 страница."
 msgid "1 page was scanned."
 msgstr "Отсканирована 1 страница."
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 градусов"
 
@@ -208,6 +211,9 @@ msgstr "Открытое PDF-приложение с чистой комнато
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "документ должен содержать хотя бы одну 
 msgid "A document needs at least one page: copy instead"
 msgstr "Документу нужна хотя бы одна страница: копируйте вместо этого"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Метка времени документа охватывает весь файл и не является чьей-либо подписью, поэтому её нельзя удалить отдельно."
 
@@ -261,6 +270,9 @@ msgstr "Шрифт не встроен"
 
 msgid "A form field has additional actions"
 msgstr "У поля формы есть дополнительные действия"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -337,6 +349,9 @@ msgstr "Локальная модель — не передовая облачн
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "Логотип или название слева от вкладок, там, где их показала бы строка заголовка: PdfCraft или вашей компании."
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
 
@@ -379,10 +394,25 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Сценарий"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
 msgstr ""
 
 msgid "a second {} in its table"
@@ -438,6 +468,9 @@ msgstr "в таблице от 1 до {max} строк"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Таблица, идущая через несколько страниц, остаётся целой; страницы следуют одна за другой вниз по листу."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "Действие {} не допускается"
@@ -511,6 +544,9 @@ msgstr "Флаг разрешения доступности установле�
 msgid "Accessibility Report"
 msgstr "Отчёт о доступности"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 и новее (128-битный AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X и новее (256-битный AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Название действия:"
@@ -607,6 +649,9 @@ msgstr "Добавить текстовое поле"
 msgid "Add a text field"
 msgstr "Добавить текстовое поле"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "Добавить альтернативный текст"
 
@@ -633,6 +678,9 @@ msgstr "Добавить фон"
 
 msgid "Add background…"
 msgstr "Добавить фон…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Добавить нумерацию Бейтса…"
@@ -799,6 +847,12 @@ msgstr "Добавить стикер"
 msgid "Add strikethrough"
 msgstr "Добавить зачеркивание"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Добавить текст"
 
@@ -813,6 +867,9 @@ msgstr "Добавьте варианты, из которых люди выби
 
 msgid "Add the files to combine"
 msgstr "Добавить файлы для объединения"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "Добавить PDF для объединения"
@@ -858,6 +915,9 @@ msgstr "Добавлено более одного раза"
 
 msgid "Added text"
 msgstr "Добавленный текст"
+
+msgid "Added text frame"
+msgstr ""
 
 msgid "Added the first {n} files in {folder}"
 msgstr "Добавлены первые {n} файлов из {folder}"
@@ -906,6 +966,9 @@ msgstr "Дополнительно…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "После нажатия «Подписать» введите OTT-код из приложения mSzafir в окне CloudSigner и подтвердите подпись в приложении. Если в CloudSigner включён постоянный OTT-код, код запрашивается лишь раз в несколько минут."
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "ИИ-помощник"
@@ -1066,6 +1129,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1076,6 +1142,9 @@ msgid "An integer is outside the 32-bit range"
 msgstr ""
 
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1106,6 +1175,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Ещё открыто другое окно выбора файла. Сначала завершите работу с ним."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1262,12 @@ msgstr "Произвольная маска"
 msgid "Archive documents"
 msgstr "Архивировать документы"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1201,6 +1279,9 @@ msgstr ""
 
 msgid "Arrange image"
 msgstr "Упорядочить изображение"
+
+msgid "Artwork"
+msgstr ""
 
 msgid "As declared in the PDF"
 msgstr "Как указано в PDF"
@@ -1261,6 +1342,9 @@ msgstr "Хотя бы одна подпись недействительна."
 
 msgid "At most"
 msgstr "Не более"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "При текущем разрешении {ppi} ppi длина этой линии должна быть {length} {unit}."
@@ -1429,6 +1513,9 @@ msgstr "Перед числом"
 msgid "Behind text and images"
 msgstr "Под текстом и изображениями"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "Лучше всего для: качество на ступень выше, по-прежнему лёгкий"
 
@@ -1489,11 +1576,17 @@ msgstr "Смешать с содержимым страницы"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Брошюра"
 
 msgid "Booklet subset:"
 msgstr "Подмножество брошюры:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Параметры закладок"
@@ -1534,6 +1627,9 @@ msgstr "Оба движка, объединённые по выбранной с
 msgid "Bottom left"
 msgstr "Внизу слева"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Внизу справа"
 
@@ -1548,6 +1644,9 @@ msgstr "Точка границы"
 
 msgid "Box"
 msgstr "Поле"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "Все окна — на передний план"
@@ -1591,6 +1690,9 @@ msgstr "Кнопки с одинаковыми именем и значение�
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "По стандартным формулам устройств; профили не применяются."
 
@@ -1603,8 +1705,14 @@ msgstr "Подпись CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Конверт подписи CAdES"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Порядок вычислений"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Калибровать по двум точкам"
@@ -1617,6 +1725,9 @@ msgstr "Калибровать…"
 
 msgid "Callout"
 msgstr "Выноска"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "Нельзя прочитать: {e}"
@@ -1653,6 +1764,9 @@ msgstr "Драйвер карты (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "PIN-код карты"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "С учётом регистра"
@@ -1692,6 +1806,12 @@ msgstr "Сертификат"
 
 msgid "Certificate authority"
 msgstr "Центр сертификации"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Шифрование сертификатом будет применено при сохранении"
@@ -1912,6 +2032,9 @@ msgstr "Проверка установки венгерского OCR…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Параметры проверки ({on} из 32 по всем категориям)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Проверка страниц…"
 
@@ -1936,6 +2059,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr "Выберите контрольную точку внутри области просмотра."
 
@@ -1953,6 +2079,9 @@ msgstr "Выберите папку для экспортированных фа
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Выберите папку для извлечённых страниц"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Выберите папку для результатов"
@@ -1974,6 +2103,9 @@ msgstr "Выберите макет:"
 
 msgid "Choose a logo"
 msgstr "Выберите логотип"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Выберите изображение PNG или JPEG (до 4 МиБ). Прозрачность сохраняется."
@@ -2007,6 +2139,9 @@ msgstr "Выберите изображение"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "Выберите другой файл: оригинал остаётся без изменений, а версия без подписи сохраняется рядом с ним."
+
+msgid "Choose at least one page."
+msgstr ""
 
 msgid "Choose background image…"
 msgstr ""
@@ -2059,6 +2194,9 @@ msgstr "Выберите две конечные точки."
 msgid "Choose three points on the circle."
 msgstr "Выберите три точки на окружности."
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Выберите, куда сохранить подписанный файл. Служба подпишет его, как только вы это сделаете."
 
@@ -2077,6 +2215,9 @@ msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2171,6 +2312,9 @@ msgstr "Закрыть всплывающее окно комментария"
 msgid "Close file"
 msgstr "Закрыть файл"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2219,8 +2363,14 @@ msgstr "CMYK"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
 msgstr "Код отправлен"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Свернуть все"
@@ -2285,6 +2435,9 @@ msgstr "Столбец {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Шахматка из"
 
@@ -2330,6 +2483,9 @@ msgstr "Комментирование и рецензирование"
 msgid "Comment list"
 msgstr "Список комментариев"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Комментирование"
 
@@ -2351,6 +2507,9 @@ msgstr "Комментарии и поля форм"
 msgid "Comments and markups"
 msgstr "Комментарии и разметка"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "Только комментарии"
 
@@ -2362,6 +2521,9 @@ msgstr "Отправляемые комментарии"
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Комментарии, ссылки и поля должны быть в дереве тегов, чтобы озвучиваться. Разметьте аннотации."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr "Комментарии: {n}"
@@ -2546,6 +2708,9 @@ msgstr "Скопировано: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Число копий, двустороннюю печать и цвет выбирают в диалоге печати браузера."
 
@@ -2573,6 +2738,15 @@ msgstr "Копировать изображение"
 msgid "Copy Image in Original Format"
 msgstr "Копировать изображение в исходном формате"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "Сначала скопируйте или вырежьте страницы"
 
@@ -2596,6 +2770,12 @@ msgstr "Копировать страницы с совпадениями в в�
 
 msgid "Copy to clipboard"
 msgstr "Копировать в буфер обмена"
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
+msgstr ""
 
 msgid "Copyright info URL"
 msgstr "URL-адрес сведений об авторском праве"
@@ -2621,8 +2801,14 @@ msgstr "исправлено"
 msgid "Corrected scan"
 msgstr "Исправленный скан"
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
 msgstr "Исправленный текст (Enter подтверждает)"
+
+msgid "could not be read"
+msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr "Не удалось скопировать выделение, поскольку текст не удалось прочитать на всех страницах"
@@ -2632,6 +2818,9 @@ msgstr "Не удалось пометить выделение, посколь�
 
 msgid "Could not save: {e}"
 msgstr "Не удалось сохранить: {e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "Не удалось добавить {name}: {e}"
@@ -2687,6 +2876,9 @@ msgstr "Не удалось импортировать изображение п
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Не удалось открыть ревизию {n}: {e}"
 
@@ -2704,6 +2896,9 @@ msgstr "Не удалось открыть подписанную версию: 
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Не удалось открыть параметры приложений Windows по умолчанию: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "Не удалось оптимизировать файл"
@@ -2725,6 +2920,9 @@ msgstr "Не удалось прочитать профиль ICC {name}: {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Не удалось прочитать {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Не удалось восстановить {name}: {e}"
@@ -2852,6 +3050,9 @@ msgstr "Создать PDF из буфера обмена"
 msgid "Create PDF from file…"
 msgstr "Создать PDF из файла…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Создать PDF из изображений"
 
@@ -2970,6 +3171,9 @@ msgstr "Пользовательский шрифт"
 msgid "Custom page…"
 msgstr "Произвольная страница…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr "Пользовательская роль"
 
@@ -2985,14 +3189,26 @@ msgstr "Свой выбор"
 msgid "Custom size"
 msgstr "Свой размер"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Свои штампы появятся в веб-версии с выбором файлов изображений"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Свой текст:"
 
 msgid "Custom theme"
 msgstr "Пользовательская тема"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "Свой:"
@@ -3188,6 +3404,9 @@ msgstr "Удалить страницу"
 msgid "Delete page {label}"
 msgstr "Удалить страницу {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Удалить страницы"
 
@@ -3307,6 +3526,9 @@ msgstr "Используется DeviceRGB, но целевой профиль �
 msgid "Diagnostic details"
 msgstr "Диагностические подробности"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "Цифровой идентификатор"
 
@@ -3315,6 +3537,9 @@ msgstr "Пароль цифрового идентификатора"
 
 msgid "Digital ID required"
 msgstr "Требуется цифровой идентификатор"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Цифровая подпись"
@@ -3505,6 +3730,9 @@ msgstr "Метка времени документа"
 msgid "Document title is showing in title bar"
 msgstr "Название документа отображается в заголовке окна"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Документ: {name}"
 
@@ -3553,6 +3781,9 @@ msgstr "Размер загрузки: {size}"
 msgid "Download with Ollama"
 msgstr "Скачать через Ollama"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "Скачано: {name}"
 
@@ -3583,6 +3814,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Уменьшить до"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI задаёт размер печатной страницы без передискретизации изображения."
@@ -3695,6 +3929,12 @@ msgstr "Перетащите PDF или папки сюда или выбери�
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Перетащите PDF, изображения, текстовые файлы или папки сюда или выберите их."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Раскрывающийся список"
 
@@ -3709,6 +3949,12 @@ msgstr "Двусторонняя печать не предлагается."
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "Дублировать «{name}» на:"
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "Дублировать поле"
@@ -3733,6 +3979,9 @@ msgstr "Дублировать страницы — поля переимено�
 
 msgid "Duplicate Tab"
 msgstr "Дублировать вкладку"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Динамическая форма XFA, сверстанная по шаблону: {pages}, {fields}."
@@ -3861,6 +4110,9 @@ msgstr "Редактировать текст…"
 msgid "Edit this PDF"
 msgstr "Редактировать этот PDF"
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr "Изменить формулу {field}"
 
@@ -3982,6 +4234,9 @@ msgstr "Введите масштаб, например 1:50."
 msgid "Enter a URL"
 msgstr "Введите URL-адрес"
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr "Перейти в полноэкранный режим"
 
@@ -4007,6 +4262,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "Введите пароль разрешений, чтобы разрешить объединение"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4250,6 +4508,9 @@ msgstr "Экспортирован {name}"
 msgid "Exported {n} images"
 msgstr "Экспортировано {n} изображений"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Экспорт… {d} из {t}"
 
@@ -4375,6 +4636,9 @@ msgstr "Поле: {field} на стр. {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Поля для сброса (через запятую; пусто: все)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Фигура {i} из {n}{page}"
 
@@ -4416,6 +4680,9 @@ msgstr "Файлы для {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Файлы, которые вы открываете в PdfCraft, появляются здесь. Перетащите PDF в любое место, чтобы открыть."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Заполнить и подписать"
@@ -4491,6 +4758,9 @@ msgstr "Заполнить {name}"
 
 msgid "Fill opacity"
 msgstr "Непрозрачность заливки"
+
+msgid "Fill: cover the size, hiding what overflows"
+msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Заполнение полей формы и подписание существующих полей подписей"
@@ -4602,6 +4872,9 @@ msgstr "По видимой области"
 
 msgid "Fit Width"
 msgstr "По ширине"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr "Подходит этой машине"
@@ -4822,6 +5095,9 @@ msgstr "Шрифты должны сопоставлять символы с Uni
 msgid "Fonts not embedded"
 msgstr ""
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "для изображений выше"
 
@@ -4869,6 +5145,9 @@ msgstr "заполнение форм"
 
 msgid "Form fill-in and digital signatures"
 msgstr "Заполнение форм и цифровые подписи"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Форма отправлена по адресу {url} (HTTP {status})."
@@ -4931,6 +5210,9 @@ msgstr "Из цвета"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "В Finder: выберите файлы, затем правый клик > Быстрые действия > “Combine files in PdfCraft”. Нет в списке? Включите один раз в Быстрые действия > Настроить."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "Со сканера…"
 
@@ -4979,6 +5261,9 @@ msgstr ""
 msgid "Generate styled PDF"
 msgstr "Создать PDF в стиле"
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr "Географическая"
 
@@ -4990,6 +5275,12 @@ msgstr "Геопространственная карта"
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Получайте помощь, делитесь отзывами и следите за разработкой в Discord."
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr "Переход"
@@ -5045,6 +5336,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Выбор группы"
 
@@ -5090,6 +5384,9 @@ msgstr "Имеет действия JavaScript (выполняются в M6)"
 msgid "Header and footer"
 msgstr "Колонтитулы"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Ячейки заголовков (TH) сообщают слушателям, что содержит каждый столбец или строка. Пометьте ячейки заголовков."
 
@@ -5119,6 +5416,12 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Удерживается принтером"
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
+msgstr ""
 
 msgid "Help…"
 msgstr "Справка…"
@@ -5207,6 +5510,9 @@ msgstr "Выделять покрытие выше"
 msgid "Highlight fields"
 msgstr "Выделять поля"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Стиль выделения:"
 
@@ -5236,6 +5542,9 @@ msgid "Home / End"
 msgstr ""
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5274,6 +5583,9 @@ msgstr "Профиль ICC: {name}"
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "Идентификация"
 
@@ -5283,10 +5595,25 @@ msgstr "Изображение (PNG)"
 msgid "Image field"
 msgstr "Поле изображения"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Изображение вставлено"
 
 msgid "Image resolution"
+msgstr ""
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
 msgstr ""
 
 msgid "Image-only PDF"
@@ -5328,6 +5655,12 @@ msgstr "Импорт: {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Импорт данных появится в веб-версии с выбором файлов данных"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "В нескольких файлах"
 
@@ -5342,6 +5675,9 @@ msgstr "Использовать Flate вместо LZW в потоках с к�
 
 msgid "In tab order"
 msgstr "В порядке вкладок"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "В этом файле"
@@ -5490,6 +5826,9 @@ msgstr "Установленные шрифты…"
 msgid "Installed version: {v}"
 msgstr "Установленная версия: {v}"
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr "Инструкция"
 
@@ -5599,6 +5938,9 @@ msgstr "после удаления она осталась в документ�
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Список пунктов"
 
@@ -5607,6 +5949,9 @@ msgstr "Пункт:"
 
 msgid "Items marked Ready work today."
 msgstr "Пункты с пометкой «Готово» работают сегодня."
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "его альтернативный текст находится внутри альтернативного текста другого элемента и никогда не будет прочитан"
@@ -5625,6 +5970,12 @@ msgstr "Его скрипт также читает поля, имена кот�
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Его настройки безопасности не разрешают копировать страницы"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "Январь"
@@ -5780,6 +6131,9 @@ msgstr "Больший текст"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Увеличить миниатюры"
 
@@ -5843,6 +6197,9 @@ msgstr "Текст левого колонтитула"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Пропущены: {names}"
 
@@ -5857,6 +6214,9 @@ msgstr "Устаревшая кодировка текста"
 
 msgid "less than a minute left"
 msgstr "осталось меньше минуты"
+
+msgid "Let AI agents use this window"
+msgstr ""
 
 msgid "Level {n}"
 msgstr ""
@@ -5879,6 +6239,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Как в macOS (более плотные штрихи, субпиксельное размещение)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Ограничение"
 
@@ -5891,11 +6254,20 @@ msgstr "Цвет линии"
 msgid "Line ending"
 msgstr "Окончание линии"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Непрозрачность линии"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Стиль линии:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Толщина линии"
@@ -5926,6 +6298,9 @@ msgstr "Внешний вид ссылки"
 
 msgid "Link Properties"
 msgstr "Свойства ссылки"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Тип ссылки:"
@@ -6001,6 +6376,9 @@ msgstr "Местоположение: "
 
 msgid "Lock and save"
 msgstr "Закрепить и сохранить"
+
+msgid "Lock aspect ratio"
+msgstr ""
 
 msgid "Lock comment"
 msgstr "Заблокировать комментарий"
@@ -6171,6 +6549,9 @@ msgstr "Отметить диапазон страниц"
 msgid "Mark pages for redaction"
 msgstr "Отметить страницы для сокрытия"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Отметить эту страницу как проверенную (Ctrl+T)"
 
@@ -6179,6 +6560,9 @@ msgstr "Отметить галочкой"
 
 msgid "Marked"
 msgstr "Отмечено"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6203,6 +6587,9 @@ msgstr "Масштаб выделением"
 
 msgid "Mask:"
 msgstr "Маска:"
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr "Выровнять размеры полей"
@@ -6264,6 +6651,9 @@ msgstr "Привязка измерений"
 
 msgid "Measuring tool"
 msgstr "Инструмент измерения"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "СРЕДНЯЯ (70-89%)"
@@ -6338,6 +6728,9 @@ msgstr "Модель :"
 msgid "Modern print"
 msgstr "Современный печатный текст"
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "Изменить страницу"
 
@@ -6352,6 +6745,9 @@ msgstr "Ещё"
 
 msgid "More options:"
 msgstr "Дополнительные параметры:"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6452,6 +6848,9 @@ msgstr "Переместить тег позже"
 msgid "Move the format bar"
 msgstr "Переместить панель форматирования"
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Переместить в группу"
 
@@ -6496,6 +6895,9 @@ msgstr "Несколько слов или фраз"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Умножает фон на страницу: белые области показывают фон, а текст остаётся тёмным."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N или {row} — номер строки, {col} — номер столбца, {seq} — номер ячейки. Если их нет, номер строки добавляется в конец."
@@ -6593,11 +6995,20 @@ msgstr "Новые поля этого типа будут выглядеть к
 msgid "New file only"
 msgstr "Только новый файл"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "Новый файл:"
 
 msgid "New file: {name}"
 msgstr "Новый файл: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Новый тег"
@@ -6731,6 +7142,9 @@ msgstr "Страницы не ссылаются на шрифты."
 msgid "No form fields were detected"
 msgstr "Поля формы не обнаружены"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6767,6 +7181,9 @@ msgstr "Совпадений нет"
 msgid "No matches to replace"
 msgstr "Нет совпадений для замены"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "Нет подходящих инструментов"
 
@@ -6776,17 +7193,29 @@ msgstr "В эту сборку не включены сведения об ав�
 msgid "No model installed yet — see the Models tab."
 msgstr "Модель ещё не установлена — см. вкладку «Модели»."
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Шрифты с открытой лицензией не найдены. Загрузите файл шрифта."
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Никакой порядок не исправит цикл. Измените одну из формул."
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr ""
+
 msgid "no output folder was chosen"
 msgstr "не выбрана папка для вывода"
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr "Ни на одной странице нет текста: похоже, документ состоит из изображений страниц"
+
+msgid "No page matches what you typed"
+msgstr ""
 
 msgid "No pages match those choices"
 msgstr "Страницы не соответствуют этим выбору"
@@ -6823,6 +7252,9 @@ msgstr "Плагины не установлены. Плагин — это од
 
 msgid "No preview"
 msgstr "Нет предпросмотра"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr ""
@@ -6901,6 +7333,9 @@ msgstr "Нет вариантов"
 
 msgid "no summary"
 msgstr "нет сводки"
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr "Нет показанных инструментов. Выберите их в настройках."
@@ -7056,6 +7491,9 @@ msgstr "Нечего отменить"
 msgid "nothing to undo"
 msgstr "нечего отменить"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "Ноябрь"
 
@@ -7078,11 +7516,17 @@ msgstr "Пронумеровать страницы"
 msgid "Number pages…"
 msgstr "Пронумеровать страницы…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Нумерованный список"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR завершено — на этой странице текст не распознан."
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "Результаты OCR отклонены."
@@ -7183,6 +7627,9 @@ msgstr "Один файл {f} на страницу, по имени докум�
 msgid "One-time code (OTP)"
 msgstr "Одноразовый код (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "Разрешите это действие, только если доверяете исходному документу."
 
@@ -7212,6 +7659,9 @@ msgstr "Отправляйте только если доверяете доку
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "Отправляйте данные, только если доверяете документу и адресу назначения. Значения формы покинут этот компьютер."
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Только владелец документа может изменить его безопасность (откройте его с паролем разрешений)"
@@ -7363,6 +7813,9 @@ msgstr "Открывает настройки драйвера принтера.
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Оптическое разрешение {x} × {y} dpi."
 
@@ -7386,6 +7839,9 @@ msgstr "Оптимизировать отсканированные докуме
 
 msgid "Optimize scanned documents…"
 msgstr "Оптимизировать отсканированные документы…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "Оптимизация… очистка"
@@ -7450,6 +7906,9 @@ msgstr "Исходный (без потерь)"
 msgid "Original: replace pages"
 msgstr "Оригинал: заменить страницы"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "прочие изменения"
 
@@ -7507,6 +7966,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "Предварительный просмотр вывода"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Пароль владельца (ограничения не применяются)"
 
@@ -7515,6 +7977,9 @@ msgstr "Пакет: {name}"
 
 msgid "PAGE"
 msgstr "СТРАНИЦА"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "Фон страницы"
@@ -7527,6 +7992,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Содержимое страницы"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "содержимое страницы"
@@ -7552,14 +8020,29 @@ msgstr "Метки страниц"
 msgid "Page layout"
 msgstr "Макет страницы"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Максимум на странице: {n}%"
 
 msgid "Page navigation"
 msgstr "Навигация по страницам"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Номер страницы"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Только страница"
@@ -7592,6 +8075,9 @@ msgid "Page setup dialog is not available on this system."
 msgstr ""
 
 msgid "Page Setup…"
+msgstr ""
+
+msgid "Page similarity"
 msgstr ""
 
 msgid "Page size"
@@ -7630,6 +8116,9 @@ msgstr ""
 msgid "Page {label}"
 msgstr "Стр. {label}"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr "Страница {n}"
 
@@ -7642,6 +8131,9 @@ msgstr "Страница {n} из {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Стр. {old} → стр. {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Страница изменена после добавления фона, поэтому её собственная белая заливка остаётся выключенной: {pages}. На белой бумаге она выглядит так же."
 
@@ -7650,6 +8142,15 @@ msgstr "Страница с собственной белой заливкой, 
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Страница {page} содержит больше содержимого, чем PdfCraft может прочитать: часть не отрисована, а найти или скопировать можно лишь часть её текста."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Стр. {p}"
@@ -7738,6 +8239,9 @@ msgstr "Страницы со шрифтами Type 3 печатаются ка�
 msgid "Pages to Print"
 msgstr "Страницы для печати"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Страницы, текст которых не удалось прочитать: {n}. Совпадения на них не показаны."
 
@@ -7748,6 +8252,12 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr "Страницы с отображаемым текстом не изменяются и отмечаются как пропущенные"
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7788,6 +8298,9 @@ msgstr "Интервал между абзацами"
 
 msgid "Part of"
 msgstr "Часть"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Часть этой страницы не показана: её содержимое превышает максимум, который PdfCraft отрисовывает для одной страницы."
@@ -7885,10 +8398,16 @@ msgstr "PDF, изображения и текст"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, изображения, текст и документы Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "Советы по PDF/A и стандартам"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7969,6 +8488,15 @@ msgstr "Выберите инструмент на быстрой панели �
 msgid "Pick page position"
 msgstr "Выбрать позицию на странице"
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Страницы, закрытые изображениями (сканы?): {pages}; фон там не будет виден."
 
@@ -8001,6 +8529,9 @@ msgstr "Закрепить инструмент…"
 
 msgid "Pin folder to Home…"
 msgstr "Закрепить папку на главной…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Закрепить на Главной"
@@ -8212,6 +8743,9 @@ msgstr "Печать области…"
 msgid "Print as image"
 msgstr "Печать как изображение"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Печать в оттенках серого"
 
@@ -8273,6 +8807,9 @@ msgid "Printing condition:"
 msgstr "Условия печати:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8480,6 +9017,9 @@ msgstr "Читает {name}, которое вычисляется позже, �
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Читает {name}, которого нет в форме, поэтому не получает оттуда значения."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr "Реальная длина"
 
@@ -8546,6 +9086,9 @@ msgstr "Распознано {w} слов в 1 файле"
 msgid "Recognized {w} words in {n} files"
 msgstr "Распознано {w} слов в {n} файлах"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Распознавание текста… файл {d} из {t}"
 
@@ -8581,6 +9124,9 @@ msgstr "Скрыть страницы…"
 
 msgid "Redact text and images"
 msgstr "Скрыть текст и изображения"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Цвет заливки скрытой области:"
@@ -8722,6 +9268,9 @@ msgstr "Убрать обрезку"
 
 msgid "Remove crop"
 msgstr "Убрать обрезку"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8924,6 +9473,9 @@ msgstr "Заменить изображение"
 msgid "Replace Image…"
 msgstr "Заменить изображение…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Заменить страницу"
 
@@ -8970,6 +9522,9 @@ msgstr "Замена: страницы из {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Заменяет существующий на этих страницах."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Заменить…"
@@ -9142,6 +9697,9 @@ msgstr "Текст нижнего правого колонтитула"
 msgid "Right Header Text"
 msgstr "Текст правого колонтитула"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9238,6 +9796,9 @@ msgstr "Повернуть вид по часовой стрелке (⇧⌘+)"
 msgid "Rotate view counterclockwise"
 msgstr "Повернуть вид против часовой стрелки"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -9260,6 +9821,9 @@ msgid "Rule Name"
 msgstr "Имя правила"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9395,8 +9959,14 @@ msgstr "Сохранить вложение…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Сохранить изменения в «{name}» перед закрытием?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Сохранить изменения?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr "Сохранить черновик письма…"
@@ -9415,6 +9985,9 @@ msgstr "Сохранить изображение"
 
 msgid "Save Image As…"
 msgstr "Сохранить изображение как…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr "Сначала сохраните инициалы"
@@ -9476,8 +10049,14 @@ msgstr "Сохранённые измерения сохраняют исход�
 msgid "Saved measurements."
 msgstr "Сохранённые измерения."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Сохранённые настройки"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "Сохранён PDF, готовый к печати, в {path}"
@@ -9530,8 +10109,14 @@ msgstr "Описание масштаба"
 msgid "Scale object"
 msgstr "Масштабировать объект"
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "Масштаб относительно целевой страницы"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "Сканировать"
@@ -9626,6 +10211,9 @@ msgstr "Сканирование остановлено"
 msgid "Scanning…"
 msgstr "Сканирование…"
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr "Экран / почта"
 
@@ -9691,6 +10279,9 @@ msgstr "Поиск по комментариям"
 
 msgid "Search complete."
 msgstr "Поиск завершён."
+
+msgid "Search for"
+msgstr ""
 
 msgid "Search panel"
 msgstr "Панель поиска"
@@ -9761,6 +10352,9 @@ msgstr "Безопасность будет удалена при сохране
 msgid "Select (V)"
 msgstr "Выделение (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "Сначала выберите файл"
 
@@ -9791,6 +10385,9 @@ msgstr "Выбрать все"
 msgid "Select all pages (Organize)"
 msgstr "Выделить все страницы (Организация)"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr "Выберите хотя бы одну другую страницу."
 
@@ -9809,6 +10406,9 @@ msgstr "Выберите категорию формата:"
 msgid "Select Icon"
 msgstr "Выбрать значок"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Выбрать страницу {label}"
 
@@ -9818,11 +10418,17 @@ msgstr "Выделить страницы"
 msgid "Select text on one page to use this action"
 msgstr "Чтобы выполнить это действие, выделите текст на одной странице"
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr "Сначала выделите текст, текстовое поле или изображение"
 
 msgid "Select the items to remove from this document."
 msgstr "Выберите элементы для удаления из этого документа."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Выделить {n} страниц с совпадениями для извлечения, печати или удаления"
@@ -9847,6 +10453,15 @@ msgstr "Выделенная область (страница {page}, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "Выбраны файлы изображений: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr "Выбрано точек: {n}"
@@ -10066,6 +10681,9 @@ msgstr "Теневые"
 msgid "Shared Field Properties"
 msgstr "Общие свойства полей"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "Лист {s} из {n}"
 
@@ -10099,6 +10717,9 @@ msgstr "Щёлкните с Shift, чтобы выбрать несколько 
 
 msgid "ships in milestone {m}"
 msgstr "появится на этапе {m}"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Показывать простой заголовок окна с кнопками вместо полосы вкладок. GNOME не рисует заголовки для приложений, поэтому этот заголовок не следует его теме."
@@ -10304,6 +10925,12 @@ msgstr "Подпись закреплена на странице."
 msgid "Signature panel"
 msgstr "Панель подписей"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr "Подпись действительна"
 
@@ -10433,6 +11060,9 @@ msgstr "Пропускать страницы, на которых уже ест
 msgid "Skip Rule"
 msgstr "Пропустить правило"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "Пропущено"
 
@@ -10454,6 +11084,9 @@ msgstr "Мельче страницы"
 
 msgid "Smaller text"
 msgstr "Меньший текст"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smaller thumbnails"
 msgstr "Уменьшить миниатюры"
@@ -10484,6 +11117,9 @@ msgstr "Привязка к точкам и линиям (Alt отключает
 
 msgid "Snapping"
 msgstr "Привязка"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "Номер социального страхования"
@@ -10555,6 +11191,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "охватывает два абзаца"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "Скорость:"
 
@@ -10573,6 +11212,9 @@ msgstr "Орфографические пометки не изменяют до
 msgid "Spelling suggestions"
 msgstr "Варианты исправления"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Разделить документ"
 
@@ -10587,6 +11229,9 @@ msgstr "Разделить на файлы…"
 
 msgid "Split right"
 msgstr "Разделить вправо"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10662,8 +11307,14 @@ msgstr "Начать"
 msgid "Start Checking"
 msgstr "Начать проверку"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Начальный номер страницы"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Шаги"
@@ -10722,6 +11373,9 @@ msgstr "Выпрямить страницу"
 msgid "Straightens skewed text lines before reading"
 msgstr "Выравнивает наклонённые строки текста перед распознаванием"
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "Надёжность: {s}"
 
@@ -10772,6 +11426,9 @@ msgstr ""
 msgid "Success"
 msgstr "Готово"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Предложить изменения"
 
@@ -10796,6 +11453,12 @@ msgstr "Суммировать с помощью AI"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr "Поверхности"
 
@@ -10814,6 +11477,12 @@ msgstr "Выключите и снова включите сканер и дож
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Выключите и снова включите сканер и дождитесь его готовности, затем нажмите «Повторить»."
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Переключитесь на вид списком, чтобы изменить, какие страницы взять."
 
@@ -10828,6 +11497,9 @@ msgstr "Системный шрифт"
 
 msgid "System print dialog…"
 msgstr "Системный диалог печати…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10859,6 +11531,9 @@ msgstr "Порядок табуляции: переместите поле с п
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: следующая точка под указателем"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Ячейки таблицы принадлежат строке. Исправьте теги таблицы."
 
@@ -10885,6 +11560,9 @@ msgstr "Пометить содержимое тегом {type}"
 
 msgid "Tag form fields"
 msgstr "Пометить поля формы"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Тип тега"
@@ -10940,6 +11618,9 @@ msgstr "Текст и добавленные элементы нельзя уд�
 msgid "Text box"
 msgstr "Текстовое поле"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr ""
 
@@ -10951,6 +11632,9 @@ msgstr "Цвет текста:"
 
 msgid "Text direction"
 msgstr "Направление текста"
+
+msgid "Text drawn as a clipping mask"
+msgstr ""
 
 msgid "Text editing line"
 msgstr "Строка редактирования текста"
@@ -11076,6 +11760,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Встроенный движок (чистый Rust)"
 
@@ -11140,7 +11827,16 @@ msgstr "Скопированные комментарии больше этой 
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Не удалось записать копию для вложения: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11266,6 +11962,9 @@ msgstr "Теперь документ соответствует {level}; сох
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Документ открывается без пароля; этот пароль нужен для изменения ограничений. Он применяется при сохранении."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11293,6 +11992,9 @@ msgstr "Встроенные в документ сведения об отзы�
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Настройки безопасности документа не разрешают копировать текст и изображения"
 
@@ -11304,6 +12006,9 @@ msgstr "Настройки безопасности документа не ра
 
 msgid "The document's security settings don't allow this change"
 msgstr "Настройки безопасности документа не разрешают это изменение"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "Черновик содержит вложения PDF. Откройте его в почтовом приложении с поддержкой черновиков .eml; в Outlook.com создайте письмо и самостоятельно прикрепите сохранённые PDF."
@@ -11347,6 +12052,9 @@ msgstr "Не удалось изменить свойства полей."
 msgid "The field properties dialog is no longer open."
 msgstr "Окно свойств полей больше не открыто."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Поле {name} больше не существует."
 
@@ -11357,6 +12065,9 @@ msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
 msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
 msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -11377,11 +12088,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
+msgstr ""
+
+msgid "the files come to more than {n} MB at {name}"
 msgstr ""
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "первый заголовок имеет уровень H{n}; уровни заголовков не следует пропускать"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "номер первой строки не может быть больше {max}"
@@ -11512,8 +12232,14 @@ msgstr "Область модели слишком узкая для отобр�
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr "Токены модуля не содержат цифрового идентификатора, которым PdfCraft может подписывать."
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "имя не является простым именем файла"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "В новом файле не осталось ни одной подписи и нет предыдущей редакции, где она хранится."
@@ -11521,8 +12247,17 @@ msgstr "В новом файле не осталось ни одной подп�
 msgid "The newest {n} of {total} PDFs"
 msgstr "Последние {n} PDF из {total}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
 msgstr "Объекты уже выровнены."
+
+msgid "The opacity of this image can't be read."
+msgstr ""
 
 msgid "The operation failed."
 msgstr "Операция не удалась."
@@ -11563,6 +12298,9 @@ msgstr ""
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr "Не удалось выполнить цветоделение страницы: {error}"
 
@@ -11598,6 +12336,12 @@ msgstr "Слова страницы удалены (отмена на панел
 
 msgid "The pages already scanned were kept in the document."
 msgstr "Уже отсканированные страницы сохранены в документе."
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr ""
 
 msgid "The pages use {} spot colours"
 msgstr ""
@@ -11641,6 +12385,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN-код передаётся только карте; PdfCraft его не сохраняет."
 
@@ -11649,6 +12396,9 @@ msgstr "Неверный PIN-код."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Не удалось перечислить цифровые идентификаторы токенов PKCS #11: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "Не удалось показать предпросмотр."
@@ -11685,6 +12435,9 @@ msgstr "Принтер отклонил запрос"
 
 msgid "The printer stopped the job"
 msgstr "Принтер остановил задание"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "Ответ принтера не удалось понять"
@@ -11983,6 +12736,9 @@ msgstr "Какой стандарт соблюсти и куда идёт фай
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -11997,6 +12753,12 @@ msgstr "Программа tesseract, запускаемая как внешни
 
 msgid "The text is the same"
 msgstr "Текст одинаков"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "модели распознавания текста не установлены (переустановите PdfCraft или задайте в PDFCRAFT_MODELS папку, в которой они лежат)"
@@ -12148,6 +12910,9 @@ msgstr "нет меток сокрытия для применения"
 msgid "There is more than one PDF/X output intent"
 msgstr ""
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr "Нет папки для сохранения цифрового идентификатора."
 
@@ -12156,6 +12921,9 @@ msgstr ""
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
 msgstr "На этой странице нет текста, который можно выделить. Если это скан или изображение текста, распознайте текст, чтобы его можно было выделить."
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
+msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "Эти файлы не удаётся прочитать, поэтому их не будет в объединённом PDF:"
@@ -12229,8 +12997,17 @@ msgstr "Этот документ не разрешает добавлять п�
 msgid "This document does not allow measurement edits."
 msgstr "Этот документ не разрешает изменение измерений."
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "В этом документе нет вложений."
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "В этом документе нет комментариев для расплющивания"
@@ -12240,6 +13017,9 @@ msgstr "В этом документе нет скриптов уровня до
 
 msgid "This document has no editable structure tags."
 msgstr "В этом документе нет редактируемых структурных тегов."
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "В этом документе нет полей формы для расплющивания"
@@ -12319,6 +13099,9 @@ msgstr "Этот документ ещё не находится в папке: 
 msgid "This document isn't password-protected"
 msgstr "Этот документ не защищён паролем"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "Скрипт этого документа спрашивает"
 
@@ -12327,6 +13110,9 @@ msgstr "Этот чертеж превышает предел привязки; 
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Это поле заблокировано. Разблокируйте его, чтобы изменить свойства."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Шрифт этого поля не может отобразить «{c}» ({code}), поэтому PdfCraft показывает на его месте ?. Значение сохранено, и другие программы просмотра PDF перерисуют поле по нему."
@@ -12342,6 +13128,9 @@ msgstr "Файл изменился на диске. Перезагрузите 
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "Этот файл был изменён на диске. «Перезагрузить» покажет новую версию и отбросит несохранённые изменения; «Сохранить» заменит её этой версией."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "Этот файл уже минимального размера ({size}). Копия не сохранена."
@@ -12411,6 +13200,9 @@ msgstr "Эта машина: ОЗУ {ram} ГБ, свободно {disk} ГБ"
 
 msgid "This measurement needs at least {n} points."
 msgstr "Для этого измерения нужно не менее {n} точек."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "На этой странице есть объекты, которые нельзя выделить вместе."
@@ -12493,6 +13285,9 @@ msgstr "Эта вкладка уже первая"
 msgid "This tab is already last"
 msgstr "Эта вкладка уже последняя"
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "PIN-код этого токена заблокирован. Подпись не будет работать до его разблокировки."
 
@@ -12534,6 +13329,9 @@ msgstr "до"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "Чтобы изменить заблокированные поля, также установите «Заблокировано» в «Нет»."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12580,6 +13378,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12597,6 +13398,9 @@ msgstr "Подсказка:"
 
 msgid "Top left"
 msgstr "Вверху слева"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Вверху справа"
@@ -12691,6 +13495,9 @@ msgstr "Поворачивает страницы, отсканированны�
 
 msgid "two cells would both be named {name}"
 msgstr "две ячейки получили бы одно имя {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Двухстраничный вид"
@@ -12810,11 +13617,17 @@ msgstr "Разблокировано: объединённый файл не б�
 msgid "Unlock…"
 msgstr "Разблокировать…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "Открепить"
 
 msgid "Unpin from Home"
 msgstr "Открепить от Главной"
+
+msgid "Unpin tab"
+msgstr ""
 
 msgid "Unpin tool"
 msgstr "Открепить инструмент"
@@ -12845,6 +13658,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Неподдерживаемые измерения"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Нетегированный контент"
@@ -12908,6 +13724,9 @@ msgstr "Использовать средство создания подпис�
 
 msgid "Use a smart card or token"
 msgstr "Использовать смарт-карту или токен"
+
+msgid "Use an existing scale that matches"
+msgstr ""
 
 msgid "Use basic detection"
 msgstr "Использовать базовое обнаружение"
@@ -13049,6 +13868,9 @@ msgstr "проверка: действительна"
 msgid "validated: validity unknown"
 msgstr "проверка: действительность неизвестна"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Действительность заканчивается"
 
@@ -13113,6 +13935,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13239,6 +14064,9 @@ msgstr "Что нужно получить (порядок, извлечь, ра
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Куда идёт файл и что важно (размер, качество, совместимость)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Белый на чёрном"
 
@@ -13296,6 +14124,9 @@ msgstr "Слова или фразы для скрытия"
 
 msgid "Work, Personal, a name…"
 msgstr "Работа, Личная, имя…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Режимы рабочей области"
@@ -13422,6 +14253,9 @@ msgstr "Масштаб — введите процент и нажмите Enter
 
 msgid "{0}: {1}"
 msgstr "{0}: {1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 1 поле переименовано"
@@ -13567,6 +14401,9 @@ msgstr "Поле: {kind}"
 msgid "{kind} Properties"
 msgstr "Свойства: {kind}"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · стр. {p}"
 
@@ -13587,6 +14424,9 @@ msgstr "{label} ({n} проблем)"
 
 msgid "{label} failed: {e}"
 msgstr "{label} не удалось: {e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} МиБ ({bytes} байт)"
@@ -13612,8 +14452,14 @@ msgstr "{names} сертифицирует этот документ, а уда�
 msgid "{name} (default)"
 msgstr "{name} (по умолчанию)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (вы)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} нельзя объединить: {why}"
@@ -13621,8 +14467,17 @@ msgstr "{name} нельзя объединить: {why}"
 msgid "{name} has no action"
 msgstr "«{name}» не имеет действия"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "«{name}» доступен только для чтения"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "Файл {name} слишком велик для списка слов (не более 1 МБ)."
@@ -13639,6 +14494,12 @@ msgstr "{name}, {date} и {time} заменяются вашим именем, �
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: выбор изображений появится в веб-версии с выбором файлов изображений"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: действие {other} пока не поддерживается"
 
@@ -13647,6 +14508,9 @@ msgstr "{name}: слов с низкой достоверностью — {n}, �
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_без_подписи.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13794,6 +14658,9 @@ msgstr "страниц: {n}, закладок нет"
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Не удалось выполнить поиск на {n} страницах; результаты неполные."
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} страниц содержат больше содержимого, чем PdfCraft может прочитать, первая — страница {page}: части не отрисованы, а найти или скопировать можно лишь часть их текста."
 
@@ -13852,14 +14719,26 @@ msgstr "Слов для проверки: {n}"
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
 msgstr "{page} не является номером или меткой страницы"
+
+msgid "{ppi} ppi"
+msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr "{program} не может принять файл из PdfCraft."
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr "Подписавших: {signers}; показаны сведения о первом"
@@ -13896,6 +14775,9 @@ msgstr "{verb} колонтитулы"
 
 msgid "{verb} Watermark"
 msgstr "{verb} водяной знак"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}. Файл {file} сохранён и проверен: он снова открывается со всеми страницами. {history}"

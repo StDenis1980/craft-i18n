@@ -162,6 +162,9 @@ msgstr "kreslicí plátno nelze vložit do textového pole"
 msgid "A file dialog is already open."
 msgstr "Dialogové okno souboru je již otevřené."
 
+msgid "A free, open-source word processor written from scratch in Rust."
+msgstr ""
+
 msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
 msgstr "Bezplatný textový procesor s otevřeným zdrojovým kódem napsaný od základu v jazyce Rust.\nSoučást sady Crafting Apps od týmu ArtCraft."
 
@@ -423,6 +426,9 @@ msgstr "Adresa:"
 msgid "Address\nBlock"
 msgstr "Blok\nadresy"
 
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Rozšířené hledání"
 
@@ -596,6 +602,9 @@ msgstr "Alternativní\ntext"
 
 msgid "an agent"
 msgstr "agent"
+
+msgid "An export is still in progress. Try again when it finishes."
+msgstr ""
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Nainstalovaný jazykový balíček se použije po této složce."
@@ -1528,6 +1537,9 @@ msgstr "Kontrolovat pravopis při psaní"
 msgid "Check spelling as you type"
 msgstr "Kontrolovat pravopis při psaní"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Kontrola\npřístupnosti"
 
@@ -1564,10 +1576,16 @@ msgstr "Čínština (tradiční)"
 msgid "Choose a command"
 msgstr "Vyberte příkaz"
 
+msgid "Choose a paper size from the selected printer."
+msgstr ""
+
 msgid "Choose a shortcut"
 msgstr "Vyberte klávesovou zkratku"
 
 msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
 msgstr ""
 
 msgid "Choose date"
@@ -1628,6 +1646,9 @@ msgid "Clear search"
 msgstr ""
 
 msgid "Clear Similar Fonts"
+msgstr ""
+
+msgid "Clear the list"
 msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
@@ -1777,6 +1798,9 @@ msgstr "Čárky"
 msgid "Comment edits paused. Reopen the comment with the draft."
 msgstr ""
 
+msgid "Comment on: {text}"
+msgstr ""
+
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "Komentáře vedle každé stránky a sledované změny v souborech PDF, výtiscích a obrázcích; seznam komentářů na konci webových stránek, Markdownu a textu."
 
@@ -1883,6 +1907,9 @@ msgstr "Podle okolního textu"
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1967,6 +1994,9 @@ msgstr "Text označený záložkou"
 msgid "Copy Styles"
 msgstr "Kopírovat styly"
 
+msgid "Copy the list"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Kopírovat do"
 
@@ -2003,6 +2033,9 @@ msgstr "Kotangens"
 msgid "Could not check for updates:\n{error}"
 msgstr ""
 
+msgid "Could not open printer properties: {error}"
+msgstr ""
+
 msgid "Could not save the preferences: {error}"
 msgstr ""
 
@@ -2016,6 +2049,9 @@ msgid "Couldn't install: {error}"
 msgstr ""
 
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
 msgstr ""
 
 msgid "Couldn't make WordCraft the default: {error}"
@@ -2035,6 +2071,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Dokument {name} se nepodařilo uložit, proto zůstává otevřený a nic se neztratilo: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -2279,6 +2318,9 @@ msgstr ""
 msgid "Default formatting"
 msgstr "Výchozí formátování"
 
+msgid "Default local file location:"
+msgstr ""
+
 msgid "Default Paragraph Font"
 msgstr "Standardní písmo odstavce"
 
@@ -2485,6 +2527,9 @@ msgstr "Zahodit…"
 
 msgid "Discord community"
 msgstr "Komunita na Discordu"
+
+msgid "Discretionary"
+msgstr ""
 
 msgid "Display for Review"
 msgstr "Zobrazení k revizi"
@@ -2705,10 +2750,16 @@ msgstr ""
 msgid "Download the font. If it comes as a .zip file, unpack it."
 msgstr ""
 
+msgid "Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer."
+msgstr ""
+
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
 msgstr "Stahování je vypnuté. Kliknutím na „Přidat jazyk…“ nebo „Nainstalovat“ se zapne: WordCraft pak stahuje jazykové balíčky a písma z GitHubu."
 
 msgid "Downloading the {language} dictionary…"
+msgstr ""
+
+msgid "Downloading {name}"
 msgstr ""
 
 msgid "Downloading…"
@@ -2872,6 +2923,9 @@ msgstr "Lomená spojnice se šipkou"
 
 msgid "Elbow Connector"
 msgstr "Lomená spojnice"
+
+msgid "Embedded file"
+msgstr ""
 
 msgid "Emphasis"
 msgstr "Zdůraznění"
@@ -3122,6 +3176,9 @@ msgstr "Rozbalit nebo sbalit nadpis"
 msgid "Expand Panels"
 msgstr ""
 
+msgid "Expand Selection"
+msgstr ""
+
 msgid "Expand {row}"
 msgstr ""
 
@@ -3134,8 +3191,14 @@ msgstr "Exponenciální řada"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exportovat kopii ke sdílení (PDF, dokument Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Exportovat stránku jako PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Rozšířit výběr"
@@ -3380,6 +3443,9 @@ msgstr ""
 msgid "Font: {font}"
 msgstr "Písmo: {font}"
 
+msgid "Fonts can't be downloaded in the browser."
+msgstr ""
+
 msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
 msgstr ""
 
@@ -3549,6 +3615,9 @@ msgid "Germany"
 msgstr "Německo"
 
 msgid "Get Add-ins"
+msgstr ""
+
+msgid "Get help and support"
 msgstr ""
 
 msgid "Get the list of languages again"
@@ -3842,6 +3911,9 @@ msgstr "Zvýrazňovač"
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Východoarabské číslice"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4281,6 +4353,9 @@ msgstr "Nainstalovat pravopis ({size})"
 msgid "Installed"
 msgstr ""
 
+msgid "Installed: {fonts}"
+msgstr ""
+
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
@@ -4562,6 +4637,9 @@ msgstr "Poslední záznam"
 
 msgid "Last, First; Last, First"
 msgstr "Příjmení, Jméno; Příjmení, Jméno"
+
+msgid "LaTeX"
+msgstr ""
 
 msgid "Latin"
 msgstr ""
@@ -5722,6 +5800,9 @@ msgstr "Dosud neuloženo"
 msgid "Not set"
 msgstr "Nenastaveno"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nenastaveno: obvyklá umístění v systému"
 
@@ -5890,6 +5971,9 @@ msgstr "Zapnuto: kurzor se při psaní nebo použití kláves se šipkami plynul
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Zapnuto: WordCraft se otevře na kartě Soubor › Domů s prázdným dokumentem, šablonami a nedávnými dokumenty. Vypnuto: otevře prázdný dokument."
 
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
+
 msgid "One"
 msgstr "Jeden"
 
@@ -5956,6 +6040,9 @@ msgstr "více oken má jen desktopová aplikace"
 msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "Otevřít lze pouze webové (http, https) a e-mailové (mailto) odkazy"
 
+msgid "Only you can change these settings: a click or key an automation client sends doesn't count."
+msgstr ""
+
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
@@ -5975,13 +6062,28 @@ msgstr "Otevřít soubor pomocí vlastního prohlížeče souborů WordCraftu, k
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
 msgstr ""
 
 msgid "OpenDocument Text (*.odt)"
 msgstr "Text OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6326,6 +6428,9 @@ msgstr "Vloží obrázek ze schránky."
 msgid "Paused"
 msgstr "Pozastaveno"
 
+msgid "PDF"
+msgstr ""
+
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
 
@@ -6608,6 +6713,9 @@ msgstr "Výchozí tiskárny"
 msgid "Printer discovery failed."
 msgstr "Hledání tiskáren se nezdařilo."
 
+msgid "Printer Properties…"
+msgstr ""
+
 msgid "Printing cancelled. Nothing was sent to the printer."
 msgstr ""
 
@@ -6716,6 +6824,12 @@ msgstr "Odmocnina se stupněm"
 msgid "Radicals"
 msgstr "Odmocniny"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Zvýšené/snížené"
 
@@ -6790,6 +6904,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Příjemců: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Přebarví jednobarevný obrázek, například ikonu"
@@ -7298,6 +7421,9 @@ msgstr "Uloží kopii v jiném formátu. Tisk probíhá prostřednictvím soubor
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Uložit jako šablonu Wordu…"
 
@@ -7312,6 +7438,9 @@ msgstr "Pro zapnutí automatického ukládání dokument uložte (pouze otevřen
 
 msgid "Save these pages as PDF…"
 msgstr "Uložit tyto stránky jako PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -7606,6 +7735,9 @@ msgstr "Podokno výběru"
 
 msgid "Semitransparent"
 msgstr "Poloprůhledné"
+
+msgid "Send by email"
+msgstr ""
 
 msgid "Send My Words Automatically"
 msgstr ""
@@ -8435,6 +8567,12 @@ msgstr ""
 msgid "Suggest My Words"
 msgstr ""
 
+msgid "Suggest my words"
+msgstr ""
+
+msgid "Suggest my words for Tinta's dictionaries"
+msgstr ""
+
 msgid "Suggested"
 msgstr "Navrhované"
 
@@ -8772,6 +8910,9 @@ msgstr "thajština"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Tento formát nezachová veškerý obsah, proto dokument zůstává otevřený. Chcete-li pokračovat, uložte jej jako dokument Word (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Zadané heslo není správné. Zkontrolujte jej (rozlišují se malá a velká písmena) a zkuste to znovu."
 
@@ -8796,6 +8937,12 @@ msgstr "kurzor není v tabulce"
 msgid "The date it is today"
 msgstr "Dnešní datum"
 
+msgid "The document changed while the file dialog was open."
+msgstr ""
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
+
 msgid "The document has no bookmarks yet."
 msgstr "Dokument zatím neobsahuje žádné záložky."
 
@@ -8813,6 +8960,18 @@ msgstr "Dokument bude uložen s heslem. Pro zapnutí ochrany dokument uložte."
 
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Upravovaný dokument si jména a data ponechá; vynechá je jen uložený soubor."
+
+msgid "The download failed: {error}"
+msgstr ""
+
+msgid "The download stopped unexpectedly."
+msgstr ""
+
+msgid "The driver did not return settings for the selected printer."
+msgstr ""
+
+msgid "The email holds {n} of {total} words; send the rest next time, or copy the list."
+msgstr ""
 
 msgid "The expression is too big"
 msgstr ""
@@ -8879,6 +9038,9 @@ msgstr "Tiskárna, oboustranný tisk a počet stránek na list se volí v tomto 
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Pole seznamu příjemců, které vyplní jednotlivé části bloku adresy a řádku oslovení."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Kontrola pravopisu a mluvnice je dokončena."
@@ -9023,6 +9185,12 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "tato položka už je na nejvyšší úrovni"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Tato stránka"
@@ -9342,6 +9510,9 @@ msgstr "Zpět, zpět, zpět… teď cestujeme časem."
 
 msgid "Unformatted Text"
 msgstr "Neformátovaný text"
+
+msgid "Unicode"
+msgstr ""
 
 msgid "Union of intersections"
 msgstr "Sjednocení průniků"
@@ -9861,6 +10032,9 @@ msgstr "Stránky k tisku: {count} z {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Příjemci ke sloučení: {count} z {total}."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -9883,6 +10057,9 @@ msgid "{field} must be from {min} to {max}"
 msgstr ""
 
 msgid "{field}, record {n}"
+msgstr ""
+
+msgid "{fonts} · {size} MB"
 msgstr ""
 
 msgid "{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list."
@@ -9966,6 +10143,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "Položka {name} již existuje. Dalším zvolením Uložit ji nahradíte."
 
@@ -9989,6 +10169,12 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "Položka {name} nebyla nalezena."
+
+msgid "{name}, {folder}, {column} {date}"
+msgstr ""
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10056,6 +10242,9 @@ msgstr ""
 msgid "{n} pt"
 msgstr "{n} b."
 
+msgid "{n} pt and above"
+msgstr ""
+
 msgid "{n} px"
 msgstr ""
 
@@ -10093,6 +10282,9 @@ msgid "{title} settings"
 msgstr ""
 
 msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} at {x}, {y}"

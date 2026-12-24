@@ -103,6 +103,9 @@ msgstr "1 halaman dipilih."
 msgid "1 page was scanned."
 msgstr "1 halaman berhasil dipindai."
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 derajat"
 
@@ -208,6 +211,9 @@ msgstr "Aplikasi PDF clean-room sumber terbuka yang ditulis dengan Rust. MIT OR 
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "dokumen harus mempertahankan setidaknya satu halaman"
 msgid "A document needs at least one page: copy instead"
 msgstr "Dokumen memerlukan minimal satu halaman: gunakan salinan"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Stempel waktu dokumen mencakup seluruh file dan bukan tanda tangan siapa pun, jadi tidak dapat dihapus sendiri."
 
@@ -261,6 +270,9 @@ msgstr "Font tidak tertanam"
 
 msgid "A form field has additional actions"
 msgstr "Sebuah kolom formulir memiliki tindakan tambahan"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -337,6 +349,9 @@ msgstr ""
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "Logo atau nama di sebelah kiri tab, tempat bilah judul biasanya menampilkannya: milik PdfCraft, atau milik perusahaan Anda."
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
 
@@ -379,10 +394,25 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Sebuah skrip"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
 msgstr ""
 
 msgid "a second {} in its table"
@@ -438,6 +468,9 @@ msgstr "tabel memiliki 1 sampai {max} baris"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Tabel yang membentang di beberapa halaman tetap menyatu; halaman-halamannya berurutan ke bawah pada lembar."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "Tindakan {} tidak diizinkan"
@@ -511,6 +544,9 @@ msgstr "Bendera izin aksesibilitas diaktifkan"
 msgid "Accessibility Report"
 msgstr "Laporan Aksesibilitas"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 dan yang lebih baru (128-bit AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X dan yang lebih baru (256-bit AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Nama tindakan:"
@@ -607,6 +649,9 @@ msgstr "Tambahkan kotak teks"
 msgid "Add a text field"
 msgstr "Tambahkan kolom teks"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "Tambahkan teks alternatif"
 
@@ -633,6 +678,9 @@ msgstr "Tambahkan latar belakang"
 
 msgid "Add background…"
 msgstr "Tambahkan latar belakang…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Tambahkan penomoran Bates…"
@@ -799,6 +847,12 @@ msgstr "Tambahkan catatan tempel"
 msgid "Add strikethrough"
 msgstr "Tambahkan coretan"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Tambahkan teks"
 
@@ -813,6 +867,9 @@ msgstr "Tambahkan pilihan-pilihan yang dapat dipilih orang."
 
 msgid "Add the files to combine"
 msgstr "Tambahkan file yang akan digabung"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "Tambahkan PDF untuk digabung"
@@ -858,6 +915,9 @@ msgstr "Ditambahkan lebih dari sekali"
 
 msgid "Added text"
 msgstr "Teks yang ditambahkan"
+
+msgid "Added text frame"
+msgstr ""
 
 msgid "Added the first {n} files in {folder}"
 msgstr "Menambahkan {n} file pertama di {folder}"
@@ -905,6 +965,9 @@ msgid "Advanced…"
 msgstr "Lanjutan…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
+msgstr ""
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
 msgstr ""
 
 msgid "AI Assistant"
@@ -1066,6 +1129,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1076,6 +1142,9 @@ msgid "An integer is outside the 32-bit range"
 msgstr ""
 
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1106,6 +1175,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Dialog file lain masih terbuka. Selesaikan terlebih dahulu."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1262,12 @@ msgstr "Masker sembarang"
 msgid "Archive documents"
 msgstr "Arsipkan dokumen"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1201,6 +1279,9 @@ msgstr ""
 
 msgid "Arrange image"
 msgstr "Atur gambar"
+
+msgid "Artwork"
+msgstr ""
 
 msgid "As declared in the PDF"
 msgstr ""
@@ -1261,6 +1342,9 @@ msgstr "Setidaknya satu tanda tangan tidak valid."
 
 msgid "At most"
 msgstr "Paling banyak"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1429,6 +1513,9 @@ msgstr "Sebelum nomor"
 msgid "Behind text and images"
 msgstr "Di belakang teks dan gambar"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr ""
 
@@ -1489,11 +1576,17 @@ msgstr "Campur dengan konten halaman"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Buku kecil"
 
 msgid "Booklet subset:"
 msgstr "Subset buku kecil:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Opsi bookmark"
@@ -1534,6 +1627,9 @@ msgstr ""
 msgid "Bottom left"
 msgstr "Kiri bawah"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Kanan bawah"
 
@@ -1548,6 +1644,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "Kotak"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "Bawa Semua ke Depan"
@@ -1591,6 +1690,9 @@ msgstr "Tombol dengan nama dan nilai yang sama dipilih bersama-sama"
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Menurut rumus perangkat standar; profil tidak diterapkan."
 
@@ -1603,8 +1705,14 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Urutan perhitungan"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Kalibrasi dari dua titik"
@@ -1617,6 +1725,9 @@ msgstr ""
 
 msgid "Callout"
 msgstr "Kotak komentar"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "Tidak dapat dibaca: {e}"
@@ -1653,6 +1764,9 @@ msgstr "Driver kartu (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "PIN kartu"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "Pezonan huruf besar-kecil"
@@ -1692,6 +1806,12 @@ msgstr "Sertifikat"
 
 msgid "Certificate authority"
 msgstr "Otoritas sertifikat"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Enkripsi sertifikat akan diterapkan saat Anda menyimpan"
@@ -1912,6 +2032,9 @@ msgstr ""
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Memeriksa Opsi ({on} dari 32 di semua kategori)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Memeriksa halaman…"
 
@@ -1936,6 +2059,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2079,9 @@ msgstr "Pilih folder untuk file yang diekspor"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Pilih folder untuk halaman yang diekstrak"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Pilih folder untuk hasil"
@@ -1974,6 +2103,9 @@ msgstr "Pilih tata letak:"
 
 msgid "Choose a logo"
 msgstr "Pilih logo"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Pilih gambar PNG atau JPEG (hingga 4 MiB). Transparansi dipertahankan."
@@ -2007,6 +2139,9 @@ msgstr "Pilih gambar"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "Pilih file lain: file asli tetap seperti adanya, dan versi tanpa tanda tangan disimpan di sebelahnya."
+
+msgid "Choose at least one page."
+msgstr ""
 
 msgid "Choose background image…"
 msgstr ""
@@ -2059,6 +2194,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Pilih tempat menyimpan file yang ditandatangani. Layanan akan menandatanganinya setelah Anda memilih."
 
@@ -2075,6 +2213,9 @@ msgctxt "@plural"
 msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2169,6 +2310,9 @@ msgstr ""
 msgid "Close file"
 msgstr "Tutup file"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2217,8 +2361,14 @@ msgstr "CMYK"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
 msgstr "Kode terkirim"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Ciutkan semua"
@@ -2283,6 +2433,9 @@ msgstr "Lajur {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Comb dari"
 
@@ -2328,6 +2481,9 @@ msgstr "Komentar dan tinjau"
 msgid "Comment list"
 msgstr "Daftar komentar"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Komentar"
 
@@ -2349,6 +2505,9 @@ msgstr "Komentar dan kolom formulir"
 msgid "Comments and markups"
 msgstr "Komentar dan anotasi"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "Hanya komentar"
 
@@ -2360,6 +2519,9 @@ msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Komentar, tautan, dan kolom harus berada di pohon tag agar dapat diumumkan. Beri tag pada anotasi."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr "Komentar: {n}"
@@ -2544,6 +2706,9 @@ msgstr "{what} disalin"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Jumlah salinan, cetak dua sisi, dan warna dipilih dalam dialog cetak browser."
 
@@ -2571,6 +2736,15 @@ msgstr "Salin Gambar"
 msgid "Copy Image in Original Format"
 msgstr "Salin Gambar dalam Format Asli"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "Salin atau potong halaman terlebih dahulu"
 
@@ -2594,6 +2768,12 @@ msgstr "Salin halaman yang cocok sebagai daftar seperti 1-3, 7"
 
 msgid "Copy to clipboard"
 msgstr "Salin ke papan klip"
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
+msgstr ""
 
 msgid "Copyright info URL"
 msgstr ""
@@ -2619,7 +2799,13 @@ msgstr ""
 msgid "Corrected scan"
 msgstr "Hasil pindai yang diperbaiki"
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
+msgstr ""
+
+msgid "could not be read"
 msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
@@ -2630,6 +2816,9 @@ msgstr ""
 
 msgid "Could not save: {e}"
 msgstr "Tidak dapat menyimpan: {e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "Tidak dapat menambahkan {name}: {e}"
@@ -2685,6 +2874,9 @@ msgstr "Tidak dapat mengimpor gambar tanda tangan: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Tidak dapat membuka revisi {n}: {e}"
 
@@ -2701,6 +2893,9 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "Tidak dapat membuka versi yang ditandatangani: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
+msgstr ""
+
+msgid "couldn't open {name}: {e}"
 msgstr ""
 
 msgid "Couldn't optimize the file"
@@ -2723,6 +2918,9 @@ msgstr ""
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Tidak dapat membaca {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Tidak dapat memulihkan {name}: {e}"
@@ -2850,6 +3048,9 @@ msgstr "Buat PDF dari papan klip"
 msgid "Create PDF from file…"
 msgstr "Buat PDF dari file…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Buat PDF dari gambar"
 
@@ -2968,6 +3169,9 @@ msgstr "Font kustom"
 msgid "Custom page…"
 msgstr "Halaman khusus…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr ""
 
@@ -2983,13 +3187,25 @@ msgstr "Pilihan kustom"
 msgid "Custom size"
 msgstr "Ukuran khusus"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Stempel kustom hadir di versi web dengan pemilih file untuk gambar"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Teks kustom:"
 
 msgid "Custom theme"
+msgstr ""
+
+msgid "Custom zoom (%)"
 msgstr ""
 
 msgid "Custom:"
@@ -3186,6 +3402,9 @@ msgstr "Hapus halaman"
 msgid "Delete page {label}"
 msgstr "Hapus halaman {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Hapus halaman"
 
@@ -3301,6 +3520,9 @@ msgstr "DeviceRGB digunakan, tetapi output intent PDF/A bukan profil RGB"
 msgid "Diagnostic details"
 msgstr "Detail diagnostik"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "ID Digital"
 
@@ -3309,6 +3531,9 @@ msgstr "Kata sandi ID Digital"
 
 msgid "Digital ID required"
 msgstr "ID digital diperlukan"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Tanda Tangan Digital"
@@ -3499,6 +3724,9 @@ msgstr "Stempel waktu dokumen"
 msgid "Document title is showing in title bar"
 msgstr "Judul dokumen tampil di bilah judul"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Dokumen: {name}"
 
@@ -3547,6 +3775,9 @@ msgstr ""
 msgid "Download with Ollama"
 msgstr ""
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "{name} diunduh"
 
@@ -3575,6 +3806,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Turunkan sampel ke"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI mengatur ukuran halaman cetak tanpa mengambil ulang sampel gambar."
@@ -3687,6 +3921,12 @@ msgstr "Letakkan PDF atau folder di sini, atau pilih."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Jatuhkan PDF, gambar, file teks, atau folder di sini, atau pilih dari komputer."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Daftar drop-down"
 
@@ -3701,6 +3941,12 @@ msgstr "Pemindaian dua sisi tidak tersedia."
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "Duplikasi \"{name}\" ke:"
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "Duplikasi Kolom"
@@ -3725,6 +3971,9 @@ msgstr "Duplikat halaman — kolom diganti namanya"
 
 msgid "Duplicate Tab"
 msgstr "Duplikat Tab"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Formulir XFA dinamis ditata dari templatenya: {pages}, {fields}."
@@ -3853,6 +4102,9 @@ msgstr "Edit teks…"
 msgid "Edit this PDF"
 msgstr "Edit PDF ini"
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr "Edit rumus {field}"
 
@@ -3974,6 +4226,9 @@ msgstr "Masukkan skala seperti 1:50."
 msgid "Enter a URL"
 msgstr "Masukkan URL"
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr "Masuk Layar Penuh"
 
@@ -3999,6 +4254,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "Masukkan kata sandi izin untuk mengizinkan penggabungan"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4242,6 +4500,9 @@ msgstr "{name} diekspor"
 msgid "Exported {n} images"
 msgstr "Mengekspor {n} gambar"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Mengekspor… {d} dari {t}"
 
@@ -4367,6 +4628,9 @@ msgstr "Kolom: {field} pada halaman {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Kolom yang akan direset (dipisahkan koma; kosong: semua)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Gambar {i} dari {n}{page}"
 
@@ -4408,6 +4672,9 @@ msgstr "File untuk {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "File yang Anda buka di PdfCraft akan muncul di sini. Jatuhkan PDF di mana saja untuk membukanya."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Isi & Tanda Tangani"
@@ -4483,6 +4750,9 @@ msgstr "Isi {name}"
 
 msgid "Fill opacity"
 msgstr "Opasitas isian"
+
+msgid "Fill: cover the size, hiding what overflows"
+msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Mengisi kolom formulir dan menandatangani kolom tanda tangan yang ada"
@@ -4594,6 +4864,9 @@ msgstr "Sesuaikan yang terlihat"
 
 msgid "Fit Width"
 msgstr "Sesuaikan Lebar"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr ""
@@ -4814,6 +5087,9 @@ msgstr "Font harus memetakan karakternya ke Unicode agar teks dapat dibaca dan d
 msgid "Fonts not embedded"
 msgstr ""
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "untuk gambar di atas"
 
@@ -4861,6 +5137,9 @@ msgstr "pengisian formulir"
 
 msgid "Form fill-in and digital signatures"
 msgstr "Pengisian formulir dan tanda tangan digital"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
@@ -4923,6 +5202,9 @@ msgstr "Dari warna"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Dari Finder: pilih file, lalu klik kanan > Aksi Cepat > Gabungkan file di PdfCraft. Tidak ada di daftar? Aktifkan sekali di Aksi Cepat > Sesuaikan."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "Dari pemindai…"
 
@@ -4971,6 +5253,9 @@ msgstr ""
 msgid "Generate styled PDF"
 msgstr ""
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr ""
 
@@ -4982,6 +5267,12 @@ msgstr ""
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Dapatkan bantuan, berikan masukan, dan ikuti pengembangan di Discord."
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr "Buka"
@@ -5037,6 +5328,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Pilih grup"
 
@@ -5082,6 +5376,9 @@ msgstr "Punya tindakan JavaScript (jalankan di M6)"
 msgid "Header and footer"
 msgstr "Header dan footer"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Sel header (TH) memberi tahu pendengar isi setiap kolom atau baris. Tandai sel header."
 
@@ -5111,6 +5408,12 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Ditahan oleh printer"
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
+msgstr ""
 
 msgid "Help…"
 msgstr "Bantuan…"
@@ -5199,6 +5502,9 @@ msgstr "Sorot cakupan di atas"
 msgid "Highlight fields"
 msgstr "Sorot kolom"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Gaya Sorotan:"
 
@@ -5228,6 +5534,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5266,6 +5575,9 @@ msgstr "Profil ICC: {name}"
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "Identitas"
 
@@ -5275,10 +5587,25 @@ msgstr "Gambar (PNG)"
 msgid "Image field"
 msgstr "Kolom gambar"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Gambar ditempel"
 
 msgid "Image resolution"
+msgstr ""
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
 msgstr ""
 
 msgid "Image-only PDF"
@@ -5320,6 +5647,12 @@ msgstr "Impor {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Mengimpor data hadir di versi web dengan pemilih file untuk file data"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "Di beberapa file"
 
@@ -5334,6 +5667,9 @@ msgstr "Pada stream yang memakai pengodean LZW, gunakan Flate sebagai gantinya"
 
 msgid "In tab order"
 msgstr "Sesuai urutan tab"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "Di file ini"
@@ -5482,6 +5818,9 @@ msgstr "Font terpasang…"
 msgid "Installed version: {v}"
 msgstr ""
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr ""
 
@@ -5591,6 +5930,9 @@ msgstr "tanda tangan masih ada di dokumen setelahnya, jadi perubahan dibatalkan"
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Daftar Item"
 
@@ -5599,6 +5941,9 @@ msgstr "Item:"
 
 msgid "Items marked Ready work today."
 msgstr "Item yang ditandai Siap sudah berfungsi hari ini."
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "teks alternatifnya berada di dalam elemen lain dan tidak akan pernah dibaca"
@@ -5617,6 +5962,12 @@ msgstr "Skrip ini juga membaca kolom yang namanya disusun saat skrip berjalan, s
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Pengaturan keamanannya tidak mengizinkan penyalinan halaman"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "Januari"
@@ -5772,6 +6123,9 @@ msgstr ""
 msgid "Larger than 512 MiB"
 msgstr "Lebih besar dari 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Perbesar gambar mini"
 
@@ -5835,6 +6189,9 @@ msgstr "Teks Header Kiri"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Dilewati: {names}"
 
@@ -5849,6 +6206,9 @@ msgstr ""
 
 msgid "less than a minute left"
 msgstr "kurang dari satu menit lagi"
+
+msgid "Let AI agents use this window"
+msgstr ""
 
 msgid "Level {n}"
 msgstr ""
@@ -5871,6 +6231,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Seperti macOS (goresan lebih penuh, penempatan subpiksel)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Batas"
 
@@ -5883,11 +6246,20 @@ msgstr "Warna garis"
 msgid "Line ending"
 msgstr "Akhir baris"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Opasitas garis"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Gaya garis:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Ketebalan garis"
@@ -5918,6 +6290,9 @@ msgstr "Tampilan Tautan"
 
 msgid "Link Properties"
 msgstr "Properti Tautan"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Jenis tautan:"
@@ -5993,6 +6368,9 @@ msgstr "Lokasi: "
 
 msgid "Lock and save"
 msgstr "Kunci dan simpan"
+
+msgid "Lock aspect ratio"
+msgstr ""
 
 msgid "Lock comment"
 msgstr "Kunci komentar"
@@ -6163,6 +6541,9 @@ msgstr "Tandai Rentang Halaman"
 msgid "Mark pages for redaction"
 msgstr "Tandai halaman untuk disensor"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr ""
 
@@ -6171,6 +6552,9 @@ msgstr "Tandai dengan centang"
 
 msgid "Marked"
 msgstr "Ditandai"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6195,6 +6579,9 @@ msgstr "Zoom area terpilih"
 
 msgid "Mask:"
 msgstr "Masker:"
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr "Samakan ukuran kolom"
@@ -6256,6 +6643,9 @@ msgstr "Snapping pengukuran"
 
 msgid "Measuring tool"
 msgstr "Alat pengukur"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr ""
@@ -6330,6 +6720,9 @@ msgstr ""
 msgid "Modern print"
 msgstr "Cetakan modern"
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "Ubah halaman"
 
@@ -6344,6 +6737,9 @@ msgstr "Opsi lainnya"
 
 msgid "More options:"
 msgstr "Opsi lainnya:"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6444,6 +6840,9 @@ msgstr "Pindahkan tag lebih lambat"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Pindahkan ke grup"
 
@@ -6488,6 +6887,9 @@ msgstr "Banyak kata atau frasa"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Mengalikan latar belakang dengan halaman: area putih menampilkannya dan teks tetap gelap."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N atau {row} adalah nomor baris, {col} nomor lajur, {seq} nomor sel. Tanpa satu pun, nomor baris diletakkan di akhir."
@@ -6585,11 +6987,20 @@ msgstr ""
 msgid "New file only"
 msgstr "Hanya berkas baru"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "File baru:"
 
 msgid "New file: {name}"
 msgstr "Berkas baru: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Tag baru"
@@ -6723,6 +7134,9 @@ msgstr "Halaman tidak merujuk font apa pun."
 msgid "No form fields were detected"
 msgstr "Tidak ada kolom formulir yang terdeteksi"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6759,6 +7173,9 @@ msgstr "Tidak ada kecocokan"
 msgid "No matches to replace"
 msgstr "Tidak ada yang cocok untuk diganti"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "Tidak ada alat yang cocok"
 
@@ -6768,17 +7185,29 @@ msgstr "Kredit model tidak disertakan dalam salinan ini."
 msgid "No model installed yet — see the Models tab."
 msgstr ""
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Tidak ditemukan font dokumen berlisensi terbuka. Muat sebuah file font."
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Mengubah urutan tidak dapat mengatasi siklus. Ubah salah satu rumus."
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr ""
+
 msgid "no output folder was chosen"
 msgstr "tidak ada folder keluaran yang dipilih"
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr "Tidak ada halaman yang memiliki teks: dokumen tampaknya berupa gambar halaman"
+
+msgid "No page matches what you typed"
+msgstr ""
 
 msgid "No pages match those choices"
 msgstr "Tidak ada halaman yang cocok dengan pilihan tersebut"
@@ -6815,6 +7244,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "Tanpa pratinjau"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr ""
@@ -6893,6 +7325,9 @@ msgstr "Tidak ada saran"
 
 msgid "no summary"
 msgstr "tanpa ringkasan"
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr "Tidak ada alat yang ditampilkan. Pilih di Preferensi."
@@ -7048,6 +7483,9 @@ msgstr "Tidak ada yang perlu diurutkan"
 msgid "nothing to undo"
 msgstr "tidak ada yang perlu dibatalkan"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "November"
 
@@ -7070,10 +7508,16 @@ msgstr "Nomor halaman"
 msgid "Number pages…"
 msgstr "Nomor halaman…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Daftar bernomor"
 
 msgid "OCR complete — no text recognized on this page."
+msgstr ""
+
+msgid "OCR options"
 msgstr ""
 
 msgid "OCR results rejected."
@@ -7175,6 +7619,9 @@ msgstr "Satu file {f} per halaman, diberi nama sesuai dokumen."
 msgid "One-time code (OTP)"
 msgstr "Kode sekali pakai (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "Hanya izinkan ini jika Anda mempercayai dokumen sumber."
 
@@ -7203,6 +7650,9 @@ msgid "Only send if you trust this document and destination. The entire PDF leav
 msgstr ""
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
+msgstr ""
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
 msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
@@ -7355,6 +7805,9 @@ msgstr "Membuka preferensi driver printer. Preferensi ini tersimpan untuk setiap
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Resolusi optik {x} × {y} dpi."
 
@@ -7378,6 +7831,9 @@ msgstr "Optimalkan dokumen hasil pindai"
 
 msgid "Optimize scanned documents…"
 msgstr "Optimalkan dokumen hasil pindai…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "Mengoptimalkan… membersihkan"
@@ -7442,6 +7898,9 @@ msgstr ""
 msgid "Original: replace pages"
 msgstr "Asli: ganti halaman"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "perubahan lain"
 
@@ -7499,6 +7958,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "Pratinjau keluaran"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Kata sandi pemilik (tidak ada pembatasan)"
 
@@ -7506,6 +7968,9 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
+msgstr ""
+
+msgid "Page actions"
 msgstr ""
 
 msgid "Page background"
@@ -7519,6 +7984,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Konten Halaman"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "konten halaman"
@@ -7544,14 +8012,29 @@ msgstr "Label halaman"
 msgid "Page layout"
 msgstr "Tata letak halaman"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Maksimum halaman: {n}%"
 
 msgid "Page navigation"
 msgstr "Navigasi halaman"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Nomor halaman"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Halaman Saja"
@@ -7584,6 +8067,9 @@ msgid "Page setup dialog is not available on this system."
 msgstr ""
 
 msgid "Page Setup…"
+msgstr ""
+
+msgid "Page similarity"
 msgstr ""
 
 msgid "Page size"
@@ -7622,6 +8108,9 @@ msgstr ""
 msgid "Page {label}"
 msgstr "Halaman {label}"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr "Halaman {n}"
 
@@ -7634,6 +8123,9 @@ msgstr "Halaman {n} dari {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Halaman {old} → halaman {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Halaman {pages} berubah setelah latar belakang ditambahkan, jadi isian putihnya sendiri tetap mati. Di kertas putih tampilannya sama."
 
@@ -7642,6 +8134,15 @@ msgstr "Halaman {pages} memiliki isian putihnya sendiri, yang akan menutupi lata
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Halaman {page} berisi lebih banyak konten daripada yang dapat dibaca PdfCraft: sebagian tidak digambar, dan hanya sebagian teksnya yang dapat dicari atau disalin."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Halaman {p}"
@@ -7730,6 +8231,9 @@ msgstr ""
 msgid "Pages to Print"
 msgstr "Halaman yang Dicetak"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Halaman yang teksnya tidak dapat dibaca: {n}. Kecocokan di halaman tersebut tidak dicantumkan."
 
@@ -7740,6 +8244,12 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr ""
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7780,6 +8290,9 @@ msgstr "Jarak antarparagraf"
 
 msgid "Part of"
 msgstr "Bagian dari"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Sebagian halaman ini tidak ditampilkan: isinya melebihi batas maksimum yang digambar PdfCraft untuk satu halaman."
@@ -7877,10 +8390,16 @@ msgstr "PDF, gambar dan teks"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, gambar, teks, dan dokumen Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr ""
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7961,6 +8480,15 @@ msgstr "Pilih alat di bilah cepat, atau ketik di atas."
 msgid "Pick page position"
 msgstr ""
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Gambar menutupi halaman-halaman {pages} (hasil pindai?), jadi latar belakang tidak akan terlihat di sana."
 
@@ -7993,6 +8521,9 @@ msgstr "Sematkan alat…"
 
 msgid "Pin folder to Home…"
 msgstr "Sematkan folder ke Beranda…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Sematkan ke Beranda"
@@ -8204,6 +8735,9 @@ msgstr "Area cetak…"
 msgid "Print as image"
 msgstr "Cetak sebagai gambar"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Cetak dalam skala abu-abu"
 
@@ -8265,6 +8799,9 @@ msgid "Printing condition:"
 msgstr "Kondisi cetak:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8472,6 +9009,9 @@ msgstr "Membaca {name} yang dihitung belakangan, sehingga nilai yang ditampilkan
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Membaca {name} yang tidak ada di formulir, sehingga tidak mendapat nilai dari kolom itu."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr ""
 
@@ -8538,6 +9078,9 @@ msgstr "{w} kata dikenali dalam 1 file"
 msgid "Recognized {w} words in {n} files"
 msgstr "{w} kata dikenali dalam {n} file"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Mengenali teks… file {d} dari {t}"
 
@@ -8573,6 +9116,9 @@ msgstr "Sensori halaman…"
 
 msgid "Redact text and images"
 msgstr "Sensor teks dan gambar"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Warna isi area bersensor:"
@@ -8714,6 +9260,9 @@ msgstr "Hapus pangkasan"
 
 msgid "Remove crop"
 msgstr "Hapus pangkasan"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8916,6 +9465,9 @@ msgstr "Ganti gambar"
 msgid "Replace Image…"
 msgstr "Ganti Gambar…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Ganti halaman"
 
@@ -8962,6 +9514,9 @@ msgstr "Pengganti: halaman dari {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Menggantikan yang ada di halaman-halaman itu."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Ganti…"
@@ -9134,6 +9689,9 @@ msgstr "Teks Footer Kanan"
 msgid "Right Header Text"
 msgstr "Teks Header Kanan"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9230,6 +9788,9 @@ msgstr "Putar tampilan searah jarum jam (⇧⌘+)"
 msgid "Rotate view counterclockwise"
 msgstr "Putar tampilan berlawanan arah jarum jam"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -9252,6 +9813,9 @@ msgid "Rule Name"
 msgstr "Nama Aturan"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9387,8 +9951,14 @@ msgstr "Simpan lampiran…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Simpan perubahan pada “{name}” sebelum menutup?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Simpan perubahan?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr ""
@@ -9407,6 +9977,9 @@ msgstr "Simpan gambar"
 
 msgid "Save Image As…"
 msgstr "Simpan Gambar Sebagai…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr "Simpan inisial terlebih dahulu"
@@ -9468,8 +10041,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Pengukuran tersimpan."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Pengaturan tersimpan"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "PDF siap cetak disimpan ke {path}"
@@ -9522,8 +10101,14 @@ msgstr ""
 msgid "Scale object"
 msgstr "Ubah ukuran objek"
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "Skala relatif terhadap halaman target"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "Pindai"
@@ -9618,6 +10203,9 @@ msgstr ""
 msgid "Scanning…"
 msgstr "Memindai…"
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr ""
 
@@ -9682,6 +10270,9 @@ msgid "Search comments"
 msgstr "Cari komentar"
 
 msgid "Search complete."
+msgstr ""
+
+msgid "Search for"
 msgstr ""
 
 msgid "Search panel"
@@ -9753,6 +10344,9 @@ msgstr "Keamanan akan dihapus saat Anda menyimpan"
 msgid "Select (V)"
 msgstr "Pilih (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "Pilih file terlebih dahulu"
 
@@ -9783,6 +10377,9 @@ msgstr "Pilih semua"
 msgid "Select all pages (Organize)"
 msgstr "Pilih semua halaman (Atur)"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr ""
 
@@ -9801,6 +10398,9 @@ msgstr "Pilih kategori format:"
 msgid "Select Icon"
 msgstr "Pilih Ikon"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Pilih halaman {label}"
 
@@ -9810,11 +10410,17 @@ msgstr "Pilih halaman"
 msgid "Select text on one page to use this action"
 msgstr ""
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr "Pilih teks, kotak teks, atau gambar terlebih dahulu"
 
 msgid "Select the items to remove from this document."
 msgstr "Pilih item yang akan dihapus dari dokumen ini."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Pilih {n} halaman yang cocok, untuk Ekstrak, Cetak, atau Hapus"
@@ -9839,6 +10445,15 @@ msgstr "Area terpilih (halaman {page}, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "File gambar dipilih: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10058,6 +10673,9 @@ msgstr "Pembayangan"
 msgid "Shared Field Properties"
 msgstr "Properti Kolom Bersama"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "Lembar {s} dari {n}"
 
@@ -10091,6 +10709,9 @@ msgstr "Klik Shift untuk memilih beberapa objek. Seret ruang kosong untuk memili
 
 msgid "ships in milestone {m}"
 msgstr "rilis di milestone {m}"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Tampilkan bilah judul sederhana untuk tombol jendela alih-alih strip tab. GNOME tidak menggambar bilah judul untuk aplikasi, jadi yang ini tidak mengikuti temanya."
@@ -10296,6 +10917,12 @@ msgstr "Tanda tangan dikunci ke halaman."
 msgid "Signature panel"
 msgstr "Panel tanda tangan"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr "Tanda tangan valid"
 
@@ -10425,6 +11052,9 @@ msgstr ""
 msgid "Skip Rule"
 msgstr "Aturan Lewati"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "Dilewati"
 
@@ -10445,6 +11075,9 @@ msgid "Smaller pages"
 msgstr "Halaman lebih kecil"
 
 msgid "Smaller text"
+msgstr ""
+
+msgid "Smaller Thumbnails"
 msgstr ""
 
 msgid "Smaller thumbnails"
@@ -10476,6 +11109,9 @@ msgstr ""
 
 msgid "Snapping"
 msgstr "Lekat otomatis"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "Nomor Jaminan Sosial"
@@ -10547,6 +11183,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "mencakup dua paragraf"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr ""
 
@@ -10565,6 +11204,9 @@ msgstr "Tanda ejaan tidak mengubah dokumen. Klik kanan kata bergaris bawah untuk
 msgid "Spelling suggestions"
 msgstr "Saran ejaan"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Pisah dokumen"
 
@@ -10579,6 +11221,9 @@ msgstr "Pisah menjadi file…"
 
 msgid "Split right"
 msgstr "Pisah ke kanan"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10654,8 +11299,14 @@ msgstr "Mulai"
 msgid "Start Checking"
 msgstr "Mulai Pemeriksaan"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Nomor halaman awal"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Langkah"
@@ -10714,6 +11365,9 @@ msgstr "Luruskan halaman"
 msgid "Straightens skewed text lines before reading"
 msgstr ""
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "Kekuatan: {s}"
 
@@ -10764,6 +11418,9 @@ msgstr ""
 msgid "Success"
 msgstr "Berhasil"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Sarankan perubahan"
 
@@ -10788,6 +11445,12 @@ msgstr ""
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10806,6 +11469,12 @@ msgstr "Matikan lalu nyalakan kembali pemindai. Tunggu hingga siap, lalu pilih L
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Matikan lalu nyalakan kembali pemindai. Tunggu hingga siap, lalu pilih Coba lagi."
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Beralih ke tampilan Daftar untuk mengubah halaman yang digunakannya."
 
@@ -10820,6 +11489,9 @@ msgstr "Fon sistem"
 
 msgid "System print dialog…"
 msgstr "Dialog cetak sistem…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10851,6 +11523,9 @@ msgstr "Urutan tab: pindahkan kolom dengan panahnya."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: target berikutnya di bawah penunjuk"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Sel tabel harus berada dalam satu baris. Perbaiki tag tabel."
 
@@ -10877,6 +11552,9 @@ msgstr ""
 
 msgid "Tag form fields"
 msgstr "Beri tag pada kolom formulir"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Tipe tag"
@@ -10932,6 +11610,9 @@ msgstr "Teks dan item yang ditambahkan tidak dapat dihapus dengan pilihan ini."
 msgid "Text box"
 msgstr "Kotak teks"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr ""
 
@@ -10942,6 +11623,9 @@ msgid "Text Color:"
 msgstr "Warna Teks:"
 
 msgid "Text direction"
+msgstr ""
+
+msgid "Text drawn as a clipping mask"
 msgstr ""
 
 msgid "Text editing line"
@@ -11068,6 +11752,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr ""
 
@@ -11130,7 +11817,16 @@ msgstr "Komentar yang disalin lebih besar dari halaman ini; komentar ditempatkan
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Salinan untuk dilampirkan tidak dapat ditulis: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11256,6 +11952,9 @@ msgstr "Dokumen sekarang sesuai dengan {level}; simpan untuk mempertahankan peru
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Dokumen terbuka tanpa kata sandi; kata sandi ini diperlukan untuk mengubah pembatasan. Ini berlaku saat Anda menyimpan."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11283,6 +11982,9 @@ msgstr "Informasi pencabutan yang tertanam pada dokumen menunjukkan bahwa sertif
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Pengaturan keamanan dokumen tidak mengizinkan penyalinan teks dan gambar"
 
@@ -11294,6 +11996,9 @@ msgstr "Pengaturan keamanan dokumen tidak mengizinkan pencetakan"
 
 msgid "The document's security settings don't allow this change"
 msgstr "Pengaturan keamanan dokumen tidak mengizinkan perubahan ini"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -11337,6 +12042,9 @@ msgstr "Properti kolom tidak dapat diubah."
 msgid "The field properties dialog is no longer open."
 msgstr "Dialog properti kolom tidak lagi terbuka."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Kolom {name} tidak lagi ada."
 
@@ -11347,6 +12055,9 @@ msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
 msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
 msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -11367,11 +12078,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
+msgstr ""
+
+msgid "the files come to more than {n} MB at {name}"
 msgstr ""
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "judul pertama adalah H{n}; judul tidak boleh melompati level"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "nomor baris pertama paling besar {max}"
@@ -11502,8 +12222,14 @@ msgstr ""
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr ""
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "nama tersebut bukan nama berkas biasa"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "File baru tidak memiliki tanda tangan lagi dan tidak ada revisi sebelumnya yang menyimpannya."
@@ -11511,7 +12237,16 @@ msgstr "File baru tidak memiliki tanda tangan lagi dan tidak ada revisi sebelumn
 msgid "The newest {n} of {total} PDFs"
 msgstr "{n} PDF terbaru dari {total}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
+msgstr ""
+
+msgid "The opacity of this image can't be read."
 msgstr ""
 
 msgid "The operation failed."
@@ -11553,6 +12288,9 @@ msgstr ""
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr "Halaman tidak dapat dipisahkan: {error}"
 
@@ -11588,6 +12326,12 @@ msgstr ""
 
 msgid "The pages already scanned were kept in the document."
 msgstr "Halaman yang sudah dipindai tetap ada di dokumen."
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr ""
 
 msgid "The pages use {} spot colours"
 msgstr ""
@@ -11631,6 +12375,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN hanya dikirim ke kartu; PdfCraft tidak menyimpannya."
 
@@ -11638,6 +12385,9 @@ msgid "The PIN is incorrect."
 msgstr "PIN salah."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
+msgstr ""
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
 msgstr ""
 
 msgid "The preview could not be shown."
@@ -11675,6 +12425,9 @@ msgstr "Printer menolak permintaan"
 
 msgid "The printer stopped the job"
 msgstr "Printer menghentikan pekerjaan"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "Balasan printer tidak dapat dipahami"
@@ -11973,6 +12726,9 @@ msgstr ""
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -11987,6 +12743,12 @@ msgstr ""
 
 msgid "The text is the same"
 msgstr "Teksnya sama"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "model pengenalan teks belum terpasang (pasang ulang PdfCraft, atau atur PDFCRAFT_MODELS ke folder yang memuatnya)"
@@ -12138,6 +12900,9 @@ msgstr "tidak ada tanda penyensoran untuk diterapkan"
 msgid "There is more than one PDF/X output intent"
 msgstr ""
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr "Tidak ada folder untuk menyimpan ID digital."
 
@@ -12145,6 +12910,9 @@ msgid "There is no PDF/X output intent (GTS_PDFX)"
 msgstr ""
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
+msgstr ""
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
 msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
@@ -12219,8 +12987,17 @@ msgstr ""
 msgid "This document does not allow measurement edits."
 msgstr ""
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "Dokumen ini tidak memiliki lampiran."
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "Dokumen ini tidak ada komentar untuk diratakan"
@@ -12230,6 +13007,9 @@ msgstr "Dokumen ini tidak memiliki skrip tingkat dokumen."
 
 msgid "This document has no editable structure tags."
 msgstr "Dokumen ini tidak memiliki tag struktur yang dapat diedit."
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "Dokumen ini tidak ada kolom formulir untuk diratakan"
@@ -12309,6 +13089,9 @@ msgstr "Dokumen ini belum ada di folder: simpan dulu"
 msgid "This document isn't password-protected"
 msgstr "Dokumen ini tidak terlindungi kata sandi"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "Skrip dokumen ini bertanya"
 
@@ -12317,6 +13100,9 @@ msgstr "Gambar ini melampaui batas tempelan; hanya jalur pertama yang dipakai."
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Kolom ini terkunci. Buka kuncinya untuk mengubah propertinya."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Font kolom ini tidak dapat menggambar “{c}” ({code}), jadi PdfCraft menampilkan ? sebagai gantinya. Nilainya disimpan, dan penampil PDF lain menggambar ulang kolom dari nilai itu."
@@ -12332,6 +13118,9 @@ msgstr "File ini berubah di disk. Muat ulang untuk melihat versi baru; perubahan
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "Berkas ini telah berubah di disk. Muat ulang akan menampilkan versi baru dan membuang perubahan Anda yang belum disimpan; Simpan akan menggantinya dengan versi ini."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "File ini sudah sekecil mungkin ({size}). Tidak ada salinan yang disimpan."
@@ -12401,6 +13190,9 @@ msgstr ""
 
 msgid "This measurement needs at least {n} points."
 msgstr "Pengukuran ini memerlukan minimal {n} titik."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "Halaman ini berisi objek yang tidak dapat dipilih bersama-sama."
@@ -12483,6 +13275,9 @@ msgstr ""
 msgid "This tab is already last"
 msgstr ""
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr ""
 
@@ -12524,6 +13319,9 @@ msgstr "hingga"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "Untuk mengubah kolom terkunci, tetapkan juga Terkunci ke Tidak."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "Untuk mencetak file besar ini, muat seluruh isinya lebih dulu dengan Muat untuk diedit."
@@ -12570,6 +13368,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Waktu baca terlalu lama"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12587,6 +13388,9 @@ msgstr "Petunjuk:"
 
 msgid "Top left"
 msgstr "Kiri atas"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Kanan atas"
@@ -12681,6 +13485,9 @@ msgstr ""
 
 msgid "two cells would both be named {name}"
 msgstr "dua sel akan sama-sama bernama {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Tampilan dua halaman"
@@ -12800,11 +13607,17 @@ msgstr "Tidak terkunci: file gabungan tidak akan terlindungi kata sandi"
 msgid "Unlock…"
 msgstr "Buka kunci…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "Lepas sematan"
 
 msgid "Unpin from Home"
 msgstr "Lepas sematan dari Beranda"
+
+msgid "Unpin tab"
+msgstr ""
 
 msgid "Unpin tool"
 msgstr "Lepas sematan alat"
@@ -12835,6 +13648,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Pengukuran tidak didukung"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Konten tanpa tag"
@@ -12898,6 +13714,9 @@ msgstr ""
 
 msgid "Use a smart card or token"
 msgstr "Gunakan kartu pintar atau token"
+
+msgid "Use an existing scale that matches"
+msgstr ""
 
 msgid "Use basic detection"
 msgstr ""
@@ -13039,6 +13858,9 @@ msgstr "divalidasi: valid"
 msgid "validated: validity unknown"
 msgstr "divalidasi: validitas tidak diketahui"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Validitas berakhir"
 
@@ -13103,6 +13925,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13229,6 +14054,9 @@ msgstr ""
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Putih di atas hitam"
 
@@ -13286,6 +14114,9 @@ msgstr "Kata atau frasa untuk disensor"
 
 msgid "Work, Personal, a name…"
 msgstr "Kantor, Pribadi, sebuah nama…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Mode ruang kerja"
@@ -13412,6 +14243,9 @@ msgstr "Zoom — ketik persentase dan tekan Enter"
 
 msgid "{0}: {1}"
 msgstr "{0}: {1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 1 kolom diganti namanya"
@@ -13545,6 +14379,9 @@ msgstr "kolom {kind}"
 msgid "{kind} Properties"
 msgstr "Properti {kind}"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · halaman {p}"
 
@@ -13565,6 +14402,9 @@ msgstr "{label} ({n} masalah)"
 
 msgid "{label} failed: {e}"
 msgstr "{label} gagal: {e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr ""
@@ -13590,8 +14430,14 @@ msgstr "{names} menyertifikasi dokumen ini, dan menghapus tanda tangan bukan per
 msgid "{name} (default)"
 msgstr "{name} (bawaan)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (Anda)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} tidak dapat digabungkan: {why}"
@@ -13599,8 +14445,17 @@ msgstr "{name} tidak dapat digabungkan: {why}"
 msgid "{name} has no action"
 msgstr "{name} tidak memiliki tindakan"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} hanya baca"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} terlalu besar untuk daftar kata (maksimal 1 MB)."
@@ -13617,6 +14472,12 @@ msgstr "{name}, {date}, dan {time} menjadi nama Anda, tanggal, dan waktu."
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: memilih gambar Herrera ke situs web dengan pemilih file untuk gambar"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: tindakan {other} belum didukung"
 
@@ -13625,6 +14486,9 @@ msgstr ""
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_tanpa_tanda_tangan.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13744,6 +14608,9 @@ msgstr "{n} halaman dan tanpa bookmark"
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr ""
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} halaman berisi lebih banyak konten daripada yang dapat dibaca PdfCraft, dimulai dari halaman {page}: sebagian tidak digambar, dan hanya sebagian teksnya yang dapat dicari atau disalin."
 
@@ -13794,14 +14661,26 @@ msgstr ""
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
 msgstr "{page} bukan nomor halaman atau label"
+
+msgid "{ppi} ppi"
+msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr "{program} tidak dapat menerima file dari PdfCraft."
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr ""
@@ -13838,6 +14717,9 @@ msgstr "{verb} Header dan Footer"
 
 msgid "{verb} Watermark"
 msgstr "{verb} Tanda Air"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}. {file} disimpan dan diperiksa dapat dibuka kembali dengan semua halaman. {history}"

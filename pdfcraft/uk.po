@@ -83,7 +83,7 @@ msgid "1 issue"
 msgstr "1 проблема"
 
 msgid "1 line"
-msgstr ""
+msgstr "1 рядок"
 
 msgid "1 mark"
 msgstr "1 позначка"
@@ -102,6 +102,9 @@ msgstr "Вибрано 1 сторінку."
 
 msgid "1 page was scanned."
 msgstr "Відскановано 1 сторінку."
+
+msgid "100% (opaque)"
+msgstr "100% (непрозоре)"
 
 msgid "180 degrees"
 msgstr "180 градусів"
@@ -208,6 +211,9 @@ msgstr "Відкритий застосунок для PDF, написаний �
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr "не вдалося обчислити колір, тому частину сторінки зафарбовано запасним кольором"
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "документ має зберігати щонайменше одну
 msgid "A document needs at least one page: copy instead"
 msgstr "Документ потребує щонайменше однієї сторінки: натомість скопіюйте"
 
+msgid "A document script couldn't run: {detail}"
+msgstr "Не вдалося виконати сценарій документа: {detail}"
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Позначка часу документа охоплює весь файл і не є нічиїм підписом, тому її не можна вилучити окремо."
 
@@ -261,6 +270,9 @@ msgstr ""
 
 msgid "A form field has additional actions"
 msgstr "Поле форми має додаткові дії"
+
+msgid "A form field has text that can't be kept yet."
+msgstr "У полі форми є текст, який поки не можна зберегти."
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -337,6 +349,9 @@ msgstr "Локальна модель — не передова хмарна: в
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "Логотип або назва ліворуч від вкладок, там, де їх показав би рядок заголовка: PdfCraft або вашої компанії."
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr "Відповідний масштаб читається так само, крім випадків, коли значення припадає на крок округлення — тоді відмінність може становити один крок."
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
 
@@ -379,11 +394,26 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr "За один запуск нумерується щонайбільше {n} файлів."
+
 msgid "A script"
 msgstr "Сценарій"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
-msgstr ""
+msgstr "Сценарій, який редагують тут, може мати щонайбільше 256 КіБ; цю зміну не внесено."
+
+msgid "A script in this document failed."
+msgstr "Сценарій у цьому документі зазнав помилки."
+
+msgid "A script in this document failed: {error}"
+msgstr "Сценарій у цьому документі зазнав помилки: {error}"
+
+msgid "A script in this form failed."
+msgstr "Сценарій у цій формі зазнав помилки."
+
+msgid "A script in this form failed: {error}"
+msgstr "Сценарій у цій формі зазнав помилки: {error}"
 
 msgid "a second {} in its table"
 msgstr ""
@@ -439,6 +469,9 @@ msgstr ""
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Таблиця, що йде через кілька сторінок, лишається цілою; сторінки йдуть одна за одною вниз аркушем."
 
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr "у шрифті Type 3 немає ширин, тому відстань між гліфами визначають їхні процедури"
+
 msgid "A {} action isn't allowed"
 msgstr ""
 
@@ -482,7 +515,7 @@ msgid "Accept entire page"
 msgstr "Прийняти всю сторінку"
 
 msgid "Accept or reject the OCR review of the other document before running OCR here"
-msgstr ""
+msgstr "Перш ніж запускати розпізнавання тут, прийміть або відхиліть перевірку розпізнаного тексту в іншому документі"
 
 msgid "Accepted"
 msgstr "Прийнято"
@@ -511,6 +544,9 @@ msgstr "Прапорець дозволу доступності встанов�
 msgid "Accessibility Report"
 msgstr ""
 
+msgid "Accessibility results"
+msgstr "Результати перевірки доступності"
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 і новіші (128-бітний AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X і новіші (256-бітний AES)"
+
+msgid "Action"
+msgstr "Дія"
+
+msgid "Action name"
+msgstr "Назва дії"
 
 msgid "Action name:"
 msgstr "Назва дії:"
@@ -607,6 +649,9 @@ msgstr "Додати текстове поле коментаря"
 msgid "Add a text field"
 msgstr "Додати текстове поле"
 
+msgid "Add a timestamp from a server"
+msgstr "Додати позначку часу з сервера"
+
 msgid "Add alternate text"
 msgstr "Додати альтернативний текст"
 
@@ -633,6 +678,9 @@ msgstr "Додати тло"
 
 msgid "Add background…"
 msgstr "Додати тло…"
+
+msgid "Add Bates Numbering to Files"
+msgstr "Додати до файлів нумерацію Бейтса"
 
 msgid "Add Bates numbering…"
 msgstr "Додати нумерацію Бейтса…"
@@ -799,6 +847,12 @@ msgstr "Додати нотатку"
 msgid "Add strikethrough"
 msgstr "Додати закреслення"
 
+msgid "Add tab to group"
+msgstr "Додати вкладку до групи"
+
+msgid "Add tab to new group"
+msgstr "Додати вкладку до нової групи"
+
 msgid "Add text"
 msgstr "Додати текст"
 
@@ -813,6 +867,9 @@ msgstr "Додайте варіанти, з яких користувачі ви
 
 msgid "Add the files to combine"
 msgstr "Додайте файли для об’єднання"
+
+msgid "Add the files to number."
+msgstr "Додайте файли для нумерації."
 
 msgid "Add the PDFs to combine"
 msgstr "Додайте PDF для об’єднання"
@@ -858,6 +915,9 @@ msgstr "Додано більше одного разу"
 
 msgid "Added text"
 msgstr "Доданий текст"
+
+msgid "Added text frame"
+msgstr "Додано текстову рамку"
 
 msgid "Added the first {n} files in {folder}"
 msgstr "Додано перші {n} файлів із {folder}"
@@ -907,6 +967,9 @@ msgstr "Додатково…"
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Після «Підписати» введіть OTT-код із застосунку mSzafir у вікні CloudSigner і підтвердіть підпис у застосунку. Якщо в CloudSigner увімкнено постійний OTT-код, код запитується лише раз на кілька хвилин."
 
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
+msgstr "Агенти потрапляють до відкритого вікна через pdfcraft-cli mcp, на порту керування (0 — будь-який вільний порт)."
+
 msgid "AI Assistant"
 msgstr "ШІ-помічник"
 
@@ -914,7 +977,7 @@ msgid "AI assistant"
 msgstr "ШІ-асистент"
 
 msgid "AI chat isn't available in the web build; use the desktop app or CLI."
-msgstr "ШІ-чат недоступний у вебверсії; скористайтеся настільною програмою або CLI."
+msgstr "ШІ-чат недоступний у вебверсії; скористайтеся настільним застосунком або CLI."
 
 msgid "Algorithm"
 msgstr "Алгоритм"
@@ -1001,7 +1064,7 @@ msgid "Also recognize pages that already have text"
 msgstr "Розпізнавати й сторінки, на яких уже є текст"
 
 msgid "Alt combinations can't be shortcuts. Try Ctrl or Shift."
-msgstr "Сполучення з Alt не можуть бути сполученнями клавіш. Спробуйте Ctrl або Shift."
+msgstr "Комбінації з Alt не можуть бути комбінаціями клавіш. Спробуйте Ctrl або Shift."
 
 msgid "Alternate Text"
 msgstr "Альтернативний текст"
@@ -1034,7 +1097,7 @@ msgid "Alternate text that will never be read"
 msgstr "Альтернативний текст, який ніколи не буде прочитано"
 
 msgid "Always read with both engines and merge the words"
-msgstr "Завжди розпізнає обома рушіями й об'єднує слова"
+msgstr "Завжди розпізнає обома рушіями й об’єднує слова"
 
 msgid "Always use my default zoom and page layout"
 msgstr "Завжди використовувати мій типовий масштаб і макет сторінок"
@@ -1066,6 +1129,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr "таблиця кольорів зображення пошкоджена, тому його може бути показано неправильно або взагалі не показано"
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1077,6 +1143,9 @@ msgstr ""
 
 msgid "An object has additional actions (/AA)"
 msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr "старіший колонтитул (замінюється разом з усіма іншими на цих сторінках)"
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Відкритий інструментарій для PDF — локальний, приватний і з підтримкою сценаріїв."
@@ -1107,6 +1176,9 @@ msgstr "Ще відкрито інше вікно вибору файлу. Сп�
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
 msgstr ""
+
+msgid "Answer"
+msgstr "Відповідь"
 
 msgid "Any except extracting pages"
 msgstr "Будь-які, крім видобування сторінок"
@@ -1190,6 +1262,12 @@ msgstr "Довільна маска"
 msgid "Archive documents"
 msgstr "Архівувати документи"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr "Справді видалити ці сторінки ({n})?"
+
+msgid "Are you Sure you want to delete this page?"
+msgstr "Справді видалити цю сторінку?"
+
 msgid "Area unit"
 msgstr ""
 
@@ -1201,6 +1279,9 @@ msgstr ""
 
 msgid "Arrange image"
 msgstr "Упорядкувати зображення"
+
+msgid "Artwork"
+msgstr "Ілюстрація"
 
 msgid "As declared in the PDF"
 msgstr "Як зазначено в PDF"
@@ -1230,7 +1311,7 @@ msgid "Ask in any language"
 msgstr "Питайте будь-якою мовою"
 
 msgid "Ask to make PdfCraft the default PDF app"
-msgstr "Запитувати про призначення PdfCraft типовою програмою для PDF"
+msgstr "Запитувати про призначення PdfCraft типовим застосунком для PDF"
 
 msgid "Ask to scan more pages"
 msgstr "Пропонувати сканувати ще сторінки"
@@ -1261,6 +1342,9 @@ msgstr "Щонайменше один підпис недійсний."
 
 msgid "At most"
 msgstr "Не більше"
+
+msgid "At most (MB)"
+msgstr "Щонайбільше (МБ)"
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "За поточної роздільної здатності {ppi} ppi довжина цієї лінії має бути {length} {unit}."
@@ -1399,7 +1483,7 @@ msgid "Background opacity:"
 msgstr ""
 
 msgid "Background removal"
-msgstr ""
+msgstr "Прибирання тла"
 
 msgid "Balanced"
 msgstr "Збалансований"
@@ -1428,6 +1512,9 @@ msgstr "Перед числом"
 
 msgid "Behind text and images"
 msgstr "Під текстом і зображеннями"
+
+msgid "Beside each original"
+msgstr "Поруч з кожним оригіналом"
 
 msgid "Best for: a step up in quality, still light"
 msgstr "Найкращий для: якість на сходинку вище, досі легкий"
@@ -1469,7 +1556,7 @@ msgid "Black & White Document"
 msgstr "Чорно-білий документ"
 
 msgid "Black and white (binarize)"
-msgstr ""
+msgstr "Чорно-біле (бінаризація)"
 
 msgid "Black on white"
 msgstr "Чорний на білому"
@@ -1487,13 +1574,19 @@ msgid "Blend with page content"
 msgstr "Змішати із вмістом сторінки"
 
 msgid "bold"
-msgstr ""
+msgstr "напівжирний"
+
+msgid "Bold is determined by the selected document font"
+msgstr "Напівжирність визначає вибраний шрифт документа"
 
 msgid "Booklet"
 msgstr "Буклет"
 
 msgid "Booklet subset:"
 msgstr "Частина буклета:"
+
+msgid "Bookmark"
+msgstr "Закладка"
 
 msgid "Bookmark options"
 msgstr "Параметри закладок"
@@ -1534,6 +1627,9 @@ msgstr "Обидва рушії, поєднані за вибраною стра
 msgid "Bottom left"
 msgstr "Внизу ліворуч"
 
+msgid "Bottom margin"
+msgstr "Нижнє поле"
+
 msgid "Bottom right"
 msgstr "Внизу праворуч"
 
@@ -1548,6 +1644,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "Область"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr "Позначки меж рамок: випуск під обрізання — одна риска, обрізання — дві, зона вмісту — три."
 
 msgid "Bring All to Front"
 msgstr "Усі на передній план"
@@ -1565,7 +1664,7 @@ msgid "Browser's print dialog"
 msgstr "Діалог друку браузера"
 
 msgid "Built-in"
-msgstr ""
+msgstr "Вбудований"
 
 msgid "Bulleted list"
 msgstr "Маркований список"
@@ -1591,6 +1690,9 @@ msgstr "Кнопки з однаковими назвою й значенням 
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr "Автор і час: ім’я, година, дата"
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "За стандартними формулами пристроїв; профілі не застосовуються."
 
@@ -1603,8 +1705,14 @@ msgstr "Підпис CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Конверт підпису CAdES"
 
+msgid "Calculation"
+msgstr "Обчислення"
+
 msgid "Calculation order"
 msgstr "Порядок обчислень"
+
+msgid "Calculation order links"
+msgstr "Посилання порядку обчислень"
 
 msgid "Calibrate from two points"
 msgstr "Калібрувати за двома точками"
@@ -1617,6 +1725,9 @@ msgstr "Калібрувати…"
 
 msgid "Callout"
 msgstr "Виноска"
+
+msgid "Camera image"
+msgstr "Зображення з камери"
 
 msgid "Can't be read: {e}"
 msgstr "Не вдалося прочитати: {e}"
@@ -1631,7 +1742,7 @@ msgid "Cancel drawing"
 msgstr "Скасувати малювання"
 
 msgid "Cancel re-read"
-msgstr ""
+msgstr "Скасувати повторне читання"
 
 msgid "Cancel reverse sides"
 msgstr "Скасувати зворотні боки"
@@ -1653,6 +1764,9 @@ msgstr "Драйвер картки (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "PIN-код картки"
+
+msgid "Card size"
+msgstr "Розмір карток"
 
 msgid "Case-sensitive"
 msgstr "З урахуванням регістру"
@@ -1692,6 +1806,12 @@ msgstr "Сертифікат"
 
 msgid "Certificate authority"
 msgstr "Центр сертифікації"
+
+msgid "Certificate chain"
+msgstr "Ланцюжок сертифікатів"
+
+msgid "Certificate details"
+msgstr "Відомості про сертифікат"
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Шифрування сертифікатом буде застосовано під час збереження"
@@ -1850,7 +1970,7 @@ msgid "Check for accessibility…"
 msgstr "Перевірити доступність…"
 
 msgid "Check for updates when PdfCraft starts"
-msgstr ""
+msgstr "Перевіряти оновлення під час запуску PdfCraft"
 
 msgid "Check for updates…"
 msgstr "Перевірити оновлення…"
@@ -1912,6 +2032,9 @@ msgstr "Перевірка встановлення угорського OCR…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Параметри перевірки ({on} із 32 в усіх категоріях)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr "Параметри перевірки ({on} із {all} в усіх категоріях)"
+
 msgid "Checking pages…"
 msgstr "Перевірка сторінок…"
 
@@ -1936,6 +2059,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr "Варіанти"
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2079,9 @@ msgstr "Виберіть теку для експортованих файлів
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Виберіть теку для видобутих сторінок"
+
+msgid "Choose a folder for the numbered copies"
+msgstr "Виберіть теку для пронумерованих копій"
 
 msgid "Choose a folder for the results"
 msgstr "Виберіть теку для результатів"
@@ -1974,6 +2103,9 @@ msgstr "Виберіть макет:"
 
 msgid "Choose a logo"
 msgstr "Виберіть логотип"
+
+msgid "Choose a photo"
+msgstr "Виберіть фотографію"
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Виберіть зображення PNG або JPEG (до 4 МіБ). Прозорість зберігається."
@@ -2007,6 +2139,9 @@ msgstr "Вибрати зображення"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "Виберіть інший файл: оригінал залишиться без змін, а версію без підпису буде збережено поруч."
+
+msgid "Choose at least one page."
+msgstr "Виберіть принаймні одну сторінку."
 
 msgid "Choose background image…"
 msgstr ""
@@ -2059,6 +2194,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr "Виберіть, де ставити номер."
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Виберіть, куди зберегти підписаний файл. Служба підпише його, щойно ви це зробите."
 
@@ -2078,8 +2216,11 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "Cleaning up scans"
+msgstr "Очищення сканів"
+
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
-msgstr ""
+msgstr "Очищає відскановані зображення на місці: розпізнаний текст, коментарі й посилання на сторінках не змінюються."
 
 msgid "Clear all"
 msgstr "Очистити все"
@@ -2171,6 +2312,9 @@ msgstr "Закрити спливаюче вікно коментаря"
 msgid "Close file"
 msgstr "Закрити файл"
 
+msgid "Close group"
+msgstr "Закрити групу"
+
 msgid "Close menu"
 msgstr ""
 
@@ -2219,8 +2363,14 @@ msgstr "CMYK"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr "Цільовий профіль CMYK (для кольору CMYK):"
+
 msgid "Code sent"
 msgstr "Код надіслано"
+
+msgid "Code set"
+msgstr "Набір кодів"
 
 msgid "Collapse all"
 msgstr "Згорнути всі"
@@ -2283,7 +2433,10 @@ msgid "Column {n}"
 msgstr "Стовпець {n}"
 
 msgid "Columns and rows must each be 1 to 99."
-msgstr ""
+msgstr "Кількість стовпців і рядків має бути від 1 до 99."
+
+msgid "Comb characters:"
+msgstr "Символи в комірках гребінця:"
 
 msgid "Comb of"
 msgstr "Комірки для"
@@ -2292,7 +2445,7 @@ msgid "Comb of characters"
 msgstr "Гребінка символів"
 
 msgid "Combine engines"
-msgstr ""
+msgstr "Поєднати рушії"
 
 msgid "Combine files"
 msgstr "Об’єднати файли"
@@ -2330,6 +2483,9 @@ msgstr ""
 msgid "Comment list"
 msgstr "Список коментарів"
 
+msgid "Comment under the pointer"
+msgstr "Коментар під вказівником"
+
 msgid "Commenting"
 msgstr "Коментування"
 
@@ -2351,6 +2507,9 @@ msgstr "Коментарі та поля форм"
 msgid "Comments and markups"
 msgstr "Коментарі й розмітка"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr "Для коментарів цього виду немає інструмента, якому можна задати типові значення"
+
 msgid "Comments only"
 msgstr "Лише коментарі"
 
@@ -2362,6 +2521,9 @@ msgstr "Коментарі для надсилання"
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Коментарі, посилання й поля мають бути в дереві тегів, щоб їх озвучували. Додайте теги до коментарів."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr "Коментарі, посилання та вимірювання переміщуються разом із вмістом; геопросторові вимірювання — ні. Те, що приховує «Заповнити», залишається у файлі."
 
 msgid "Comments: {n}"
 msgstr "Коментарі: {n}"
@@ -2546,6 +2708,9 @@ msgstr "Скопійовано: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr "Копіям поруч з оригіналами потрібне закінчення назви, щоб вони не замінили оригінали."
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Кількість копій, двосторонній друк і колір вибирають у діалозі друку браузера."
 
@@ -2573,6 +2738,15 @@ msgstr "Копіювати зображення"
 msgid "Copy Image in Original Format"
 msgstr "Копіювати зображення в оригінальному форматі"
 
+msgid "Copy into Grid"
+msgstr "Копіювати в сітку"
+
+msgid "Copy into Grid…"
+msgstr "Копіювати в сітку…"
+
+msgid "Copy name ending"
+msgstr "Закінчення назви копії"
+
 msgid "Copy or cut pages first"
 msgstr "Спочатку скопіюйте або виріжте сторінки"
 
@@ -2596,6 +2770,12 @@ msgstr "Копіювати сторінки зі збігами як списо�
 
 msgid "Copy to clipboard"
 msgstr ""
+
+msgid "Copy version info"
+msgstr "Копіювати відомості про версію"
+
+msgid "Copying isn't available while preparing a form"
+msgstr "Під час підготовки форми копіювання недоступне"
 
 msgid "Copyright info URL"
 msgstr "URL-адреса відомостей про авторське право"
@@ -2621,8 +2801,14 @@ msgstr "виправлено"
 msgid "Corrected scan"
 msgstr "Виправлений скан"
 
+msgid "Corrected text"
+msgstr "Виправлений текст"
+
 msgid "Corrected text (Enter commits)"
 msgstr "Виправлений текст (Enter підтверджує)"
+
+msgid "could not be read"
+msgstr "не вдалося прочитати"
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr "Не вдалося скопіювати виділення, оскільки текст не вдалося прочитати на всіх сторінках"
@@ -2632,6 +2818,9 @@ msgstr "Не вдалося позначити виділення, оскіль�
 
 msgid "Could not save: {e}"
 msgstr "Не вдалося зберегти: {e}"
+
+msgid "Could not verify: {why}"
+msgstr "Не вдалося перевірити: {why}"
 
 msgid "Couldn't add {name}: {e}"
 msgstr "Не вдалося додати {name}: {e}"
@@ -2687,6 +2876,9 @@ msgstr "Не вдалося імпортувати зображення підп
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr "не вдалося пронумерувати {name}: {e}"
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Не вдалося відкрити редакцію {n}: {e}"
 
@@ -2703,7 +2895,10 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "Не вдалося відкрити підписану версію: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
-msgstr "Не вдалося відкрити параметри типових програм Windows: {error}"
+msgstr "Не вдалося відкрити параметри типових застосунків Windows: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr "не вдалося відкрити {name}: {e}"
 
 msgid "Couldn't optimize the file"
 msgstr "Не вдалося оптимізувати файл"
@@ -2718,13 +2913,16 @@ msgid "Couldn't print from the browser ({e}); downloaded {name} to print instead
 msgstr "Не вдалося надрукувати з браузера ({e}); натомість для друку завантажено файл {name}"
 
 msgid "Couldn't reach the printer"
-msgstr "Не вдалося зв'язатися з принтером"
+msgstr "Не вдалося зв’язатися з принтером"
 
 msgid "Couldn't read the ICC profile {name}: {e}"
 msgstr "Не вдалося прочитати профіль ICC {name}: {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Не вдалося прочитати {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr "не вдалося прочитати {name}: {e}"
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Не вдалося відновити {name}: {e}"
@@ -2793,7 +2991,7 @@ msgid "Craft AI runs a local Gemma model on this machine. Nothing you write here
 msgstr "Craft AI запускає локальну модель Gemma просто на цій машині. Написане тут нікуди не виходить: ні акаунта, ні хмарного сервісу, ні телеметрії — панель говорить із середовищем запуску моделей на 127.0.0.1."
 
 msgid "Craft AI runs in the native app — it needs a local model runtime."
-msgstr "Craft AI працює в нативній програмі — їй потрібне локальне середовище запуску моделей."
+msgstr "Craft AI працює в нативному застосунку — їй потрібне локальне середовище запуску моделей."
 
 msgid "Craft AI talks to a model runtime on this machine — Ollama, LM Studio or llama.cpp's server — and never to a cloud service. Start one, then Refresh."
 msgstr "Craft AI говорить із середовищем запуску моделей на цій машині — Ollama, LM Studio чи сервером llama.cpp — і ніколи з хмарним сервісом. Запустіть одне з них і натисніть «Оновити»."
@@ -2851,6 +3049,9 @@ msgstr "Створити PDF із буфера обміну"
 
 msgid "Create PDF from file…"
 msgstr "Створити PDF із файлу…"
+
+msgid "Create PDF from Images"
+msgstr "Створити PDF із зображень"
 
 msgid "Create PDF from images"
 msgstr "Створити PDF із зображень"
@@ -2910,7 +3111,7 @@ msgid "Credit Cards"
 msgstr "Кредитні картки"
 
 msgid "Creep:"
-msgstr ""
+msgstr "Зсув:"
 
 msgid "CRL Signing"
 msgstr ""
@@ -2959,7 +3160,7 @@ msgid "Cursor coordinates"
 msgstr "Координати курсора"
 
 msgid "Custom calculation script:"
-msgstr ""
+msgstr "Власний сценарій обчислення:"
 
 msgid "Custom Color"
 msgstr ""
@@ -2970,11 +3171,14 @@ msgstr "Власний шрифт"
 msgid "Custom page…"
 msgstr "Довільна сторінка…"
 
+msgid "Custom properties"
+msgstr "Власні властивості"
+
 msgid "Custom role"
 msgstr "Настроювана роль"
 
 msgid "Custom scale"
-msgstr ""
+msgstr "Власний масштаб"
 
 msgid "Custom scale:"
 msgstr "Власний масштаб:"
@@ -2985,14 +3189,26 @@ msgstr "Власний вибір"
 msgid "Custom size"
 msgstr "Власний розмір"
 
+msgid "Custom stamp"
+msgstr "Власний штамп"
+
+msgid "Custom stamps"
+msgstr "Власні штампи"
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Власні штампи з’являться у вебверсії разом із вибором файлів зображень"
+
+msgid "Custom text"
+msgstr "Власний текст"
 
 msgid "Custom text:"
 msgstr "Власний текст:"
 
 msgid "Custom theme"
 msgstr "Власна тема"
+
+msgid "Custom zoom (%)"
+msgstr "Власний масштаб (%)"
 
 msgid "Custom:"
 msgstr "Власний:"
@@ -3188,6 +3404,9 @@ msgstr "Видалити сторінку"
 msgid "Delete page {label}"
 msgstr "Видалити сторінку {label}"
 
+msgid "Delete page?"
+msgstr "Видалити сторінку?"
+
 msgid "Delete pages"
 msgstr "Видалити сторінки"
 
@@ -3260,10 +3479,10 @@ msgid "Deskew pages"
 msgstr "Вирівнювати нахил сторінок"
 
 msgid "Despeckle"
-msgstr ""
+msgstr "Прибирання цяток"
 
 msgid "Detached signature file"
-msgstr "Файл від'єднаного підпису"
+msgstr "Файл від’єднаного підпису"
 
 msgid "Detailed Report"
 msgstr ""
@@ -3281,7 +3500,7 @@ msgid "Detected {n} form fields"
 msgstr "Виявлено полів форми: {n}"
 
 msgid "Detecting paper…"
-msgstr ""
+msgstr "Визначення паперу…"
 
 msgid "Detecting…"
 msgstr ""
@@ -3307,6 +3526,9 @@ msgstr ""
 msgid "Diagnostic details"
 msgstr "Діагностичні відомості"
 
+msgid "Differences"
+msgstr "Відмінності"
+
 msgid "Digital ID"
 msgstr "Цифрове посвідчення"
 
@@ -3315,6 +3537,9 @@ msgstr "Пароль цифрового посвідчення"
 
 msgid "Digital ID required"
 msgstr "Потрібне цифрове посвідчення"
+
+msgid "Digital IDs"
+msgstr "Цифрові посвідчення"
 
 msgid "Digital Signature"
 msgstr ""
@@ -3505,6 +3730,9 @@ msgstr "Позначка часу документа"
 msgid "Document title is showing in title bar"
 msgstr "Заголовок документа показано в заголовку вікна"
 
+msgid "Document view"
+msgstr "Вигляд документа"
+
 msgid "Document: {name}"
 msgstr "Документ: {name}"
 
@@ -3553,6 +3781,9 @@ msgstr "Розмір завантаження: {size}"
 msgid "Download with Ollama"
 msgstr "Завантажити через Ollama"
 
+msgid "Downloaded measurements."
+msgstr "Завантажено вимірювання."
+
 msgid "Downloaded {name}"
 msgstr "Завантажено {name}"
 
@@ -3583,6 +3814,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Знизити роздільну здатність до"
+
+msgid "DPI"
+msgstr "DPI"
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI задає розмір друкованої сторінки без зміни кількості пікселів зображення."
@@ -3695,6 +3929,12 @@ msgstr "Перетягніть сюди PDF або теки чи виберіт�
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Перетягніть сюди PDF, зображення, текстові файли або теки чи виберіть їх."
 
+msgid "Drop to add the files"
+msgstr "Відпустіть, щоб додати файли"
+
+msgid "Drop to open the files"
+msgstr "Відпустіть, щоб відкрити файли"
+
 msgid "Drop-down list"
 msgstr "Розкривний список"
 
@@ -3709,6 +3949,12 @@ msgstr "Двостороннє сканування не пропонуєтьс�
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "Дублювати «{name}» на:"
+
+msgid "Duplicate & insert after"
+msgstr "Дублювати й вставити після"
+
+msgid "Duplicate & insert before"
+msgstr "Дублювати й вставити перед"
 
 msgid "Duplicate Field"
 msgstr "Дублювати поле"
@@ -3732,6 +3978,9 @@ msgid "Duplicate pages — fields renamed"
 msgstr "Дублювати сторінки — поля перейменовано"
 
 msgid "Duplicate Tab"
+msgstr "Дублювати вкладку"
+
+msgid "Duplicate tab"
 msgstr "Дублювати вкладку"
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
@@ -3795,7 +4044,7 @@ msgid "Easting"
 msgstr ""
 
 msgid "Edge shadow removal"
-msgstr ""
+msgstr "Прибирання тіней по краях"
 
 msgid "Edge snapping"
 msgstr ""
@@ -3811,7 +4060,7 @@ msgid "Edit Action"
 msgstr "Редагувати дію"
 
 msgid "Edit attachment description"
-msgstr ""
+msgstr "Редагувати опис вкладення"
 
 msgid "Edit comment"
 msgstr "Редагувати коментар"
@@ -3823,7 +4072,7 @@ msgid "Edit content"
 msgstr "Редагувати вміст"
 
 msgid "Edit description"
-msgstr ""
+msgstr "Редагувати опис"
 
 msgid "Edit document JavaScript"
 msgstr "Редагувати JavaScript документа"
@@ -3860,6 +4109,9 @@ msgstr "Редагувати текст…"
 
 msgid "Edit this PDF"
 msgstr "Редактировать цей PDF"
+
+msgid "Edit toolbar"
+msgstr "Панель редагування"
 
 msgid "Edit {field}'s formula"
 msgstr "Змінити формулу {field}"
@@ -3938,7 +4190,7 @@ msgid "Endpoints"
 msgstr "Кінцеві точки"
 
 msgid "Engine"
-msgstr ""
+msgstr "Рушій"
 
 msgid "ENGINE · STRATEGY"
 msgstr "РУШІЙ · СТРАТЕГІЯ"
@@ -3947,7 +4199,7 @@ msgid "English"
 msgstr ""
 
 msgid "Enhance"
-msgstr ""
+msgstr "Покращити"
 
 msgid "Enhance camera image"
 msgstr "Поліпшити знімок з камери"
@@ -3956,7 +4208,7 @@ msgid "Enhance page"
 msgstr "Поліпшити сторінку"
 
 msgid "Enhance Scanned File"
-msgstr ""
+msgstr "Покращити відсканований файл"
 
 msgid "Enhance scanned file"
 msgstr "Поліпшити відсканований файл"
@@ -3965,7 +4217,7 @@ msgid "Enhance scanned file…"
 msgstr ""
 
 msgid "Enhancing scans… image {d} of {t}"
-msgstr ""
+msgstr "Покращення сканів… зображення {d} із {t}"
 
 msgid "Enhancing the scanned pages was cancelled"
 msgstr ""
@@ -3981,6 +4233,9 @@ msgstr "Введіть масштаб, наприклад 1:50."
 
 msgid "Enter a URL"
 msgstr ""
+
+msgid "Enter a width and a height."
+msgstr "Введіть ширину та висоту."
 
 msgid "Enter Full Screen"
 msgstr "Увімкнути повноекранний режим"
@@ -4009,6 +4264,9 @@ msgstr "Введіть пароль дозволів для об’єднанн�
 msgid "Enter token PIN"
 msgstr ""
 
+msgid "Enter valid page numbers"
+msgstr "Введіть коректні номери сторінок"
+
 msgid "Entire page"
 msgstr "Уся сторінка"
 
@@ -4032,7 +4290,7 @@ msgid "Esc"
 msgstr "Esc"
 
 msgid "Esc leaves full screen"
-msgstr ""
+msgstr "Esc виходить із повноекранного режиму"
 
 msgid "Estimated size: about {size}"
 msgstr "Орієнтовний розмір: близько {size}"
@@ -4050,7 +4308,7 @@ msgid "Even Pages Only"
 msgstr "Лише парні сторінки"
 
 msgid "Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off."
-msgstr ""
+msgstr "Вирівнює папір так, що сіре або пожовкле тло стає білим, а бліді штрихи темнішають. 0 — вимкнено."
 
 msgid "Every field calculates after the fields it reads."
 msgstr "Кожне поле обчислюється після полів, які воно читає."
@@ -4250,6 +4508,9 @@ msgstr "Експортовано {name}"
 msgid "Exported {n} images"
 msgstr "Експортовано зображень: {n}"
 
+msgid "Exporting"
+msgstr "Експорт"
+
 msgid "Exporting… {d} of {t}"
 msgstr "Експорт… {d} із {t}"
 
@@ -4375,6 +4636,9 @@ msgstr "Поле: {field} на сторінці {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Поля для скидання (через кому; порожньо: усі)"
 
+msgid "Figure"
+msgstr "Фігура"
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Рисунок {i} із {n}{page}"
 
@@ -4416,6 +4680,9 @@ msgstr "Файли для {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Тут з’являються файли, які ви відкриваєте в PdfCraft. Перетягніть PDF будь-куди, щоб відкрити його."
+
+msgid "Files, numbered in this order"
+msgstr "Файли, пронумеровані в цьому порядку"
 
 msgid "Fill & Sign"
 msgstr "Заповнення й підпис"
@@ -4492,6 +4759,9 @@ msgstr "Заповнити {name}"
 msgid "Fill opacity"
 msgstr "Непрозорість заливки"
 
+msgid "Fill: cover the size, hiding what overflows"
+msgstr "Заповнити: покрити весь розмір, приховавши зайве"
+
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Заповнення полів форми й підписування наявних полів підпису"
 
@@ -4502,7 +4772,7 @@ msgid "Filter comments"
 msgstr "Фільтрувати коментарі"
 
 msgid "Filters"
-msgstr ""
+msgstr "Фільтри"
 
 msgid "Find a command"
 msgstr "Знайти команду"
@@ -4602,6 +4872,9 @@ msgstr "За видимою областю"
 
 msgid "Fit Width"
 msgstr "За шириною"
+
+msgid "Fit: show the whole page inside the size"
+msgstr "Умістити: показати всю сторінку в межах розміру"
 
 msgid "Fits this machine"
 msgstr "Підходить цій машині"
@@ -4822,6 +5095,9 @@ msgstr "Шрифти мають зіставляти символи з Unicode, 
 msgid "Fonts not embedded"
 msgstr ""
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr "Нижній колонтитул виключено з виділення тексту (% висоти сторінки)"
+
 msgid "for images above"
 msgstr "для зображень із роздільною здатністю понад"
 
@@ -4869,6 +5145,9 @@ msgstr ""
 
 msgid "Form fill-in and digital signatures"
 msgstr "Заповнення форми й цифрові підписи"
+
+msgid "Form mode"
+msgstr "Режим форми"
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Форму надіслано на {url} (HTTP {status})."
@@ -4931,6 +5210,9 @@ msgstr "Із кольору"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "У Finder: виберіть файли, потім правий клік > Швидкі дії > “Combine files in PdfCraft”. Немає в списку? Увімкніть один раз у Швидкі дії > Налаштувати."
 
+msgid "From page"
+msgstr "Від сторінки"
+
 msgid "From scanner…"
 msgstr "Зі сканера…"
 
@@ -4959,7 +5241,7 @@ msgid "Full area"
 msgstr "Уся область"
 
 msgid "Full screen fills the screen with one page at a time"
-msgstr ""
+msgstr "Повноекранний режим показує по одній сторінці на весь екран"
 
 msgid "Full screen mode"
 msgstr "Повноекранний режим"
@@ -4974,10 +5256,13 @@ msgid "Future placements use this size. Existing signatures are unchanged."
 msgstr "Під час майбутнього розміщення використовуватиметься цей розмір. Наявні підписи не зміняться."
 
 msgid "General & Interface"
-msgstr ""
+msgstr "Загальні та інтерфейс"
 
 msgid "Generate styled PDF"
 msgstr "Створити форматований PDF"
+
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr "Загальний CMYK для крейдованого паперу (замінник, а не виміряний друкарський верстат)"
 
 msgid "Geographic"
 msgstr ""
@@ -4990,6 +5275,12 @@ msgstr ""
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Отримуйте допомогу, діліться відгуками й стежте за розробкою в Discord."
+
+msgid "Get help, share feedback and follow development."
+msgstr "Отримайте допомогу, поділіться відгуком і слідкуйте за розвитком."
+
+msgid "Give these pages their own scale"
+msgstr "Задати цим сторінкам власний масштаб"
 
 msgid "Go"
 msgstr "Перейти"
@@ -5045,6 +5336,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr "Назва групи"
+
 msgid "Group select"
 msgstr "Вибір групи"
 
@@ -5090,6 +5384,9 @@ msgstr "Має дії JavaScript (виконуються на етапі M6)"
 msgid "Header and footer"
 msgstr "Колонтитули"
 
+msgid "Header and footer text"
+msgstr "Текст колонтитулів"
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Комірки заголовків (TH) пояснюють слухачам, що містить кожен стовпець чи рядок. Позначте комірки заголовків."
 
@@ -5119,6 +5416,12 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Утримується принтером"
+
+msgid "Held for a capture"
+msgstr "Очікує на знімок"
+
+msgid "Help and support"
+msgstr "Довідка та підтримка"
 
 msgid "Help…"
 msgstr ""
@@ -5207,6 +5510,9 @@ msgstr "Виділяти покриття понад"
 msgid "Highlight fields"
 msgstr "Підсвітити поля"
 
+msgid "Highlight Style"
+msgstr "Стиль підсвічування"
+
 msgid "Highlight Style:"
 msgstr "Стиль підсвічування:"
 
@@ -5238,6 +5544,9 @@ msgstr "Home / End"
 msgid "Horizontal coordinates"
 msgstr ""
 
+msgid "Horizontal offset from centre"
+msgstr "Зсув від центру по горизонталі"
+
 msgid "Horizontal reversed"
 msgstr "Горизонтально у зворотному порядку"
 
@@ -5257,7 +5566,7 @@ msgid "HTML web page"
 msgstr "Вебсторінка HTML"
 
 msgid "Hungarian OCR requires the desktop app with Tesseract 5 and the hun language model. Restart PdfCraft after installation."
-msgstr "Для угорського OCR потрібна настільна програма з Tesseract 5 і мовною моделлю hun. Після встановлення перезапустіть PdfCraft."
+msgstr "Для угорського OCR потрібна настільний застосунок з Tesseract 5 і мовною моделлю hun. Після встановлення перезапустіть PdfCraft."
 
 msgid "H{n} follows an H{d}; headings should not skip levels"
 msgstr ""
@@ -5274,6 +5583,9 @@ msgstr "Профіль ICC: {name}"
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr "Ідентифікаційний номер (NIF)"
+
 msgid "Identity"
 msgstr "Особисті дані"
 
@@ -5283,11 +5595,26 @@ msgstr "Зображення (PNG)"
 msgid "Image field"
 msgstr "Поле зображення"
 
+msgid "Image flipped horizontally"
+msgstr "Зображення віддзеркалено горизонтально"
+
+msgid "Image flipped vertically"
+msgstr "Зображення віддзеркалено вертикально"
+
+msgid "Image optimization"
+msgstr "Оптимізація зображень"
+
 msgid "Image pasted"
 msgstr "Зображення вставлено"
 
 msgid "Image resolution"
-msgstr ""
+msgstr "Роздільність зображень"
+
+msgid "Image rotated clockwise"
+msgstr "Зображення повернуто за годинниковою стрілкою"
+
+msgid "Image rotated counterclockwise"
+msgstr "Зображення повернуто проти годинникової стрілки"
 
 msgid "Image-only PDF"
 msgstr "PDF лише із зображень"
@@ -5328,6 +5655,12 @@ msgstr "Імпортувати {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Імпорт даних з’явиться у вебверсії разом із вибором файлів даних"
 
+msgid "In a bar at the top"
+msgstr "На панелі вгорі"
+
+msgid "In a folder I choose"
+msgstr "У вибраній мною теці"
+
 msgid "In multiple files"
 msgstr "У кількох файлах"
 
@@ -5342,6 +5675,9 @@ msgstr "Використовувати Flate замість LZW у потока�
 
 msgid "In tab order"
 msgstr "У порядку вкладок"
+
+msgid "In the rail"
+msgstr "На бічній смузі"
 
 msgid "In this file"
 msgstr "У цьому файлі"
@@ -5371,7 +5707,7 @@ msgid "Information"
 msgstr "Відомості"
 
 msgid "Inherit Zoom"
-msgstr ""
+msgstr "Успадкувати масштаб"
 
 msgid "Initial View"
 msgstr "Початковий вигляд"
@@ -5490,6 +5826,9 @@ msgstr "Встановлені шрифти…"
 msgid "Installed version: {v}"
 msgstr "Встановлена версія: {v}"
 
+msgid "Instead of {scale}"
+msgstr "Замість {scale}"
+
 msgid "Instruction"
 msgstr "Вказівка"
 
@@ -5531,7 +5870,7 @@ msgid "Invert everything"
 msgstr "Інвертувати все"
 
 msgid "Invert middle-button drag"
-msgstr ""
+msgstr "Інвертувати перетягування середньою кнопкою"
 
 msgid "Invert tones"
 msgstr "Інвертувати тони"
@@ -5597,7 +5936,10 @@ msgid "it was still in the document afterwards, so the change was undone"
 msgstr "після вилучення він залишився в документі, тому зміну скасовано"
 
 msgid "italic"
-msgstr ""
+msgstr "курсив"
+
+msgid "Italic is determined by the selected document font"
+msgstr "Курсив визначає вибраний шрифт документа"
 
 msgid "Item List"
 msgstr "Список елементів"
@@ -5607,6 +5949,9 @@ msgstr "Елемент:"
 
 msgid "Items marked Ready work today."
 msgstr "Елементи з позначкою «Готово» вже працюють."
+
+msgid "Items marked {chip} are not available yet."
+msgstr "Пункти з позначкою {chip} поки недоступні."
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr ""
@@ -5625,6 +5970,12 @@ msgstr "Його сценарій також читає поля, імена я�
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Налаштування захисту не дозволяють копіювати сторінки"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr "Позначку {standard} не вдалося зберегти, тому файл більше не заявляє про відповідність {standard}."
+
+msgid "Its {standard} identification was written back on its own."
+msgstr "Позначку {standard} записано назад автоматично."
 
 msgid "January"
 msgstr "Січень"
@@ -5696,7 +6047,7 @@ msgid "Keep editable"
 msgstr "Залишити редагованим"
 
 msgid "Keep only how the signatures look, as page content (a name or date they show stays visible)"
-msgstr "Залишити лише вигляд підписів як вміст сторінки (показані в них ім'я чи дата залишаються видимими)"
+msgstr "Залишити лише вигляд підписів як вміст сторінки (показані в них ім’я чи дата залишаються видимими)"
 
 msgid "Keep opaque images"
 msgstr "Зберігати непрозорі зображення"
@@ -5705,7 +6056,7 @@ msgid "Keep source fonts"
 msgstr "Зберегти початкові шрифти"
 
 msgid "Keep the Windows title bar above the tab strip. Turned off, the tab strip is the title bar, with the window buttons at its right; Snap Layouts on the maximize button need the Windows title bar."
-msgstr "Залишати заголовок вікна Windows над панеллю вкладок. Якщо вимкнено, заголовком стає панель вкладок із кнопками вікна праворуч; макетам прив'язки (Snap Layouts) на кнопці розгортання потрібен заголовок Windows."
+msgstr "Залишати заголовок вікна Windows над панеллю вкладок. Якщо вимкнено, заголовком стає панель вкладок із кнопками вікна праворуч; макетам прив’язки (Snap Layouts) на кнопці розгортання потрібен заголовок Windows."
 
 msgid "Keep tool selected"
 msgstr "Залишати інструмент вибраним"
@@ -5780,6 +6131,9 @@ msgstr "Більший текст"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr "Більші мініатюри"
+
 msgid "Larger thumbnails"
 msgstr "Збільшити мініатюри"
 
@@ -5843,6 +6197,9 @@ msgstr "Текст ліворуч у верхньому колонтитулі"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr "Ліве поле"
+
 msgid "Left out: {names}"
 msgstr "Пропущено: {names}"
 
@@ -5858,8 +6215,11 @@ msgstr "Застаріле кодування тексту"
 msgid "less than a minute left"
 msgstr "лишилося менше хвилини"
 
+msgid "Let AI agents use this window"
+msgstr "Дозволити агентам ШІ користуватися цим вікном"
+
 msgid "Level {n}"
-msgstr ""
+msgstr "Рівень {n}"
 
 msgid "LI must be a child of L"
 msgstr "LI має бути дочірнім елементом L"
@@ -5874,10 +6234,13 @@ msgid "Light theme"
 msgstr "Світла тема"
 
 msgid "Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border"
-msgstr ""
+msgstr "Освітлює тіні вздовж країв скану, як-от згин книги чи темну смугу від копіювального апарата"
 
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Як у macOS (щільніші штрихи, субпіксельне розміщення)"
+
+msgid "Limit characters:"
+msgstr "Обмежити кількість символів:"
 
 msgid "Limit of"
 msgstr "Обмеження:"
@@ -5891,11 +6254,20 @@ msgstr "Колір лінії"
 msgid "Line ending"
 msgstr "Закінчення лінії"
 
+msgid "Line ending {n}"
+msgstr "Закінчення лінії {n}"
+
 msgid "Line opacity"
 msgstr "Непрозорість лінії"
 
+msgid "Line Style"
+msgstr "Стиль лінії"
+
 msgid "Line Style:"
 msgstr "Стиль лінії:"
+
+msgid "Line Thickness"
+msgstr "Товщина лінії"
 
 msgid "Line thickness"
 msgstr "Товщина лінії"
@@ -5926,6 +6298,9 @@ msgstr "Вигляд посилання"
 
 msgid "Link Properties"
 msgstr "Властивості посилання"
+
+msgid "Link Type"
+msgstr "Тип посилання"
 
 msgid "Link Type:"
 msgstr "Тип посилання:"
@@ -6002,6 +6377,9 @@ msgstr "Місце: "
 msgid "Lock and save"
 msgstr "Закріпити й зберегти"
 
+msgid "Lock aspect ratio"
+msgstr "Зберігати пропорції"
+
 msgid "Lock comment"
 msgstr "Заблокувати коментар"
 
@@ -6030,7 +6408,7 @@ msgid "Longitude"
 msgstr ""
 
 msgid "Look"
-msgstr ""
+msgstr "Вигляд"
 
 msgid "Look at the scanner for a message or an open door or cover, fix what it shows, then choose Continue."
 msgstr "Перевірте, чи сканер показує повідомлення та чи не відчинені дверцята або кришка, і усуньте причину, потім виберіть «Продовжити сканування»."
@@ -6084,7 +6462,7 @@ msgid "Make default paper size"
 msgstr "Зробити стандартним форматом паперу"
 
 msgid "Make PdfCraft your default PDF app?"
-msgstr "Зробити PdfCraft типовою програмою для PDF?"
+msgstr "Зробити PdfCraft типовим застосунком для PDF?"
 
 msgid "Make Properties Default"
 msgstr "Зробити властивості типовими"
@@ -6171,6 +6549,9 @@ msgstr "Позначити діапазон сторінок"
 msgid "Mark pages for redaction"
 msgstr "Позначити сторінки для вилучення вмісту"
 
+msgid "Mark the selected text instead"
+msgstr "Натомість позначити виділений текст"
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Позначити цю сторінку як перевірену (Ctrl+T)"
 
@@ -6179,6 +6560,9 @@ msgstr "Установити позначку"
 
 msgid "Marked"
 msgstr "Позначено"
+
+msgid "Marked content"
+msgstr "Позначений вміст"
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6203,6 +6587,9 @@ msgstr "Масштабувати виділену область"
 
 msgid "Mask:"
 msgstr "Маска:"
+
+msgid "Match each page's orientation"
+msgstr "Підлаштувати під орієнтацію кожної сторінки"
 
 msgid "Match field sizes"
 msgstr "Задати однакові розміри полів"
@@ -6264,6 +6651,9 @@ msgstr "Прив’язування вимірювань"
 
 msgid "Measuring tool"
 msgstr "Інструмент вимірювання"
+
+msgid "Measuring…"
+msgstr "Вимірювання…"
 
 msgid "MEDIUM (70-89%)"
 msgstr "СЕРЕДНЯ (70-89%)"
@@ -6338,6 +6728,9 @@ msgstr "Модель:"
 msgid "Modern print"
 msgstr "Сучасний друкований текст"
 
+msgid "Modes"
+msgstr "Режими"
+
 msgid "Modify page"
 msgstr "Змінити сторінку"
 
@@ -6352,6 +6745,9 @@ msgstr "Додаткові параметри"
 
 msgid "More options:"
 msgstr "Додаткові параметри:"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr "Підходящих масштабів може бути більше, ніж у списку: список обмежений, а в документі з дуже великою кількістю масштабів пошук зупиняється раніше."
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6452,6 +6848,9 @@ msgstr "Перемістити тег пізніше"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr "Перемістити до іншої групи"
+
 msgid "Move to group"
 msgstr "Перемістити до групи"
 
@@ -6497,8 +6896,11 @@ msgstr "Кілька слів або фраз"
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Множить тло на сторінку: білі ділянки показують тло, а текст лишається темним."
 
+msgid "My stamps"
+msgstr "Мої штампи"
+
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
-msgstr "N або {row} — номер рядка, {col} — номер стовпця, {seq} — номер клітинки. Якщо їх немає, номер рядка додається в кінці."
+msgstr "N або {row} — номер рядка, {col} — номер стовпця, {seq} — номер комірки. Якщо їх немає, номер рядка додається в кінці."
 
 msgid "Name a text watermark to save it"
 msgstr "Назвіть текстовий водяний знак, щоб зберегти його"
@@ -6525,7 +6927,7 @@ msgid "Navigation links are not repetitive"
 msgstr "Навігаційні посилання не повторюються"
 
 msgid "Navigation rail side"
-msgstr ""
+msgstr "Бік бічної смуги навігації"
 
 msgid "Navigation tab"
 msgstr "Вкладка навігації"
@@ -6543,7 +6945,7 @@ msgid "Needs {disk} GB of disk"
 msgstr "Потрібно {disk} ГБ на диску"
 
 msgid "Needs {ram} GB of RAM"
-msgstr "Потрібно {ram} ГБ пам'яті"
+msgstr "Потрібно {ram} ГБ пам’яті"
 
 msgid "Negative number style:"
 msgstr "Стиль від’ємних чисел:"
@@ -6582,7 +6984,7 @@ msgid "New bookmarks from structure"
 msgstr "Нові закладки зі структури"
 
 msgid "New bookmarks from text styles"
-msgstr ""
+msgstr "Нові закладки зі стилів тексту"
 
 msgid "New bookmarks from text styles…"
 msgstr ""
@@ -6593,11 +6995,20 @@ msgstr "Нові поля цього типу матимуть такий виг
 msgid "New file only"
 msgstr "Лише новий файл"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr "Новий файл, сторінка {p}: збіг {pct}%"
+
 msgid "New file:"
 msgstr "Новий файл:"
 
 msgid "New file: {name}"
 msgstr "Новий файл: {name}"
+
+msgid "New group"
+msgstr "Нова група"
+
+msgid "New tab in group"
+msgstr "Нова вкладка в групі"
 
 msgid "New tag"
 msgstr "Новий тег"
@@ -6731,6 +7142,9 @@ msgstr "Сторінки не посилаються на жоден шрифт.
 msgid "No form fields were detected"
 msgstr "Полів форми не виявлено"
 
+msgid "No free file name for {name}"
+msgstr "Немає вільної назви файлу для {name}"
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6767,6 +7181,9 @@ msgstr "Збігів немає"
 msgid "No matches to replace"
 msgstr "Немає збігів для заміни"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr "Серед порівняних масштабів відповідного не знайдено; у документі забагато масштабів, щоб порівняти їх усі."
+
 msgid "No matching tools"
 msgstr "Відповідних інструментів немає"
 
@@ -6776,17 +7193,29 @@ msgstr "У цю копію не вбудовано відомостей про �
 msgid "No model installed yet — see the Models tab."
 msgstr "Ще не встановлено жодної моделі — див. вкладку «Моделі»."
 
+msgid "No next view"
+msgstr "Немає наступного вигляду"
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Шрифтів із відкритою ліцензією не знайдено. Завантажте файл шрифту."
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Жоден порядок не виправить цикл. Змініть одну з формул."
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr "Жоден інший масштаб у документі не читається так само, як змінений."
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr "Жоден інший масштаб не читається так, як {scale}, тому його сторінки в будь-якому разі отримують власний масштаб."
+
 msgid "no output folder was chosen"
 msgstr "не вибрано теку для виводу"
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr ""
+
+msgid "No page matches what you typed"
+msgstr "Жодна сторінка не відповідає введеному"
 
 msgid "No pages match those choices"
 msgstr "Жодна сторінка не відповідає вибраним параметрам"
@@ -6824,6 +7253,9 @@ msgstr "Плагіни не встановлено. Плагін — це оди
 msgid "No preview"
 msgstr "Немає попереднього перегляду"
 
+msgid "No previous view"
+msgstr "Немає попереднього вигляду"
+
 msgid "No printers match."
 msgstr ""
 
@@ -6858,7 +7290,7 @@ msgid "No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or pu
 msgstr ""
 
 msgid "No scanned pages were cleaned up."
-msgstr ""
+msgstr "Жодної відсканованої сторінки не очищено."
 
 msgid "No scanner found"
 msgstr "Сканер не знайдено"
@@ -6901,6 +7333,9 @@ msgstr "Немає варіантів"
 
 msgid "no summary"
 msgstr ""
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr "У перших {n} тегах позначених фігур не знайдено. У документі більше тегів, ніж читає PdfCraft, тому дальші фігури не показано."
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr "Жодного інструмента не показано. Виберіть їх у Налаштуваннях."
@@ -7056,6 +7491,9 @@ msgstr "Немає дій для скасування"
 msgid "nothing to undo"
 msgstr "немає дій для скасування"
 
+msgid "Nothing was numbered: {reason}"
+msgstr "Нічого не пронумеровано: {reason}"
+
 msgid "November"
 msgstr "Листопад"
 
@@ -7078,11 +7516,17 @@ msgstr "Пронумерувати сторінки"
 msgid "Number pages…"
 msgstr "Пронумерувати сторінки…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr "Записано пронумеровані копії; оригінальні файли не змінено."
+
 msgid "Numbered list"
 msgstr "Нумерований список"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR завершено — на цій сторінці текст не розпізнано."
+
+msgid "OCR options"
+msgstr "Параметри розпізнавання"
 
 msgid "OCR results rejected."
 msgstr "Результати OCR відхилено."
@@ -7183,6 +7627,9 @@ msgstr "Один файл {f} на сторінку з назвою докуме
 msgid "One-time code (OTP)"
 msgstr "Одноразовий код (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr "На сервер надсилається лише відбиток документа, але ніколи сам документ."
+
 msgid "Only allow this if you trust the source document."
 msgstr "Дозволяйте це лише тоді, коли довіряєте вихідному документу."
 
@@ -7213,6 +7660,9 @@ msgstr "Надсилайте лише якщо довіряєте докумен
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "Надсилайте дані, лише якщо довіряєте документу й адресі призначення. Значення форми залишать цей комп’ютер."
 
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr "У сітку можна копіювати лише текстові поля й прапорці з одним значенням експорту"
+
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Лише власник документа може змінювати захист (відкрийте з паролем дозволів)"
 
@@ -7226,7 +7676,7 @@ msgid "Only the recipients can open the document, each with the private key of t
 msgstr "Відкрити документ можуть лише одержувачі — кожен за допомогою закритого ключа власного сертифіката."
 
 msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
-msgstr ""
+msgstr "Відкриваються лише вебадреси (http, https) та адреси електронної пошти, і PdfCraft спершу питає, як і для інших посилань."
 
 msgid "Open a document first"
 msgstr "Спочатку відкрийте документ"
@@ -7259,7 +7709,7 @@ msgid "Open comment pop-up"
 msgstr "Відкрити спливаюче вікно коментаря"
 
 msgid "Open default app settings"
-msgstr "Відкрити параметри типових програм"
+msgstr "Відкрити параметри типових застосунків"
 
 msgid "Open email app"
 msgstr "Відкрити поштовий застосунок"
@@ -7331,13 +7781,13 @@ msgid "Open Units and guides"
 msgstr ""
 
 msgid "Open web and email addresses written in the page text"
-msgstr ""
+msgstr "Відкривати вебадреси й адреси електронної пошти, написані в тексті сторінки"
 
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Відкрито з конверта підпису CAdES — лише для читання."
 
 msgid "Opened from a detached CAdES signature — read-only."
-msgstr "Відкрито з від'єднаного підпису CAdES — лише для читання."
+msgstr "Відкрито з від’єднаного підпису CAdES — лише для читання."
 
 msgid "Opened with"
 msgstr "Відкрито за допомогою"
@@ -7363,6 +7813,9 @@ msgstr "Відкриває налаштування драйвера принт�
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr "Операція:"
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Оптична роздільність {x} × {y} dpi."
 
@@ -7387,6 +7840,9 @@ msgstr "Оптимізувати відскановані документи"
 msgid "Optimize scanned documents…"
 msgstr "Оптимізувати відскановані документи…"
 
+msgid "Optimizing"
+msgstr "Оптимізація"
+
 msgid "Optimizing… cleaning up"
 msgstr "Оптимізація… очищення"
 
@@ -7400,10 +7856,10 @@ msgid "Optimizing… merging image fragments"
 msgstr "Оптимізація… об’єднання фрагментів зображень"
 
 msgid "Optimizing… reading page {d} of {t}"
-msgstr ""
+msgstr "Оптимізація… читання сторінки {d} із {t}"
 
 msgid "Optimizing… reading the pages"
-msgstr ""
+msgstr "Оптимізація… читання сторінок"
 
 msgid "Optimizing… removing user data"
 msgstr "Оптимізація… видалення даних користувача"
@@ -7449,6 +7905,9 @@ msgstr "Оригінал (без втрат)"
 
 msgid "Original: replace pages"
 msgstr "Оригінал: замінити сторінки"
+
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr "Оригінал: {n} стор. Заміна: сторінки з {a} по {b} із {m}."
 
 msgid "other changes"
 msgstr ""
@@ -7507,6 +7966,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "Попередній перегляд виводу"
 
+msgid "Overlay text source"
+msgstr "Джерело тексту накладання"
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Пароля власника (обмеження не застосовуються)"
 
@@ -7515,6 +7977,9 @@ msgstr "Пакет: {name}"
 
 msgid "PAGE"
 msgstr "СТОРІНКА"
+
+msgid "Page actions"
+msgstr "Дії зі сторінками"
 
 msgid "Page background"
 msgstr "Фон сторінки"
@@ -7526,6 +7991,9 @@ msgid "Page background: {mode} (click to cycle, right-click for tint settings)"
 msgstr ""
 
 msgid "Page Content"
+msgstr "Вміст сторінки"
+
+msgid "Page content"
 msgstr "Вміст сторінки"
 
 msgid "page content"
@@ -7552,14 +8020,29 @@ msgstr "Позначки сторінок"
 msgid "Page layout"
 msgstr "Макет сторінок"
 
+msgid "Page length"
+msgstr "Довжина сторінки"
+
 msgid "Page maximum: {n}%"
 msgstr "Максимум на сторінці: {n}%"
 
 msgid "Page navigation"
 msgstr "Навігація сторінками"
 
+msgid "Page navigation controls"
+msgstr "Елементи навігації сторінками"
+
+msgid "Page navigation controls moved to the rail"
+msgstr "Елементи навігації сторінками переміщено на бічну смугу"
+
+msgid "Page navigation controls moved to the top bar"
+msgstr "Елементи навігації сторінками переміщено на верхню панель"
+
 msgid "Page number"
 msgstr "Номер сторінки"
+
+msgid "Page number format"
+msgstr "Формат номера сторінки"
 
 msgid "Page Only"
 msgstr "Лише сторінка"
@@ -7574,7 +8057,7 @@ msgid "Page order:"
 msgstr "Порядок сторінок:"
 
 msgid "Page Properties"
-msgstr ""
+msgstr "Властивості сторінки"
 
 msgid "Page properties"
 msgstr "Властивості сторінки"
@@ -7589,10 +8072,13 @@ msgid "Page Range Options"
 msgstr "Параметри діапазону сторінок"
 
 msgid "Page setup dialog is not available on this system."
-msgstr ""
+msgstr "У цій системі діалог параметрів сторінки недоступний."
 
 msgid "Page Setup…"
-msgstr ""
+msgstr "Параметри сторінки…"
+
+msgid "Page similarity"
+msgstr "Схожість сторінок"
 
 msgid "Page size"
 msgstr "Розмір сторінки"
@@ -7630,6 +8116,9 @@ msgstr ""
 msgid "Page {label}"
 msgstr "Сторінка {label}"
 
+msgid "page {list}"
+msgstr "сторінка {list}"
+
 msgid "Page {n}"
 msgstr ""
 
@@ -7642,6 +8131,9 @@ msgstr ""
 msgid "Page {old} → Page {new}"
 msgstr "Сторінка {old} → сторінка {new}"
 
+msgid "Page {pages}"
+msgstr "Сторінка {pages}"
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Сторінка змінена після додавання тла, тому її власна біла заливка залишається вимкненою: {pages}. На білому папері вона виглядає так само."
 
@@ -7650,6 +8142,15 @@ msgstr "Сторінка з власною білою заливкою, яка �
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Сторінка {page} містить більше вмісту, ніж PdfCraft може прочитати: частину не намальовано, а знайти чи скопіювати можна лише частину її тексту."
+
+msgid "Page {page}: {reading} {label}"
+msgstr "Сторінка {page}: {reading} {label}"
+
+msgid "Page {page}: {reason}"
+msgstr "Сторінка {page}: {reason}"
+
+msgid "Page {page}: {what}."
+msgstr "Сторінка {page}: {what}."
 
 msgid "Page {p}"
 msgstr "Сторінка {p}"
@@ -7738,6 +8239,9 @@ msgstr "Сторінки зі шрифтами Type 3 друкуються як 
 msgid "Pages to Print"
 msgstr "Сторінки для друку"
 
+msgid "Pages to read"
+msgstr "Сторінки для читання"
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Сторінки, текст яких не вдалося прочитати: {n}. Збіги на них не показано."
 
@@ -7749,6 +8253,12 @@ msgstr "Сторінки з текстом, що відображається, �
 
 msgid "Pages without a TrimBox"
 msgstr ""
+
+msgid "pages {list}"
+msgstr "сторінки {list}"
+
+msgid "Pages {pages}"
+msgstr "Сторінки {pages}"
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
 msgstr "Сторінки змінені після додавання тла, тому їхні власні білі заливки залишаються вимкненими: {pages}. На білому папері вони виглядають так само."
@@ -7772,7 +8282,7 @@ msgid "Panel move was not applied: {error}"
 msgstr ""
 
 msgid "Panning or auto-scrolling with the middle (wheel) button moves the page the other way."
-msgstr ""
+msgstr "Панорамування чи автопрокручування середньою кнопкою (колесом) рухає сторінку в протилежний бік."
 
 msgid "Paper & Ink"
 msgstr "Папір і чорнило"
@@ -7788,6 +8298,9 @@ msgstr "Інтервал між абзацами"
 
 msgid "Part of"
 msgstr "Частина"
+
+msgid "part of the content isn't drawn"
+msgstr "частину вмісту не показано"
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Частину цієї сторінки не показано: її вміст перевищує максимум, який PdfCraft малює для однієї сторінки."
@@ -7885,11 +8398,17 @@ msgstr "PDF, зображення й текст"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, зображення, текст і документи Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr "PDF/A і PDF/UA"
+
 msgid "PDF/A and standards advice"
 msgstr "Поради щодо PDF/A і стандартів"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr ""
+
+msgid "PDF/A problems"
+msgstr "Проблеми PDF/A"
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -7934,10 +8453,10 @@ msgid "PdfCraft {v} is available."
 msgstr "Доступна версія PdfCraft {v}."
 
 msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
-msgstr ""
+msgstr "Перевірки PdfCraft не знайшли проблем для {level}. Це не результат валідатора."
 
 msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
-msgstr ""
+msgstr "Перевірки PdfCraft тепер не знаходять проблем для {level}. Це не результат валідатора. Збережіть, щоб зберегти зміни."
 
 msgid "PdfCraft's own"
 msgstr "PdfCraft"
@@ -7968,6 +8487,15 @@ msgstr "Виберіть інструмент на панелі швидкого
 
 msgid "Pick page position"
 msgstr ""
+
+msgid "Picked picture"
+msgstr "Вибране зображення"
+
+msgid "Picture"
+msgstr "Зображення"
+
+msgid "Pictures"
+msgstr "Зображення"
 
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Сторінки, закриті зображеннями (скани?): {pages}; тло там не буде видно."
@@ -8001,6 +8529,9 @@ msgstr "Закріпити інструмент…"
 
 msgid "Pin folder to Home…"
 msgstr "Закріпити теку на головній…"
+
+msgid "Pin tab"
+msgstr "Закріпити вкладку"
 
 msgid "Pin to Home"
 msgstr "Закріпити на Головній"
@@ -8212,6 +8743,9 @@ msgstr "Друк області…"
 msgid "Print as image"
 msgstr "Друкувати як зображення"
 
+msgid "Print colours as black"
+msgstr "Друкувати кольори чорним"
+
 msgid "Print in grayscale"
 msgstr "Друкувати у відтінках сірого"
 
@@ -8274,6 +8808,9 @@ msgstr "Умови друку:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr "Друкує сторінки як суто чорно-білі зображення: усе, що не біле, стає суцільно чорним, без сірих відтінків."
 
 msgid "Privacy"
 msgstr "Приватність"
@@ -8376,7 +8913,7 @@ msgid "Radius / diameter"
 msgstr ""
 
 msgid "RAM {gb} GB"
-msgstr "Пам'ять {gb} ГБ"
+msgstr "Пам’ять {gb} ГБ"
 
 msgid "Rating"
 msgstr "Оцінка"
@@ -8394,10 +8931,10 @@ msgid "Re-OCR this region"
 msgstr "Повторити OCR для цієї області"
 
 msgid "Re-reading the page…"
-msgstr ""
+msgstr "Повторне читання сторінки…"
 
 msgid "Re-reading the region…"
-msgstr ""
+msgstr "Повторне читання ділянки…"
 
 msgid "Re-type Password"
 msgstr "Повторіть пароль"
@@ -8457,7 +8994,7 @@ msgid "Reading preferences…"
 msgstr "Параметри читання…"
 
 msgid "Reading the drawing for snapping…"
-msgstr ""
+msgstr "Читання креслення для прилипання…"
 
 msgid "Reading the printer's settings…"
 msgstr "Читання налаштувань принтера…"
@@ -8479,6 +9016,9 @@ msgstr "Читає {name}, яке обчислюється пізніше, то�
 
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Читає {name}, якого немає у формі, тому не отримує звідти значення."
+
+msgid "Real distance"
+msgstr "Реальна відстань"
 
 msgid "Real length"
 msgstr ""
@@ -8546,6 +9086,9 @@ msgstr "Розпізнано слів ({w}) в 1 файлі"
 msgid "Recognized {w} words in {n} files"
 msgstr "Розпізнано слів ({w}) у файлах ({n})"
 
+msgid "Recognizing text"
+msgstr "Розпізнавання тексту"
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Розпізнавання тексту… файл {d} із {t}"
 
@@ -8581,6 +9124,9 @@ msgstr "Вилучити вміст сторінок…"
 
 msgid "Redact text and images"
 msgstr "Вилучити текст і зображення"
+
+msgid "Redacted area"
+msgstr "Вилучена ділянка"
 
 msgid "Redacted area fill colour:"
 msgstr "Колір заливки вилученої області:"
@@ -8723,6 +9269,9 @@ msgstr "Прибрати обрізання"
 msgid "Remove crop"
 msgstr "Прибрати обрізання"
 
+msgid "Remove from group"
+msgstr "Вилучити з групи"
+
 msgid "Remove from hotbar"
 msgstr ""
 
@@ -8766,7 +9315,7 @@ msgid "Remove saved {what}"
 msgstr "Видалити збережене: {what}"
 
 msgid "Remove scan speckle"
-msgstr ""
+msgstr "Прибрати цятки зі скану"
 
 msgid "Remove security"
 msgstr "Зняти захист"
@@ -8856,7 +9405,7 @@ msgid "Removed {n} links"
 msgstr "Вилучено посилань: {n}"
 
 msgid "Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take."
-msgstr ""
+msgstr "Прибирає окремі темні цятки, як-от пил і шум сканера. Єдиний фільтр для чорно-білих сканів."
 
 msgid "Removing the background puts the page's own backdrop back."
 msgstr "Вилучення тла повертає власну білу заливку сторінки."
@@ -8924,6 +9473,9 @@ msgstr "Замінити зображення"
 msgid "Replace Image…"
 msgstr "Замінити зображення…"
 
+msgid "Replace it"
+msgstr "Замінити його"
+
 msgid "Replace page"
 msgstr "Замінити сторінку"
 
@@ -8971,6 +9523,9 @@ msgstr "Заміна: сторінки з {name}"
 msgid "Replaces the existing one on those pages."
 msgstr "Замінює наявний елемент на цих сторінках."
 
+msgid "Replaces this header and footer, and no other."
+msgstr "Замінює лише цей колонтитул, інші не чіпає."
+
 msgid "Replace…"
 msgstr "Замінити…"
 
@@ -9002,7 +9557,7 @@ msgid "Reset a form"
 msgstr "Скинути форму"
 
 msgid "Reset all shortcuts"
-msgstr "Скинути всі сполучення клавіш"
+msgstr "Скинути всі комбінації клавіш"
 
 msgid "Reset caption"
 msgstr ""
@@ -9142,6 +9697,9 @@ msgstr "Текст праворуч у нижньому колонтитулі"
 msgid "Right Header Text"
 msgstr "Текст праворуч у верхньому колонтитулі"
 
+msgid "Right margin"
+msgstr "Праве поле"
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9238,6 +9796,9 @@ msgstr ""
 msgid "Rotate view counterclockwise"
 msgstr "Повернути вигляд проти годинникової стрілки"
 
+msgid "Rotation presets"
+msgstr "Типові кути повороту"
+
 msgid "Rounded"
 msgstr ""
 
@@ -9261,6 +9822,9 @@ msgstr ""
 
 msgid "Rulers, guides and grid"
 msgstr ""
+
+msgid "Rules"
+msgstr "Правила"
 
 msgid "Run"
 msgstr "Виконати"
@@ -9395,8 +9959,14 @@ msgstr "Зберегти вкладення…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Зберегти зміни у «{name}» перед закриттям?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr "Зберегти зміни в «{name}» перед виходом?"
+
 msgid "Save changes?"
 msgstr ""
+
+msgid "Save copies"
+msgstr "Зберегти копії"
 
 msgid "Save email draft…"
 msgstr "Зберегти чернетку листа…"
@@ -9414,6 +9984,9 @@ msgid "Save image"
 msgstr "Зберегти зображення"
 
 msgid "Save Image As…"
+msgstr "Зберегти зображення як…"
+
+msgid "Save image as…"
 msgstr "Зберегти зображення як…"
 
 msgid "Save initials first"
@@ -9450,7 +10023,7 @@ msgid "Save the document afterwards; saving rewrites the whole file so nothing r
 msgstr "Після цього збережіть документ; збереження перезаписує весь файл, щоб у ньому не залишилося видалених даних."
 
 msgid "Save the result under a new name: saving rewrites the whole file so no trace of the removed content stays in it, and the original file stays as it is."
-msgstr "Збережіть результат під новим ім'ям: збереження перезаписує весь файл, тож жодного сліду вилученого вмісту в ньому не залишається, а початковий файл залишається недоторканним."
+msgstr "Збережіть результат під новим ім’ям: збереження перезаписує весь файл, тож жодного сліду вилученого вмісту в ньому не залишається, а початковий файл залишається недоторканним."
 
 msgid "Save the spreadsheet"
 msgstr "Зберегти електронну таблицю"
@@ -9476,8 +10049,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Вимірювання збережено."
 
+msgid "Saved measurements: {n}"
+msgstr "Збережено вимірювань: {n}"
+
 msgid "Saved Settings"
 msgstr "Збережені налаштування"
+
+msgid "Saved signatures"
+msgstr "Збережені підписи"
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "Готовий до друку PDF збережено в {path}"
@@ -9530,8 +10109,14 @@ msgstr ""
 msgid "Scale object"
 msgstr "Масштабувати об’єкт"
 
+msgid "Scale Pages"
+msgstr "Масштабувати сторінки"
+
 msgid "Scale relative to target page"
 msgstr "Масштаб відносно цільової сторінки"
+
+msgid "Scaled pages use"
+msgstr "Масштабовані сторінки використовують"
 
 msgid "Scan"
 msgstr "Сканувати"
@@ -9626,6 +10211,9 @@ msgstr "Сканування зупинено"
 msgid "Scanning…"
 msgstr "Сканування…"
 
+msgid "Scores by page"
+msgstr "Оцінки за сторінками"
+
 msgid "Screen / email"
 msgstr "Екран / пошта"
 
@@ -9692,6 +10280,9 @@ msgstr "Пошук коментарів"
 msgid "Search complete."
 msgstr "Пошук завершено."
 
+msgid "Search for"
+msgstr "Шукати"
+
 msgid "Search panel"
 msgstr "Панель пошуку"
 
@@ -9699,7 +10290,7 @@ msgid "Search printers"
 msgstr ""
 
 msgid "Search results"
-msgstr ""
+msgstr "Результати пошуку"
 
 msgid "Search settings…"
 msgstr ""
@@ -9761,6 +10352,9 @@ msgstr "Захист буде знято під час збереження"
 msgid "Select (V)"
 msgstr "Виділення (V)"
 
+msgid "Select a comment to copy"
+msgstr "Виберіть коментар, щоб скопіювати"
+
 msgid "Select a file first"
 msgstr "Спочатку виберіть файл"
 
@@ -9791,6 +10385,9 @@ msgstr ""
 msgid "Select all pages (Organize)"
 msgstr "Вибрати всі сторінки (Упорядкування)"
 
+msgid "Select an image to see its properties."
+msgstr "Виберіть зображення, щоб побачити його властивості."
+
 msgid "Select at least one other page."
 msgstr "Виберіть принаймні одну іншу сторінку."
 
@@ -9809,6 +10406,9 @@ msgstr "Виберіть категорію формату:"
 msgid "Select Icon"
 msgstr "Вибрати піктограму"
 
+msgid "Select one field to copy it into a grid"
+msgstr "Виберіть одне поле, щоб скопіювати його в сітку"
+
 msgid "Select page {label}"
 msgstr "Вибрати сторінку {label}"
 
@@ -9818,11 +10418,17 @@ msgstr "Вибрати сторінки"
 msgid "Select text on one page to use this action"
 msgstr "Щоб виконати цю дію, виділіть текст на одній сторінці"
 
+msgid "Select text, a picture or a comment to copy"
+msgstr "Виберіть текст, зображення або коментар, щоб скопіювати"
+
 msgid "Select text, a text box or an image first"
 msgstr "Спочатку виділіть текст, текстове поле або зображення"
 
 msgid "Select the items to remove from this document."
 msgstr "Виберіть елементи для видалення з цього документа."
+
+msgid "Select the text it should mark first"
+msgstr "Спершу виділіть текст, який потрібно позначити"
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Виділити {n} сторінок зі збігами для видобування, друку чи видалення"
@@ -9848,6 +10454,15 @@ msgstr "Вибрана область (сторінка {page}, {size})"
 msgid "Selected image files: {count}"
 msgstr "Вибрано файлів зображень: {count}"
 
+msgid "Selected link"
+msgstr "Вибране посилання"
+
+msgid "Selected object"
+msgstr "Вибраний об’єкт"
+
+msgid "Selected objects"
+msgstr "Вибрані об’єкти"
+
 msgid "Selected points: {n}"
 msgstr ""
 
@@ -9858,7 +10473,7 @@ msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Вибір результату застосовує цей запит до пошуку в цільовому документі."
 
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
-msgstr ""
+msgstr "Вибирає розмір і орієнтацію паперу з драйвера принтера. Для лотка, якості друку й інших типових параметрів драйвера скористайтеся пунктом Властивості…"
 
 msgid "Self-signed"
 msgstr "Самопідписаний"
@@ -10066,6 +10681,9 @@ msgstr "Градієнтні заливки"
 msgid "Shared Field Properties"
 msgstr "Спільні властивості полів"
 
+msgid "Shared Measuring Scale"
+msgstr "Спільний масштаб вимірювання"
+
 msgid "Sheet {s} of {n}"
 msgstr "Аркуш {s} із {n}"
 
@@ -10100,8 +10718,11 @@ msgstr "Клацніть із Shift, щоб вибрати кілька об’�
 msgid "ships in milestone {m}"
 msgstr "з’явиться на етапі {m}"
 
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr "Показувати простий рядок заголовка з кнопками вікна замість смуги вкладок."
+
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
-msgstr "Показувати простий заголовок вікна з кнопками замість панелі вкладок. GNOME не малює заголовки для програм, тому цей заголовок не відповідає його темі."
+msgstr "Показувати простий заголовок вікна з кнопками замість панелі вкладок. GNOME не малює заголовки для застосунків, тому цей заголовок не відповідає його темі."
 
 msgid "Show a field"
 msgstr "Показати поле"
@@ -10188,7 +10809,7 @@ msgid "Show Report"
 msgstr "Показати звіт"
 
 msgid "Show tab numbers"
-msgstr ""
+msgstr "Показувати номери вкладок"
 
 msgid "Show template {name}"
 msgstr "Показати шаблон {name}"
@@ -10303,6 +10924,12 @@ msgstr "Підпис закріплено на сторінці."
 
 msgid "Signature panel"
 msgstr "Панель підписів"
+
+msgid "Signature photo"
+msgstr "Фотографія підпису"
+
+msgid "Signature preview"
+msgstr "Попередній перегляд підпису"
 
 msgid "Signature valid"
 msgstr "Підпис дійсний"
@@ -10422,7 +11049,7 @@ msgid "Single word or phrase"
 msgstr "Окреме слово або фраза"
 
 msgid "Skip"
-msgstr ""
+msgstr "Пропустити"
 
 msgid "Skip files that already have text"
 msgstr "Пропускати файли, що вже містять текст"
@@ -10432,6 +11059,9 @@ msgstr "Пропускати сторінки, що вже містять тек
 
 msgid "Skip Rule"
 msgstr "Пропустити правило"
+
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr "Пропускати текст у нижній частині кожної сторінки під час виділення й копіювання. Значення 0 охоплює всю сторінку."
 
 msgid "Skipped"
 msgstr "Пропущено"
@@ -10454,6 +11084,9 @@ msgstr "Менші сторінки"
 
 msgid "Smaller text"
 msgstr "Менший текст"
+
+msgid "Smaller Thumbnails"
+msgstr "Менші мініатюри"
 
 msgid "Smaller thumbnails"
 msgstr "Зменшити мініатюри"
@@ -10484,6 +11117,9 @@ msgstr "Прилипати до точок і ліній (Alt вимикає)"
 
 msgid "Snapping"
 msgstr "Прив’язування"
+
+msgid "Snapshot area"
+msgstr "Ділянка знімка"
 
 msgid "Social Security Number"
 msgstr "Номер соціального страхування"
@@ -10555,6 +11191,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "охоплює два абзаци"
 
+msgid "Special:"
+msgstr "Спеціальний:"
+
 msgid "Speed:"
 msgstr "Швидкість:"
 
@@ -10573,6 +11212,9 @@ msgstr "Позначки правопису не змінюють докумен
 msgid "Spelling suggestions"
 msgstr "Варіанти виправлення"
 
+msgid "Split by"
+msgstr "Розділити за"
+
 msgid "Split document"
 msgstr "Розділити документ"
 
@@ -10587,6 +11229,9 @@ msgstr "Розділити на файли…"
 
 msgid "Split right"
 msgstr "Розділити праворуч"
+
+msgid "Split view documents"
+msgstr "Документи розділеного вигляду"
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10662,8 +11307,14 @@ msgstr "Почати"
 msgid "Start Checking"
 msgstr "Почати перевірку"
 
+msgid "Start number"
+msgstr "Початковий номер"
+
 msgid "Start page number"
 msgstr "Початковий номер сторінки"
+
+msgid "Step to add"
+msgstr "Крок, який потрібно додати"
 
 msgid "Steps"
 msgstr "Кроки"
@@ -10705,7 +11356,7 @@ msgid "Straighten a page that is curved, folded or photographed at an angle, so 
 msgstr ""
 
 msgid "Straighten pages scanned sideways or upside down"
-msgstr ""
+msgstr "Вирівняти сторінки, відскановані боком або догори дриґом"
 
 msgid "Straighten scanned page"
 msgstr "Вирівняти відскановану сторінку"
@@ -10714,13 +11365,16 @@ msgid "Straighten skewed scans"
 msgstr "Вирівнювати нахилені скани"
 
 msgid "Straighten skewed text lines"
-msgstr ""
+msgstr "Вирівняти скособочені рядки тексту"
 
 msgid "Straighten the page"
 msgstr "Вирівняти сторінку"
 
 msgid "Straightens skewed text lines before reading"
 msgstr "Вирівнює нахилені рядки тексту перед розпізнаванням"
+
+msgid "Strategy"
+msgstr "Стратегія"
 
 msgid "Strength: {s}"
 msgstr "Надійність: {s}"
@@ -10772,6 +11426,9 @@ msgstr ""
 msgid "Success"
 msgstr ""
 
+msgid "Suffix"
+msgstr "Суфікс"
+
 msgid "Suggest edits"
 msgstr "Запропонувати зміни"
 
@@ -10796,6 +11453,12 @@ msgstr "Створити зведення за допомогою ШІ"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Support"
+msgstr "Підтримка"
+
+msgid "Supported files"
+msgstr "Підтримувані файли"
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10814,6 +11477,12 @@ msgstr "Вимкніть і знову ввімкніть сканер та за
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Вимкніть і знову ввімкніть сканер та зачекайте, доки він буде готовий, потім виберіть «Повторити»."
 
+msgid "Switch to a document tab first"
+msgstr "Спершу перейдіть на вкладку документа"
+
+msgid "Switch to List view to change the pages it takes"
+msgstr "Перейдіть до вигляду «Список», щоб змінити сторінки, які він бере"
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Перейдіть до вигляду списком, щоб змінити, які сторінки взяти."
 
@@ -10829,8 +11498,11 @@ msgstr "Системний шрифт"
 msgid "System print dialog…"
 msgstr "Системний діалог друку…"
 
+msgid "Tab group"
+msgstr "Група вкладок"
+
 msgid "Tab Order"
-msgstr ""
+msgstr "Порядок табуляції"
 
 msgid "Tab order"
 msgstr "Порядок табуляції"
@@ -10859,6 +11531,9 @@ msgstr "Порядок табуляції: переміщуйте поле йо�
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: наступна точка під вказівником"
 
+msgid "Table cells"
+msgstr "Комірки таблиці"
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Комірки таблиці мають належати рядку. Виправте теги таблиці."
 
@@ -10866,7 +11541,7 @@ msgid "Table rows belong directly in a table or its head, body or foot. Fix the 
 msgstr "Рядки таблиці мають належати безпосередньо таблиці або її заголовній, основній чи нижній частині. Виправте теги таблиці."
 
 msgid "Tables become cells; numbers, amounts, percentages and dates become values Excel can compute with, shown as on the page."
-msgstr "Таблиці стають клітинками; числа, суми, відсотки й дати стають значеннями, з якими Excel може рахувати, і виглядають як на сторінці."
+msgstr "Таблиці стають комірками; числа, суми, відсотки й дати стають значеннями, з якими Excel може рахувати, і виглядають як на сторінці."
 
 msgid "Tables must contain the same number of columns in each row and rows in each column"
 msgstr "Таблиці мають містити однакову кількість стовпців у кожному рядку й рядків у кожному стовпці"
@@ -10885,6 +11560,9 @@ msgstr "Позначити вміст тегом {type}"
 
 msgid "Tag form fields"
 msgstr "Позначити поля форми"
+
+msgid "Tag properties"
+msgstr "Властивості тега"
 
 msgid "Tag type"
 msgstr "Тип тегу"
@@ -10923,7 +11601,7 @@ msgid "Task"
 msgstr "Завдання"
 
 msgid "Tesseract"
-msgstr ""
+msgstr "Tesseract"
 
 msgid "Test voice"
 msgstr "Перевірити голос"
@@ -10940,6 +11618,9 @@ msgstr "Текст і додані елементи не можна видали
 msgid "Text box"
 msgstr "Текстове поле коментаря"
 
+msgid "Text box actions"
+msgstr "Дії з текстовим полем"
+
 msgid "Text box width"
 msgstr ""
 
@@ -10950,7 +11631,10 @@ msgid "Text Color:"
 msgstr "Колір тексту:"
 
 msgid "Text direction"
-msgstr "Напрямок тексту"
+msgstr "Напрям тексту"
+
+msgid "Text drawn as a clipping mask"
+msgstr "Текст, намальований як маска обрізання"
 
 msgid "Text editing line"
 msgstr "Рядок редагування тексту"
@@ -11076,6 +11760,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr "Кількість копій, двосторонній друк і колір задає діалогове вікно друку браузера."
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Вбудований рушій (чистий Rust)"
 
@@ -11140,8 +11827,17 @@ msgstr "Скопійовані коментарі більші за цю сто�
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Не вдалося записати копію для вкладення: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr "копія {name} замінила б оригінал"
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
-msgstr ""
+msgstr "Для такої кількості сторінок зсув відсуває сторінки внутрішнього аркуша надто далеко. Зменште зсув."
+
+msgid "The date language can't be used."
+msgstr "Мову дати не можна використати."
+
+msgid "The date pattern can't be used."
+msgstr "Шаблон дати не можна використати."
 
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
@@ -11177,7 +11873,7 @@ msgid "The document changed while you were editing field properties."
 msgstr "Документ змінився, поки ви редагували властивості полів."
 
 msgid "The document changed. Reopen Document Properties to edit the current version."
-msgstr ""
+msgstr "Документ змінився. Відкрийте «Властивості документа» знову, щоб редагувати поточну версію."
 
 msgid "The document couldn't be prepared"
 msgstr "Не вдалося підготувати документ"
@@ -11266,6 +11962,9 @@ msgstr "Документ тепер відповідає {level}; збережі
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Документ відкривається без пароля; цей пароль потрібен для зміни обмежень. Він застосовується під час збереження."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr "Документ відхилив ці властивості. Виправте їх і спробуйте ще раз."
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11293,6 +11992,9 @@ msgstr ""
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr "У шрифті самого документа немає деяких введених літер, тому ці слова набрано шрифтом {font}, і вони можуть виглядати інакше, ніж решта."
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Налаштування захисту документа не дозволяють копіювати текст і зображення"
 
@@ -11305,8 +12007,11 @@ msgstr "Налаштування захисту документа не дозв
 msgid "The document's security settings don't allow this change"
 msgstr "Налаштування захисту документа не дозволяють цю зміну"
 
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr "XMP-метадані документа містили вилучений текст, тому їх видалено."
+
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
-msgstr "Чернетка містить вкладення PDF. Відкрийте її в поштовій програмі з підтримкою чернеток .eml; в Outlook.com створіть лист і самостійно прикріпіть збережені PDF."
+msgstr "Чернетка містить вкладення PDF. Відкрийте її в поштовому застосунку з підтримкою чернеток .eml; в Outlook.com створіть лист і самостійно прикріпіть збережені PDF."
 
 msgid "The driver may accept a turn and leave the picture as it was."
 msgstr "Драйвер може прийняти оберт і все одно лишити зображення як було."
@@ -11347,6 +12052,9 @@ msgstr "Не вдалося змінити властивості полів."
 msgid "The field properties dialog is no longer open."
 msgstr "Вікно властивостей полів більше не відкрите."
 
+msgid "The field table could not be added."
+msgstr "Не вдалося додати таблицю полів."
+
 msgid "The field {name} no longer exists."
 msgstr "Поле {name} більше не існує."
 
@@ -11358,6 +12066,9 @@ msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
 msgstr ""
+
+msgid "the file has no content"
+msgstr "у файлі немає вмісту"
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
 msgstr ""
@@ -11377,11 +12088,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr "у файлі вказано {size}"
+
 msgid "The file trailer has no document ID"
 msgstr ""
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr "на {name} файли разом перевищують {n} МБ"
+
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr ""
+
+msgid "The first page is numbered {label}."
+msgstr "Перша сторінка отримує номер {label}."
 
 msgid "the first row number can be at most {max}"
 msgstr ""
@@ -11512,8 +12232,14 @@ msgstr ""
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr "Токени модуля не містять цифрового посвідчення, яким PdfCraft може підписувати."
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr "Закінчення назви не може містити / \\ : * ? \" < > |"
+
 msgid "the name is not a plain file name"
 msgstr "назва не є простою назвою файлу"
+
+msgid "the new document could not be opened"
+msgstr "не вдалося відкрити новий документ"
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "У новому файлі не залишилося жодного підпису й немає попередньої редакції, яка б його зберігала."
@@ -11521,8 +12247,17 @@ msgstr "У новому файлі не залишилося жодного пі
 msgid "The newest {n} of {total} PDFs"
 msgstr "Найновіші {n} PDF із {total}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr "Кількість цифр має бути від 1 до 12."
+
+msgid "the numbers run out at {name}"
+msgstr "номери закінчуються на {name}"
+
 msgid "The objects are already aligned."
 msgstr "Об’єкти вже вирівняні."
+
+msgid "The opacity of this image can't be read."
+msgstr "Не вдалося прочитати непрозорість цього зображення."
 
 msgid "The operation failed."
 msgstr "Операція завершилася невдало."
@@ -11563,6 +12298,9 @@ msgstr ""
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
+msgid "The page can't be previewed"
+msgstr "Сторінку не можна переглянути"
+
 msgid "The page could not be separated: {error}"
 msgstr "Не вдалося виконати кольороподіл сторінки: {error}"
 
@@ -11598,6 +12336,12 @@ msgstr "Слова сторінки видалено (скасування на 
 
 msgid "The pages already scanned were kept in the document."
 msgstr "Уже відскановані сторінки збережено в документі."
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr "Сторінки масштабовано по-різному, тому жоден масштаб не підходить для всіх."
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr "Сторінки, що використовують {scale}, масштабовано по-різному, тому жоден масштаб не підходить для всіх, і вони отримують власний масштаб."
 
 msgid "The pages use {} spot colours"
 msgstr ""
@@ -11641,6 +12385,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr "Не вдалося прочитати фотографію."
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN-код передається лише картці; PdfCraft його не зберігає."
 
@@ -11649,6 +12396,9 @@ msgstr "Неправильний PIN-код."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Не вдалося отримати список цифрових посвідчень із токенів PKCS #11: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr "Префікс і суфікс можуть мати щонайбільше 128 символів і не можуть містити # чи >>."
 
 msgid "The preview could not be shown."
 msgstr "Не вдалося показати попередній перегляд."
@@ -11686,6 +12436,9 @@ msgstr "Принтер відхилив запит"
 msgid "The printer stopped the job"
 msgstr "Принтер зупинив завдання"
 
+msgid "The printer's paper sizes are still being read"
+msgstr "Розміри паперу принтера ще зчитуються"
+
 msgid "The printer's reply couldn't be understood"
 msgstr "Відповідь принтера не вдалося зрозуміти"
 
@@ -11702,7 +12455,7 @@ msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Повторне розпізнавання не знайшло тексту; наявні слова не змінено"
 
 msgid "The re-read was cancelled; the words are unchanged"
-msgstr ""
+msgstr "Повторне читання скасовано; слова не змінилися"
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "Область видалення не вміщується на сторінці {page}; сторінки не позначено."
@@ -11983,6 +12736,9 @@ msgstr "Стандарт, якого дотриматися, і куди йде 
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr "Початковий номер має бути не менше 1."
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -11997,6 +12753,12 @@ msgstr "Програма tesseract, що запускається як зовн�
 
 msgid "The text is the same"
 msgstr "Текст однаковий"
+
+msgid "The text is too small to draw as subscript."
+msgstr "Текст замалий, щоб показати його як нижній індекс."
+
+msgid "The text is too small to draw as superscript."
+msgstr "Текст замалий, щоб показати його як верхній індекс."
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "моделі розпізнавання тексту не встановлено (перевстановіть PdfCraft або задайте в PDFCRAFT_MODELS теку, у якій вони лежать)"
@@ -12148,6 +12910,9 @@ msgstr "немає позначок вилучення для застосува
 msgid "There is more than one PDF/X output intent"
 msgstr ""
 
+msgid "There is no document to print."
+msgstr "Немає документа для друку."
+
 msgid "There is no folder to save the digital ID in."
 msgstr ""
 
@@ -12156,6 +12921,9 @@ msgstr ""
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
 msgstr "На цій сторінці немає тексту, який можна виділити. Якщо це скан або зображення тексту, розпізнайте текст, щоб його можна було виділити."
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
+msgstr "Ці перевірки охоплюють лише частину PDF/A. Перш ніж надсилати файл туди, де потрібна відповідність, скористайтеся валідатором PDF/A."
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "Ці файли не вдається прочитати, тож їх не буде в об’єднаному PDF:"
@@ -12229,8 +12997,17 @@ msgstr "Цей документ не дозволяє додавати поля 
 msgid "This document does not allow measurement edits."
 msgstr ""
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr "У цьому документі понад {n} тегів — стільки максимум читає PdfCraft. Фігури в дальших тегах не показано."
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr "У цьому документі понад {n} тегів — стільки максимум читає PdfCraft. Дальші теги не показано."
+
 msgid "This document has no attachments."
 msgstr "Цей документ не має вкладень."
+
+msgid "This document has no comments to export"
+msgstr "У цьому документі немає коментарів для експорту"
 
 msgid "This document has no comments to flatten"
 msgstr "Цей документ не має коментарів для зведення"
@@ -12240,6 +13017,9 @@ msgstr "Цей документ не має сценаріїв рівня док
 
 msgid "This document has no editable structure tags."
 msgstr "У цьому документі немає структурних тегів, доступних для редагування."
+
+msgid "This document has no form fields to export"
+msgstr "У цьому документі немає полів форми для експорту"
 
 msgid "This document has no form fields to flatten"
 msgstr "Цей документ не має полів форми для зведення"
@@ -12272,7 +13052,7 @@ msgid "This document has no tagged figures."
 msgstr "У цьому документі немає рисунків із тегами."
 
 msgid "This document has no text to make bookmarks from."
-msgstr ""
+msgstr "У цьому документі немає тексту, з якого можна створити закладки."
 
 msgid "This document has no XMP metadata."
 msgstr "Цей документ не має метаданих XMP."
@@ -12319,6 +13099,9 @@ msgstr "Цей документ ще не в теці: спершу збереж
 msgid "This document isn't password-protected"
 msgstr "Цей документ не захищено паролем"
 
+msgid "This document lists no layers to show."
+msgstr "У цьому документі немає шарів для показу."
+
 msgid "This document's script is asking"
 msgstr "Скрипт цього документа запитує"
 
@@ -12327,6 +13110,9 @@ msgstr "Це креслення перевищує межу прив’язув�
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Це поле заблоковано. Розблокуйте його, щоб змінити властивості."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr "Це поле лише для читання, тому його не можна підписати."
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Шрифт цього поля не може відобразити «{c}» ({code}), тому PdfCraft показує на його місці ?. Значення збережено, і інші програми перегляду PDF перемалюють поле за ним."
@@ -12342,6 +13128,9 @@ msgstr "Цей файл змінено на диску. Перезавантаж
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "Цей файл змінено на диску. «Перезавантажити» покаже нову версію й відкине незбережені зміни; «Зберегти» замінить її цією версією."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr "Цей файл — тимчасова копія вкладення листа, і його можна втратити. Виберіть, де його зберегти."
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "Цей файл уже мінімального розміру ({size}). Копію не збережено."
@@ -12407,10 +13196,13 @@ msgid "This large file is being read from disk to save memory, so it can't be ed
 msgstr "This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet."
 
 msgid "This machine: {ram} GB RAM, {disk} GB free"
-msgstr "Ця машина: пам'яті {ram} ГБ, вільно {disk} ГБ"
+msgstr "Ця машина: пам’яті {ram} ГБ, вільно {disk} ГБ"
 
 msgid "This measurement needs at least {n} points."
 msgstr "Для цього вимірювання потрібно щонайменше точок: {n}."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr "для цього потрібен застосунок {app}, який не встановлено; встановіть її з tintaoffice.com"
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "На цій сторінці є об’єкти, які не можна виділити разом."
@@ -12467,7 +13259,7 @@ msgid "This request comes from the document, not PdfCraft. Only enter a password
 msgstr "Цей запит надходить від документа, а не від PdfCraft. Вводьте пароль, лише якщо довіряєте цьому документу."
 
 msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
-msgstr ""
+msgstr "Цей сценарій задовгий, щоб редагувати його тут ({kib} КіБ); показано лише початок. Його збережено без змін."
 
 msgid "this signature can't be removed on its own"
 msgstr "цей підпис не можна вилучити окремо"
@@ -12492,6 +13284,9 @@ msgstr "Ця вкладка вже перша"
 
 msgid "This tab is already last"
 msgstr "Ця вкладка вже остання"
+
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr "Цей текст намальовано як маску обрізання для зображення під ним, тому його не можна редагувати."
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "PIN-код цього токена заблоковано. Підписання не працюватиме, доки його не розблокують."
@@ -12534,6 +13329,9 @@ msgstr "до"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "Щоб змінити заблоковані поля, також установіть «Заблоковано» в «Ні»."
+
+msgid "To page"
+msgstr "До сторінки"
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12580,6 +13378,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr "Панель інструментів"
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12597,6 +13398,9 @@ msgstr "Підказка:"
 
 msgid "Top left"
 msgstr "Угорі ліворуч"
+
+msgid "Top margin"
+msgstr "Верхнє поле"
 
 msgid "Top right"
 msgstr "Угорі праворуч"
@@ -12666,10 +13470,10 @@ msgid "Turn off continuous scrolling"
 msgstr "Вимкнути безперервне прокручування"
 
 msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
-msgstr ""
+msgstr "Вимкніть, щоб з повноекранного режиму виходило лише Ctrl+L (⌘L у macOS), як на кіоскному екрані."
 
 msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
-msgstr ""
+msgstr "Вимкніть, щоб у повноекранному режимі зберігався вигляд сторінок, наприклад безперервне прокручування."
 
 msgid "Turn on continuous scrolling"
 msgstr "Увімкнути безперервне прокручування"
@@ -12690,7 +13494,10 @@ msgid "Turns pages scanned sideways or upside down upright before reading"
 msgstr "Повертає сторінки, відскановані боком або догори дриґом, перед розпізнаванням"
 
 msgid "two cells would both be named {name}"
-msgstr "дві клітинки мали б однакове ім'я {name}"
+msgstr "дві комірки мали б однакове ім’я {name}"
+
+msgid "two copies would be named {name}"
+msgstr "дві копії мали б назву {name}"
 
 msgid "Two-page view"
 msgstr "Дві сторінки"
@@ -12810,11 +13617,17 @@ msgstr "Розблоковано: об’єднаний файл не буде �
 msgid "Unlock…"
 msgstr "Розблокувати…"
 
+msgid "unnamed scale (object {n})"
+msgstr "безіменний масштаб (об’єкт {n})"
+
 msgid "Unpin"
 msgstr "Відкріпити"
 
 msgid "Unpin from Home"
 msgstr "Відкріпити від Головної"
+
+msgid "Unpin tab"
+msgstr "Відкріпити вкладку"
 
 msgid "Unpin tool"
 msgstr "Відкріпити інструмент"
@@ -12841,10 +13654,13 @@ msgid "Unsigned signature field: {name}"
 msgstr ""
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Не вказано"
 
 msgid "Unsupported measurements"
 msgstr "Непідтримувані вимірювання"
+
+msgid "Unsupported measurements: {n}"
+msgstr "Непідтримуваних вимірювань: {n}"
 
 msgid "Untagged content"
 msgstr "Нетегований вміст"
@@ -12909,11 +13725,14 @@ msgstr "Використати засіб створення підпису (м�
 msgid "Use a smart card or token"
 msgstr "Використати смарт-картку або токен"
 
+msgid "Use an existing scale that matches"
+msgstr "Використати наявний масштаб, що підходить"
+
 msgid "Use basic detection"
 msgstr "Використати базове виявлення"
 
 msgid "Use Column Order"
-msgstr ""
+msgstr "Використати порядок стовпців"
 
 msgid "Use Current Properties as New Defaults"
 msgstr "Використовувати поточні властивості як нові типові"
@@ -12925,7 +13744,7 @@ msgid "Use default font"
 msgstr "Використовувати типовий шрифт"
 
 msgid "Use Document Structure"
-msgstr ""
+msgstr "Використати структуру документа"
 
 msgid "Use each image's embedded DPI; use 72 DPI when it is absent."
 msgstr "Використовувати вбудоване DPI кожного зображення; за його відсутності — 72 DPI."
@@ -12958,7 +13777,7 @@ msgid "Use projected coordinate matrix"
 msgstr ""
 
 msgid "Use Row Order"
-msgstr ""
+msgstr "Використати порядок рядків"
 
 msgid "Use system setting"
 msgstr "Використовувати системні налаштування"
@@ -13049,6 +13868,9 @@ msgstr "перевірка: дійсний"
 msgid "validated: validity unknown"
 msgstr "перевірка: дійсність невідома"
 
+msgid "Validation"
+msgstr "Перевірка"
+
 msgid "Validity ends"
 msgstr "Кінець строку дії"
 
@@ -13114,6 +13936,9 @@ msgstr ""
 
 msgid "Vertical layout"
 msgstr ""
+
+msgid "Vertical offset from centre"
+msgstr "Зсув від центру по вертикалі"
 
 msgid "Vertical resolution"
 msgstr "Вертикальна роздільність"
@@ -13239,6 +14064,9 @@ msgstr "Що має вийти в результаті (порядок, вилу
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Куди йде файл і що важливо (розмір, якість, сумісність)"
 
+msgid "Which header and footer:"
+msgstr "Який колонтитул:"
+
 msgid "White on black"
 msgstr "Білий на чорному"
 
@@ -13296,6 +14124,9 @@ msgstr "Слова або фрази для вилучення"
 
 msgid "Work, Personal, a name…"
 msgstr "Робота, Особистий, ім’я…"
+
+msgid "Working"
+msgstr "Триває робота"
 
 msgid "Workspace modes"
 msgstr "Режими робочої області"
@@ -13423,6 +14254,9 @@ msgstr "Масштаб — введіть відсоток і натисніть
 msgid "{0}: {1}"
 msgstr "{0}: {1}"
 
+msgid "{action} (signature action)"
+msgstr "{action} (дія підпису)"
+
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 1 поле перейменовано"
 
@@ -13514,7 +14348,7 @@ msgid "{folder} is already pinned to Home"
 msgstr "{folder} уже закріплено на головній"
 
 msgid "{font}, {size} pt"
-msgstr ""
+msgstr "{font}, {size} пт"
 
 msgid "{key} in {type} breaks the rule {rule}"
 msgstr ""
@@ -13559,13 +14393,16 @@ msgid "{key} is not an entry of {type} in the model"
 msgstr ""
 
 msgid "{key} was taken from “{other}”, which now has no shortcut."
-msgstr "{key} забрано в «{other}», яка тепер не має сполучення клавіш."
+msgstr "{key} забрано в «{other}», яка тепер не має комбінації клавіш."
 
 msgid "{kind} field"
 msgstr "Поле: {kind}"
 
 msgid "{kind} Properties"
 msgstr "Властивості: {kind}"
+
+msgid "{kind} {n}"
+msgstr "{kind} {n}"
 
 msgid "{kind} · page {p}"
 msgstr "{kind} · сторінка {p}"
@@ -13587,6 +14424,9 @@ msgstr "{label} (проблем: {n})"
 
 msgid "{label} failed: {e}"
 msgstr "Помилка «{label}»: {e}"
+
+msgid "{list} and {last}"
+msgstr "{list} і {last}"
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} байтів)"
@@ -13612,8 +14452,14 @@ msgstr "{names} засвідчує цей документ, а вилученн�
 msgid "{name} (default)"
 msgstr "{name} (типовий)"
 
+msgid "{name} (pinned)"
+msgstr "{name} (закріплено)"
+
 msgid "{name} (you)"
 msgstr "{name} (ви)"
+
+msgid "{name} already exists"
+msgstr "{name} уже існує"
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} неможливо об’єднати: {why}"
@@ -13621,8 +14467,17 @@ msgstr "{name} неможливо об’єднати: {why}"
 msgid "{name} has no action"
 msgstr "{name} не має дії"
 
+msgid "{name} has no pages"
+msgstr "У {name} немає сторінок"
+
+msgid "{name} is password-protected"
+msgstr "{name} захищено паролем"
+
 msgid "{name} is read-only"
 msgstr "{name} доступне лише для читання"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr "{name} підписано, і нумерація зламала б підпис"
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "Файл {name} завеликий для списку слів (не більше 1 МБ)."
@@ -13639,6 +14494,12 @@ msgstr "{name}, {date} і {time} стають вашим ім’ям, датою
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: вибір зображень з’явиться у вебверсії разом із вибором файлів зображень"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr "{name}: натисніть, щоб згорнути, клацніть правою кнопкою, щоб редагувати"
+
+msgid "{name}: Click to expand"
+msgstr "{name}: натисніть, щоб розгорнути"
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: дія {other} ще не підтримується"
 
@@ -13647,6 +14508,9 @@ msgstr "{name}: слів із низькою достовірністю — {n},
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_без_підпису.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr "{notice} — Документ: {name}"
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13743,7 +14607,7 @@ msgstr[1] ""
 msgstr[2] ""
 
 msgid "{n} lines"
-msgstr ""
+msgstr "Рядків: {n}"
 
 msgid "{n} marks"
 msgstr "Позначок: {n}"
@@ -13793,6 +14657,9 @@ msgstr ""
 
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Не вдалося виконати пошук на {n} сторінках; результати неповні."
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr "Попередження показу на {n} стор., спершу на сторінці {page}: {what}."
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} сторінок містять більше вмісту, ніж PdfCraft може прочитати, першою є сторінка {page}: частини не намальовано, а знайти чи скопіювати можна лише частину їхнього тексту."
@@ -13852,14 +14719,26 @@ msgstr "Слів для перевірки: {n}"
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr "{pages} і ще {n}"
+
 msgid "{page} is not a page number or label"
 msgstr ""
+
+msgid "{ppi} ppi"
+msgstr "{ppi} ppi"
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr "{program} не може прийняти файл із PdfCraft."
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr "{scale} ({pages})"
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr "{scale} також використовується на {kept}, і там його залишено без змін."
 
 msgid "{signers} signers; details of the first are shown"
 msgstr "Підписувачів: {signers}; показано відомості про першого"
@@ -13896,6 +14775,9 @@ msgstr "{verb}: колонтитули"
 
 msgid "{verb} Watermark"
 msgstr "{verb}: водяний знак"
+
+msgid "{what} from {name}"
+msgstr "{what} із «{name}»"
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}. Файл {file} збережено й перевірено: він знову відкривається з усіма сторінками. {history}"

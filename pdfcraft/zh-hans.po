@@ -103,6 +103,9 @@ msgstr "已选择 1 页。"
 msgid "1 page was scanned."
 msgstr "已扫描 1 页。"
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 度"
 
@@ -208,6 +211,9 @@ msgstr "用 Rust 从零编写的开源 PDF 应用。MIT OR Apache-2.0 许可。"
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "文档必须保留至少一页"
 msgid "A document needs at least one page: copy instead"
 msgstr "文档至少需要保留一页，请改用复制"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "文档时间戳覆盖整个文件，不属于任何人的签名，因此无法单独移除。"
 
@@ -261,6 +270,9 @@ msgstr ""
 
 msgid "A form field has additional actions"
 msgstr "表单字段包含附加动作"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -337,6 +349,9 @@ msgstr "本地模型不是最先进的云端模型：它可能出错，较长的
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "在标签左侧、标题栏通常显示的位置放一个徽标或名称：PdfCraft 自己的，或你公司的。"
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
 
@@ -379,10 +394,25 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr ""
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
 msgstr ""
 
 msgid "a second {} in its table"
@@ -438,6 +468,9 @@ msgstr ""
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "跨页的表格保持完整；各页在工作表中依次向下排列。"
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr ""
@@ -511,6 +544,9 @@ msgstr "已设置无障碍许可标志"
 msgid "Accessibility Report"
 msgstr ""
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr "英亩"
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 及更高版本（128 位 AES）"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X 及更高版本（256 位 AES）"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "操作名称："
@@ -607,6 +649,9 @@ msgstr "添加文本框"
 msgid "Add a text field"
 msgstr "添加文本字段"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "添加替代文本"
 
@@ -633,6 +678,9 @@ msgstr "添加背景"
 
 msgid "Add background…"
 msgstr "添加背景…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "添加贝茨编号…"
@@ -799,6 +847,12 @@ msgstr "添加便笺"
 msgid "Add strikethrough"
 msgstr "添加删除线"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "添加文本"
 
@@ -813,6 +867,9 @@ msgstr "添加供人选择的选项。"
 
 msgid "Add the files to combine"
 msgstr "添加要合并的文件"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "添加要合并的 PDF"
@@ -858,6 +915,9 @@ msgstr "重复添加"
 
 msgid "Added text"
 msgstr "已添加的文本"
+
+msgid "Added text frame"
+msgstr ""
 
 msgid "Added the first {n} files in {folder}"
 msgstr "已添加 {folder} 中的前 {n} 个文件"
@@ -906,6 +966,9 @@ msgstr "高级…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "点击“签名”后，在 CloudSigner 窗口中输入 mSzafir 应用里的 OTT 代码，并在应用中批准签名。在 CloudSigner 中开启持久 OTT 代码后，每隔几分钟才需输入一次代码。"
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "AI 助手"
@@ -1066,6 +1129,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1076,6 +1142,9 @@ msgid "An integer is outside the 32-bit range"
 msgstr ""
 
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1106,6 +1175,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "另一个文件对话框仍处于打开状态。请先完成该操作。"
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1262,12 @@ msgstr "任意掩码"
 msgid "Archive documents"
 msgstr "存档文档"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr "面积单位"
 
@@ -1201,6 +1279,9 @@ msgstr ""
 
 msgid "Arrange image"
 msgstr "排列图像"
+
+msgid "Artwork"
+msgstr ""
 
 msgid "As declared in the PDF"
 msgstr "按 PDF 中的声明"
@@ -1261,6 +1342,9 @@ msgstr "至少一个签名无效。"
 
 msgid "At most"
 msgstr "至多"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "按当前的 {ppi} ppi，这条线应为 {length} {unit}。"
@@ -1429,6 +1513,9 @@ msgstr "在数字之前"
 msgid "Behind text and images"
 msgstr "在文本和图像后方"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "最适合：品质再上一阶，依然轻巧"
 
@@ -1489,11 +1576,17 @@ msgstr "与页面内容混合"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "小册子"
 
 msgid "Booklet subset:"
 msgstr "小册子子集："
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "书签选项"
@@ -1534,6 +1627,9 @@ msgstr "两个引擎，按所选策略组合"
 msgid "Bottom left"
 msgstr "左下"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "右下"
 
@@ -1548,6 +1644,9 @@ msgstr "边界点"
 
 msgid "Box"
 msgstr "框"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "前置全部窗口"
@@ -1591,6 +1690,9 @@ msgstr "同名同值的按钮一起选中"
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "按标准设备公式转换;不应用配置文件。"
 
@@ -1603,8 +1705,14 @@ msgstr "CAdES 签名 (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "CAdES 签名信封"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "计算顺序"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "使用两点校准"
@@ -1617,6 +1725,9 @@ msgstr "校准…"
 
 msgid "Callout"
 msgstr "标注"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "无法读取：{e}"
@@ -1653,6 +1764,9 @@ msgstr "卡驱动程序 (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "卡 PIN"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "区分大小写"
@@ -1691,6 +1805,12 @@ msgid "Certificate"
 msgstr "证书"
 
 msgid "Certificate authority"
+msgstr ""
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
 msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
@@ -1912,6 +2032,9 @@ msgstr "正在检查匈牙利语 OCR 的安装…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "检查选项（所有类别共 32 项，已选 {on} 项）"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "正在检查页面…"
 
@@ -1936,6 +2059,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr "简体中文和英语"
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr "请选择视口内的控制点。"
 
@@ -1953,6 +2079,9 @@ msgstr "选择导出文件的文件夹"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "选择提取页面的文件夹"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "选择结果文件夹"
@@ -1974,6 +2103,9 @@ msgstr "选择布局："
 
 msgid "Choose a logo"
 msgstr "选择徽标"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "选择 PNG 或 JPEG 图像（最大 4 MiB）。透明度会保留。"
@@ -2007,6 +2139,9 @@ msgstr "选择图像"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "请选择其他文件：原始文件保持不变，不含该签名的版本会保存在它旁边。"
+
+msgid "Choose at least one page."
+msgstr ""
 
 msgid "Choose background image…"
 msgstr ""
@@ -2059,6 +2194,9 @@ msgstr "选择两个端点。"
 msgid "Choose three points on the circle."
 msgstr "选择圆周上的三个点。"
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "请选择签名文件的保存位置。选好后，服务才会签名。"
 
@@ -2075,6 +2213,9 @@ msgctxt "@plural"
 msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2169,6 +2310,9 @@ msgstr "关闭注释弹出窗口"
 msgid "Close file"
 msgstr "关闭文件"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2217,8 +2361,14 @@ msgstr "CMYK"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
 msgstr "验证码已发送"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "全部折叠"
@@ -2283,6 +2433,9 @@ msgstr "第 {n} 列"
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "梳状（每格一字符），共"
 
@@ -2328,6 +2481,9 @@ msgstr ""
 msgid "Comment list"
 msgstr "注释列表"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "注释"
 
@@ -2349,6 +2505,9 @@ msgstr "注释和表单字段"
 msgid "Comments and markups"
 msgstr "注释和标记"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "仅注释"
 
@@ -2360,6 +2519,9 @@ msgstr "要发送的批注"
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "注释、链接和字段必须位于标记树中才能被播报。请标记注释。"
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr "注释：{n}"
@@ -2544,6 +2706,9 @@ msgstr "已复制{what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "份数、双面打印和颜色在浏览器的打印对话框中选择。"
 
@@ -2571,6 +2736,15 @@ msgstr "复制图像"
 msgid "Copy Image in Original Format"
 msgstr "以原始格式复制图像"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "请先复制或剪切页面"
 
@@ -2593,6 +2767,12 @@ msgid "Copy the pages with a match as a list such as 1-3, 7"
 msgstr "将有匹配项的页面复制为列表，例如 1-3, 7"
 
 msgid "Copy to clipboard"
+msgstr ""
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
 msgstr ""
 
 msgid "Copyright info URL"
@@ -2619,8 +2799,14 @@ msgstr "已更正"
 msgid "Corrected scan"
 msgstr "已校正的扫描件"
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
 msgstr "更正后的文本（按 Enter 提交）"
+
+msgid "could not be read"
+msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr "无法复制选区，因为无法读取所有页面上的文本"
@@ -2630,6 +2816,9 @@ msgstr "无法标记选区，因为无法读取所有页面上的文本"
 
 msgid "Could not save: {e}"
 msgstr "无法保存：{e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "无法添加{name}：{e}"
@@ -2685,6 +2874,9 @@ msgstr "无法导入签名图像：{e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "无法打开修订版本{n}：{e}"
 
@@ -2702,6 +2894,9 @@ msgstr "无法打开已签名版本：{e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "无法打开 Windows 默认应用设置：{error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "无法优化文件"
@@ -2723,6 +2918,9 @@ msgstr "无法读取 ICC 配置文件 {name}：{e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "无法读取{name}：{e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "无法恢复{name}：{e}"
@@ -2850,6 +3048,9 @@ msgstr "从剪贴板创建 PDF"
 msgid "Create PDF from file…"
 msgstr "从文件创建 PDF…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "从图像创建 PDF"
 
@@ -2968,6 +3169,9 @@ msgstr "自定义字体"
 msgid "Custom page…"
 msgstr "自定义页面…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr "自定义角色"
 
@@ -2983,14 +3187,26 @@ msgstr "自定义选择"
 msgid "Custom size"
 msgstr "自定义尺寸"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Web 端自定义图章将使用图像文件选择器"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "自定义文本："
 
 msgid "Custom theme"
 msgstr "自定义主题"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "自定义："
@@ -3186,6 +3402,9 @@ msgstr "删除页面"
 msgid "Delete page {label}"
 msgstr "删除页面 {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "删除页面"
 
@@ -3301,6 +3520,9 @@ msgstr ""
 msgid "Diagnostic details"
 msgstr "诊断详情"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "数字 ID"
 
@@ -3309,6 +3531,9 @@ msgstr "数字 ID 密码"
 
 msgid "Digital ID required"
 msgstr "需要数字 ID"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr ""
@@ -3499,6 +3724,9 @@ msgstr "文档时间戳"
 msgid "Document title is showing in title bar"
 msgstr "标题栏中显示文档标题"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "文档：{name}"
 
@@ -3547,6 +3775,9 @@ msgstr "下载大小：{size}"
 msgid "Download with Ollama"
 msgstr "用 Ollama 下载"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "已下载{name}"
 
@@ -3575,6 +3806,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "降采样至"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI 用于设置打印页面尺寸，不会对图像重新采样。"
@@ -3687,6 +3921,12 @@ msgstr "将 PDF 或文件夹拖放到此处，或选择它们。"
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "将 PDF、图像、文本文件或文件夹拖放到此处，或选择它们。"
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "下拉列表"
 
@@ -3701,6 +3941,12 @@ msgstr "不提供双面。"
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "将“{name}”复制到："
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "复制字段"
@@ -3725,6 +3971,9 @@ msgstr "重复页面 — 已重命名字段"
 
 msgid "Duplicate Tab"
 msgstr "复制标签页"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "动态 XFA 表单已按模板排版：{pages}，{fields}。"
@@ -3853,6 +4102,9 @@ msgstr "编辑文本…"
 msgid "Edit this PDF"
 msgstr "编辑此 PDF"
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr "编辑 {field} 的公式"
 
@@ -3974,6 +4226,9 @@ msgstr "请输入比例，例如 1:50。"
 msgid "Enter a URL"
 msgstr ""
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr "进入全屏幕"
 
@@ -3999,6 +4254,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "输入权限密码以允许合并"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4242,6 +4500,9 @@ msgstr "已导出 {name}"
 msgid "Exported {n} images"
 msgstr "已导出{n}张图像"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "正在导出…第{d}个，共{t}个"
 
@@ -4367,6 +4628,9 @@ msgstr "字段：{field}，第 {p} 页"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "要重置的字段（逗号分隔；为空表示全部）"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "图形 {i}/{n}{page}"
 
@@ -4408,6 +4672,9 @@ msgstr "{name} 的文件"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "在 PdfCraft 中打开的文件会显示在这里。将 PDF 拖放到任意位置即可打开。"
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "填写与签名"
@@ -4483,6 +4750,9 @@ msgstr "填写 {name}"
 
 msgid "Fill opacity"
 msgstr "填充不透明度"
+
+msgid "Fill: cover the size, hiding what overflows"
+msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "填写表单域并签署现有签名字段"
@@ -4594,6 +4864,9 @@ msgstr "适合可见区域"
 
 msgid "Fit Width"
 msgstr "适合宽度"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr "适合这台机器"
@@ -4814,6 +5087,9 @@ msgstr "字体必须将其字符映射到 Unicode，以便读取和复制文本�
 msgid "Fonts not embedded"
 msgstr ""
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "（高于此分辨率的图像）"
 
@@ -4861,6 +5137,9 @@ msgstr ""
 
 msgid "Form fill-in and digital signatures"
 msgstr "填写表单和数字签名"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "表单已发送至 {url}（HTTP {status}）。"
@@ -4923,6 +5202,9 @@ msgstr "使用颜色"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "在访达中：选择文件，然后右键点按 > 快速操作 > “Combine files in PdfCraft”。没有列出？请在“快速操作 > 自定”中开启一次。"
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "从扫描仪…"
 
@@ -4971,6 +5253,9 @@ msgstr ""
 msgid "Generate styled PDF"
 msgstr "生成样式 PDF"
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr "地理坐标"
 
@@ -4982,6 +5267,12 @@ msgstr "地理空间地图"
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "在 Discord 上获取帮助、分享反馈并关注开发动态。"
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr "前往"
@@ -5037,6 +5328,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "框选组"
 
@@ -5082,6 +5376,9 @@ msgstr "含 JavaScript 动作（M6 运行）"
 msgid "Header and footer"
 msgstr "页眉和页脚"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "表头单元格（TH）告诉听者每列或每行包含的内容。请标记表头单元格。"
 
@@ -5111,6 +5408,12 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "已被打印机保留"
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
+msgstr ""
 
 msgid "Help…"
 msgstr ""
@@ -5199,6 +5502,9 @@ msgstr "突出显示覆盖率高于"
 msgid "Highlight fields"
 msgstr "高亮显示字段"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "高亮样式："
 
@@ -5229,6 +5535,9 @@ msgstr ""
 
 msgid "Horizontal coordinates"
 msgstr "横向坐标"
+
+msgid "Horizontal offset from centre"
+msgstr ""
 
 msgid "Horizontal reversed"
 msgstr "水平反转"
@@ -5266,6 +5575,9 @@ msgstr "ICC 配置文件：{name}"
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "身份"
 
@@ -5275,10 +5587,25 @@ msgstr "图像 (PNG)"
 msgid "Image field"
 msgstr "图像字段"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "已粘贴图像"
 
 msgid "Image resolution"
+msgstr ""
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
 msgstr ""
 
 msgid "Image-only PDF"
@@ -5320,6 +5647,12 @@ msgstr "导入 {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Web 端导入数据将使用数据文件选择器"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "多个文件"
 
@@ -5334,6 +5667,9 @@ msgstr "在使用 LZW 编码的流中改用 Flate"
 
 msgid "In tab order"
 msgstr "按标签页顺序"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "当前文件"
@@ -5482,6 +5818,9 @@ msgstr "已安装字体…"
 msgid "Installed version: {v}"
 msgstr "已安装版本：{v}"
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr "指令"
 
@@ -5591,6 +5930,9 @@ msgstr "移除后它仍在文档中，因此已撤销此更改"
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "项目列表"
 
@@ -5599,6 +5941,9 @@ msgstr "项目："
 
 msgid "Items marked Ready work today."
 msgstr "标记为就绪的项目现已可用。"
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr ""
@@ -5617,6 +5962,12 @@ msgstr "其脚本还会读取运行时才拼出名称的字段，因此无法检
 
 msgid "Its security settings don't allow copying pages"
 msgstr "其安全设置不允许复制页面"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "一月"
@@ -5772,6 +6123,9 @@ msgstr "放大文字"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "放大缩略图"
 
@@ -5835,6 +6189,9 @@ msgstr "左页眉文本"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "已略过：{names}"
 
@@ -5849,6 +6206,9 @@ msgstr "旧版文本编码"
 
 msgid "less than a minute left"
 msgstr "剩余不到 1 分钟"
+
+msgid "Let AI agents use this window"
+msgstr ""
 
 msgid "Level {n}"
 msgstr ""
@@ -5871,6 +6231,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "与 macOS 相同（笔画更饱满，亚像素定位）"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "限制为"
 
@@ -5883,11 +6246,20 @@ msgstr "线条颜色"
 msgid "Line ending"
 msgstr "线条端点"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "线条不透明度"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "线条样式："
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "线条粗细"
@@ -5918,6 +6290,9 @@ msgstr "链接外观"
 
 msgid "Link Properties"
 msgstr "链接属性"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "链接类型："
@@ -5993,6 +6368,9 @@ msgstr "位置："
 
 msgid "Lock and save"
 msgstr "锁定并保存"
+
+msgid "Lock aspect ratio"
+msgstr ""
 
 msgid "Lock comment"
 msgstr "锁定注释"
@@ -6163,6 +6541,9 @@ msgstr "标记页面范围"
 msgid "Mark pages for redaction"
 msgstr ""
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "将此页标记为已校对（Ctrl+T）"
 
@@ -6171,6 +6552,9 @@ msgstr "添加勾选标记"
 
 msgid "Marked"
 msgstr "已标记"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6195,6 +6579,9 @@ msgstr "选框缩放"
 
 msgid "Mask:"
 msgstr "掩码："
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr ""
@@ -6256,6 +6643,9 @@ msgstr "测量吸附"
 
 msgid "Measuring tool"
 msgstr "测量工具"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "中（70-89%）"
@@ -6330,6 +6720,9 @@ msgstr "模型："
 msgid "Modern print"
 msgstr "现代印刷体"
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "修改页面"
 
@@ -6344,6 +6737,9 @@ msgstr "更多选项"
 
 msgid "More options:"
 msgstr "更多选项："
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6444,6 +6840,9 @@ msgstr "将标签后移"
 msgid "Move the format bar"
 msgstr "移动格式栏"
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "移到组中"
 
@@ -6488,6 +6887,9 @@ msgstr "多个单词或短语"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "将背景与页面正片叠底：白色区域显示背景，文字保持深色。"
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N 或 {row} 表示行号，{col} 表示列号，{seq} 表示单元格序号。如果都没有，行号加在末尾。"
@@ -6585,11 +6987,20 @@ msgstr "此类型的新字段将采用此外观"
 msgid "New file only"
 msgstr "仅新文件"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "新文件："
 
 msgid "New file: {name}"
 msgstr "新文件：{name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "新建标签"
@@ -6723,6 +7134,9 @@ msgstr "页面未引用任何字体。"
 msgid "No form fields were detected"
 msgstr "未检测到表单域"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6759,6 +7173,9 @@ msgstr "无匹配"
 msgid "No matches to replace"
 msgstr "没有可替换的匹配项"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "没有匹配的工具"
 
@@ -6768,16 +7185,28 @@ msgstr "此版本未包含模型贡献记录。"
 msgid "No model installed yet — see the Models tab."
 msgstr "尚未安装模型 — 见“模型”标签页。"
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "未找到采用开放许可证的字体。请加载字体文件。"
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "任何顺序都无法修复循环。请修改其中一个公式。"
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr ""
+
 msgid "no output folder was chosen"
 msgstr "未选择输出文件夹"
 
 msgid "No page has text: the document appears to be images of pages"
+msgstr ""
+
+msgid "No page matches what you typed"
 msgstr ""
 
 msgid "No pages match those choices"
@@ -6815,6 +7244,9 @@ msgstr "未安装插件。插件是单个 .wasm 文件；请在上方安装一�
 
 msgid "No preview"
 msgstr "无预览"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr ""
@@ -6892,6 +7324,9 @@ msgid "No suggestions"
 msgstr "无建议"
 
 msgid "no summary"
+msgstr ""
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
 msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
@@ -7048,6 +7483,9 @@ msgstr "没有可撤销的操作"
 msgid "nothing to undo"
 msgstr "没有可撤销的操作"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "十一月"
 
@@ -7070,11 +7508,17 @@ msgstr "页面编号"
 msgid "Number pages…"
 msgstr "页面编号…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "编号列表"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR 完成——此页未识别出文本。"
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "已放弃 OCR 结果。"
@@ -7175,6 +7619,9 @@ msgstr "每页一个 {f} 文件，以文档命名。"
 msgid "One-time code (OTP)"
 msgstr "一次性验证码 (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "仅在您信任源文档时才允许此操作。"
 
@@ -7204,6 +7651,9 @@ msgstr "仅在信任此文档和目标地址时发送。完整 PDF 将离开此�
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "仅当您信任此文档和目标地址时才发送。表单值将离开这台电脑。"
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "只有文档所有者才能更改安全性（请使用权限密码打开）"
@@ -7355,6 +7805,9 @@ msgstr "打开打印机驱动程序的首选项。这些设置会保存并用于
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "光学分辨率 {x} × {y} dpi。"
 
@@ -7378,6 +7831,9 @@ msgstr "优化扫描文档"
 
 msgid "Optimize scanned documents…"
 msgstr "优化扫描文档…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "正在优化…清理"
@@ -7442,6 +7898,9 @@ msgstr "原始（无损）"
 msgid "Original: replace pages"
 msgstr "原文档：替换页面"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr ""
 
@@ -7499,6 +7958,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "输出预览"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "所有者密码（无限制）"
 
@@ -7507,6 +7969,9 @@ msgstr "软件包：{name}"
 
 msgid "PAGE"
 msgstr "页码"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "页面背景"
@@ -7519,6 +7984,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "页面内容"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr ""
@@ -7544,14 +8012,29 @@ msgstr "页面标签"
 msgid "Page layout"
 msgstr "页面布局"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "页面最大值：{n}%"
 
 msgid "Page navigation"
 msgstr "页面导航"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "页码"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "仅页面"
@@ -7584,6 +8067,9 @@ msgid "Page setup dialog is not available on this system."
 msgstr ""
 
 msgid "Page Setup…"
+msgstr ""
+
+msgid "Page similarity"
 msgstr ""
 
 msgid "Page size"
@@ -7622,6 +8108,9 @@ msgstr "页面 Y"
 msgid "Page {label}"
 msgstr "第 {label} 页"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr ""
 
@@ -7634,6 +8123,9 @@ msgstr ""
 msgid "Page {old} → Page {new}"
 msgstr "第 {old} 页 → 第 {new} 页"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "第 {pages} 页在添加背景后有改动，因此其自身的白色填充保持关闭。在白纸上看起来一样。"
 
@@ -7642,6 +8134,15 @@ msgstr "第 {pages} 页有自己的白色填充，会遮住背景。替换它"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "第 {page} 页的内容超过 PdfCraft 能读取的量：其中一部分没有绘制，文字也只有部分能搜索或复制。"
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "第 {p} 页"
@@ -7730,6 +8231,9 @@ msgstr "使用 Type 3 字体的页面将作为图像打印，因为打印这些�
 msgid "Pages to Print"
 msgstr "要打印的页面"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "无法读取文本的页面：{n}。这些页面上的匹配项未列出。"
 
@@ -7740,6 +8244,12 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr "已含可渲染文本的页面保持原样，并报告为已跳过"
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7780,6 +8290,9 @@ msgstr "段落间距"
 
 msgid "Part of"
 msgstr "隶属于"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "此页面的部分内容未显示：其内容超出了 PdfCraft 为单个页面绘制的上限。"
@@ -7877,10 +8390,16 @@ msgstr "PDF、图像和文本"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF、图像、文本和 Office 文档"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "PDF/A 与标准建议"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7961,6 +8480,15 @@ msgstr "在快捷栏中选择工具，或在上方输入。"
 msgid "Pick page position"
 msgstr "在页面上选取位置"
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "第 {pages} 页被图片覆盖（扫描件？），因此那里不会显示背景。"
 
@@ -7993,6 +8521,9 @@ msgstr "固定工具…"
 
 msgid "Pin folder to Home…"
 msgstr "将文件夹固定到主页…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "固定到主页"
@@ -8204,6 +8735,9 @@ msgstr "打印区域…"
 msgid "Print as image"
 msgstr "作为图像打印"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "灰度打印"
 
@@ -8265,6 +8799,9 @@ msgid "Printing condition:"
 msgstr "印刷条件："
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8472,6 +9009,9 @@ msgstr "读取 {name}，而它在之后才计算，因此显示的是旧值。"
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "读取表单中不存在的 {name}，因此从中得不到值。"
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr "实际长度"
 
@@ -8538,6 +9078,9 @@ msgstr "在 1 个文件中识别了{w}个单词"
 msgid "Recognized {w} words in {n} files"
 msgstr "在{n}个文件中识别了{w}个单词"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "正在识别文本…第{d}个文件，共{t}个"
 
@@ -8573,6 +9116,9 @@ msgstr "密文页面…"
 
 msgid "Redact text and images"
 msgstr "密文文本和图像"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "密文区域填充颜色："
@@ -8714,6 +9260,9 @@ msgstr "移除裁剪"
 
 msgid "Remove crop"
 msgstr "移除裁剪"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8916,6 +9465,9 @@ msgstr "替换图像"
 msgid "Replace Image…"
 msgstr "替换图像…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "替换页面"
 
@@ -8962,6 +9514,9 @@ msgstr "替换文件：{name} 的页面"
 
 msgid "Replaces the existing one on those pages."
 msgstr "替换这些页面上的现有内容。"
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "替换…"
@@ -9134,6 +9689,9 @@ msgstr "右页脚文本"
 msgid "Right Header Text"
 msgstr "右页眉文本"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9230,6 +9788,9 @@ msgstr ""
 msgid "Rotate view counterclockwise"
 msgstr "逆时针旋转视图"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr "四舍五入"
 
@@ -9252,6 +9813,9 @@ msgid "Rule Name"
 msgstr ""
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9387,7 +9951,13 @@ msgstr "保存附件…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "在关闭前保存对“{name}”的更改？"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
+msgstr ""
+
+msgid "Save copies"
 msgstr ""
 
 msgid "Save email draft…"
@@ -9407,6 +9977,9 @@ msgstr "保存图像"
 
 msgid "Save Image As…"
 msgstr "图像另存为…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr "请先保存姓名首字母"
@@ -9468,8 +10041,14 @@ msgstr "已保存的测量保留原有比例。"
 msgid "Saved measurements."
 msgstr "已保存测量结果。"
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "已保存的设置"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "打印就绪的 PDF 已保存到{path}"
@@ -9522,8 +10101,14 @@ msgstr "比例说明"
 msgid "Scale object"
 msgstr "缩放对象"
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "相对于目标页面的缩放"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "扫描"
@@ -9618,6 +10203,9 @@ msgstr "扫描已停止"
 msgid "Scanning…"
 msgstr "正在扫描…"
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr "屏幕 / 电子邮件"
 
@@ -9683,6 +10271,9 @@ msgstr "搜索注释"
 
 msgid "Search complete."
 msgstr "搜索完成。"
+
+msgid "Search for"
+msgstr ""
 
 msgid "Search panel"
 msgstr "搜索面板"
@@ -9753,6 +10344,9 @@ msgstr "保存时将删除安全性设置"
 msgid "Select (V)"
 msgstr "选择 (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "请先选择一个文件"
 
@@ -9783,6 +10377,9 @@ msgstr ""
 msgid "Select all pages (Organize)"
 msgstr "选择所有页面（组织页面）"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr "请至少选择另一个页面。"
 
@@ -9801,6 +10398,9 @@ msgstr "选择格式类别："
 msgid "Select Icon"
 msgstr "选择图标"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "选择页面 {label}"
 
@@ -9810,11 +10410,17 @@ msgstr "选择页面"
 msgid "Select text on one page to use this action"
 msgstr "请在一页内选择文本以使用此操作"
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr "请先选择文本、文本框或图像"
 
 msgid "Select the items to remove from this document."
 msgstr "选择要从本文档中删除的项目。"
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "选择有匹配项的 {n} 个页面，用于提取、打印或删除"
@@ -9839,6 +10445,15 @@ msgstr "所选区域（第 {page} 页，{size}）"
 
 msgid "Selected image files: {count}"
 msgstr "已选择的图像文件：{count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr "已选点：{n}"
@@ -10058,6 +10673,9 @@ msgstr "着色"
 msgid "Shared Field Properties"
 msgstr "共享字段属性"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "第 {s} 张，共 {n} 张"
 
@@ -10091,6 +10709,9 @@ msgstr "按住 Shift 单击可选择多个对象。拖动空白区域可框选�
 
 msgid "ships in milestone {m}"
 msgstr "将于 {m} 里程碑推出"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "用简单的标题栏显示窗口按钮，而不是在标签栏中。GNOME 不为应用绘制标题栏，因此此标题栏不会跟随其主题。"
@@ -10296,6 +10917,12 @@ msgstr "签名已锁定到页面。"
 msgid "Signature panel"
 msgstr "签名面板"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr "签名有效"
 
@@ -10425,6 +11052,9 @@ msgstr "跳过已包含文本的页面"
 msgid "Skip Rule"
 msgstr "跳过规则"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "已跳过"
 
@@ -10446,6 +11076,9 @@ msgstr "缩小页面"
 
 msgid "Smaller text"
 msgstr "缩小文字"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smaller thumbnails"
 msgstr "缩小缩略图"
@@ -10476,6 +11109,9 @@ msgstr "吸附到点和线（按住 Alt 跳过）"
 
 msgid "Snapping"
 msgstr "吸附"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "社会安全号码"
@@ -10547,6 +11183,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "跨越两个段落"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "速度："
 
@@ -10565,6 +11204,9 @@ msgstr "拼写标记不会更改文档。右键单击带下划线的单词可查
 msgid "Spelling suggestions"
 msgstr "拼写建议"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "拆分文档"
 
@@ -10579,6 +11221,9 @@ msgstr "拆分为多个文件…"
 
 msgid "Split right"
 msgstr "向右拆分"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr ""
@@ -10654,8 +11299,14 @@ msgstr ""
 msgid "Start Checking"
 msgstr "开始检查"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "起始页码"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "步骤"
@@ -10714,6 +11365,9 @@ msgstr "扶正页面"
 msgid "Straightens skewed text lines before reading"
 msgstr "读取前校正倾斜的文本行"
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "强度：{s}"
 
@@ -10764,6 +11418,9 @@ msgstr ""
 msgid "Success"
 msgstr ""
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "建议修改"
 
@@ -10788,6 +11445,12 @@ msgstr "用 AI 摘要"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr "表面"
 
@@ -10806,6 +11469,12 @@ msgstr "请关闭扫描仪后重新开机，并等待其就绪，然后选择“
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "请关闭扫描仪后重新开机，并等待其就绪，然后选择“重试”。"
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "切换到列表视图以更改要使用的页面。"
 
@@ -10820,6 +11489,9 @@ msgstr "系统字体"
 
 msgid "System print dialog…"
 msgstr "系统打印对话框…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10851,6 +11523,9 @@ msgstr "Tab 顺序：用箭头移动字段。"
 msgid "Tab: the next target under the pointer"
 msgstr "Tab：指针下的下一个目标"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "表格单元格应位于行内。请修复表格标记。"
 
@@ -10877,6 +11552,9 @@ msgstr "将内容标记为 {type}"
 
 msgid "Tag form fields"
 msgstr "标记表单字段"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "标签类型"
@@ -10932,6 +11610,9 @@ msgstr "无法随此选区删除文本和添加的项目。"
 msgid "Text box"
 msgstr "文本框"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr ""
 
@@ -10943,6 +11624,9 @@ msgstr "文本颜色："
 
 msgid "Text direction"
 msgstr "文字方向"
+
+msgid "Text drawn as a clipping mask"
+msgstr ""
 
 msgid "Text editing line"
 msgstr "文本编辑行"
@@ -11068,6 +11752,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "内置引擎（纯 Rust）"
 
@@ -11130,7 +11817,16 @@ msgstr "复制的注释比此页面大，已按原样放置"
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "无法写入要附加的副本：{e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11256,6 +11952,9 @@ msgstr "文档现已符合{level}；保存以保留更改"
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "打开文档无需密码；更改限制需要此密码。保存时应用。"
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11283,6 +11982,9 @@ msgstr ""
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "文档安全设置不允许复制文本和图像"
 
@@ -11294,6 +11996,9 @@ msgstr "文档安全设置不允许打印"
 
 msgid "The document's security settings don't allow this change"
 msgstr "文档安全设置不允许此更改"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "草稿包含 PDF 附件。请用支持 .eml 草稿的邮件应用打开；在 Outlook.com 中，请创建邮件并手动附加已保存的 PDF。"
@@ -11337,6 +12042,9 @@ msgstr "无法更改字段属性。"
 msgid "The field properties dialog is no longer open."
 msgstr "字段属性对话框已不再打开。"
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "字段 {name} 已不存在。"
 
@@ -11347,6 +12055,9 @@ msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
 msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
 msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -11367,10 +12078,19 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr ""
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
+msgstr ""
+
+msgid "The first page is numbered {label}."
 msgstr ""
 
 msgid "the first row number can be at most {max}"
@@ -11502,8 +12222,14 @@ msgstr "模型视口太窄，无法显示。"
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr "该模块的令牌中没有 PdfCraft 可用于签名的数字 ID。"
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "名称不是单纯的文件名"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "新文件中已没有任何签名，也没有保存它的早期修订。"
@@ -11511,8 +12237,17 @@ msgstr "新文件中已没有任何签名，也没有保存它的早期修订。
 msgid "The newest {n} of {total} PDFs"
 msgstr "共 {total} 个 PDF 中最新的 {n} 个"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
 msgstr "对象已经对齐。"
+
+msgid "The opacity of this image can't be read."
+msgstr ""
 
 msgid "The operation failed."
 msgstr "操作失败。"
@@ -11553,6 +12288,9 @@ msgstr ""
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr "无法对此页分色：{error}"
 
@@ -11588,6 +12326,12 @@ msgstr "此页的词语已清除（可在面板中撤销）"
 
 msgid "The pages already scanned were kept in the document."
 msgstr "已扫描的页面已保留在文档中。"
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr ""
 
 msgid "The pages use {} spot colours"
 msgstr ""
@@ -11631,6 +12375,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN 只发送到卡上；PdfCraft 不会保存它。"
 
@@ -11639,6 +12386,9 @@ msgstr "PIN 不正确。"
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "无法列出 PKCS #11 令牌的数字 ID：{e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "无法显示预览。"
@@ -11675,6 +12425,9 @@ msgstr "打印机拒绝了请求"
 
 msgid "The printer stopped the job"
 msgstr "打印机已停止作业"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "无法理解打印机的回复"
@@ -11973,6 +12726,9 @@ msgstr "需要满足的标准，以及文件的去向"
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -11987,6 +12743,12 @@ msgstr "tesseract 程序，作为外部进程运行"
 
 msgid "The text is the same"
 msgstr "文本相同"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "尚未安装文本识别模型（请重新安装 PdfCraft，或将 PDFCRAFT_MODELS 设置为包含这些模型的文件夹）"
@@ -12138,6 +12900,9 @@ msgstr "没有可应用的密文标记"
 msgid "There is more than one PDF/X output intent"
 msgstr ""
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr ""
 
@@ -12146,6 +12911,9 @@ msgstr ""
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
 msgstr "此页面上没有可选择的文本。如果这是扫描件或文本图片，请识别其中的文本以便选择。"
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
+msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "这些文件无法读取，因此不会包含在合并后的 PDF 中："
@@ -12219,8 +12987,17 @@ msgstr "此文档不允许添加表单字段"
 msgid "This document does not allow measurement edits."
 msgstr "此文档不允许编辑测量。"
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "本文档没有附件。"
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "本文档没有可拼合的注释"
@@ -12230,6 +13007,9 @@ msgstr "本文档没有文档级脚本。"
 
 msgid "This document has no editable structure tags."
 msgstr "此文档没有可编辑的结构标签。"
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "本文档没有可拼合的表单域"
@@ -12309,6 +13089,9 @@ msgstr "此文档尚未保存在文件夹中：请先保存"
 msgid "This document isn't password-protected"
 msgstr "本文档未受密码保护"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "此文档的脚本正在询问"
 
@@ -12317,6 +13100,9 @@ msgstr "此图面超过吸附上限；仅使用最前面的路径。"
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "此字段已锁定。解锁后可更改其属性。"
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "此字段的字体无法显示“{c}”（{code}），PdfCraft 会在该处显示 ?。值已保存，其他 PDF 阅读器会根据该值重新绘制此字段。"
@@ -12332,6 +13118,9 @@ msgstr "此文件已在磁盘上更改。请重新加载以查看新版本；未
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "此文件已在磁盘上更改。“重新加载”显示新版本并放弃未保存的更改；“保存”则用此版本替换它。"
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "此文件已经是最小的了（{size}）。未保存副本。"
@@ -12401,6 +13190,9 @@ msgstr "这台机器：{ram} GB 内存、{disk} GB 可用"
 
 msgid "This measurement needs at least {n} points."
 msgstr "此测量至少需要 {n} 个点。"
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "此页面包含无法一起选择的对象。"
@@ -12483,6 +13275,9 @@ msgstr "此标签页已是第一个"
 msgid "This tab is already last"
 msgstr "此标签页已是最后一个"
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "此令牌的 PIN 已锁定。解锁前无法进行签名。"
 
@@ -12524,6 +13319,9 @@ msgstr "到"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "要更改锁定的字段，还需将“锁定”设为“否”。"
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12570,6 +13368,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12587,6 +13388,9 @@ msgstr "提示："
 
 msgid "Top left"
 msgstr "左上"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "右上"
@@ -12681,6 +13485,9 @@ msgstr "读取前把横放或倒放的扫描页转正"
 
 msgid "two cells would both be named {name}"
 msgstr "两个单元格的名称都会是 {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "双页视图"
@@ -12800,11 +13607,17 @@ msgstr "已解锁：合并后的文件将不受密码保护"
 msgid "Unlock…"
 msgstr "解锁…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "取消固定"
 
 msgid "Unpin from Home"
 msgstr "从主页取消固定"
+
+msgid "Unpin tab"
+msgstr ""
 
 msgid "Unpin tool"
 msgstr "取消固定工具"
@@ -12835,6 +13648,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "不支持的测量"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "未标记的内容"
@@ -12898,6 +13714,9 @@ msgstr "使用签名创建设备（PKCS #11 模块：智能卡、令牌、用于
 
 msgid "Use a smart card or token"
 msgstr "使用智能卡或令牌"
+
+msgid "Use an existing scale that matches"
+msgstr ""
 
 msgid "Use basic detection"
 msgstr "使用基本检测"
@@ -13039,6 +13858,9 @@ msgstr "验证结果：有效"
 msgid "validated: validity unknown"
 msgstr "验证结果：有效性未知"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "有效期结束"
 
@@ -13103,6 +13925,9 @@ msgid "Vertical coordinates"
 msgstr "纵向坐标"
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13229,6 +14054,9 @@ msgstr "想要达到的效果（顺序、提取、拆分、合并）"
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "文件的去向与要点（大小、质量、兼容性）"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "黑底白字"
 
@@ -13286,6 +14114,9 @@ msgstr "要密文的单词或短语"
 
 msgid "Work, Personal, a name…"
 msgstr "工作、个人、姓名…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "工作区模式"
@@ -13412,6 +14243,9 @@ msgstr "缩放 — 输入百分比并按 Enter"
 
 msgid "{0}: {1}"
 msgstr "{0}：{1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 已重命名 1 个字段"
@@ -13545,6 +14379,9 @@ msgstr "{kind}字段"
 msgid "{kind} Properties"
 msgstr "{kind} 属性"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · 第 {p} 页"
 
@@ -13565,6 +14402,9 @@ msgstr "{label}（{n} 个问题）"
 
 msgid "{label} failed: {e}"
 msgstr "{label}失败：{e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB（{bytes} 字节）"
@@ -13590,8 +14430,14 @@ msgstr "{names} 认证此文档，而移除签名不是该认证允许的更改�
 msgid "{name} (default)"
 msgstr "{name}（默认）"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name}（你）"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "无法合并 {name}：{why}"
@@ -13599,8 +14445,17 @@ msgstr "无法合并 {name}：{why}"
 msgid "{name} has no action"
 msgstr "{name}没有动作"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name}为只读"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} 太大，无法用作单词列表（最大 1 MB）。"
@@ -13617,6 +14472,12 @@ msgstr "{name}、{date} 和 {time} 会变成你的姓名、日期和时间。"
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}：在 Web 端选择图像将使用图像文件选择器"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}：{other} 动作暂不受支持"
 
@@ -13625,6 +14486,9 @@ msgstr "{name}：第 {pages} 页上有 {n} 个低置信度词语"
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_无签名.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13744,6 +14608,9 @@ msgstr ""
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "无法搜索 {n} 页；结果不完整。"
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "有 {n} 页的内容超过 PdfCraft 能读取的量（最先是第 {page} 页）：其中部分没有绘制，文字也只有部分能搜索或复制。"
 
@@ -13794,7 +14661,13 @@ msgstr "{n} 个词待校对"
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
+msgstr ""
+
+msgid "{ppi} ppi"
 msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
@@ -13802,6 +14675,12 @@ msgstr "{program} 无法从 PdfCraft 接收文件。"
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr "共 {signers} 个签名者；显示第一个的详细信息"
@@ -13838,6 +14717,9 @@ msgstr "{verb}页眉和页脚"
 
 msgid "{verb} Watermark"
 msgstr "{verb}水印"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}。已保存 {file}，并确认它能带着所有页面重新打开。{history}"

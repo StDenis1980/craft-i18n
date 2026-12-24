@@ -103,6 +103,9 @@ msgstr "1 ޞަފްޙާ ޚިޔާރުކުރެވިފައި."
 msgid "1 page was scanned."
 msgstr ""
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 ޑިގްރީ"
 
@@ -208,6 +211,9 @@ msgstr "Rust ގައި ލިޔެފައިވާ، ކްލީން-ރޫމް، އޯޕަނ�
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "ޑޮކިއުމަންޓެއްގައި މަދުވެގެން އެއް ޞަ�
 msgid "A document needs at least one page: copy instead"
 msgstr "ޑޮކިއުމަންޓެއްގައި މަދުވެގެން އެއް ޞަފްޙާ ހުންނަން ޖެހޭ: އޭގެ ބަދަލުގައި ކޮޕީކުރޭ"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr ""
 
@@ -261,6 +270,9 @@ msgstr "ފޮންޓެއް އެމްބެޑްކޮށްފައެއް ނުވޭ"
 
 msgid "A form field has additional actions"
 msgstr "ފޯމު ފީލްޑެއްގައި އިތުރު އެކްޝަންތައް ހުރި"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -337,6 +349,9 @@ msgstr ""
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr ""
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
 
@@ -379,10 +394,25 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "ސްކްރިޕްޓެއް"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
 msgstr ""
 
 msgid "a second {} in its table"
@@ -437,6 +467,9 @@ msgid "a table has 1 to {max} rows"
 msgstr ""
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
+msgstr ""
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
 msgstr ""
 
 msgid "A {} action isn't allowed"
@@ -511,6 +544,9 @@ msgstr "އެކްސެސިބިލިޓީ ހުއްދައިގެ ފްލެގް ސެޓް�
 msgid "Accessibility Report"
 msgstr "އެކްސެސިބިލިޓީ ރިޕޯޓް"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 އާއި އޭގެ ފަހުގެ (128-bit AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X އާއި އޭގެ ފަހުގެ (256-bit AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "އެކްޝަންގެ ނަން:"
@@ -607,6 +649,9 @@ msgstr "ޓެކްސްޓް ބޮކްސެއް އިތުރުކުރޭ"
 msgid "Add a text field"
 msgstr "ޓެކްސްޓް ފީލްޑެއް އިތުރުކުރޭ"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "ބަދަލު ލިޔުން އިތުރުކުރޭ"
 
@@ -633,6 +678,9 @@ msgstr "ބެކްގްރައުންޑް އިތުރުކުރޭ"
 
 msgid "Add background…"
 msgstr "ބެކްގްރައުންޑް އިތުރުކުރޭ…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "ބޭޓްސް ނަމްބަރިންގް އިތުރުކުރޭ…"
@@ -799,6 +847,12 @@ msgstr "ސްޓިކީ ނޯޓް އިތުރުކުރޭ"
 msgid "Add strikethrough"
 msgstr "ސްޓްރައިކްތްރޫ އިތުރުކުރޭ"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "ލިޔުން އިތުރުކުރޭ"
 
@@ -813,6 +867,9 @@ msgstr "މީހުން ޚިޔާރުކުރާނެ އޮޕްޝަންތައް އިތު�
 
 msgid "Add the files to combine"
 msgstr "ގުޅާނެ ފައިލްތައް އިތުރުކުރޭ"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "ގުޅާނެ PDF ތައް އިތުރުކުރޭ"
@@ -857,6 +914,9 @@ msgid "Added more than once"
 msgstr "އެއް ފަހަރަށްވުރެ ގިނައިން އިތުރުކުރެވިފައި"
 
 msgid "Added text"
+msgstr ""
+
+msgid "Added text frame"
 msgstr ""
 
 msgid "Added the first {n} files in {folder}"
@@ -905,6 +965,9 @@ msgid "Advanced…"
 msgstr ""
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
+msgstr ""
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
 msgstr ""
 
 msgid "AI Assistant"
@@ -1066,6 +1129,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1076,6 +1142,9 @@ msgid "An integer is outside the 32-bit range"
 msgstr ""
 
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1106,6 +1175,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "އެހެން ފައިލް ޑައިލޮގެއް އަދިވެސް ހުޅުވިފައި. ފުރަތަމަ އެ ނިންމާ."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1262,12 @@ msgstr "އާބިޓްރަރީ މާސްކް"
 msgid "Archive documents"
 msgstr "ޑޮކިއުމަންޓްތައް އާކައިވްކުރޭ"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1200,6 +1278,9 @@ msgid "Area…"
 msgstr ""
 
 msgid "Arrange image"
+msgstr ""
+
+msgid "Artwork"
 msgstr ""
 
 msgid "As declared in the PDF"
@@ -1261,6 +1342,9 @@ msgstr "މަދުވެގެން އެއް ސޮއިއެއް ބާޠިލް."
 
 msgid "At most"
 msgstr "ގިނަވެގެން"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1429,6 +1513,9 @@ msgstr "ނަންބަރުގެ ކުރިން"
 msgid "Behind text and images"
 msgstr ""
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr ""
 
@@ -1489,11 +1576,17 @@ msgstr ""
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "ބުކްލެޓް"
 
 msgid "Booklet subset:"
 msgstr "ބުކްލެޓް ސަބްސެޓް:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "ބުކްމާކް އޮޕްޝަންތައް"
@@ -1534,6 +1627,9 @@ msgstr ""
 msgid "Bottom left"
 msgstr ""
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr ""
 
@@ -1548,6 +1644,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "ބޮކްސް"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr ""
@@ -1591,6 +1690,9 @@ msgstr "އެއް ނަމާއި އެއް ވެލިއު ހުރި ބަޓަންތައ�
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr ""
 
@@ -1603,7 +1705,13 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
+msgstr ""
+
+msgid "Calculation order links"
 msgstr ""
 
 msgid "Calibrate from two points"
@@ -1617,6 +1725,9 @@ msgstr ""
 
 msgid "Callout"
 msgstr "ކޯލްއައުޓް"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "ކިޔައެއް ނުވޭ: {e}"
@@ -1652,6 +1763,9 @@ msgid "Card driver (PKCS #11)"
 msgstr ""
 
 msgid "Card PIN"
+msgstr ""
+
+msgid "Card size"
 msgstr ""
 
 msgid "Case-sensitive"
@@ -1692,6 +1806,12 @@ msgstr ""
 
 msgid "Certificate authority"
 msgstr "ސެޓްފިކެޓް އޮތޯރިޓީ"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr ""
@@ -1912,6 +2032,9 @@ msgstr ""
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "ޗެކްކުރާ އޮޕްޝަންތައް (ހުރިހާ ބާވަތެއްގައި 32 ގެ ތެރެއިން {on})"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr ""
 
@@ -1936,6 +2059,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2079,9 @@ msgstr "އެކްސްޕޯޓްކުރާ ފައިލްތަކަށް ފޯލްޑަރެއ
 
 msgid "Choose a folder for the extracted pages"
 msgstr "ވަކިކޮށް ނަގާ ޞަފްޙާތަކަށް ފޯލްޑަރެއް ޚިޔާރުކުރޭ"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "ނަތީޖާތަކަށް ފޯލްޑަރެއް ޚިޔާރުކުރޭ"
@@ -1973,6 +2102,9 @@ msgid "Choose a layout:"
 msgstr "ލޭއައުޓެއް ޚިޔާރުކުރޭ:"
 
 msgid "Choose a logo"
+msgstr ""
+
+msgid "Choose a photo"
 msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
@@ -2006,6 +2138,9 @@ msgid "Choose an image"
 msgstr "ފޮޓޯއެއް ޚިޔާރުކުރޭ"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
+msgstr ""
+
+msgid "Choose at least one page."
 msgstr ""
 
 msgid "Choose background image…"
@@ -2059,6 +2194,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr ""
 
@@ -2076,6 +2214,9 @@ msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2170,6 +2311,9 @@ msgstr ""
 msgid "Close file"
 msgstr "ފައިލް ބަންދުކުރޭ"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2218,7 +2362,13 @@ msgstr ""
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
+msgstr ""
+
+msgid "Code set"
 msgstr ""
 
 msgid "Collapse all"
@@ -2284,6 +2434,9 @@ msgstr ""
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "ކޯމްބް"
 
@@ -2329,6 +2482,9 @@ msgstr "ކޮމެންޓްކޮށް ރިވިއުކުރޭ"
 msgid "Comment list"
 msgstr "ކޮމެންޓްތަކުގެ ލިސްޓް"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "ކޮމެންޓްކުރުން"
 
@@ -2350,6 +2506,9 @@ msgstr ""
 msgid "Comments and markups"
 msgstr "ކޮމެންޓްތަކާއި މާކަޕްތައް"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "ކޮމެންޓްތައް އެކަނި"
 
@@ -2361,6 +2520,9 @@ msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "ކޮމެންޓް، ލިންކް އަދި ފީލްޑްތައް ކިޔައިދެވޭނީ ޓެގް ޓްރީގައި ހުރިއްޔާ. ނޯޓްތައް ޓެގްކުރޭ."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr ""
@@ -2545,6 +2707,9 @@ msgstr "{what} ކޮޕީކުރެވިއްޖެ"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "ކޮޕީ ގިނަކަން، ދެފުށް ޕްރިންޓްކުރުން އަދި ކުލަ ޚިޔާރުކުރެވެނީ ބްރައުޒަރގެ ޕްރިންޓް ޑައިލޮގުގައި."
 
@@ -2572,6 +2737,15 @@ msgstr "ފޮޓޯ ކޮޕީކުރޭ"
 msgid "Copy Image in Original Format"
 msgstr "ފޮޓޯ އަސްލު ފޯމެޓުގައި ކޮޕީކުރޭ"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "ފުރަތަމަ ޞަފްޙާތައް ކޮޕީ ނުވަތަ ކަޓްކުރޭ"
 
@@ -2595,6 +2769,12 @@ msgstr ""
 
 msgid "Copy to clipboard"
 msgstr "ކްލިޕްބޯޑަށް ކޮޕީކުރޭ"
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
+msgstr ""
 
 msgid "Copyright info URL"
 msgstr ""
@@ -2620,7 +2800,13 @@ msgstr ""
 msgid "Corrected scan"
 msgstr ""
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
+msgstr ""
+
+msgid "could not be read"
 msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
@@ -2631,6 +2817,9 @@ msgstr ""
 
 msgid "Could not save: {e}"
 msgstr "ރައްކާއެއް ނުކުރެވުނު: {e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "{name} އިތުރެއް ނުކުރެވުނު: {e}"
@@ -2686,6 +2875,9 @@ msgstr "ސޮއިގެ ފޮޓޯ އިމްޕޯޓެއް ނުކުރެވުނު: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "ރިވިޝަން {n} ނުހުޅުވުނު: {e}"
 
@@ -2702,6 +2894,9 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "ސޮއިކުރެވިފައިވާ ވަރޝަން ނުހުޅުވުނު: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
+msgstr ""
+
+msgid "couldn't open {name}: {e}"
 msgstr ""
 
 msgid "Couldn't optimize the file"
@@ -2724,6 +2919,9 @@ msgstr ""
 
 msgid "Couldn't read {name}: {e}"
 msgstr "{name} ކިޔައެއް ނުލެވުނު: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "{name} ރިކަވަރެއް ނުކުރެވުނު: {e}"
@@ -2851,6 +3049,9 @@ msgstr "ކްލިޕްބޯޑުން PDF ހަދާ"
 msgid "Create PDF from file…"
 msgstr "ފައިލަކުން PDF ހަދާ…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "ފޮޓޯތަކުން PDF ހަދާ"
 
@@ -2969,6 +3170,9 @@ msgstr "ކަސްޓަމް ފޮންޓް"
 msgid "Custom page…"
 msgstr ""
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr ""
 
@@ -2984,13 +3188,25 @@ msgstr ""
 msgid "Custom size"
 msgstr ""
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "ވެބްގައި ކަސްޓަމް ސްޓޭމްޕް ލިބޭނީ ފޮޓޯއަށް ފައިލް ޕިކަރ އަންނައިރު"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "ކަސްޓަމް ލިޔުން:"
 
 msgid "Custom theme"
+msgstr ""
+
+msgid "Custom zoom (%)"
 msgstr ""
 
 msgid "Custom:"
@@ -3187,6 +3403,9 @@ msgstr "ޞަފްޙާ ފޮހެލާ"
 msgid "Delete page {label}"
 msgstr "ޞަފްޙާ {label} ފޮހެލާ"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "ޞަފްޙާތައް ފޮހެލާ"
 
@@ -3304,6 +3523,9 @@ msgstr "DeviceRGB ބޭނުންކޮށްފައި ވީނަމަވެސް، PDF/A އަ
 msgid "Diagnostic details"
 msgstr "ޑައިގްނޮސްޓިކް ތަފްސީލު"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "ޑިޖިޓަލް ID"
 
@@ -3311,6 +3533,9 @@ msgid "Digital ID password"
 msgstr "ޑިޖިޓަލް ID ޕާސްވޯޑް"
 
 msgid "Digital ID required"
+msgstr ""
+
+msgid "Digital IDs"
 msgstr ""
 
 msgid "Digital Signature"
@@ -3502,6 +3727,9 @@ msgstr ""
 msgid "Document title is showing in title bar"
 msgstr "ޓައިޓަލް ބާރގައި ޑޮކިއުމަންޓުގެ ސުރުޚީ ފެންނަނީ"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "ލިޔުން: {name}"
 
@@ -3550,6 +3778,9 @@ msgstr ""
 msgid "Download with Ollama"
 msgstr ""
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "{name} ޑައުންލޯޑްކުރެވިއްޖެ"
 
@@ -3579,6 +3810,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "ޑައުންސޭމްޕަލްކުރާނީ"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "ފޮޓޯ ރީސޭމްޕްލް ނުކޮށް، DPI އިން ޕްރިންޓްކުރާ ޞަފްޙާގެ ސައިޒު ކަނޑައަޅައި."
@@ -3691,6 +3925,12 @@ msgstr "PDF ނުވަތަ ފޯލްޑަރުތައް މިތަނަށް ދޫކޮށް�
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "PDF، ފޮޓޯ، ލިޔުމުގެ ފައިލް ނުވަތަ ފޯލްޑަރ މިތަނަށް ދޫކޮށްލާ، ނުވަތަ ޚިޔާރުކުރޭ."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "ޑްރޮޕްޑައުން ލިސްޓް"
 
@@ -3705,6 +3945,12 @@ msgstr ""
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "\"{name}\" ކޮޕީކުރާނެ ތަން:"
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "ފީލްޑް ޑުޕްލިކޭޓްކުރޭ"
@@ -3728,6 +3974,9 @@ msgid "Duplicate pages — fields renamed"
 msgstr ""
 
 msgid "Duplicate Tab"
+msgstr ""
+
+msgid "Duplicate tab"
 msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
@@ -3857,6 +4106,9 @@ msgstr "ލިޔުން އެޑިޓްކުރޭ…"
 msgid "Edit this PDF"
 msgstr ""
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr ""
 
@@ -3978,6 +4230,9 @@ msgstr ""
 msgid "Enter a URL"
 msgstr "URL އެއް ލިޔޭ"
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr ""
 
@@ -4003,6 +4258,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "ގުޅުމުގެ ހުއްދަ ދިނުމަށް ހުއްދަތަކުގެ ޕާސްވޯޑް ޖައްސަވާ"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4246,6 +4504,9 @@ msgstr ""
 msgid "Exported {n} images"
 msgstr "{n} ފޮޓޯ އެކްސްޕޯޓްކުރެވިއްޖެ"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "އެކްސްޕޯޓްކުރަނީ… {t} އިން {d}"
 
@@ -4371,6 +4632,9 @@ msgstr "ފީލްޑް: ޞަފްޙާ {p} ގައިވާ {field}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "ރީސެޓްކުރާ ފީލްޑްތައް (ކޮމާއިން ވަކިކޮށް؛ ހުސްނަމަ: ހުރިހާ)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "ފިގަރ {n} އިން {i}{page}"
 
@@ -4412,6 +4676,9 @@ msgstr "{name} އަށް ފައިލްތައް"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "PdfCraft ގައި ހުޅުވާ ފައިލްތައް މިތަނުގައި ފެންނާނެ. PDF އެއް ހުޅުވުމަށް ކޮންމެ ތަނަކަށް ދޫކޮށްލާ."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "ފުރާ އަދި ސޮއިކުރޭ"
@@ -4486,6 +4753,9 @@ msgid "Fill in {name}"
 msgstr "{name} ފުރާ"
 
 msgid "Fill opacity"
+msgstr ""
+
+msgid "Fill: cover the size, hiding what overflows"
 msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
@@ -4598,6 +4868,9 @@ msgstr "ފެންނަ ބައި ފިޓްކުރޭ"
 
 msgid "Fit Width"
 msgstr "ފުޅާމިނަށް ފިޓްކުރޭ"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr ""
@@ -4818,6 +5091,9 @@ msgstr "ލިޔުން ކިޔައި ކޮޕީކުރެވޭނެހެން ފޮންޓް�
 msgid "Fonts not embedded"
 msgstr ""
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "މަތީގައިވާ ފޮޓޯތަކަށް"
 
@@ -4865,6 +5141,9 @@ msgstr "ފޯމު ފުރުން"
 
 msgid "Form fill-in and digital signatures"
 msgstr "ފޯމު ފުރުމާއި ޑިޖިޓަލް ސޮއިތައް"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
@@ -4927,6 +5206,9 @@ msgstr "ފެށޭ ކުލަ"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr ""
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr ""
 
@@ -4975,6 +5257,9 @@ msgstr ""
 msgid "Generate styled PDF"
 msgstr ""
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr ""
 
@@ -4986,6 +5271,12 @@ msgstr ""
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Discord ގައި އެހީ ހޯދާ، ޚިޔާލު ހިއްސާކޮށް، ތަރައްޤީ ފޮލޯކުރޭ."
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr ""
@@ -5041,6 +5332,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr ""
 
@@ -5086,6 +5380,9 @@ msgstr "JavaScript އެކްޝަންތައް ހުރި (M6 ގައި ހިންގޭނ
 msgid "Header and footer"
 msgstr "ހެޑަރ އަދި ފޫޓަރ"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "ހެޑަރ ސެލްތަކުން (TH) އަޑުއަހާ މީހުންނަށް ކޮންމެ ކޮލަމެއް ނުވަތަ ރޯއެއްގައި ހުރީ ކޮންއެއްޗެއްކަން ބުނެދެއެވެ. ހެޑަރ ސެލްތައް ފާހަގަކުރޭ."
 
@@ -5114,6 +5411,12 @@ msgid "Height between lines"
 msgstr ""
 
 msgid "Held by the printer"
+msgstr ""
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
 msgstr ""
 
 msgid "Help…"
@@ -5203,6 +5506,9 @@ msgstr ""
 msgid "Highlight fields"
 msgstr "ފީލްޑްތައް ހައިލައިޓްކުރޭ"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "ހައިލައިޓް ސްޓައިލް:"
 
@@ -5232,6 +5538,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5270,6 +5579,9 @@ msgstr ""
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "ހުވިއްޔަތު"
 
@@ -5279,10 +5591,25 @@ msgstr "ފޮޓޯ (PNG)"
 msgid "Image field"
 msgstr "ފޮޓޯ ފީލްޑް"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr ""
 
 msgid "Image resolution"
+msgstr ""
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
 msgstr ""
 
 msgid "Image-only PDF"
@@ -5324,6 +5651,12 @@ msgstr "{name} އިމްޕޯޓްކުރޭ"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "ވެބްގައި ޑޭޓާ އިމްޕޯޓްކުރުން ލިބޭނީ ޑޭޓާ ފައިލްތަކަށް ފައިލް ޕިކަރ އަންނައިރު"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "ގިނަ ފައިލްތަކެއްގައި"
 
@@ -5337,6 +5670,9 @@ msgid "In streams that use LZW encoding, use Flate instead"
 msgstr ""
 
 msgid "In tab order"
+msgstr ""
+
+msgid "In the rail"
 msgstr ""
 
 msgid "In this file"
@@ -5486,6 +5822,9 @@ msgstr "އިންސްޓޯލްކުރެވިފައިވާ ފޮންޓްތައް…"
 msgid "Installed version: {v}"
 msgstr ""
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr ""
 
@@ -5595,6 +5934,9 @@ msgstr ""
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "އައިޓަމް ލިސްޓު"
 
@@ -5603,6 +5945,9 @@ msgstr "އައިޓަމް:"
 
 msgid "Items marked Ready work today."
 msgstr "\"ތައްޔާރު\" ކަމަށް މާކްކޮށްފައިވާ އައިޓަމްތައް މިއަދު ބޭނުންކުރެވޭނެ."
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "އޭގެ އޯލްޓަނޭޓް ލިޔުން އޮތީ އެހެން އެލިމެންޓެއްގެ އޯލްޓަނޭޓް ލިޔުމުގެ ތެރޭގައި ކަމުން، އެއް ފަހަރަކުވެސް ނުކިޔޭނެ"
@@ -5621,6 +5966,12 @@ msgstr ""
 
 msgid "Its security settings don't allow copying pages"
 msgstr "އޭގެ ސެކިއުރިޓީ ސެޓިންގްސް ޞަފްޙާ ކޮޕީކުރުމުގެ ހުއްދަ ނުދޭ"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "ޖަނަވަރީ"
@@ -5776,6 +6127,9 @@ msgstr ""
 msgid "Larger than 512 MiB"
 msgstr ""
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr ""
 
@@ -5839,6 +6193,9 @@ msgstr "ވާތް ހެޑަރ ލިޔުން"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "ދޫކޮށްލެވުނީ: {names}"
 
@@ -5852,6 +6209,9 @@ msgid "Legacy text encoding"
 msgstr ""
 
 msgid "less than a minute left"
+msgstr ""
+
+msgid "Let AI agents use this window"
 msgstr ""
 
 msgid "Level {n}"
@@ -5875,6 +6235,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr ""
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "ލިމިޓް"
 
@@ -5887,11 +6250,20 @@ msgstr ""
 msgid "Line ending"
 msgstr "ރޮނގުގެ ކޮޅު"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
+msgstr ""
+
+msgid "Line Style"
 msgstr ""
 
 msgid "Line Style:"
 msgstr "ރޮނގުގެ ސްޓައިލް:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "ރޮނގުގެ ފަލަމިން"
@@ -5922,6 +6294,9 @@ msgstr "ލިންކް ފެންނަ ގޮތް"
 
 msgid "Link Properties"
 msgstr "ލިންކްގެ ޕްރޮޕަޓީޒް"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "ލިންކްގެ ބާވަތް:"
@@ -5996,6 +6371,9 @@ msgid "Location: "
 msgstr "ތަން: "
 
 msgid "Lock and save"
+msgstr ""
+
+msgid "Lock aspect ratio"
 msgstr ""
 
 msgid "Lock comment"
@@ -6167,6 +6545,9 @@ msgstr "ޞަފްޙާ ރޭންޖު މާކްކުރޭ"
 msgid "Mark pages for redaction"
 msgstr "ރިޑެކްޝަނަށް ޞަފްޙާތައް ފާހަގަކުރޭ"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr ""
 
@@ -6175,6 +6556,9 @@ msgstr "ޗެކްމާކެއް ޖަހާ"
 
 msgid "Marked"
 msgstr "މާކްކުރެވިފައި"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6199,6 +6583,9 @@ msgstr "މާކީ ޒޫމް"
 
 msgid "Mask:"
 msgstr "މާސްކް:"
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr "ފީލްޑްތަކުގެ ސައިޒު އެއްގޮތްކުރޭ"
@@ -6260,6 +6647,9 @@ msgstr "މިނުމުގެ ސްނެޕިންގް"
 
 msgid "Measuring tool"
 msgstr "މިނާ ޓޫލް"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr ""
@@ -6334,6 +6724,9 @@ msgstr ""
 msgid "Modern print"
 msgstr ""
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "ޞަފްޙާ ބަދަލުކުރޭ"
 
@@ -6348,6 +6741,9 @@ msgstr "އިތުރު އޮޕްޝަންތައް"
 
 msgid "More options:"
 msgstr "އިތުރު އޮޕްޝަންތައް:"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6448,6 +6844,9 @@ msgstr "ޓެގް ފަހަތަށް ގެންދާ"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "ގްރޫޕަށް ގެންދާ"
 
@@ -6491,6 +6890,9 @@ msgid "Multiple words or phrases"
 msgstr "ގިނަ ބަސް ނުވަތަ ޖުމްލަ"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
+msgstr ""
+
+msgid "My stamps"
 msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
@@ -6589,11 +6991,20 @@ msgstr ""
 msgid "New file only"
 msgstr "ހަމައެކަނި އައު ފައިލް"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "އައު ފައިލް:"
 
 msgid "New file: {name}"
 msgstr "އައު ފައިލް: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr ""
@@ -6727,6 +7138,9 @@ msgstr "ޞަފްޙާތަކުގައި އެއްވެސް ފޮންޓެއް ބޭނު�
 msgid "No form fields were detected"
 msgstr "އެއްވެސް ފޯމު ފީލްޑެއް ނުފެނުނު"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6763,6 +7177,9 @@ msgstr "ދިމާވާ އެއްޗެއް ނެތް"
 msgid "No matches to replace"
 msgstr ""
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "ދިމާވާ ޓޫލެއް ނެތް"
 
@@ -6772,10 +7189,19 @@ msgstr "މި ކޮޕީގައި މޮޑެލްތަކުގެ ކްރެޑިޓްތައް 
 msgid "No model installed yet — see the Models tab."
 msgstr ""
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "ހުޅުވިފައިވާ ލައިސަންސެއް ހުރި ޑޮކިއުމަންޓް ފޮންޓެއް ނުފެނުނު. ފޮންޓް ފައިލެއް ލޯޑްކުރޭ."
 
 msgid "No order can fix a loop. Change one of the formulas."
+msgstr ""
+
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
 msgstr ""
 
 msgid "no output folder was chosen"
@@ -6783,6 +7209,9 @@ msgstr "އެއްވެސް އައުޓްޕުޓް ފޯލްޑަރެއް ޚިޔާރު�
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr "އެއްވެސް ޞަފްޙާއެއްގައި ލިޔުމެއް ނެތް: ޑޮކިއުމަންޓަކީ ޞަފްޙާތަކުގެ ފޮޓޯ ކަމަށް ފެނޭ"
+
+msgid "No page matches what you typed"
+msgstr ""
 
 msgid "No pages match those choices"
 msgstr "އެ ޚިޔާރުތަކާ ގުޅޭ ޞަފްޙާއެއް ނެތް"
@@ -6819,6 +7248,9 @@ msgstr ""
 
 msgid "No preview"
 msgstr "ޕްރިވިއުއެއް ނެތް"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr ""
@@ -6897,6 +7329,9 @@ msgstr ""
 
 msgid "no summary"
 msgstr "ޚުލާޞާއެއް ނެތް"
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr ""
@@ -7052,6 +7487,9 @@ msgstr "އަންޑޫކުރާނެ އެއްޗެއް ނެތް"
 msgid "nothing to undo"
 msgstr "އަންޑޫކުރާނެ އެއްޗެއް ނެތް"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "ނޮވެމްބަރ"
 
@@ -7074,10 +7512,16 @@ msgstr "ޞަފްޙާތަކަށް ނަންބަރު ޖަހާ"
 msgid "Number pages…"
 msgstr "ޞަފްޙާތަކަށް ނަންބަރު ޖަހާ…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr ""
 
 msgid "OCR complete — no text recognized on this page."
+msgstr ""
+
+msgid "OCR options"
 msgstr ""
 
 msgid "OCR results rejected."
@@ -7179,6 +7623,9 @@ msgstr "ކޮންމެ ޞަފްޙާއަކަށް އެއް {f} ފައިލް، ޑޮކ
 msgid "One-time code (OTP)"
 msgstr ""
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "މި ހުއްދަދޭނީ ސޯސް ޑޮކިއުމަންޓަށް ބަރޯސާވާނަމަ އެކަނި."
 
@@ -7207,6 +7654,9 @@ msgid "Only send if you trust this document and destination. The entire PDF leav
 msgstr ""
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
+msgstr ""
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
 msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
@@ -7359,6 +7809,9 @@ msgstr "ޕްރިންޓަރ ޑްރައިވަރުގެ ސެޓިންގްސް ހުޅ�
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr ""
 
@@ -7382,6 +7835,9 @@ msgstr "ސްކޭންކުރި ޑޮކިއުމަންޓްތައް އޮޕްޓިމައ
 
 msgid "Optimize scanned documents…"
 msgstr "ސްކޭންކުރި ޑޮކިއުމަންޓްތައް އޮޕްޓިމައިޒްކުރޭ…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "އޮޕްޓިމައިޒްކުރަނީ… ސާފުކުރަނީ"
@@ -7446,6 +7902,9 @@ msgstr ""
 msgid "Original: replace pages"
 msgstr "އަސްލު: ޞަފްޙާތައް ބަދަލުކުރޭ"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "އެހެން ބަދަލުތައް"
 
@@ -7503,6 +7962,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "އައުޓްޕުޓް ޕްރިވިއު"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "އޯނަރ ޕާސްވޯޑް (އެއްވެސް ހަނިކުރުމެއް ނުހިނގާ)"
 
@@ -7510,6 +7972,9 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
+msgstr ""
+
+msgid "Page actions"
 msgstr ""
 
 msgid "Page background"
@@ -7523,6 +7988,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "ޞަފްޙާގެ ކޮންޓެންޓް"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "ޞަފްޙާގެ ކޮންޓެންޓް"
@@ -7548,14 +8016,29 @@ msgstr "ޞަފްޙާ ލޭބަލްތައް"
 msgid "Page layout"
 msgstr "ޞަފްޙާގެ ލޭއައުޓް"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr ""
 
 msgid "Page navigation"
 msgstr "ޞަފްޙާ ނެވިގޭޝަން"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "ޞަފްޙާ ނަންބަރު"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "ޞަފްޙާ އެކަނި"
@@ -7588,6 +8071,9 @@ msgid "Page setup dialog is not available on this system."
 msgstr ""
 
 msgid "Page Setup…"
+msgstr ""
+
+msgid "Page similarity"
 msgstr ""
 
 msgid "Page size"
@@ -7626,6 +8112,9 @@ msgstr ""
 msgid "Page {label}"
 msgstr "ޞަފްޙާ {label}"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr "ޞަފްޙާ {n}"
 
@@ -7638,6 +8127,9 @@ msgstr "{total} ގެ ތެރެއިން ޞަފްޙާ {n}"
 msgid "Page {old} → Page {new}"
 msgstr ""
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr ""
 
@@ -7645,6 +8137,15 @@ msgid "Page {pages} paints its own white backdrop, which would hide the backgrou
 msgstr ""
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
+msgstr ""
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
 msgstr ""
 
 msgid "Page {p}"
@@ -7734,6 +8235,9 @@ msgstr ""
 msgid "Pages to Print"
 msgstr "ޕްރިންޓްކުރާ ޞަފްޙާތައް"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr ""
 
@@ -7744,6 +8248,12 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr ""
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7784,6 +8294,9 @@ msgstr ""
 
 msgid "Part of"
 msgstr "މީގެ ބައެއް"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr ""
@@ -7881,10 +8394,16 @@ msgstr "PDF، ފޮޓޯ އަދި ލިޔުން"
 msgid "PDF, images, text and Office documents"
 msgstr ""
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr ""
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7965,6 +8484,15 @@ msgstr "ކުއިކް ބާރުން ޓޫލެއް ޚިޔާރުކުރޭ، ނުވަތ
 msgid "Pick page position"
 msgstr ""
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr ""
 
@@ -7997,6 +8525,9 @@ msgstr ""
 
 msgid "Pin folder to Home…"
 msgstr "ފޯލްޑަރ ހޯމަށް ޕިންކުރޭ…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr ""
@@ -8208,6 +8739,9 @@ msgstr ""
 msgid "Print as image"
 msgstr "ފޮޓޯއެއްގެ ގޮތުގައި ޕްރިންޓްކުރޭ"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "ގްރޭސްކޭލްކޮށް ޕްރިންޓްކުރޭ"
 
@@ -8269,6 +8803,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8476,6 +9013,9 @@ msgstr ""
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr ""
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr ""
 
@@ -8542,6 +9082,9 @@ msgstr "1 ފައިލުން {w} ބަސް ދެނެގަނެވުނު"
 msgid "Recognized {w} words in {n} files"
 msgstr "{n} ފައިލުން {w} ބަސް ދެނެގަނެވުނު"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "ލިޔުން ދެނެގަނަމުން… ފައިލް {d} / {t}"
 
@@ -8577,6 +9120,9 @@ msgstr "ޞަފްޙާތައް ރިޑެކްޓްކުރޭ…"
 
 msgid "Redact text and images"
 msgstr "ލިޔުމާއި ފޮޓޯ ރިޑެކްޓްކުރޭ"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "ރިޑެކްޓްކުރި ސަރަހައްދު ފުރާ ކުލަ:"
@@ -8717,6 +9263,9 @@ msgid "Remove Crop"
 msgstr "ކްރޮޕް ނައްތާލާ"
 
 msgid "Remove crop"
+msgstr ""
+
+msgid "Remove from group"
 msgstr ""
 
 msgid "Remove from hotbar"
@@ -8920,6 +9469,9 @@ msgstr "ފޮޓޯ ބަދަލުކުރޭ"
 msgid "Replace Image…"
 msgstr "ފޮޓޯ ބަދަލުކުރޭ…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "ޞަފްޙާ ބަދަލުކުރޭ"
 
@@ -8966,6 +9518,9 @@ msgstr "ބަދަލު: {name} ގެ ޞަފްޙާތައް"
 
 msgid "Replaces the existing one on those pages."
 msgstr "އެ ޞަފްޙާތަކުގައި މިހާރު ހުރި އެއްޗާ ބަދަލުކުރާނެ."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr ""
@@ -9138,6 +9693,9 @@ msgstr "ކަނާތު ފުޓަރ ލިޔުން"
 msgid "Right Header Text"
 msgstr "ކަނާތު ހެޑަރ ލިޔުން"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9234,6 +9792,9 @@ msgstr "ވިއު ގަޑީގެ ކަށިގަނޑު ދާ ފަރާތަށް އަނބ�
 msgid "Rotate view counterclockwise"
 msgstr "ވިއު ގަޑީގެ ކަށި ދާ ފަރާތާ ދެކޮޅަށް އަނބުރާ"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -9256,6 +9817,9 @@ msgid "Rule Name"
 msgstr "ރޫލްގެ ނަން"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9391,8 +9955,14 @@ msgstr "އެޓޭޗްމަންޓް ރައްކާކުރޭ…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "ބަންދުކުރުމުގެ ކުރިން “{name}” ގެ ބަދަލުތައް ރައްކާކުރަންތޯ؟"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "ބަދަލުތައް ރައްކާކުރަންތޯ؟"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr ""
@@ -9411,6 +9981,9 @@ msgstr "ފޮޓޯ ރައްކާކުރޭ"
 
 msgid "Save Image As…"
 msgstr "ފޮޓޯ އެހެން ނަމެއްގައި ރައްކާކުރޭ…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr ""
@@ -9472,7 +10045,13 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "މިނުންތައް ރައްކާކުރެވިއްޖެ."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
+msgstr ""
+
+msgid "Saved signatures"
 msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
@@ -9526,8 +10105,14 @@ msgstr ""
 msgid "Scale object"
 msgstr ""
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "ޓާގެޓް ޞަފްޙާއާ ބައްޓަންކޮށް ސްކޭލްކުރޭ"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "ސްކޭން"
@@ -9622,6 +10207,9 @@ msgstr ""
 msgid "Scanning…"
 msgstr ""
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr ""
 
@@ -9686,6 +10274,9 @@ msgid "Search comments"
 msgstr "ކޮމެންޓްތައް ހޯދާ"
 
 msgid "Search complete."
+msgstr ""
+
+msgid "Search for"
 msgstr ""
 
 msgid "Search panel"
@@ -9757,6 +10348,9 @@ msgstr "ރައްކާކުރުމުން ސެކިއުރިޓީ ނައްތާލެވޭނ
 msgid "Select (V)"
 msgstr "ޚިޔާރުކުރޭ (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "ފުރަތަމަ ފައިލެއް ޚިޔާރުކުރޭ"
 
@@ -9787,6 +10381,9 @@ msgstr "ހުރިހާ އެއްޗެއް ޚިޔާރުކުރޭ"
 msgid "Select all pages (Organize)"
 msgstr "ހުރިހާ ޞަފްޙާއެއް ޚިޔާރުކުރޭ (ތަރުތީބުކުރުން)"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr ""
 
@@ -9805,6 +10402,9 @@ msgstr "ފޯމެޓްގެ ބާވަތް ޚިޔާރުކުރޭ:"
 msgid "Select Icon"
 msgstr "އައިކަން ޚިޔާރުކުރޭ"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "ޞަފްޙާ {label} ޚިޔާރުކުރޭ"
 
@@ -9814,11 +10414,17 @@ msgstr "ޞަފްޙާތައް ޚިޔާރުކުރޭ"
 msgid "Select text on one page to use this action"
 msgstr ""
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr ""
 
 msgid "Select the items to remove from this document."
 msgstr "މި ޑޮކިއުމަންޓުން ނައްތާލަން ބޭނުންވާ އެއްޗެހި ޚިޔާރުކުރޭ."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr ""
@@ -9843,6 +10449,15 @@ msgstr ""
 
 msgid "Selected image files: {count}"
 msgstr "ޚިޔާރުކުރެވިފައިވާ ފޮޓޯ ފައިލް: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10062,6 +10677,9 @@ msgstr "ޝޭޑިންގްތައް"
 msgid "Shared Field Properties"
 msgstr "ހިއްސާކުރާ ފީލްޑްގެ ޕްރޮޕަޓީޒް"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "ޝީޓް {s} / {n}"
 
@@ -10095,6 +10713,9 @@ msgstr "ގިނަ އޮބްޖެކްޓް ޚިޔާރުކުރުމަށް Shift ފިތ�
 
 msgid "ships in milestone {m}"
 msgstr "މައިލްސްޓޯން {m} ގައި ލިބޭނެ"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "ޓެބް ސްޓްރިޕްގެ ބަދަލުގައި ވިންޑޯ ބަޓަންތަކަށް އާދައިގެ ޓައިޓަލް ބާއެއް ދައްކާ. GNOME އިން އެޕްތަކަށް ޓައިޓަލް ބާ ނުކުރަހާތީ، މި ބާ އޭގެ ތީމާ ތަބާއެއް ނުވޭ."
@@ -10300,6 +10921,12 @@ msgstr ""
 msgid "Signature panel"
 msgstr "ސޮއީގެ ޕެނަލް"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr ""
 
@@ -10429,6 +11056,9 @@ msgstr ""
 msgid "Skip Rule"
 msgstr "ރޫލް ދޫކޮށްލާ"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "ދޫކޮށްލެވިފައި"
 
@@ -10449,6 +11079,9 @@ msgid "Smaller pages"
 msgstr "ކުޑަ ޞަފްޙާތައް"
 
 msgid "Smaller text"
+msgstr ""
+
+msgid "Smaller Thumbnails"
 msgstr ""
 
 msgid "Smaller thumbnails"
@@ -10480,6 +11113,9 @@ msgstr ""
 
 msgid "Snapping"
 msgstr "ސްނެޕިންގް"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "ސޯޝަލް ސެކިއުރިޓީ ނަންބަރު"
@@ -10551,6 +11187,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr ""
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr ""
 
@@ -10569,6 +11208,9 @@ msgstr ""
 msgid "Spelling suggestions"
 msgstr ""
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "ޑޮކިއުމަންޓް ބައިކުރޭ"
 
@@ -10582,6 +11224,9 @@ msgid "Split into files…"
 msgstr "ފައިލްތަކަށް ބައިކުރޭ…"
 
 msgid "Split right"
+msgstr ""
+
+msgid "Split view documents"
 msgstr ""
 
 msgid "Spot colour {}"
@@ -10658,8 +11303,14 @@ msgstr "ފައްޓާ"
 msgid "Start Checking"
 msgstr "ޗެކްކުރަން ފަށާ"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "ފަށާ ޞަފްޙާގެ ނަންބަރު"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "ފިޔަވަޅުތައް"
@@ -10718,6 +11369,9 @@ msgstr ""
 msgid "Straightens skewed text lines before reading"
 msgstr ""
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "ވަރު: {s}"
 
@@ -10768,6 +11422,9 @@ msgstr ""
 msgid "Success"
 msgstr "ކާމިޔާބު"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr ""
 
@@ -10792,6 +11449,12 @@ msgstr ""
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10810,6 +11473,12 @@ msgstr ""
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr ""
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "އެ ނަގާ ޞަފްޙާތައް ބަދަލުކުރުމަށް ލިސްޓް ވިއުއަށް ބަދަލުވޭ."
 
@@ -10823,6 +11492,9 @@ msgid "System font"
 msgstr ""
 
 msgid "System print dialog…"
+msgstr ""
+
+msgid "Tab group"
 msgstr ""
 
 msgid "Tab Order"
@@ -10855,6 +11527,9 @@ msgstr "ޓެބް ތަރުތީބު: ފީލްޑެއް ގެންދެވޭނީ އޭގ�
 msgid "Tab: the next target under the pointer"
 msgstr ""
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "ޓޭބަލް ސެލްތައް ހުންނަންވާނީ ރޯއެއްގައި. ޓޭބަލްގެ ޓެގްތައް ރަނގަޅުކުރައްވާ."
 
@@ -10881,6 +11556,9 @@ msgstr ""
 
 msgid "Tag form fields"
 msgstr "ފޯމު ފީލްޑްތައް ޓެގްކުރޭ"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "ޓެގްގެ ބާވަތް"
@@ -10936,6 +11614,9 @@ msgstr ""
 msgid "Text box"
 msgstr "ލިޔުމުގެ ބޮކްސް"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr ""
 
@@ -10946,6 +11627,9 @@ msgid "Text Color:"
 msgstr "ލިޔުމުގެ ކުލަ:"
 
 msgid "Text direction"
+msgstr ""
+
+msgid "Text drawn as a clipping mask"
 msgstr ""
 
 msgid "Text editing line"
@@ -11072,6 +11756,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr ""
 
@@ -11135,7 +11822,16 @@ msgstr ""
 msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11261,6 +11957,9 @@ msgstr "ޑޮކިއުމަންޓް މިހާރު {level} އާ އެއްގޮތް؛ ބ
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "ޑޮކިއުމަންޓް ހުޅުވެނީ ޕާސްވޯޑެއް ނެތި؛ މި ޕާސްވޯޑް ބޭނުންވަނީ ހަނިކުރުންތައް ބަދަލުކުރުމަށް. މި ލާގޫވާނީ ރައްކާކުރާއިރު."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11288,6 +11987,9 @@ msgstr "ޑޮކިއުމަންޓުގައި އެމްބެޑްކޮށްފައިވާ ރ
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "ޑޮކިއުމަންޓުގެ ސެކިއުރިޓީ ސެޓިންގްސްއިން ލިޔުމާއި ފޮޓޯ ކޮޕީކުރުމުގެ ހުއްދަ ނުދޭ"
 
@@ -11299,6 +12001,9 @@ msgstr ""
 
 msgid "The document's security settings don't allow this change"
 msgstr "ޑޮކިއުމަންޓުގެ ސެކިއުރިޓީ ސެޓިންގްސްއިން މި ބަދަލުގެ ހުއްދަ ނުދޭ"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -11342,6 +12047,9 @@ msgstr "ފީލްޑް ޕްރޮޕަޓީޒް ބަދަލުނުކުރެވުނު."
 msgid "The field properties dialog is no longer open."
 msgstr "ފީލްޑް ޕްރޮޕަޓީޒް ޑައިލޮގް މިހާރު ހުޅުވިފައެއް ނެތް."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "{name} ފީލްޑް މިހާރު ނެތް."
 
@@ -11352,6 +12060,9 @@ msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
 msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
 msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -11372,11 +12083,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
+msgstr ""
+
+msgid "the files come to more than {n} MB at {name}"
 msgstr ""
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "ފުރަތަމަ ހެޑިންގަކީ H{n}؛ ހެޑިންގްތަކުގައި ލެވެލް ފަހަނައަޅައިގެން ނުދާން ޖެހޭ"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr ""
@@ -11507,8 +12227,14 @@ msgstr ""
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr ""
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "އެ ނަމަކީ ސާދާ ފައިލް ނަމެއް ނޫން"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr ""
@@ -11516,7 +12242,16 @@ msgstr ""
 msgid "The newest {n} of {total} PDFs"
 msgstr "{total} PDF ގެ ތެރެއިން އެންމެ އާ {n}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
+msgstr ""
+
+msgid "The opacity of this image can't be read."
 msgstr ""
 
 msgid "The operation failed."
@@ -11558,6 +12293,9 @@ msgstr ""
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr ""
 
@@ -11592,6 +12330,12 @@ msgid "The page's words were cleared (undo in the panel)"
 msgstr ""
 
 msgid "The pages already scanned were kept in the document."
+msgstr ""
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
 msgstr ""
 
 msgid "The pages use {} spot colours"
@@ -11636,6 +12380,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr ""
 
@@ -11643,6 +12390,9 @@ msgid "The PIN is incorrect."
 msgstr ""
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
+msgstr ""
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
 msgstr ""
 
 msgid "The preview could not be shown."
@@ -11679,6 +12429,9 @@ msgid "The printer refused the request"
 msgstr ""
 
 msgid "The printer stopped the job"
+msgstr ""
+
+msgid "The printer's paper sizes are still being read"
 msgstr ""
 
 msgid "The printer's reply couldn't be understood"
@@ -11978,6 +12731,9 @@ msgstr ""
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -11992,6 +12748,12 @@ msgstr ""
 
 msgid "The text is the same"
 msgstr "ލިޔުން އެއްގޮތް"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "ލިޔުން ދެނެގަންނަ މޮޑެލްތައް އިންސްޓޯލްކޮށްފައެއް ނުވޭ (PdfCraft އަލުން އިންސްޓޯލްކުރޭ، ނުވަތަ އެ މޮޑެލްތައް ހުންނަ ފޯލްޑަރަށް PDFCRAFT_MODELS ސެޓްކުރޭ)"
@@ -12143,6 +12905,9 @@ msgstr "ހިންގާނެ ރިޑެކްޝަން ނިޝާނެއް ނެތް"
 msgid "There is more than one PDF/X output intent"
 msgstr ""
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr "ޑިޖިޓަލް ID ރައްކާކުރާނެ ފޯލްޑަރެއް ނެތް."
 
@@ -12150,6 +12915,9 @@ msgid "There is no PDF/X output intent (GTS_PDFX)"
 msgstr ""
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
+msgstr ""
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
 msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
@@ -12224,8 +12992,17 @@ msgstr ""
 msgid "This document does not allow measurement edits."
 msgstr ""
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "މި ޑޮކިއުމަންޓްގައި އެއްވެސް އެޓޭޗްމަންޓެއް ނެތް."
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "މި ޑޮކިއުމަންޓުގައި ފްލެޓްކުރާނެ ކޮމެންޓެއް ނެތް"
@@ -12235,6 +13012,9 @@ msgstr "މި ޑޮކިއުމަންޓުގައި ޑޮކިއުމަންޓް ލެވެ�
 
 msgid "This document has no editable structure tags."
 msgstr "މި ޑޮކިއުމަންޓުގައި އެޑިޓްކުރެވޭ ސްޓްރަކްޗަރ ޓެގެއް ނެތް."
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "މި ޑޮކިއުމަންޓުގައި ފްލެޓްކުރާނެ ފޯމު ފީލްޑެއް ނެތް"
@@ -12314,6 +13094,9 @@ msgstr ""
 msgid "This document isn't password-protected"
 msgstr "މި ޑޮކިއުމަންޓަކީ ޕާސްވޯޑެއްގެ ރައްކާތެރިކަން ލިބިފައިވާ އެއްޗެއް ނޫން"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "މި ލިޔުމުގެ ސްކްރިޕްޓް ސުވާލުކުރަނީ"
 
@@ -12322,6 +13105,9 @@ msgstr "މި ޑްރޯއިންގް ސްނެޕްކުރުމުގެ ލިމިޓް ފަ
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "މި ފީލްޑް ލޮކްކޮށްފައިވޭ. އޭގެ ޕްރޮޕަޓީޒް ބަދަލުކުރުމަށް އަންލޮކްކުރޭ."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "މި ފީލްޑްގެ ފޮންޓަށް “{c}” ({code}) ކުރެހޭކަށް ނެތް، އެހެންކަމުން PdfCraft އޭގެ ބަދަލުގައި ? ދައްކާ. ވެލިއު ރައްކާވެފައިވާއިރު، އެހެން PDF ވިއުވަރުތަކުން އެއިން ފީލްޑް އަލުން ކުރަހާނެ."
@@ -12337,6 +13123,9 @@ msgstr "މި ފައިލް ޑިސްކުގައި ބަދަލުވެއްޖެ. އާ ވ
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "މި ފައިލް ޑިސްކުގައި ބަދަލުވެއްޖެ. ރީލޯޑްކުރުމުން އައު ވަރޝަން ދައްކައި ރައްކާނުކުރާ ބަދަލުތައް ގެއްލިގެންދާނެ؛ ރައްކާކުރުމުން އެ ވަރޝަންގެ ބަދަލުގައި މި ވަރޝަން ބަހައްޓާނެ."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "މި ފައިލް ވަނީ ވީހާވެސް ކުޑަ ސައިޒަށް ({size}). އެއްވެސް ކޮޕީއެއް ރައްކާނުކުރެވުނު."
@@ -12406,6 +13195,9 @@ msgstr ""
 
 msgid "This measurement needs at least {n} points."
 msgstr "މި މިނުމަށް މަދުވެގެން {n} ޕޮއިންޓް ބޭނުންވޭ."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "މި ޞަފްޙާގައި އެކުގައި ޚިޔާރުނުކުރެވޭނެ އެއްޗެހި ހުރި."
@@ -12488,6 +13280,9 @@ msgstr ""
 msgid "This tab is already last"
 msgstr ""
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr ""
 
@@ -12529,6 +13324,9 @@ msgstr "އަށް"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "ލޮކްކޮށްފައިވާ ފީލްޑްތައް ބަދަލުކުރުމަށް، Locked ވެސް ނޫން ކަމަށް ސެޓްކުރޭ."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr ""
@@ -12575,6 +13373,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr ""
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12591,6 +13392,9 @@ msgid "Tooltip:"
 msgstr "ޓޫލްޓިޕް:"
 
 msgid "Top left"
+msgstr ""
+
+msgid "Top margin"
 msgstr ""
 
 msgid "Top right"
@@ -12685,6 +13489,9 @@ msgid "Turns pages scanned sideways or upside down upright before reading"
 msgstr ""
 
 msgid "two cells would both be named {name}"
+msgstr ""
+
+msgid "two copies would be named {name}"
 msgstr ""
 
 msgid "Two-page view"
@@ -12805,10 +13612,16 @@ msgstr "އަންލޮކްކޮށްފައި: ގުޅާލާ ފައިލަށް ޕާސް
 msgid "Unlock…"
 msgstr "އަންލޮކްކުރޭ…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "ޕިން ނައްތާލާ"
 
 msgid "Unpin from Home"
+msgstr ""
+
+msgid "Unpin tab"
 msgstr ""
 
 msgid "Unpin tool"
@@ -12840,6 +13653,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "ސަޕޯޓްނުކުރާ މިނުންތައް"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr ""
@@ -12902,6 +13718,9 @@ msgid "Use a signature creation device (PKCS #11 module: smart card, token, Clou
 msgstr ""
 
 msgid "Use a smart card or token"
+msgstr ""
+
+msgid "Use an existing scale that matches"
 msgstr ""
 
 msgid "Use basic detection"
@@ -13044,6 +13863,9 @@ msgstr ""
 msgid "validated: validity unknown"
 msgstr ""
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "ސައްޙަކަން ނިމޭ"
 
@@ -13108,6 +13930,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13234,6 +14059,9 @@ msgstr ""
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "ކަޅުމަތީ ހުދު"
 
@@ -13290,6 +14118,9 @@ msgid "Words or phrases to redact"
 msgstr ""
 
 msgid "Work, Personal, a name…"
+msgstr ""
+
+msgid "Working"
 msgstr ""
 
 msgid "Workspace modes"
@@ -13417,6 +14248,9 @@ msgstr "ޒޫމް — ޕަސެންޓެއް ލިޔެ Enter ފިތާލާ"
 
 msgid "{0}: {1}"
 msgstr "{0}: {1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr ""
@@ -13556,6 +14390,9 @@ msgstr "{kind} ފީލްޑް"
 msgid "{kind} Properties"
 msgstr "{kind} ޕްރޮޕަޓީޒް"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · ޞަފްޙާ {p}"
 
@@ -13576,6 +14413,9 @@ msgstr "{label} ({n} މައްސަލަ)"
 
 msgid "{label} failed: {e}"
 msgstr "{label} ނާކާމިޔާބު: {e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr ""
@@ -13601,7 +14441,13 @@ msgstr ""
 msgid "{name} (default)"
 msgstr "{name} (ޑިފޯލްޓް)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
+msgstr ""
+
+msgid "{name} already exists"
 msgstr ""
 
 msgid "{name} can't be combined: {why}"
@@ -13610,8 +14456,17 @@ msgstr "{name} ގުޅޭކަށް ނެތް: {why}"
 msgid "{name} has no action"
 msgstr "{name} ގައި އެއްވެސް އެކްޝަނެއް ނެތް"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} ހަމައެކަނި ކިޔޭނެ"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} ބަސްތަކުގެ ލިސްޓަކަށް ވުރެ ބޮޑުވެއްޖެ (އެންމެ ގިނަވެގެން 1 MB)."
@@ -13628,6 +14483,12 @@ msgstr ""
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: ފޮޓޯ ޚިޔާރުކުރުން ވެބުގައި ލިބޭނީ ފޮޓޯއަށް ފައިލް ޕިކަރ އައުމުންނެވެ"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: {other} އެކްޝަން އަދި ސަޕޯޓެއް ނުކުރޭ"
 
@@ -13635,6 +14496,9 @@ msgid "{name}: {n} low-confidence word(s) on pages {pages}"
 msgstr ""
 
 msgid "{name}_unsigned.pdf"
+msgstr ""
+
+msgid "{notice} — Document: {name}"
 msgstr ""
 
 msgctxt "@plural"
@@ -13769,6 +14633,9 @@ msgstr "{n} ޞަފްޙާ، އަދި އެއްވެސް ބުކްމާކެއް ނެތ
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr ""
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr ""
 
@@ -13823,14 +14690,26 @@ msgstr ""
 msgid "{n} {kind}"
 msgstr "{n} {kind}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
 msgstr "{page} އަކީ ޞަފްޙާ ނަންބަރެއް ނުވަތަ ލޭބަލެއް ނޫން"
+
+msgid "{ppi} ppi"
+msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr ""
 
 msgid "{rule} - {status}"
 msgstr "{rule} - {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr ""
@@ -13867,6 +14746,9 @@ msgstr "ހެޑަރ އަދި ފުޓަރ {verb}"
 
 msgid "{verb} Watermark"
 msgstr "ވޯޓަރމާކް {verb}"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr ""

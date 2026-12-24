@@ -162,6 +162,9 @@ msgstr "繪圖畫布不能放在文字方塊內"
 msgid "A file dialog is already open."
 msgstr "已有一個檔案對話方塊開啟中。"
 
+msgid "A free, open-source word processor written from scratch in Rust."
+msgstr ""
+
 msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
 msgstr "一款以 Rust 從零開始撰寫的免費開源文書處理軟體。\n屬於 ArtCraft 團隊的 Crafting Apps 系列。"
 
@@ -423,6 +426,9 @@ msgstr "地址："
 msgid "Address\nBlock"
 msgstr "地址區塊"
 
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "進階尋找"
 
@@ -596,6 +602,9 @@ msgstr "替代\n文字"
 
 msgid "an agent"
 msgstr "代理程式"
+
+msgid "An export is still in progress. Try again when it finishes."
+msgstr ""
 
 msgid "An installed Language pack is used after this folder."
 msgstr "已安裝的語言套件會在此資料夾之後使用。"
@@ -1528,6 +1537,9 @@ msgstr "輸入時檢查拼字"
 msgid "Check spelling as you type"
 msgstr "輸入時檢查拼字"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "檢查協助工具"
 
@@ -1564,10 +1576,16 @@ msgstr "中文（繁體）"
 msgid "Choose a command"
 msgstr "選擇命令"
 
+msgid "Choose a paper size from the selected printer."
+msgstr ""
+
 msgid "Choose a shortcut"
 msgstr "選擇快速鍵"
 
 msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
 msgstr ""
 
 msgid "Choose date"
@@ -1628,6 +1646,9 @@ msgid "Clear search"
 msgstr ""
 
 msgid "Clear Similar Fonts"
+msgstr ""
+
+msgid "Clear the list"
 msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
@@ -1777,6 +1798,9 @@ msgstr "逗號"
 msgid "Comment edits paused. Reopen the comment with the draft."
 msgstr ""
 
+msgid "Comment on: {text}"
+msgstr ""
+
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "在 PDF、列印和影像中於每頁旁顯示註解和修訂；在網頁、Markdown 和文字末尾附上註解清單。"
 
@@ -1883,6 +1907,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1967,6 +1994,9 @@ msgstr "書籤的文字"
 msgid "Copy Styles"
 msgstr "複製樣式"
 
+msgid "Copy the list"
+msgstr ""
+
 msgid "Copy to"
 msgstr "複製到"
 
@@ -2003,6 +2033,9 @@ msgstr ""
 msgid "Could not check for updates:\n{error}"
 msgstr ""
 
+msgid "Could not open printer properties: {error}"
+msgstr ""
+
 msgid "Could not save the preferences: {error}"
 msgstr ""
 
@@ -2016,6 +2049,9 @@ msgid "Couldn't install: {error}"
 msgstr ""
 
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
 msgstr ""
 
 msgid "Couldn't make WordCraft the default: {error}"
@@ -2034,6 +2070,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2279,6 +2318,9 @@ msgstr ""
 msgid "Default formatting"
 msgstr "預設格式設定"
 
+msgid "Default local file location:"
+msgstr ""
+
 msgid "Default Paragraph Font"
 msgstr ""
 
@@ -2485,6 +2527,9 @@ msgstr ""
 
 msgid "Discord community"
 msgstr "Discord 社群"
+
+msgid "Discretionary"
+msgstr ""
 
 msgid "Display for Review"
 msgstr "顯示以供檢閱"
@@ -2705,10 +2750,16 @@ msgstr ""
 msgid "Download the font. If it comes as a .zip file, unpack it."
 msgstr ""
 
+msgid "Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer."
+msgstr ""
+
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
 msgstr "下載功能已關閉。按一下「新增語言…」或「安裝」會將其開啟，之後 WordCraft 會從 GitHub 下載語言套件與字型。"
 
 msgid "Downloading the {language} dictionary…"
+msgstr ""
+
+msgid "Downloading {name}"
 msgstr ""
 
 msgid "Downloading…"
@@ -2872,6 +2923,9 @@ msgstr "肘形箭頭接點"
 
 msgid "Elbow Connector"
 msgstr "肘形接點"
+
+msgid "Embedded file"
+msgstr ""
 
 msgid "Emphasis"
 msgstr ""
@@ -3122,6 +3176,9 @@ msgstr "展開或摺疊標題"
 msgid "Expand Panels"
 msgstr ""
 
+msgid "Expand Selection"
+msgstr ""
+
 msgid "Expand {row}"
 msgstr ""
 
@@ -3134,8 +3191,14 @@ msgstr ""
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "匯出副本以共用（PDF、Word 文件）"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "將頁面匯出為 PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "擴大選取範圍"
@@ -3380,6 +3443,9 @@ msgstr ""
 msgid "Font: {font}"
 msgstr "字型：{font}"
 
+msgid "Fonts can't be downloaded in the browser."
+msgstr ""
+
 msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
 msgstr ""
 
@@ -3549,6 +3615,9 @@ msgid "Germany"
 msgstr "德國"
 
 msgid "Get Add-ins"
+msgstr ""
+
+msgid "Get help and support"
 msgstr ""
 
 msgid "Get the list of languages again"
@@ -3841,6 +3910,9 @@ msgstr "螢光筆"
 
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4281,6 +4353,9 @@ msgstr "安裝拼字檢查（{size}）"
 msgid "Installed"
 msgstr ""
 
+msgid "Installed: {fonts}"
+msgstr ""
+
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
@@ -4562,6 +4637,9 @@ msgstr "最後一筆記錄"
 
 msgid "Last, First; Last, First"
 msgstr "姓, 名; 姓, 名"
+
+msgid "LaTeX"
+msgstr ""
 
 msgid "Latin"
 msgstr ""
@@ -5722,6 +5800,9 @@ msgstr "尚未儲存"
 msgid "Not set"
 msgstr "未設定"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "未設定：系統的一般位置"
 
@@ -5890,6 +5971,9 @@ msgstr "開啟：輸入或使用方向鍵時，游標會平滑移動到新位置
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "開：WordCraft 開啟時顯示「檔案 › 常用」，其中有空白文件、範本和最近使用的文件。關：直接開啟空白文件。"
 
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
+
 msgid "One"
 msgstr "一欄"
 
@@ -5956,6 +6040,9 @@ msgstr ""
 msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "只能開啟網頁（http、https）和電子郵件（mailto）連結"
 
+msgid "Only you can change these settings: a click or key an automation client sends doesn't count."
+msgstr ""
+
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
@@ -5975,13 +6062,28 @@ msgstr "當系統檔案對話方塊沒有出現時，使用 WordCraft 內建的�
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
 msgstr ""
 
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument 文字 (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6326,6 +6428,9 @@ msgstr "貼上剪貼簿中的圖片。"
 msgid "Paused"
 msgstr "已暫停"
 
+msgid "PDF"
+msgstr ""
+
 msgid "PDF document (*.pdf)"
 msgstr "PDF 文件 (*.pdf)"
 
@@ -6608,6 +6713,9 @@ msgstr "印表機預設值"
 msgid "Printer discovery failed."
 msgstr "尋找印表機失敗。"
 
+msgid "Printer Properties…"
+msgstr ""
+
 msgid "Printing cancelled. Nothing was sent to the printer."
 msgstr ""
 
@@ -6716,6 +6824,12 @@ msgstr ""
 msgid "Radicals"
 msgstr ""
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "上移/下移"
 
@@ -6790,6 +6904,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "收件者：{count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "為圖示等單色圖片重新著色"
@@ -7298,6 +7421,9 @@ msgstr "以其他格式儲存副本。列印時會先產生 PDF，可在任何�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "另存為 Word 範本…"
 
@@ -7312,6 +7438,9 @@ msgstr "儲存文件後即可開啟自動儲存（僅開啟過的檔案在您儲
 
 msgid "Save these pages as PDF…"
 msgstr "將這些頁面另存為 PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -7606,6 +7735,9 @@ msgstr "選取窗格"
 
 msgid "Semitransparent"
 msgstr "半透明"
+
+msgid "Send by email"
+msgstr ""
 
 msgid "Send My Words Automatically"
 msgstr ""
@@ -8435,6 +8567,12 @@ msgstr ""
 msgid "Suggest My Words"
 msgstr ""
 
+msgid "Suggest my words"
+msgstr ""
+
+msgid "Suggest my words for Tinta's dictionaries"
+msgstr ""
+
 msgid "Suggested"
 msgstr "建議"
 
@@ -8772,6 +8910,9 @@ msgstr "泰文"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "該格式無法保留全部內容，因此文件仍保持開啟。請將其儲存為 Word 文件 (.docx) 後再繼續。"
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "密碼不正確。請檢查密碼（區分大小寫）後再試一次。"
 
@@ -8796,6 +8937,12 @@ msgstr "游標不在表格中"
 msgid "The date it is today"
 msgstr "今天的日期"
 
+msgid "The document changed while the file dialog was open."
+msgstr ""
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
+
 msgid "The document has no bookmarks yet."
 msgstr "文件中還沒有書籤。"
 
@@ -8813,6 +8960,18 @@ msgstr "文件將以密碼儲存。儲存文件以保護它。"
 
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "正在編輯的文件會保留名稱和日期；只有儲存的檔案不包含它們。"
+
+msgid "The download failed: {error}"
+msgstr ""
+
+msgid "The download stopped unexpectedly."
+msgstr ""
+
+msgid "The driver did not return settings for the selected printer."
+msgstr ""
+
+msgid "The email holds {n} of {total} words; send the rest next time, or copy the list."
+msgstr ""
 
 msgid "The expression is too big"
 msgstr ""
@@ -8879,6 +9038,9 @@ msgstr "印表機、雙面列印和每張頁數在該對話方塊中選擇。"
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "地址區塊和問候語的每個部分所使用的收件者清單欄位。"
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -9023,6 +9185,12 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "此項目已位於最高層級"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "目前頁面"
@@ -9342,6 +9510,9 @@ msgstr "復原、復原、復原……我們這是在時光倒流了。"
 
 msgid "Unformatted Text"
 msgstr "純文字"
+
+msgid "Unicode"
+msgstr ""
 
 msgid "Union of intersections"
 msgstr ""
@@ -9861,6 +10032,9 @@ msgstr "將列印 {total} 頁中的 {count} 頁"
 msgid "{count} of {total} recipients will be merged."
 msgstr "將合併 {total} 位收件者中的 {count} 位。"
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -9883,6 +10057,9 @@ msgid "{field} must be from {min} to {max}"
 msgstr ""
 
 msgid "{field}, record {n}"
+msgstr ""
+
+msgid "{fonts} · {size} MB"
 msgstr ""
 
 msgid "{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list."
@@ -9966,6 +10143,9 @@ msgstr "{name}   {height} × {width} 公釐"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} 已存在。再次選擇「儲存」即可取代它。"
 
@@ -9989,6 +10169,12 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "找不到 {name}。"
+
+msgid "{name}, {folder}, {column} {date}"
+msgstr ""
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10056,6 +10242,9 @@ msgstr ""
 msgid "{n} pt"
 msgstr "{n} 點"
 
+msgid "{n} pt and above"
+msgstr ""
+
 msgid "{n} px"
 msgstr ""
 
@@ -10093,6 +10282,9 @@ msgid "{title} settings"
 msgstr ""
 
 msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} at {x}, {y}"

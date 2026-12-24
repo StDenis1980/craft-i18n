@@ -103,6 +103,9 @@ msgstr "Vybrána 1 stránka."
 msgid "1 page was scanned."
 msgstr "Byla naskenována 1 stránka."
 
+msgid "100% (opaque)"
+msgstr ""
+
 msgid "180 degrees"
 msgstr "180 stupňů"
 
@@ -208,6 +211,9 @@ msgstr "Open-source aplikace pro PDF napsaná v Rustu metodou clean-room. MIT OR
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "Barevný obrázek se kreslí v {} ppi"
 
@@ -247,6 +253,9 @@ msgstr "dokument musí mít alespoň jednu stránku"
 msgid "A document needs at least one page: copy instead"
 msgstr "Dokument musí mít alespoň jednu stránku: použijte místo toho kopírování"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Časové razítko dokumentu pokrývá celý soubor a není ničím podpisem, a proto ho nelze odstranit samostatně."
 
@@ -261,6 +270,9 @@ msgstr "Písmo není vložené"
 
 msgid "A form field has additional actions"
 msgstr "Formulářové pole má dodatečné akce"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr "Formulářový XObject je skupina průhlednosti"
@@ -337,6 +349,9 @@ msgstr "Místní model není špičkový cloudový model: může se mýlit a dlo
 msgid "A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's."
 msgstr "Logo nebo název vlevo od karet, kde by je zobrazil záhlaví okna: vlastní PdfCraft, nebo vaší firmy."
 
+msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
+msgstr ""
+
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "Barvy síťového stínování se mezi rohy mění příliš prudce na přesný převod do CMYK"
 
@@ -379,10 +394,25 @@ msgstr "Anotace PrinterMark zasahuje do TrimBox nebo ArtBox"
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Skript"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
+
+msgid "A script in this document failed."
+msgstr ""
+
+msgid "A script in this document failed: {error}"
+msgstr ""
+
+msgid "A script in this form failed."
+msgstr ""
+
+msgid "A script in this form failed: {error}"
 msgstr ""
 
 msgid "a second {} in its table"
@@ -438,6 +468,9 @@ msgstr ""
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Tabulka, která pokračuje přes více stránek, zůstane pohromadě; stránky následují jedna za druhou dolů po listu."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "Akce {} není povolena"
@@ -511,6 +544,9 @@ msgstr "Příznak oprávnění přístupnosti je nastaven"
 msgid "Accessibility Report"
 msgstr "Zpráva o přístupnosti"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +561,12 @@ msgstr "Acrobat 7.0 a novější (128bitové AES)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X a novější (256bitové AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Název akce:"
@@ -607,6 +649,9 @@ msgstr "Přidat textový rámeček"
 msgid "Add a text field"
 msgstr "Přidat textové pole"
 
+msgid "Add a timestamp from a server"
+msgstr ""
+
 msgid "Add alternate text"
 msgstr "Přidat alternativní text"
 
@@ -633,6 +678,9 @@ msgstr "Přidat pozadí"
 
 msgid "Add background…"
 msgstr "Přidat pozadí…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Přidat Batesovo číslování…"
@@ -799,6 +847,12 @@ msgstr "Přidat rychlou poznámku"
 msgid "Add strikethrough"
 msgstr "Přidat přeškrtnutí"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Přidat text"
 
@@ -813,6 +867,9 @@ msgstr "Přidejte možnosti, ze kterých se bude vybírat."
 
 msgid "Add the files to combine"
 msgstr "Přidejte soubory ke sloučení"
+
+msgid "Add the files to number."
+msgstr ""
 
 msgid "Add the PDFs to combine"
 msgstr "Přidejte soubory PDF ke sloučení"
@@ -858,6 +915,9 @@ msgstr "Přidáno vícekrát"
 
 msgid "Added text"
 msgstr "Přidaný text"
+
+msgid "Added text frame"
+msgstr ""
 
 msgid "Added the first {n} files in {folder}"
 msgstr "Přidáno prvních {n} souborů ze složky {folder}"
@@ -906,6 +966,9 @@ msgstr "Pokročilé…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Po kliknutí na Podepsat zadejte v okně CloudSigneru kód OTT z aplikace mSzafir a schvalte podpis v aplikaci. Se zapnutým trvalým kódem OTT v CloudSigneru se kód zadává jen jednou za několik minut."
+
+msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
+msgstr ""
 
 msgid "AI Assistant"
 msgstr "Asistent AI"
@@ -1066,6 +1129,9 @@ msgstr "Obrázek nebo formulář obsahuje informace OPI"
 msgid "An image uses {} colour"
 msgstr "Obrázek používá barvu {}"
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr "Tabulka indexovaného barevného prostoru je na převod příliš krátká"
 
@@ -1077,6 +1143,9 @@ msgstr ""
 
 msgid "An object has additional actions (/AA)"
 msgstr "Objekt má další akce (/AA)"
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Open-source dílna pro PDF — lokální, soukromá a skriptovatelná."
@@ -1106,6 +1175,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Je stále otevřené jiné dialogové okno se soubory. Nejdřív ho dokončete."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1262,12 @@ msgstr "Libovolná maska"
 msgid "Archive documents"
 msgstr "Archivovat dokumenty"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1201,6 +1279,9 @@ msgstr ""
 
 msgid "Arrange image"
 msgstr "Uspořádat obrázek"
+
+msgid "Artwork"
+msgstr ""
 
 msgid "As declared in the PDF"
 msgstr "Podle deklarace v PDF"
@@ -1261,6 +1342,9 @@ msgstr "Alespoň jeden podpis je neplatný."
 
 msgid "At most"
 msgstr "Nejvýše"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr "Při současném rozlišení {ppi} ppi by tato čára měla měřit {length} {unit}."
@@ -1429,6 +1513,9 @@ msgstr "Před číslem"
 msgid "Behind text and images"
 msgstr "Za textem a obrázky"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr "Nejlepší pro: o stuňek lepší kvalitu, pořád lehčí"
 
@@ -1489,11 +1576,17 @@ msgstr "Smíchat s obsahem stránky"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Brožura"
 
 msgid "Booklet subset:"
 msgstr "Strany brožury:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Možnosti záložek"
@@ -1534,6 +1627,9 @@ msgstr "Oba enginy, kombinované podle zvolené strategie"
 msgid "Bottom left"
 msgstr "Vlevo dole"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Vpravo dole"
 
@@ -1548,6 +1644,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "Rámeček"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "Převést vše do popředí"
@@ -1591,6 +1690,9 @@ msgstr "Přepínače se stejným názvem a hodnotou se vybírají současně"
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Podle standardních vzorců zařízení; profily se nepoužijí."
 
@@ -1603,8 +1705,14 @@ msgstr "Podpis CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Obálka podpisu CAdES"
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Pořadí výpočtů"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Kalibrovat ze dvou bodů"
@@ -1617,6 +1725,9 @@ msgstr "Kalibrovat…"
 
 msgid "Callout"
 msgstr "Popisek se šipkou"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "Nelze přečíst: {e}"
@@ -1653,6 +1764,9 @@ msgstr "Ovladač karty (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "PIN karty"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "Rozlišovat velikost písmen"
@@ -1692,6 +1806,12 @@ msgstr "Certifikát"
 
 msgid "Certificate authority"
 msgstr "Certifikační autorita"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Šifrování certifikátem se použije při uložení"
@@ -1912,6 +2032,9 @@ msgstr "Kontrola instalace maďarského OCR…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Možnosti kontroly (zapnuto {on} z 32 ve všech kategoriích)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Kontrola stránek…"
 
@@ -1936,6 +2059,9 @@ msgstr "Úspěšné kontroly"
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2079,9 @@ msgstr "Vyberte složku pro exportované soubory"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Vyberte složku pro extrahované stránky"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Vyberte složku pro výsledky"
@@ -1974,6 +2103,9 @@ msgstr "Vyberte rozvržení:"
 
 msgid "Choose a logo"
 msgstr "Vyberte logo"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Vyberte obrázek PNG nebo JPEG (nejvýše 4 MiB). Průhlednost bude zachována."
@@ -2007,6 +2139,9 @@ msgstr "Vyberte obrázek"
 
 msgid "Choose another file: the original is kept as it is, and the version without the signature is saved next to it."
 msgstr "Zvolte jiný soubor: originál zůstane beze změny a verze bez podpisu se uloží vedle něj."
+
+msgid "Choose at least one page."
+msgstr ""
 
 msgid "Choose background image…"
 msgstr ""
@@ -2059,6 +2194,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Zvolte, kam uložit podepsaný soubor. Služba ho podepíše, jakmile to uděláte."
 
@@ -2077,6 +2215,9 @@ msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2171,6 +2312,9 @@ msgstr "Zavřít okno komentáře"
 msgid "Close file"
 msgstr "Zavřít soubor"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2219,8 +2363,14 @@ msgstr "CMYK"
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr "Barva CMYK potřebuje tiskovou podmínku CMYK"
 
+msgid "CMYK output intent (for CMYK colour):"
+msgstr ""
+
 msgid "Code sent"
 msgstr "Kód odeslán"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Sbalit vše"
@@ -2285,6 +2435,9 @@ msgstr "Sloupec {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Rozdělit na"
 
@@ -2330,6 +2483,9 @@ msgstr "Komentovat a revidovat"
 msgid "Comment list"
 msgstr "Seznam komentářů"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Komentování"
 
@@ -2351,6 +2507,9 @@ msgstr "Komentáře a pole formuláře"
 msgid "Comments and markups"
 msgstr "Komentáře a značky"
 
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
+
 msgid "Comments only"
 msgstr "Jen komentáře"
 
@@ -2362,6 +2521,9 @@ msgstr "Komentáře k odeslání"
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Komentáře, odkazy a pole musí být ve stromu tagů, aby je čtečky oznámily. Označkujte anotace."
+
+msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
+msgstr ""
 
 msgid "Comments: {n}"
 msgstr "Komentáře: {n}"
@@ -2546,6 +2708,9 @@ msgstr "Zkopírováno: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Počet kopií, oboustranný tisk a barva se volí v dialogu tisku prohlížeče."
 
@@ -2573,6 +2738,15 @@ msgstr "Kopírovat obrázek"
 msgid "Copy Image in Original Format"
 msgstr "Kopírovat obrázek v původním formátu"
 
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
+
 msgid "Copy or cut pages first"
 msgstr "Nejdřív stránky zkopírujte nebo vyjměte"
 
@@ -2596,6 +2770,12 @@ msgstr "Zkopíruje stránky se shodou jako seznam, například 1-3, 7"
 
 msgid "Copy to clipboard"
 msgstr "Kopírovat do schránky"
+
+msgid "Copy version info"
+msgstr ""
+
+msgid "Copying isn't available while preparing a form"
+msgstr ""
 
 msgid "Copyright info URL"
 msgstr "URL s informacemi o autorských právech"
@@ -2621,8 +2801,14 @@ msgstr "opraveno"
 msgid "Corrected scan"
 msgstr "Opravený sken"
 
+msgid "Corrected text"
+msgstr ""
+
 msgid "Corrected text (Enter commits)"
 msgstr "Opravený text (Enter potvrdí)"
+
+msgid "could not be read"
+msgstr ""
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr "Výběr nelze zkopírovat, protože text nebylo možné přečíst na všech stránkách"
@@ -2632,6 +2818,9 @@ msgstr "Výběr nelze označit, protože text nebylo možné přečíst na všec
 
 msgid "Could not save: {e}"
 msgstr "Nelze uložit: {e}"
+
+msgid "Could not verify: {why}"
+msgstr ""
 
 msgid "Couldn't add {name}: {e}"
 msgstr "{name} nelze přidat: {e}"
@@ -2687,6 +2876,9 @@ msgstr "Obrázek podpisu nelze importovat: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Revizi {n} nelze otevřít: {e}"
 
@@ -2704,6 +2896,9 @@ msgstr "Podepsanou verzi nelze otevřít: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Nastavení výchozích aplikací Windows se nepodařilo otevřít: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 msgid "Couldn't optimize the file"
 msgstr "Soubor nelze optimalizovat"
@@ -2725,6 +2920,9 @@ msgstr "Profil ICC {name} nelze přečíst: {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "{name} nelze přečíst: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "{name} nelze obnovit: {e}"
@@ -2852,6 +3050,9 @@ msgstr "Vytvořit PDF ze schránky"
 msgid "Create PDF from file…"
 msgstr "Vytvořit PDF ze souboru…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Vytvořit PDF z obrázků"
 
@@ -2970,6 +3171,9 @@ msgstr "Vlastní písmo"
 msgid "Custom page…"
 msgstr "Vlastní stránka…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr "Vlastní role"
 
@@ -2985,14 +3189,26 @@ msgstr "Vlastní výběr"
 msgid "Custom size"
 msgstr "Vlastní velikost"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Vlastní razítka přijdou na web s výběrem obrázkových souborů"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Vlastní text:"
 
 msgid "Custom theme"
 msgstr "Vlastní motiv"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 msgid "Custom:"
 msgstr "Vlastní:"
@@ -3188,6 +3404,9 @@ msgstr "Odstranit stránku"
 msgid "Delete page {label}"
 msgstr "Odstranit stránku {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Odstranit stránky"
 
@@ -3307,6 +3526,9 @@ msgstr "Je použit DeviceRGB, ale výstupní záměr PDF/A není profil RGB"
 msgid "Diagnostic details"
 msgstr "Diagnostické podrobnosti"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "Digitální ID"
 
@@ -3315,6 +3537,9 @@ msgstr "Heslo digitálního ID"
 
 msgid "Digital ID required"
 msgstr "Je vyžadováno digitální ID"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Digitální podpis"
@@ -3505,6 +3730,9 @@ msgstr "Časové razítko dokumentu"
 msgid "Document title is showing in title bar"
 msgstr "V záhlaví okna se zobrazuje název dokumentu"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Dokument: {name}"
 
@@ -3553,6 +3781,9 @@ msgstr "Velikost stahování: {size}"
 msgid "Download with Ollama"
 msgstr "Stáhnout přes Ollamu"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "Staženo: {name}"
 
@@ -3583,6 +3814,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Převzorkovat na"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI určuje velikost tištěné stránky bez převzorkování obrázku."
@@ -3695,6 +3929,12 @@ msgstr "Přetáhněte sem soubory PDF nebo složky, nebo je vyberte."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Přetáhněte sem soubory PDF, obrázky, textové soubory nebo složky, případně je vyberte."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Rozevírací seznam"
 
@@ -3709,6 +3949,12 @@ msgstr "Oboustranné snímání není nabízeno."
 
 msgid "Duplicate \"{name}\" onto:"
 msgstr "Duplikovat „{name}“ na:"
+
+msgid "Duplicate & insert after"
+msgstr ""
+
+msgid "Duplicate & insert before"
+msgstr ""
 
 msgid "Duplicate Field"
 msgstr "Duplikovat pole"
@@ -3733,6 +3979,9 @@ msgstr "Duplikovat stránky — pole přejmenována"
 
 msgid "Duplicate Tab"
 msgstr "Duplikovat kartu"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Dynamický formulář XFA rozvržený podle šablony: {pages}, {fields}."
@@ -3861,6 +4110,9 @@ msgstr "Upravit text…"
 msgid "Edit this PDF"
 msgstr "Upravit toto PDF"
 
+msgid "Edit toolbar"
+msgstr ""
+
 msgid "Edit {field}'s formula"
 msgstr "Upravit vzorec pole {field}"
 
@@ -3982,6 +4234,9 @@ msgstr "Zadejte měřítko, například 1:50."
 msgid "Enter a URL"
 msgstr "Zadejte adresu URL"
 
+msgid "Enter a width and a height."
+msgstr ""
+
 msgid "Enter Full Screen"
 msgstr "Přejít na celou obrazovku"
 
@@ -4007,6 +4262,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "Zadejte heslo oprávnění, které povolí slučování"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4250,6 +4508,9 @@ msgstr "Exportováno: {name}"
 msgid "Exported {n} images"
 msgstr "Exportováno obrázků: {n}"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Export… {d} z {t}"
 
@@ -4375,6 +4636,9 @@ msgstr "Pole: {field} na stránce {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Pole k resetování (oddělená čárkami; prázdné: všechna)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Obrázek {i} z {n}{page}"
 
@@ -4416,6 +4680,9 @@ msgstr "Soubory pro {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Zde se zobrazí soubory, které otevřete v PdfCraftu. Soubor PDF otevřete přetažením kamkoli do okna."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Vyplnit a podepsat"
@@ -4491,6 +4758,9 @@ msgstr "Vyplnit {name}"
 
 msgid "Fill opacity"
 msgstr "Krytí výplně"
+
+msgid "Fill: cover the size, hiding what overflows"
+msgstr ""
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Vyplňování formulářových polí a podepisování existujících podpisových polí"
@@ -4602,6 +4872,9 @@ msgstr "Přizpůsobit viditelnému obsahu"
 
 msgid "Fit Width"
 msgstr "Přizpůsobit šířce"
+
+msgid "Fit: show the whole page inside the size"
+msgstr ""
 
 msgid "Fits this machine"
 msgstr "Témuto stroji vyhovuje"
@@ -4822,6 +5095,9 @@ msgstr "Písma musí mapovat své znaky na Unicode, aby šel text číst a kopí
 msgid "Fonts not embedded"
 msgstr "Nevložená písma"
 
+msgid "Footer excluded from text selection (% of page height)"
+msgstr ""
+
 msgid "for images above"
 msgstr "u obrázků nad"
 
@@ -4869,6 +5145,9 @@ msgstr "vyplnění formuláře"
 
 msgid "Form fill-in and digital signatures"
 msgstr "Vyplňování formulářů a digitální podpisy"
+
+msgid "Form mode"
+msgstr ""
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Formulář byl odeslán na {url} (HTTP {status})."
@@ -4931,6 +5210,9 @@ msgstr "Z barvy"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Ve Finderu: vyberte soubory, pak pravé tlačítko > Rychlé akce > “Combine files in PdfCraft”. Chybí? Jednou ji zapněte v Rychlé akce > Přizpůsobit."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "Ze skeneru…"
 
@@ -4979,6 +5261,9 @@ msgstr ""
 msgid "Generate styled PDF"
 msgstr "Vytvořit formátované PDF"
 
+msgid "Generic coated CMYK (a stand-in, not a measured press)"
+msgstr ""
+
 msgid "Geographic"
 msgstr ""
 
@@ -4990,6 +5275,12 @@ msgstr ""
 
 msgid "Get help, share feedback and follow development on Discord."
 msgstr "Získejte pomoc, sdílejte zpětnou vazbu a sledujte vývoj na Discordu."
+
+msgid "Get help, share feedback and follow development."
+msgstr ""
+
+msgid "Give these pages their own scale"
+msgstr ""
 
 msgid "Go"
 msgstr "Přejít"
@@ -5045,6 +5336,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Výběr skupiny"
 
@@ -5090,6 +5384,9 @@ msgstr "Obsahuje akce JavaScriptu (spustí se v M6)"
 msgid "Header and footer"
 msgstr "Záhlaví a zápatí"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Buňky záhlaví (TH) sdělují posluchačům, co který sloupec nebo řádek obsahuje. Označte buňky záhlaví."
 
@@ -5119,6 +5416,12 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Tiskárna úlohu pozdržela"
+
+msgid "Held for a capture"
+msgstr ""
+
+msgid "Help and support"
+msgstr ""
 
 msgid "Help…"
 msgstr "Nápověda…"
@@ -5207,6 +5510,9 @@ msgstr "Zvýraznit krytí nad"
 msgid "Highlight fields"
 msgstr "Zvýraznit pole"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Styl zvýraznění:"
 
@@ -5236,6 +5542,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5274,6 +5583,9 @@ msgstr "Profil ICC: {name}"
 msgid "ICP-Brasil Seal"
 msgstr ""
 
+msgid "ID number (NIF)"
+msgstr ""
+
 msgid "Identity"
 msgstr "Identita"
 
@@ -5283,11 +5595,26 @@ msgstr "Obrázek (PNG)"
 msgid "Image field"
 msgstr "Pole obrázku"
 
+msgid "Image flipped horizontally"
+msgstr ""
+
+msgid "Image flipped vertically"
+msgstr ""
+
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Obrázek vložen"
 
 msgid "Image resolution"
 msgstr "Rozlišení obrázků"
+
+msgid "Image rotated clockwise"
+msgstr ""
+
+msgid "Image rotated counterclockwise"
+msgstr ""
 
 msgid "Image-only PDF"
 msgstr "PDF jen s obrázky"
@@ -5328,6 +5655,12 @@ msgstr "Importovat {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Import dat přijde na web s výběrem datových souborů"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "Ve více souborech"
 
@@ -5342,6 +5675,9 @@ msgstr "Proudy kódované LZW kódovat metodou Flate"
 
 msgid "In tab order"
 msgstr "V pořadí karet"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "V tomto souboru"
@@ -5490,6 +5826,9 @@ msgstr "Nainstalovaná písma…"
 msgid "Installed version: {v}"
 msgstr "Nainstalovaná verze: {v}"
 
+msgid "Instead of {scale}"
+msgstr ""
+
 msgid "Instruction"
 msgstr "Instrukce"
 
@@ -5599,6 +5938,9 @@ msgstr "po odstranění byl v dokumentu stále, proto byla změna vrácena"
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Seznam položek"
 
@@ -5607,6 +5949,9 @@ msgstr "Položka:"
 
 msgid "Items marked Ready work today."
 msgstr "Položky označené Připraveno fungují už dnes."
+
+msgid "Items marked {chip} are not available yet."
+msgstr ""
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "jeho alternativní text je uvnitř alternativního textu jiného prvku a nikdy nebude přečten"
@@ -5625,6 +5970,12 @@ msgstr "Jeho skript čte i pole, jejichž názvy sestavuje za běhu, takže tato
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Nastavení zabezpečení nedovoluje kopírovat stránky"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "Leden"
@@ -5780,6 +6131,9 @@ msgstr "Větší text"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Větší miniatury"
 
@@ -5843,6 +6197,9 @@ msgstr "Text záhlaví vlevo"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Vynecháno: {names}"
 
@@ -5857,6 +6214,9 @@ msgstr "Starší kódování textu"
 
 msgid "less than a minute left"
 msgstr "zbývá méně než minuta"
+
+msgid "Let AI agents use this window"
+msgstr ""
 
 msgid "Level {n}"
 msgstr ""
@@ -5879,6 +6239,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Jako v macOS (plnější tahy, umístění v subpixelech)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Omezit na"
 
@@ -5891,11 +6254,20 @@ msgstr "Barva čáry"
 msgid "Line ending"
 msgstr "Zakončení čáry"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Krytí čáry"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Styl čáry:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Tloušťka čáry"
@@ -5926,6 +6298,9 @@ msgstr "Vzhled odkazu"
 
 msgid "Link Properties"
 msgstr "Vlastnosti odkazu"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Typ odkazu:"
@@ -6001,6 +6376,9 @@ msgstr "Místo: "
 
 msgid "Lock and save"
 msgstr "Zamknout a uložit"
+
+msgid "Lock aspect ratio"
+msgstr ""
 
 msgid "Lock comment"
 msgstr "Zamknout komentář"
@@ -6171,6 +6549,9 @@ msgstr "Označit rozsah stránek"
 msgid "Mark pages for redaction"
 msgstr "Označit stránky k začernění"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Označit tuto stránku jako zkontrolovanou (Ctrl+T)"
 
@@ -6179,6 +6560,9 @@ msgstr "Označit zaškrtnutím"
 
 msgid "Marked"
 msgstr "Označeno"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr "MarkInfo Suspects je true: tagy jsou označené jako nespolehlivé"
@@ -6203,6 +6587,9 @@ msgstr "Zvětšit vybranou oblast"
 
 msgid "Mask:"
 msgstr "Maska:"
+
+msgid "Match each page's orientation"
+msgstr ""
 
 msgid "Match field sizes"
 msgstr "Sjednotit velikost polí"
@@ -6264,6 +6651,9 @@ msgstr "Přichytávání při měření"
 
 msgid "Measuring tool"
 msgstr "Nástroj pro měření"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr "STŘEDNÍ (70-89 %)"
@@ -6338,6 +6728,9 @@ msgstr "Model AI:"
 msgid "Modern print"
 msgstr "Moderní tisk"
 
+msgid "Modes"
+msgstr ""
+
 msgid "Modify page"
 msgstr "Úprava stránek"
 
@@ -6352,6 +6745,9 @@ msgstr "Další možnosti"
 
 msgid "More options:"
 msgstr "Další možnosti:"
+
+msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
+msgstr ""
 
 msgid "more than one H heading in it"
 msgstr "obsahuje více než jeden nadpis H"
@@ -6452,6 +6848,9 @@ msgstr "Přesunout tag později"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Přesunout do skupiny"
 
@@ -6496,6 +6895,9 @@ msgstr "Více slov nebo frází"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Násobí pozadí se stránkou: bílé oblasti ho ukážou a text zůstane tmavý."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N nebo {row} je číslo řádku, {col} číslo sloupce a {seq} číslo buňky. Bez nich se číslo řádku přidá na konec."
@@ -6593,11 +6995,20 @@ msgstr "Nová pole tohoto typu budou vypadat jako toto"
 msgid "New file only"
 msgstr "Jen nový soubor"
 
+msgid "New file, page {p}: {pct}% alike"
+msgstr ""
+
 msgid "New file:"
 msgstr "Nový soubor:"
 
 msgid "New file: {name}"
 msgstr "Nový soubor: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Nová značka"
@@ -6731,6 +7142,9 @@ msgstr "Stránky neodkazují na žádná písma."
 msgid "No form fields were detected"
 msgstr "Nebyla rozpoznána žádná formulářová pole"
 
+msgid "No free file name for {name}"
+msgstr ""
+
 msgid "No guide set has the shortcut {n}"
 msgstr ""
 
@@ -6767,6 +7181,9 @@ msgstr "Žádné shody"
 msgid "No matches to replace"
 msgstr "Žádné shody k nahrazení"
 
+msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
+msgstr ""
+
 msgid "No matching tools"
 msgstr "Žádné odpovídající nástroje"
 
@@ -6776,17 +7193,29 @@ msgstr "Tato kopie neobsahuje uvedení modelů."
 msgid "No model installed yet — see the Models tab."
 msgstr "Zatím není nainstalovaný žádný model — viz karta Modely."
 
+msgid "No next view"
+msgstr ""
+
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Nebyla nalezena žádná otevřeně licencovaná písma dokumentu. Načtěte soubor písma."
 
 msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Smyčku žádné pořadí neopraví. Změňte jeden ze vzorců."
 
+msgid "No other scale in the document reads the same as the rescaled one."
+msgstr ""
+
+msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
+msgstr ""
+
 msgid "no output folder was chosen"
 msgstr "nebyla vybrána výstupní složka"
 
 msgid "No page has text: the document appears to be images of pages"
 msgstr "Žádná stránka nemá text: dokument se zdá být tvořen obrázky stránek"
+
+msgid "No page matches what you typed"
+msgstr ""
 
 msgid "No pages match those choices"
 msgstr "Těmto volbám neodpovídají žádné stránky"
@@ -6823,6 +7252,9 @@ msgstr "Nejsou nainstalovány žádné pluginy. Plugin je jeden soubor .wasm; na
 
 msgid "No preview"
 msgstr "Bez náhledu"
+
+msgid "No previous view"
+msgstr ""
 
 msgid "No printers match."
 msgstr ""
@@ -6901,6 +7333,9 @@ msgstr "Žádné návrhy"
 
 msgid "no summary"
 msgstr "chybí souhrn"
+
+msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
+msgstr ""
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr "Nejsou zobrazeny žádné nástroje. Vyberte je v Předvolbách."
@@ -7056,6 +7491,9 @@ msgstr "Není co vrátit zpět"
 msgid "nothing to undo"
 msgstr "není co vrátit zpět"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "Listopad"
 
@@ -7078,11 +7516,17 @@ msgstr "Očíslovat stránky"
 msgid "Number pages…"
 msgstr "Očíslovat stránky…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Číslovaný seznam"
 
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR hotovo — na této stránce nebyl rozpoznán žádný text."
+
+msgid "OCR options"
+msgstr ""
 
 msgid "OCR results rejected."
 msgstr "Výsledky OCR byly zamítnuty."
@@ -7183,6 +7627,9 @@ msgstr "Jeden soubor {f} na stránku, pojmenovaný podle dokumentu."
 msgid "One-time code (OTP)"
 msgstr "Jednorázový kód (OTP)"
 
+msgid "Only a fingerprint of the document is sent to the server, never the document."
+msgstr ""
+
 msgid "Only allow this if you trust the source document."
 msgstr "Povolte tuto akci pouze v případě, že důvěřujete zdrojovému dokumentu."
 
@@ -7212,6 +7659,9 @@ msgstr "Odesílejte jen tehdy, pokud tomuto dokumentu a cíli důvěřujete. Cel
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "Odesílejte pouze tehdy, pokud tomuto dokumentu a cíli důvěřujete. Hodnoty formuláře opustí tento počítač."
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Zabezpečení může změnit jen vlastník dokumentu (otevřete ho heslem oprávnění)"
@@ -7363,6 +7813,9 @@ msgstr "Otevře předvolby ovladače tiskárny. Ukládají se pro každý tisk z
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr "Programy písem OpenType potřebují PDF 1.6, novější, než {} povoluje"
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optické rozlišení {x} × {y} dpi."
 
@@ -7386,6 +7839,9 @@ msgstr "Optimalizovat skenované dokumenty"
 
 msgid "Optimize scanned documents…"
 msgstr "Optimalizovat skenované dokumenty…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "Optimalizace… čištění"
@@ -7450,6 +7906,9 @@ msgstr "Původní (beze ztráty)"
 msgid "Original: replace pages"
 msgstr "Původní: nahradit stránky"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "jiné změny"
 
@@ -7507,6 +7966,9 @@ msgstr "Výstupní záměry s profily nesdílejí všechny tentýž profil"
 msgid "Output preview"
 msgstr "Náhled výstupu"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Heslo vlastníka (žádná omezení neplatí)"
 
@@ -7515,6 +7977,9 @@ msgstr "Balíček: {name}"
 
 msgid "PAGE"
 msgstr "STRÁNKA"
+
+msgid "Page actions"
+msgstr ""
 
 msgid "Page background"
 msgstr "Pozadí stránky"
@@ -7527,6 +7992,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Obsah stránky"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "obsah stránek"
@@ -7552,14 +8020,29 @@ msgstr "Označení stránek"
 msgid "Page layout"
 msgstr "Rozvržení stránky"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Maximum strany: {n} %"
 
 msgid "Page navigation"
 msgstr "Navigace stránkami"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Číslo stránky"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Jen stránka"
@@ -7592,6 +8075,9 @@ msgid "Page setup dialog is not available on this system."
 msgstr ""
 
 msgid "Page Setup…"
+msgstr ""
+
+msgid "Page similarity"
 msgstr ""
 
 msgid "Page size"
@@ -7630,6 +8116,9 @@ msgstr ""
 msgid "Page {label}"
 msgstr "Stránka {label}"
 
+msgid "page {list}"
+msgstr ""
+
 msgid "Page {n}"
 msgstr "Stránka {n}"
 
@@ -7642,6 +8131,9 @@ msgstr "Stránka {n} z {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Stránka {old} → stránka {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Stránka {pages} se po přidání pozadí změnila, proto její vlastní bílá výplň zůstává vypnutá. Na bílém papíře vypadá stejně."
 
@@ -7650,6 +8142,15 @@ msgstr "Stránka {pages} má vlastní bílou výplň, která by zakryla pozadí.
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Stránka {page} obsahuje více obsahu, než PdfCraft dokáže přečíst: část se nevykreslí a vyhledat nebo zkopírovat lze jen část jejího textu."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Stránka {p}"
@@ -7738,6 +8239,9 @@ msgstr "Stránky, které používají písma Type 3, se tisknou jako obrázky, p
 msgid "Pages to Print"
 msgstr "Stránky k tisku"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Stránky, jejichž text nešlo přečíst: {n}. Shody na nich nejsou uvedeny."
 
@@ -7749,6 +8253,12 @@ msgstr "Stránky s vykreslitelným textem zůstanou nedotčené a hlásí se jak
 
 msgid "Pages without a TrimBox"
 msgstr "Stránky bez TrimBox"
+
+msgid "pages {list}"
+msgstr ""
+
+msgid "Pages {pages}"
+msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
 msgstr "Stránky {pages} se po přidání pozadí změnily, proto jejich vlastní bílá výplň zůstává vypnutá. Na bílém papíře vypadají stejně."
@@ -7788,6 +8298,9 @@ msgstr "Mezera mezi odstavci"
 
 msgid "Part of"
 msgstr "Součást"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "Část této stránky není zobrazena: její obsah přesahuje maximum, které PdfCraft vykreslí pro jednu stránku."
@@ -7885,11 +8398,17 @@ msgstr "PDF, obrázky a text"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, obrázky, text a dokumenty Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr "Rady k PDF/A a normám"
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr "PDF/A vkládá profil ICC výstupního záměru: vyberte soubor profilu"
+
+msgid "PDF/A problems"
+msgstr ""
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -7969,6 +8488,15 @@ msgstr "Vyberte nástroj v rychlé liště nebo pište výše."
 msgid "Pick page position"
 msgstr ""
 
+msgid "Picked picture"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Stránky {pages} pokrývají obrázky (skeny?), takže pozadí na nich nebude vidět."
 
@@ -8001,6 +8529,9 @@ msgstr "Připnout nástroj…"
 
 msgid "Pin folder to Home…"
 msgstr "Připnout složku na úvodní obrazovku…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Připnout na domovskou stránku"
@@ -8212,6 +8743,9 @@ msgstr "Tisk oblasti…"
 msgid "Print as image"
 msgstr "Tisknout jako obrázek"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Tisknout ve stupních šedi"
 
@@ -8273,6 +8807,9 @@ msgid "Printing condition:"
 msgstr "Tiskové podmínky:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8480,6 +9017,9 @@ msgstr "Čte {name}, které se počítá později, takže ukazuje starou hodnotu
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Čte {name}, které formulář nemá, takže odtud nedostane žádnou hodnotu."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr ""
 
@@ -8546,6 +9086,9 @@ msgstr "Rozpoznáno slov v 1 souboru: {w}"
 msgid "Recognized {w} words in {n} files"
 msgstr "Rozpoznáno slov: {w} (souborů: {n})"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Rozpoznávání textu… soubor {d} z {t}"
 
@@ -8581,6 +9124,9 @@ msgstr "Začernit stránky…"
 
 msgid "Redact text and images"
 msgstr "Začernit text a obrázky"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Barva výplně začerněné oblasti:"
@@ -8722,6 +9268,9 @@ msgstr "Odebrat oříznutí"
 
 msgid "Remove crop"
 msgstr "Odebrat oříznutí"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8924,6 +9473,9 @@ msgstr "Nahradit obrázek"
 msgid "Replace Image…"
 msgstr "Nahradit obrázek…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Nahradit stránku"
 
@@ -8970,6 +9522,9 @@ msgstr "Náhrada: stránky souboru {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Nahradí stávající na těchto stránkách."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Nahradit…"
@@ -9142,6 +9697,9 @@ msgstr "Text zápatí vpravo"
 msgid "Right Header Text"
 msgstr "Text záhlaví vpravo"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9238,6 +9796,9 @@ msgstr "Otočit zobrazení po směru hodinových ručiček (⇧⌘+)"
 msgid "Rotate view counterclockwise"
 msgstr "Otočit zobrazení proti směru hodinových ručiček"
 
+msgid "Rotation presets"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -9260,6 +9821,9 @@ msgid "Rule Name"
 msgstr "Název pravidla"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9395,8 +9959,14 @@ msgstr "Uložit přílohu…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Uložit změny v „{name}“ před zavřením?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Uložit změny?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr "Uložit koncept e-mailu…"
@@ -9415,6 +9985,9 @@ msgstr "Uložit obrázek"
 
 msgid "Save Image As…"
 msgstr "Uložit obrázek jako…"
+
+msgid "Save image as…"
+msgstr ""
 
 msgid "Save initials first"
 msgstr "Nejprve uložte iniciály"
@@ -9476,8 +10049,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Měření uložena."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Uložená nastavení"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "PDF připravené k tisku bylo uloženo do {path}"
@@ -9530,8 +10109,14 @@ msgstr ""
 msgid "Scale object"
 msgstr "Změnit měřítko objektu"
 
+msgid "Scale Pages"
+msgstr ""
+
 msgid "Scale relative to target page"
 msgstr "Měřítko vzhledem k cílové stránce"
+
+msgid "Scaled pages use"
+msgstr ""
 
 msgid "Scan"
 msgstr "Skenovat"
@@ -9626,6 +10211,9 @@ msgstr "Skenování bylo zastaveno"
 msgid "Scanning…"
 msgstr "Skenování…"
 
+msgid "Scores by page"
+msgstr ""
+
 msgid "Screen / email"
 msgstr "Obrazovka / e-mail"
 
@@ -9691,6 +10279,9 @@ msgstr "Hledat v komentářích"
 
 msgid "Search complete."
 msgstr "Hledání dokončeno."
+
+msgid "Search for"
+msgstr ""
 
 msgid "Search panel"
 msgstr "Panel hledání"
@@ -9761,6 +10352,9 @@ msgstr "Zabezpečení se odebere při uložení"
 msgid "Select (V)"
 msgstr "Výběr (V)"
 
+msgid "Select a comment to copy"
+msgstr ""
+
 msgid "Select a file first"
 msgstr "Nejdřív vyberte soubor"
 
@@ -9791,6 +10385,9 @@ msgstr "Vybrat vše"
 msgid "Select all pages (Organize)"
 msgstr "Vybrat všechny stránky (Uspořádání)"
 
+msgid "Select an image to see its properties."
+msgstr ""
+
 msgid "Select at least one other page."
 msgstr "Vyberte alespoň jednu další stránku."
 
@@ -9809,6 +10406,9 @@ msgstr "Vyberte kategorii formátu:"
 msgid "Select Icon"
 msgstr "Vybrat ikonu"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Vybrat stránku {label}"
 
@@ -9818,11 +10418,17 @@ msgstr "Vybrat stránky"
 msgid "Select text on one page to use this action"
 msgstr "Pro tuto akci vyberte text na jedné stránce"
 
+msgid "Select text, a picture or a comment to copy"
+msgstr ""
+
 msgid "Select text, a text box or an image first"
 msgstr "Nejdřív vyberte text, textový rámeček nebo obrázek"
 
 msgid "Select the items to remove from this document."
 msgstr "Vyberte položky, které chcete z dokumentu odebrat."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Vybere {n} stránek se shodou pro extrakci, tisk nebo odstranění"
@@ -9847,6 +10453,15 @@ msgstr "Vybraná oblast (stránka {page}, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "Vybrané obrázkové soubory: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10066,6 +10681,9 @@ msgstr "Stínování"
 msgid "Shared Field Properties"
 msgstr "Společné vlastnosti polí"
 
+msgid "Shared Measuring Scale"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "List {s} z {n}"
 
@@ -10099,6 +10717,9 @@ msgstr "Kliknutím se Shiftem vyberete více objektů. Tažením v prázdném m�
 
 msgid "ships in milestone {m}"
 msgstr "přijde v milníku {m}"
+
+msgid "Show a basic title bar for the window buttons instead of the tab strip."
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Zobrazit jednoduché záhlaví s tlačítky okna místo pruhu karet. GNOME aplikacím záhlaví nekreslí, proto toto záhlaví nesleduje jeho motiv."
@@ -10304,6 +10925,12 @@ msgstr "Podpis byl zamčen do stránky."
 msgid "Signature panel"
 msgstr "Panel podpisů"
 
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
+
 msgid "Signature valid"
 msgstr "Platný podpis"
 
@@ -10433,6 +11060,9 @@ msgstr "Přeskočit stránky, které už mají text"
 msgid "Skip Rule"
 msgstr "Přeskočit pravidlo"
 
+msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
+msgstr ""
+
 msgid "Skipped"
 msgstr "Přeskočeno"
 
@@ -10454,6 +11084,9 @@ msgstr "Menší stránky"
 
 msgid "Smaller text"
 msgstr "Menší text"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smaller thumbnails"
 msgstr "Menší miniatury"
@@ -10484,6 +11117,9 @@ msgstr "Přichytávat k bodům a čarám (Alt přeskočí)"
 
 msgid "Snapping"
 msgstr "Přichytávání"
+
+msgid "Snapshot area"
+msgstr ""
 
 msgid "Social Security Number"
 msgstr "Číslo sociálního zabezpečení (USA)"
@@ -10555,6 +11191,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "zasahuje do dvou odstavců"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr "Rychlost:"
 
@@ -10573,6 +11212,9 @@ msgstr "Pravopisné značky nemění dokument. Návrhy zobrazíte kliknutím pra
 msgid "Spelling suggestions"
 msgstr "Pravopisné návrhy"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Rozdělit dokument"
 
@@ -10587,6 +11229,9 @@ msgstr "Rozdělit na soubory…"
 
 msgid "Split right"
 msgstr "Rozdělit doprava"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr "Přímá barva {}"
@@ -10662,8 +11307,14 @@ msgstr "Spustit"
 msgid "Start Checking"
 msgstr "Spustit kontrolu"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Počáteční číslo stránky"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Kroky"
@@ -10722,6 +11373,9 @@ msgstr "Narovnat stránku"
 msgid "Straightens skewed text lines before reading"
 msgstr "Před čtením vyrovná nakloněné řádky textu"
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "Síla: {s}"
 
@@ -10772,6 +11426,9 @@ msgstr ""
 msgid "Success"
 msgstr "Hotovo"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Navrhnout úpravy"
 
@@ -10796,6 +11453,12 @@ msgstr "Shrnout pomocí AI"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Souhrn: chyby {errors}, upozornění {warnings}, informace {info}"
 
+msgid "Support"
+msgstr ""
+
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10814,6 +11477,12 @@ msgstr "Skener vypněte a znovu zapněte a počkejte, až bude připraven, potom
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Skener vypněte a znovu zapněte a počkejte, až bude připraven, potom zvolte „Zkusit znovu“."
 
+msgid "Switch to a document tab first"
+msgstr ""
+
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Stránky, které se ze souboru použijí, změníte v zobrazení seznamu."
 
@@ -10828,6 +11497,9 @@ msgstr "Systémové písmo"
 
 msgid "System print dialog…"
 msgstr "Systémový dialog tisku…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10859,6 +11531,9 @@ msgstr "Pořadí tabulátoru: pole přesunete jeho šipkami."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: další cíl pod ukazatelem"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Buňky tabulky patří do řádku. Opravte tagy tabulky."
 
@@ -10885,6 +11560,9 @@ msgstr "Označit obsah jako {type}"
 
 msgid "Tag form fields"
 msgstr "Označit pole formuláře"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Typ tagu"
@@ -10940,6 +11618,9 @@ msgstr "Text a přidané položky nelze s tímto výběrem odstranit."
 msgid "Text box"
 msgstr "Textový rámeček"
 
+msgid "Text box actions"
+msgstr ""
+
 msgid "Text box width"
 msgstr ""
 
@@ -10951,6 +11632,9 @@ msgstr "Barva textu:"
 
 msgid "Text direction"
 msgstr "Směr textu"
+
+msgid "Text drawn as a clipping mask"
+msgstr ""
 
 msgid "Text editing line"
 msgstr "Řádek pro úpravu textu"
@@ -11076,6 +11760,9 @@ msgstr "Spadávka má na nejužší straně {} mm"
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Záložky nemají jazyk: dokument žádný nenastavuje (Lang)"
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr "Vestavěný engine (čisté Rust)"
 
@@ -11140,7 +11827,16 @@ msgstr "Zkopírované komentáře jsou větší než tato stránka; byly umíst�
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Kopii k přiložení nelze zapsat: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11266,6 +11962,9 @@ msgstr "Dokument nyní vyhovuje standardu {level}; změny zachováte uložením"
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Dokument se otevře bez hesla; toto heslo je potřeba ke změně omezení. Použije se při uložení."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr "Dokument nenastavuje jazyk (Lang) a jeho tagy také ne"
 
@@ -11293,6 +11992,9 @@ msgstr "Informace o odvolání vložené v dokumentu ukazují, že certifikát p
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "Jazyk dokumentu (Lang) {} není jazyková značka"
 
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Nastavení zabezpečení dokumentu nedovoluje kopírovat text a obrázky"
 
@@ -11304,6 +12006,9 @@ msgstr "Nastavení zabezpečení dokumentu nedovoluje tisk"
 
 msgid "The document's security settings don't allow this change"
 msgstr "Nastavení zabezpečení dokumentu tuto změnu nedovoluje"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr "Koncept obsahuje přílohy PDF. Otevřete jej v poštovní aplikaci podporující koncepty .eml; v Outlook.com vytvořte zprávu a uložené soubory PDF přiložte sami."
@@ -11347,6 +12052,9 @@ msgstr "Vlastnosti polí nelze změnit."
 msgid "The field properties dialog is no longer open."
 msgstr "Dialogové okno vlastností polí už není otevřené."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Pole {name} už neexistuje."
 
@@ -11358,6 +12066,9 @@ msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
 msgstr "Soubor má referenční XObject (Ref)"
+
+msgid "the file has no content"
+msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
 msgstr ""
@@ -11377,11 +12088,20 @@ msgstr "Soubor je PDF {}"
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr "Soubor je PDF {}, novější, než profil povoluje"
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr "Trailer souboru nemá ID dokumentu"
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "první nadpis je H{n}; nadpisy by neměly přeskakovat úrovně"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr ""
@@ -11512,8 +12232,14 @@ msgstr ""
 msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr "Tokeny modulu neobsahují žádné digitální ID, kterým může PdfCraft podepisovat."
 
+msgid "The name ending can't contain / \\ : * ? \" < > |"
+msgstr ""
+
 msgid "the name is not a plain file name"
 msgstr "název není prostý název souboru"
+
+msgid "the new document could not be opened"
+msgstr ""
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Nový soubor už neobsahuje žádný podpis ani dřívější revizi, která by ho uchovávala."
@@ -11521,8 +12247,17 @@ msgstr "Nový soubor už neobsahuje žádný podpis ani dřívější revizi, kt
 msgid "The newest {n} of {total} PDFs"
 msgstr "Nejnovější soubory PDF: {n} z {total}"
 
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
+
 msgid "The objects are already aligned."
 msgstr "Objekty jsou již zarovnány."
+
+msgid "The opacity of this image can't be read."
+msgstr ""
 
 msgid "The operation failed."
 msgstr "Operace selhala."
@@ -11563,6 +12298,9 @@ msgstr "Profil výstupního záměru není výstupní (tiskárenský) profil"
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr "Výstupní profil nedokáže převést barvu do CMYK ({})"
 
+msgid "The page can't be previewed"
+msgstr ""
+
 msgid "The page could not be separated: {error}"
 msgstr "Stranu nelze separovat: {error}"
 
@@ -11598,6 +12336,12 @@ msgstr "Slova stránky byla vymazána (vrátit lze v panelu)"
 
 msgid "The pages already scanned were kept in the document."
 msgstr "Již naskenované stránky zůstaly v dokumentu."
+
+msgid "The pages are scaled by different amounts, so no one scale matches them all."
+msgstr ""
+
+msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
+msgstr ""
 
 msgid "The pages use {} spot colours"
 msgstr "Stránky používají přímých barev: {}"
@@ -11641,6 +12385,9 @@ msgstr "Výstupní záměr PDF/X nemá vložený profil (DestOutputProfile)"
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr "Výstupní záměr PDF/X nemá OutputConditionIdentifier"
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN jde pouze do karty; PdfCraft si jej neukládá."
 
@@ -11649,6 +12396,9 @@ msgstr "PIN je nesprávný."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Digitální ID z tokenů PKCS #11 nelze vypsat: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 msgid "The preview could not be shown."
 msgstr "Náhled se nepodařilo zobrazit."
@@ -11685,6 +12435,9 @@ msgstr "Tiskárna požadavek odmítla"
 
 msgid "The printer stopped the job"
 msgstr "Tiskárna úlohu zastavila"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "Odpovědi tiskárny nebylo možné porozumět"
@@ -11983,6 +12736,9 @@ msgstr "Jaké normě musí vyhovět a kam soubor putuje"
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr "Standardní typ struktury {} je mapován na typ, který není standardní"
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr "Typ struktury {} není standardní a není mapován na standardní typ"
 
@@ -11997,6 +12753,12 @@ msgstr "Program tesseract, spouštěný jako externí proces"
 
 msgid "The text is the same"
 msgstr "Text je stejný"
+
+msgid "The text is too small to draw as subscript."
+msgstr ""
+
+msgid "The text is too small to draw as superscript."
+msgstr ""
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "modely pro rozpoznávání textu nejsou nainstalované (přeinstalujte PdfCraft nebo nastavte PDFCRAFT_MODELS na složku, ve které jsou)"
@@ -12148,6 +12910,9 @@ msgstr "nejsou žádné značky začernění k použití"
 msgid "There is more than one PDF/X output intent"
 msgstr "Existuje více než jeden výstupní záměr PDF/X"
 
+msgid "There is no document to print."
+msgstr ""
+
 msgid "There is no folder to save the digital ID in."
 msgstr "Není k dispozici složka, do které by se digitální ID uložilo."
 
@@ -12156,6 +12921,9 @@ msgstr "Chybí výstupní záměr PDF/X (GTS_PDFX)"
 
 msgid "There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it."
 msgstr "Na této stránce není žádný text, který lze vybrat. Pokud jde o sken nebo obrázek textu, rozpoznejte text, aby šel vybrat."
+
+msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
+msgstr ""
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "Tyto soubory nelze přečíst, a proto nebudou ve sloučeném PDF:"
@@ -12229,8 +12997,17 @@ msgstr "Tento dokument neumožňuje přidávat formulářová pole"
 msgid "This document does not allow measurement edits."
 msgstr ""
 
+msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
+msgstr ""
+
+msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
+msgstr ""
+
 msgid "This document has no attachments."
 msgstr "Tento dokument nemá žádné přílohy."
+
+msgid "This document has no comments to export"
+msgstr ""
 
 msgid "This document has no comments to flatten"
 msgstr "Tento dokument nemá žádné komentáře ke sloučení se stránkou"
@@ -12240,6 +13017,9 @@ msgstr "Tento dokument nemá žádné skripty na úrovni dokumentu."
 
 msgid "This document has no editable structure tags."
 msgstr "Tento dokument nemá žádné upravitelné tagy struktury."
+
+msgid "This document has no form fields to export"
+msgstr ""
 
 msgid "This document has no form fields to flatten"
 msgstr "Tento dokument nemá žádná formulářová pole ke sloučení se stránkou"
@@ -12319,6 +13099,9 @@ msgstr "Tento dokument zatím není v žádné složce: nejprve ho uložte"
 msgid "This document isn't password-protected"
 msgstr "Tento dokument není chráněný heslem"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "Skript tohoto dokumentu se ptá"
 
@@ -12327,6 +13110,9 @@ msgstr "Tato kresba překračuje limit přichytávání; použijí se jen první
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Toto pole je zamčené. Chcete-li změnit jeho vlastnosti, odemkněte ho."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Písmo tohoto pole neumí zobrazit „{c}“ ({code}), proto PdfCraft místo něj ukazuje ?. Hodnota se uloží a jiné prohlížeče PDF pole podle ní překreslí."
@@ -12342,6 +13128,9 @@ msgstr "Tento soubor se na disku změnil. Načtěte ho znovu, abyste viděli nov
 
 msgid "This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version."
 msgstr "Tento soubor se na disku změnil. Znovu načíst zobrazí novou verzi a zahodí neuložené změny; Uložit ji nahradí touto verzí."
+
+msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
+msgstr ""
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "Soubor je už tak malý, jak to jde ({size}). Žádná kopie nebyla uložena."
@@ -12411,6 +13200,9 @@ msgstr "Tento počítač: {ram} GB RAM, volných {disk} GB"
 
 msgid "This measurement needs at least {n} points."
 msgstr "Toto měření potřebuje alespoň {n} bodů."
+
+msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
+msgstr ""
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "Tato stránka obsahuje objekty, které nelze vybrat společně."
@@ -12493,6 +13285,9 @@ msgstr "Tato karta je už první"
 msgid "This tab is already last"
 msgstr "Tato karta je už poslední"
 
+msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "PIN tohoto tokenu je zablokován. Podepisování nebude fungovat, dokud nebude odblokován."
 
@@ -12534,6 +13329,9 @@ msgstr "až"
 
 msgid "To change locked fields, also set Locked to No."
 msgstr "Chcete-li změnit zamčená pole, nastavte také „Zamčeno“ na „Ne“."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12580,6 +13378,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12597,6 +13398,9 @@ msgstr "Popisek:"
 
 msgid "Top left"
 msgstr "Vlevo nahoře"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Vpravo nahoře"
@@ -12691,6 +13495,9 @@ msgstr "Před čtením narovná stránky naskenované bokem nebo vzhůru nohama"
 
 msgid "two cells would both be named {name}"
 msgstr "dvě buňky by se jmenovaly {name}"
+
+msgid "two copies would be named {name}"
+msgstr ""
 
 msgid "Two-page view"
 msgstr "Dvoustránkové zobrazení"
@@ -12810,11 +13617,17 @@ msgstr "Odemčeno: sloučený soubor nebude chráněný heslem"
 msgid "Unlock…"
 msgstr "Odemknout…"
 
+msgid "unnamed scale (object {n})"
+msgstr ""
+
 msgid "Unpin"
 msgstr "Odepnout"
 
 msgid "Unpin from Home"
 msgstr "Odepnout z domovské stránky"
+
+msgid "Unpin tab"
+msgstr ""
 
 msgid "Unpin tool"
 msgstr "Odepnout nástroj"
@@ -12845,6 +13658,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Nepodporovaná měření"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Neoznačený obsah"
@@ -12908,6 +13724,9 @@ msgstr "Použít zařízení pro vytváření podpisu (modul PKCS #11: čipová 
 
 msgid "Use a smart card or token"
 msgstr "Použít čipovou kartu nebo token"
+
+msgid "Use an existing scale that matches"
+msgstr ""
 
 msgid "Use basic detection"
 msgstr "Použít základní rozpoznávání"
@@ -13049,6 +13868,9 @@ msgstr "ověření: platný"
 msgid "validated: validity unknown"
 msgstr "ověření: platnost neznámá"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Konec platnosti"
 
@@ -13113,6 +13935,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13239,6 +14064,9 @@ msgstr "Čeho chcete dosáhnout (pořadí, vyjmout, rozdělit, sloučit)"
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Kam soubor putuje a na čem záleží (velikost, kvalita, kompatibilita)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Bílá na černém"
 
@@ -13296,6 +14124,9 @@ msgstr "Slova nebo fráze k začernění"
 
 msgid "Work, Personal, a name…"
 msgstr "Práce, Osobní, jméno…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Režimy pracovního prostoru"
@@ -13422,6 +14253,9 @@ msgstr "Lupa — zadejte procenta a stiskněte Enter"
 
 msgid "{0}: {1}"
 msgstr "{0}: {1}"
+
+msgid "{action} (signature action)"
+msgstr ""
 
 msgid "{batch} — 1 field renamed"
 msgstr "{batch} — 1 pole přejmenováno"
@@ -13567,6 +14401,9 @@ msgstr "Pole typu {kind}"
 msgid "{kind} Properties"
 msgstr "Vlastnosti: {kind}"
 
+msgid "{kind} {n}"
+msgstr ""
+
 msgid "{kind} · page {p}"
 msgstr "{kind} · stránka {p}"
 
@@ -13587,6 +14424,9 @@ msgstr "{label} (problémy: {n})"
 
 msgid "{label} failed: {e}"
 msgstr "Akce {label} selhala: {e}"
+
+msgid "{list} and {last}"
+msgstr ""
 
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} bajtů)"
@@ -13612,8 +14452,14 @@ msgstr "{names} certifikuje tento dokument a odstranění podpisu není změna, 
 msgid "{name} (default)"
 msgstr "{name} (výchozí)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (vy)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} nelze sloučit: {why}"
@@ -13621,8 +14467,17 @@ msgstr "{name} nelze sloučit: {why}"
 msgid "{name} has no action"
 msgstr "{name} nemá žádnou akci"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} je jen pro čtení"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} je pro seznam slov příliš velký (nejvýše 1 MB)."
@@ -13639,6 +14494,12 @@ msgstr "{name}, {date} a {time} se nahradí vaším jménem, datem a časem."
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: výběr obrázků přijde na web s výběrem obrázkových souborů"
 
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
+
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: akce {other} zatím není podporována"
 
@@ -13647,6 +14508,9 @@ msgstr "{name}: {n} slov s nízkou spolehlivostí na stránkách {pages}"
 
 msgid "{name}_unsigned.pdf"
 msgstr "{name}_bez_podpisu.pdf"
+
+msgid "{notice} — Document: {name}"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
@@ -13794,6 +14658,9 @@ msgstr "Počet stránek: {n}, žádné záložky"
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "{n} stránek nebylo možné prohledat; výsledky jsou neúplné."
 
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
+
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."
 msgstr "{n} stránek obsahuje více obsahu, než PdfCraft dokáže přečíst, první je stránka {page}: jejich části se nevykreslí a vyhledat nebo zkopírovat lze jen část jejich textu."
 
@@ -13852,14 +14719,26 @@ msgstr "{n} slov ke kontrole"
 msgid "{n} {kind}"
 msgstr "{kind}: {n}"
 
+msgid "{pages} and {n} more"
+msgstr ""
+
 msgid "{page} is not a page number or label"
 msgstr "{page} není číslo ani označení stránky"
+
+msgid "{ppi} ppi"
+msgstr ""
 
 msgid "{program} can't take a file from PdfCraft."
 msgstr "{program} nemůže převzít soubor z PdfCraft."
 
 msgid "{rule} - {status}"
 msgstr "{rule} – {status}"
+
+msgid "{scale} ({pages})"
+msgstr ""
+
+msgid "{scale} is also used on {kept}, which keeps it as it is."
+msgstr ""
 
 msgid "{signers} signers; details of the first are shown"
 msgstr "Podepsali: {signers}; zobrazují se podrobnosti prvního"
@@ -13896,6 +14775,9 @@ msgstr "{verb} záhlaví a zápatí"
 
 msgid "{verb} Watermark"
 msgstr "{verb} vodoznak"
+
+msgid "{what} from {name}"
+msgstr ""
 
 msgid "{what}. Saved {file}, checked to reopen with every page. {history}"
 msgstr "{what}. Soubor {file} byl uložen a ověřen: znovu se otevře se všemi stránkami. {history}"
