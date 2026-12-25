@@ -586,9 +586,9 @@ and Cancel, and **not reviewed by a native speaker**. No other product's localis
 Brazilian Portuguese from the European Portuguese rows). Not yet reviewed by a native speaker.
 ## Text-edit messages for PdfCraft (Tinta Office fork)
 
-Denys Mishchenko (@StDenis1980) contributed three `pdfcraft.tsv` rows (2026-12-24, from pdfcraft#114, #116
-and #118: the notice after editing text in a stand-in font, the hint about letters the font lacks, and the
-refusal of an edit that would leave the paragraph off the page) in `ca`, `ca-valencia`, `cs`, `de`, `es`,
+Denys Mishchenko (@StDenis1980) contributed four `pdfcraft.tsv` rows (2026-12-24 and 25, from pdfcraft#114, #116, #121
+and the text-overlap notice: the notice after editing text in a stand-in font, the hint about letters the font lacks,
+the refusal of an edit that would leave the paragraph off the page, and the notice that edited text runs over other text) in `ca`, `ca-valencia`, `cs`, `de`, `es`,
 `eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-pt`, `ro` and `uk`. AI-translated with Claude Code from the plain
 meaning of the English, using each locale's own wording for "Format text"; Valencian is the Catalan text.
 Not reviewed by a native speaker.
