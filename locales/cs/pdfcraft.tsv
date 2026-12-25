@@ -4171,3 +4171,7 @@ document scrollbar width	Wide	Široký
 	−LOC	−LOC
 	This document's script is asking	Skript tohoto dokumentu se ptá
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Tento požadavek pochází z dokumentu, ne z PdfCraftu. Heslo zadejte, jen pokud tomuto dokumentu důvěřujete.
+	The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text.	Písmo dokumentu nemá všechna zadaná písmena, proto byla tato slova sazena písmem {font} a mohou vypadat trochu jinak než zbytek. Chcete-li použít jiné písmo, upravte odstavec znovu a vyberte ho v části „Formát textu“.
+	The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different.	Písmo dokumentu nemá {letters}{more}. Budou sazena podobným písmem, které může vypadat trochu jinak.
+	This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed.	Tento text je nakreslen způsobem, který se při úpravě zatím nedá udržet na místě: odstavec by skončil mimo stránku, proto se nic nezměnilo.
+	The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first.	Upravený text je nyní delší a přesahuje přes sousední text. Zkraťte ho, nebo úpravu vraťte zpět a nejdřív přesuňte druhý text.
