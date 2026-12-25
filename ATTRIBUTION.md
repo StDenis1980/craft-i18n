@@ -592,3 +592,9 @@ refusal of an edit that would leave the paragraph off the page) in `ca`, `ca-val
 `eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-pt`, `ro` and `uk`. AI-translated with Claude Code from the plain
 meaning of the English, using each locale's own wording for "Format text"; Valencian is the Catalan text.
 Not reviewed by a native speaker.
+
+## Tinta Partitura: error report question (2026-12-25)
+
+The rows about automatic error reports in the 15 `tintapartitura.tsv` catalogs: the AI translations
+GridCraft already uses for the same question, adjusted with Claude Code (no technical log, the Help
+tab instead of the Options page). Not reviewed by native speakers.
