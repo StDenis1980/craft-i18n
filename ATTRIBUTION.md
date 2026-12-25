@@ -584,3 +584,8 @@ and Cancel, and **not reviewed by a native speaker**. No other product's localis
 `tintapartitura.tsv` for `ca`, `ca-valencia`, `cs`, `de`, `eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-br`, `pt-pt` and `ro`
 (2026-12-23): AI-translated with Claude Code from the English source (Valencian from the Catalan and
 Brazilian Portuguese from the European Portuguese rows). Not yet reviewed by a native speaker.
+## Tinta Partitura: error report question (2026-12-25)
+
+The rows about automatic error reports in the 15 `tintapartitura.tsv` catalogs: the AI translations
+GridCraft already uses for the same question, adjusted with Claude Code (no technical log, the Help
+tab instead of the Options page). Not reviewed by native speakers.
