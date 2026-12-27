@@ -11989,11 +11989,17 @@ msgstr "Dokumentas nebebus patvirtintas."
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr "Dokumente įdėta atšaukimo informacija rodo, kad pasirašiusiojo sertifikatas neatšauktas."
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr "Dokumento šriftas neturi {letters}{more}. Jie bus surinkti panašiu šriftu, kuris gali atrodyti šiek tiek kitaip."
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "Dokumento kalba (Lang) {} nėra kalbos žymė"
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
 msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
+msgstr "Dokumento šriftas neturi visų įvestų raidžių, todėl tie žodžiai surinkti šriftu {font} ir gali atrodyti šiek tiek kitaip nei likusi dalis. Norėdami naudoti kitą šriftą, dar kartą redaguokite pastraipą ir pasirinkite jį skiltyje „Formatuoti tekstą“."
 
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Dokumento saugos nuostatos neleidžia kopijuoti teksto ir paveikslėlių"
@@ -12027,6 +12033,9 @@ msgstr "ECDSA parašas nėra kanoninio DER formato (yra papildomų baitų, užpi
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
 msgstr "ECDSA parašas pateiktas kaip neapdorotos r ir s reikšmės, o ne DER seka; jis vis tiek perskaitytas."
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
+msgstr "Redaguotas tekstas dabar ilgesnis ir eina per gretimą tekstą. Sutrumpinkite jį arba atšaukite redagavimą ir pirmiau perkelkite kitą tekstą."
 
 msgid "The edited text is set in {font} instead of its own font."
 msgstr ""
@@ -13287,6 +13296,9 @@ msgstr "Šis skirtukas jau yra paskutinis"
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
 msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
+msgstr "Šis tekstas nupieštas taip, kad redaguojant jo dar neįmanoma išlaikyti savo vietoje: pastraipa atsidurtų už puslapio ribų, todėl niekas nepakeista."
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "Šio leksenos PIN kodas užblokuotas. Pasirašymas nebus galimas, kol jis nebus atblokuotas."

@@ -11979,10 +11979,16 @@ msgstr "Tài liệu sẽ không còn được chứng nhận."
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr "Thông tin thu hồi được nhúng trong tài liệu cho thấy chứng chỉ của người ký chưa bị thu hồi."
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr ""
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "Ngôn ngữ của tài liệu (Lang) {} không phải là thẻ ngôn ngữ"
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
 msgstr ""
 
 msgid "The document's security settings don't allow copying text and images"
@@ -12017,6 +12023,9 @@ msgstr "Chữ ký ECDSA không ở dạng DER chuẩn (có byte thừa ở cuố
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
 msgstr "Chữ ký ECDSA là các giá trị r và s thô thay vì một chuỗi DER; nó vẫn được đọc."
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
+msgstr ""
 
 msgid "The edited text is set in {font} instead of its own font."
 msgstr ""
@@ -13276,6 +13285,9 @@ msgid "This tab is already last"
 msgstr "Thẻ này đã ở cuối"
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
 msgstr ""
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."

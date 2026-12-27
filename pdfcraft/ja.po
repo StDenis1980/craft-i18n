@@ -11979,10 +11979,16 @@ msgstr "文書は証明済みではなくなります。"
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr ""
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr ""
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
+msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
 msgstr ""
 
 msgid "The document's security settings don't allow copying text and images"
@@ -12016,6 +12022,9 @@ msgid "The ECDSA signature is not in canonical DER (trailing bytes, padding or a
 msgstr ""
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
+msgstr ""
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
 msgstr ""
 
 msgid "The edited text is set in {font} instead of its own font."
@@ -13276,6 +13285,9 @@ msgid "This tab is already last"
 msgstr "このタブはすでに最後です"
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
+msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
 msgstr ""
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."

@@ -11989,11 +11989,17 @@ msgstr "Dokument przestanie być certyfikowany."
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr "Osadzone w dokumencie informacje o unieważnieniach potwierdzają, że certyfikat podpisującego nie został unieważniony."
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr "Czcionka dokumentu nie ma {letters}{more}. Zostaną złożone podobną czcionką, która może wyglądać trochę inaczej."
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr ""
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
 msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
+msgstr "Czcionka dokumentu nie ma wszystkich wpisanych liter, więc te słowa złożono czcionką {font} i mogą wyglądać nieco inaczej niż reszta. Aby użyć innej czcionki, edytuj akapit ponownie i wybierz ją w „Formatuj tekst”."
 
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Ustawienia zabezpieczeń dokumentu nie pozwalają kopiować tekstu i obrazów"
@@ -12027,6 +12033,9 @@ msgstr "Podpis ECDSA nie jest w kanonicznym DER (nadmiarowe bajty końcowe, dope
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
 msgstr "Podpis ECDSA zawiera surowe wartości r i s zamiast sekwencji DER; mimo to go odczytano."
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
+msgstr "Edytowany tekst jest teraz dłuższy i nachodzi na sąsiedni tekst. Skróć go albo cofnij edycję i najpierw przesuń drugi tekst."
 
 msgid "The edited text is set in {font} instead of its own font."
 msgstr ""
@@ -13287,6 +13296,9 @@ msgstr "Ta karta jest już ostatnia"
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
 msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
+msgstr "Ten tekst jest narysowany w sposób, którego podczas edycji nie da się jeszcze utrzymać na miejscu: akapit znalazłby się poza stroną, więc niczego nie zmieniono."
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr ""

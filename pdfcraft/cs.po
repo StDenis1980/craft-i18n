@@ -11989,11 +11989,17 @@ msgstr "Dokument přestane být certifikovaný."
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr "Informace o odvolání vložené v dokumentu ukazují, že certifikát podepisující osoby nebyl odvolán."
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr "Písmo dokumentu nemá {letters}{more}. Budou sazena podobným písmem, které může vypadat trochu jinak."
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "Jazyk dokumentu (Lang) {} není jazyková značka"
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
 msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
+msgstr "Písmo dokumentu nemá všechna zadaná písmena, proto byla tato slova sazena písmem {font} a mohou vypadat trochu jinak než zbytek. Chcete-li použít jiné písmo, upravte odstavec znovu a vyberte ho v části „Formát textu“."
 
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Nastavení zabezpečení dokumentu nedovoluje kopírovat text a obrázky"
@@ -12027,6 +12033,9 @@ msgstr "Podpis ECDSA není v kanonickém DER (přebytečné bajty, výplň nebo 
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
 msgstr "Podpis ECDSA tvoří holé hodnoty r a s místo sekvence DER; přesto byl načten."
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
+msgstr "Upravený text je nyní delší a přesahuje přes sousední text. Zkraťte ho, nebo úpravu vraťte zpět a nejdřív přesuňte druhý text."
 
 msgid "The edited text is set in {font} instead of its own font."
 msgstr ""
@@ -13287,6 +13296,9 @@ msgstr "Tato karta je už poslední"
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
 msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
+msgstr "Tento text je nakreslen způsobem, který se při úpravě zatím nedá udržet na místě: odstavec by skončil mimo stránku, proto se nic nezměnilo."
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr "PIN tohoto tokenu je zablokován. Podepisování nebude fungovat, dokud nebude odblokován."

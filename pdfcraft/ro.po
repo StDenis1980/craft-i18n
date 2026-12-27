@@ -11989,11 +11989,17 @@ msgstr "Documentul nu va mai fi certificat."
 msgid "The document's embedded revocation information shows that the signer's certificate has not been revoked."
 msgstr "Informațiile de revocare încorporate în document arată că certificatul semnatarului nu a fost revocat."
 
+msgid "The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different."
+msgstr "Fontul documentului nu are {letters}{more}. Vor fi scrise cu un font asemănător, care poate arăta puțin diferit."
+
 msgid "The document's language (Lang) {} isn't a language tag"
 msgstr "Limba documentului (Lang) {} nu este o etichetă de limbă"
 
 msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest."
 msgstr ""
+
+msgid "The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text."
+msgstr "Fontul documentului nu are toate literele introduse, așa că acele cuvinte au fost scrise cu {font} și pot arăta puțin diferit față de restul. Pentru a folosi alt font, editați din nou paragraful și alegeți unul în „Formatare text”."
 
 msgid "The document's security settings don't allow copying text and images"
 msgstr "Setările de securitate ale documentului nu permit copierea textului și a imaginilor"
@@ -12027,6 +12033,9 @@ msgstr "Semnătura ECDSA nu este în DER canonic (octeți în plus, completare s
 
 msgid "The ECDSA signature is the raw r and s values instead of a DER sequence; it was read anyway."
 msgstr "Semnătura ECDSA conține valorile brute r și s în loc de o secvență DER; a fost citită oricum."
+
+msgid "The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first."
+msgstr "Textul editat este acum mai lung și trece peste textul alăturat. Scurtați-l sau anulați modificarea și mutați mai întâi celălalt text."
 
 msgid "The edited text is set in {font} instead of its own font."
 msgstr ""
@@ -13287,6 +13296,9 @@ msgstr ""
 
 msgid "This text is drawn as a clipping mask for the artwork behind it, so it can't be edited."
 msgstr ""
+
+msgid "This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed."
+msgstr "Acest text este desenat într-un mod care încă nu poate fi păstrat la locul lui la editare: paragraful ar ajunge în afara paginii, așa că nu s-a modificat nimic."
 
 msgid "This token's PIN is locked. Signing will not work until it is unlocked."
 msgstr ""
