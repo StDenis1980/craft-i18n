@@ -584,6 +584,15 @@ and Cancel, and **not reviewed by a native speaker**. No other product's localis
 `tintapartitura.tsv` for `ca`, `ca-valencia`, `cs`, `de`, `eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-br`, `pt-pt` and `ro`
 (2026-12-23): AI-translated with Claude Code from the English source (Valencian from the Catalan and
 Brazilian Portuguese from the European Portuguese rows). Not yet reviewed by a native speaker.
+## Text-edit messages for PdfCraft (Tinta Office fork)
+
+Denys Mishchenko (@StDenis1980) contributed four `pdfcraft.tsv` rows (2026-12-24 and 25, from pdfcraft#114, #116, #121
+and the text-overlap notice: the notice after editing text in a stand-in font, the hint about letters the font lacks,
+the refusal of an edit that would leave the paragraph off the page, and the notice that edited text runs over other text) in `ca`, `ca-valencia`, `cs`, `de`, `es`,
+`eu`, `fr`, `gl`, `it`, `lt`, `pl`, `pt-pt`, `ro` and `uk`. AI-translated with Claude Code from the plain
+meaning of the English, using each locale's own wording for "Format text"; Valencian is the Catalan text.
+Not reviewed by a native speaker.
+
 ## Tinta Partitura: error report question (2026-12-25)
 
 The rows about automatic error reports in the 15 `tintapartitura.tsv` catalogs: the AI translations

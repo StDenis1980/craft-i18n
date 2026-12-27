@@ -3874,3 +3874,7 @@ document scrollbar width	Wide	Szeroki
 	This document's script is asking	Skrypt tego dokumentu pyta
 	Document: {name}	Dokument: {name}
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	To żądanie pochodzi z dokumentu, a nie z PdfCraft. Wpisz hasło tylko wtedy, gdy ufasz temu dokumentowi.
+	The document's own font does not have every letter you typed, so those words were set in {font} and may look different from the rest. To use another font, edit the paragraph again and pick one in Format text.	Czcionka dokumentu nie ma wszystkich wpisanych liter, więc te słowa złożono czcionką {font} i mogą wyglądać nieco inaczej niż reszta. Aby użyć innej czcionki, edytuj akapit ponownie i wybierz ją w „Formatuj tekst”.
+	The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different.	Czcionka dokumentu nie ma {letters}{more}. Zostaną złożone podobną czcionką, która może wyglądać trochę inaczej.
+	This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed.	Ten tekst jest narysowany w sposób, którego podczas edycji nie da się jeszcze utrzymać na miejscu: akapit znalazłby się poza stroną, więc niczego nie zmieniono.
+	The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first.	Edytowany tekst jest teraz dłuższy i nachodzi na sąsiedni tekst. Skróć go albo cofnij edycję i najpierw przesuń drugi tekst.
