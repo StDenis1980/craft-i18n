@@ -2413,3 +2413,547 @@ certificate	SHA-256 digest	Resumo SHA-256
 	The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different.	A fonte do documento non ten {letters}{more}. Poranse nunha fonte semellante, que pode verse un pouco distinta.
 	This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed.	Este texto está debuxado dun xeito que aínda non se pode manter no seu sitio ao editalo: o parágrafo quedaría fóra da páxina, así que non se cambiou nada.
 	The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first.	O texto editado agora é máis longo e pasa por riba do texto de ao lado. Acurtao, ou desfai a edición e move antes o outro texto.
+	Page navigation controls moved to the top bar	Os controis de navegación de páxina moveron á barra superior
+	Page navigation controls moved to the rail	Os controis de navegación de páxina moveron ao panel lateral
+	This document has no comments to export	Este documento non ten comentarios que exportar
+	This document has no form fields to export	Este documento non ten campos de formulario que exportar
+	printer marks	marcas de impresión
+	Copying isn't available while preparing a form	Non se pode copiar mentres se prepara un formulario
+	Select text, a picture or a comment to copy	Seleccione texto, unha imaxe ou un comentario para copiar
+	No previous view	Non hai vista anterior
+	No next view	Non hai vista seguinte
+	Select a comment to copy	Seleccione un comentario para copiar
+	Switch to a document tab first	Cambie primeiro a unha pestana de documento
+	Drop to open the files	Solte para abrir os ficheiros
+	Support	Asistencia
+	Table cells	Celas da táboa
+	Toolbar	Barra de ferramentas
+	Edit toolbar	Editar a barra de ferramentas
+	Border:	Bordo:
+	Border shape	Forma do bordo
+	Border colour	Cor do bordo
+	Show/Hide	Amosar/Agochar
+	Tab group	Grupo de pestanas
+	Group name	Nome do grupo
+	New tab in group	Nova pestana no grupo
+	Close group	Pechar o grupo
+	Document: {name}	Documento: {name}
+	This document's script is asking	O script deste documento está pedindo
+	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Esta solicitude procede do documento, non de PdfCraft. Introduza un contrasinal só se confía neste documento.
+	Answer	Resposta
+	Choices	Opcións
+	Help and support	Axuda e asistencia
+	Get help, share feedback and follow development.	Obteña axuda, envíe suxestións e siga o desenvolvemento.
+	Pinned Tools	Ferramentas fixadas
+	Pin a tool…	Fixar unha ferramenta…
+	Pin your favorite tools here for quick access.	Fixe aquí as súas ferramentas favoritas para acceder a elas rapidamente.
+	The document changed. Reopen Document Properties to edit the current version.	O documento cambiou. Volva abrir as propiedades do documento para editar a versión actual.
+	Save changes to “{name}” before quitting?	Quere gardar os cambios en «{name}» antes de saír?
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	Este ficheiro é unha copia temporal dun anexo de correo e podería perderse. Escolla onde gardalo.
+	Held for a capture	Reservado para unha captura
+	Opening {name}…	Abrindo {name}…
+	Office documents	Documentos de Office
+	This document lists no layers to show.	Este documento non indica capas que amosar.
+	Comments of this kind have no tool to set defaults for	Os comentarios deste tipo non teñen ferramenta para definir valores predeterminados
+	Copy comment	Copiar o comentario
+	Select an image to see its properties.	Seleccione unha imaxe para ver as súas propiedades.
+	Artwork	Ilustración
+	The opacity of this image can't be read.	Non se pode ler a opacidade desta imaxe.
+	Lock aspect ratio	Bloquear a proporción
+	Image rotated counterclockwise	Imaxe xirada en sentido antihorario
+	Image rotated clockwise	Imaxe xirada en sentido horario
+	Image flipped horizontally	Imaxe volteada horizontalmente
+	Image flipped vertically	Imaxe volteada verticalmente
+	Save image as…	Gardar a imaxe como…
+	Bookmark	Marcador
+	By name at time, date	Por nome á hora, data
+	Unpin from Home	Desafixar do Inicio
+	Pin to Home	Fixar no Inicio
+	Coming soon	Próximamente
+	Items marked {chip} are not available yet.	Os elementos marcados con {chip} aínda non están dispoñibles.
+	Show tab numbers	Amosar os números das pestanas
+	Form mode	Modo de formulario
+	Lock into the page when saving	Bloquear na páxina ao gardar
+	Page actions	Accións da páxina
+	The dock does not allow that change to this panel	O panel acoplado non permite ese cambio neste panel
+	Bold is determined by the selected document font	A letra grosa vén determinada polo tipo de letra seleccionado do documento
+	Italic is determined by the selected document font	A cursiva vén determinada polo tipo de letra seleccionado do documento
+	The text is too small to draw as superscript.	O texto é demasiado pequeno para debuxalo como superíndice.
+	The text is too small to draw as subscript.	O texto é demasiado pequeno para debuxalo como subíndice.
+	the file says {size}	o ficheiro indica {size}
+	Edit description	Editar a descrición
+	Duplicate & insert before	Duplicar e inserir antes
+	Duplicate & insert after	Duplicar e inserir despois
+	A script in this form failed.	Fallou un script deste formulario.
+	A script in this form failed: {error}	Fallou un script deste formulario: {error}
+	A script in this document failed.	Fallou un script deste documento.
+	A script in this document failed: {error}	Fallou un script deste documento: {error}
+	A document script couldn't run: {detail}	Non se puido executar un script do documento: {detail}
+	Re-reading the region…	Relendo a rexión…
+	Re-reading the page…	Relendo a páxina…
+	Downloading the text recognition models…	Descargando os modelos de recoñecemento de texto…
+	Couldn't download the text recognition models: {e}	Non se puideron descargar os modelos de recoñecemento de texto: {e}
+	The re-read was cancelled; the words are unchanged	Cancelouse a relectura; as palabras non cambiaron
+	The region was read again; its words were replaced (undo in the panel)	Volveuse ler a rexión; substituíronse as súas palabras (desfaga no panel)
+	The page was read again; its words were replaced (undo in the panel)	Volveuse ler a páxina; substituíronse as súas palabras (desfaga no panel)
+	Cancelled — {n} words were read on {m} of {t} pages; the rest were not read	Cancelado: leuse {n} palabras en {m} de {t} páxinas; o resto non se leu
+	OCR complete — no text recognized on this page.	OCR completado: non se recoñeceu texto nesta páxina.
+	Read {n} words on {m} of {t} pages	Leuse {n} palabras en {m} de {t} páxinas
+	Accept or reject the OCR review of the other document before running OCR here	Acepte ou rexeite a revisión do OCR do outro documento antes de executar o OCR aquí
+	The page's words were applied as one undoable step ({n} words)	As palabras da páxina aplicáronse nun só paso que se pode desfacer ({n} palabras)
+	Recognized text applied ({n} words, one undoable step)	Aplicouse o texto recoñecido ({n} palabras, un só paso que se pode desfacer)
+	Wrote {name}	Escribiuse {name}
+	The browser's print dialog decides copies, two-sided printing and colour.	O diálogo de impresión do navegador decide as copias, a impresión a dobre cara e a cor.
+	A form field has text that can't be kept yet.	Un campo de formulario ten texto que aínda non se pode conservar.
+	There is no document to print.	Non hai ningún documento que imprimir.
+	Built-in	Integrado
+	Tesseract	Tesseract
+	Engine	Motor
+	Both engines, combined as the Strategy says	Os dous motores, combinados segundo a estratexia
+	Primary only	Só o principal
+	Confidence weighted	Ponderado pola confianza
+	ROVER vote	Votación ROVER
+	Editable text	Texto editable
+	Writes a new document of visible text; the scan is not changed	Escribe un documento novo de texto visible; a dixitalización non se modifica
+	Combine engines	Combinar motores
+	Straighten pages scanned sideways or upside down	Endereitar as páxinas dixitalizadas de lado ou do revés
+	Straighten skewed text lines	Endereitar as liñas de texto torcidas
+	Remove scan speckle	Quitar as motas da dixitalización
+	Black and white (binarize)	Branco e negro (binarizar)
+	Skip	Omitir
+	Skip pages that already have text	Omitir as páxinas que xa teñen texto
+	Pages with renderable text are left alone and reported as skipped	As páxinas con texto renderizable déixanse tal cal e infórmase de que se omitiron
+	Skip files that already have text	Omitir os ficheiros que xa teñen texto
+	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	Con varios ficheiros: un ficheiro con calquera texto é o seu propio grupo de omitidos e non se escribe nada del
+	Force OCR (override skip options)	Forzar o OCR (ignora as opcións de omisión)
+	Reads pages and files even where the skip options would leave them alone	Le páxinas e ficheiros mesmo onde as opcións de omisión os deixarían tal cal
+	Output folder	Cartafol de saída
+	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Varios ficheiros teñen o mesmo nome, polo que os seus resultados se sobrescribirían; non se escribiu nada: {list}
+	The output folder already holds files of these names; nothing was written: {list}	O cartafol de saída xa contén ficheiros con eses nomes; non se escribiu nada: {list}
+	; {n} files already had text	; {n} ficheiros xa tiñan texto
+	; cancelled — {n} files were not run	; cancelado: {n} ficheiros non se executaron
+	Action name	Nome da acción
+	Step to add	Paso que engadir
+	No free file name for {name}	Non hai ningún nome de ficheiro libre para {name}
+	CCITT Group 4	CCITT Grupo 4
+	JBIG2 (lossless)	JBIG2 (sen perdas)
+	Monochrome Images	Imaxes monocromas
+	Image optimization	Optimización de imaxes
+	Measuring…	Medindo…
+	Optimizing… reading the pages	Optimizando… lendo as páxinas
+	Optimizing… reading page {d} of {t}	Optimizando… lendo a páxina {d} de {t}
+	the file has no content	o ficheiro non ten contido
+	this needs {app}, which is not installed; install it from tintaoffice.com	isto necesita {app}, que non está instalado; instáleo desde tintaoffice.com
+	Image resolution	Resolución da imaxe
+	DPI	PPP
+	Create PDF from Images	Crear un PDF a partir de imaxes
+	the new document could not be opened	non se puido abrir o documento novo
+	Enter valid page numbers	Introduza números de páxina válidos
+	New file, page {p}: {pct}% alike	Ficheiro novo, páxina {p}: {pct} % de parecido
+	Page similarity	Similitude de páxinas
+	Scores by page	Puntuacións por páxina
+	Differences	Diferenzas
+	Checking Options ({on} of {all} in all categories)	Opcións de comprobación ({on} de {all} en todas as categorías)
+	Rules	Regras
+	Accessibility results	Resultados de accesibilidade
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	Este documento ten máis de {n} etiquetas, o máximo que le PdfCraft. As figuras das etiquetas posteriores non se enumeran.
+	Figure	Figura
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	Non se atoparon figuras etiquetadas nas primeiras {n} etiquetas. Este documento ten máis etiquetas das que le PdfCraft, polo que as figuras posteriores non se enumeran.
+	JavaScript is turned off (Preferences → JavaScript).	JavaScript está desactivado (Preferencias → JavaScript).
+	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	Limpa as imaxes dixitalizadas no seu sitio: o texto recoñecido, os comentarios e as ligazóns das páxinas mantéñense.
+	Filters	Filtros
+	Background removal	Eliminación do fondo
+	Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off.	Uniformiza o papel para que un fondo gris ou amarelado se volva branco, e escurece os trazos tenues. 0 desactívao.
+	Edge shadow removal	Eliminación de sombras dos bordos
+	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	Aclara as sombras dos bordos da dixitalización, como o lombo dun libro ou o bordo escuro dunha fotocopiadora
+	Despeckle	Quitar as motas
+	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	Quita motas escuras illadas, como po e ruído do escáner. É o único filtro que admiten as dixitalizacións en branco e negro.
+	Enhance Scanned File	Mellorar o ficheiro dixitalizado
+	Enhance	Mellorar
+	No scanned pages were cleaned up.	Non se limpou ningunha páxina dixitalizada.
+	Enhancing scans… image {d} of {t}	Mellorando dixitalizacións… imaxe {d} de {t}
+	Columns and rows must each be 1 to 99.	As columnas e as filas deben ser cada unha de 1 a 99.
+	Detecting paper…	Detectando o papel…
+	The printer's paper sizes are still being read	Aínda se están lendo os tamaños de papel da impresora
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Selecciona o tamaño e a orientación do papel desde o controlador da impresora. Para a bandexa de papel, a calidade de impresión ou outros valores predeterminados do controlador, use Propiedades…
+	Page setup dialog is not available on this system.	O diálogo de configuración de páxina non está dispoñible neste sistema.
+	Custom…	Personalizado…
+	Add a paper size of your own to the list	Engadir á lista un tamaño de papel propio
+	Take this paper size off the list	Quitar este tamaño de papel da lista
+	Page Setup…	Configurar a páxina…
+	Selected area (page {page}, {size})	Área seleccionada (páxina {page}, {size})
+	Custom scale	Escala personalizada
+	Creep:	Desprazamento:
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Achega as páxinas de cada folla ao pregue esta cantidade máis que a folla exterior, de modo que as marxes coincidan unha vez dobrado e recortado o caderno.
+	Print colours as black	Imprimir as cores en negro
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	Imprime as páxinas como imaxes en branco e negro puros: todo o que non é branco sae en negro sólido, sen tramas de gris.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	O desprazamento afasta demasiado as páxinas da folla máis interior para este número de páxinas. Reduza o desprazamento.
+	Recognized text	Texto recoñecido
+	The built-in engine (pure Rust)	O motor integrado (Rust puro)
+	The tesseract program, run as an external process	O programa tesseract, executado como proceso externo
+	Use the chosen engine's reading alone	Usar só a lectura do motor escollido
+	Add a second engine's reading when the first is unsure	Engadir a lectura dun segundo motor cando o primeiro non estea seguro
+	Always read with both engines and merge the words	Ler sempre cos dous motores e fusionar as palabras
+	Strategy	Estratexia
+	Auto-rotate	Xiro automático
+	Turns pages scanned sideways or upside down upright before reading	Pon dereitas as páxinas dixitalizadas de lado ou do revés antes de ler
+	Deskew	Corrixir a inclinación
+	Straightens skewed text lines before reading	Endereita as liñas de texto torcidas antes de ler
+	Denoise	Reducir o ruído
+	A 3×3 median filter against scan speckle	Un filtro de mediana 3×3 contra as motas da dixitalización
+	Binarize	Binarizar
+	Sauvola binarization: ink to black, paper to white	Binarización de Sauvola: tinta a negro, papel a branco
+	Pages to read	Páxinas que ler
+	From page	Desde a páxina
+	To page	Ata a páxina
+	Run OCR	Executar o OCR
+	Cancel re-read	Cancelar a relectura
+	Accept	Aceptar
+	Reject	Rexeitar
+	Page verified	Páxina verificada
+	Mark this page as reviewed (Ctrl+T)	Marcar esta páxina como revisada (Ctrl+T)
+	Next uncertain	Seguinte dubidosa
+	F8: next word to review; Shift+F8 goes back	F8: a seguinte palabra por revisar; Maiús+F8 volve atrás
+	Previous uncertain	Anterior dubidosa
+	Shift+F8: the previous word to review	Maiús+F8: a palabra anterior por revisar
+	OCR options	Opcións do OCR
+	PAGE	PÁXINA
+	AVG CONFIDENCE	CONFIANZA MEDIA
+	LOW-CONFIDENCE WORDS	PALABRAS DE BAIXA CONFIANZA
+	VERIFIED %	% VERIFICADO
+	ENGINE · STRATEGY	MOTOR · ESTRATEXIA
+	Source page	Páxina de orixe
+	Re-OCR this region	Repetir o OCR desta rexión
+	Re-OCR entire page	Repetir o OCR de toda a páxina
+	Accept entire page	Aceptar toda a páxina
+	Reject entire page	Rexeitar toda a páxina
+	Click a word to inspect it; drag a rectangle to re-read part of the page	Prema nunha palabra para inspeccionala; arrastre un rectángulo para reler parte da páxina
+	CONFIDENCE	CONFIANZA
+	HIGH (>= 90%)	ALTA (>= 90 %)
+	MEDIUM (70-89%)	MEDIA (70-89 %)
+	LOW (< 70%)	BAIXA (< 70 %)
+	skipped	omitida
+	verified	verificada
+	The selected word is gone; choose another	A palabra seleccionada xa non está; escolla outra
+	Select a word on the page to inspect it	Seleccione unha palabra da páxina para inspeccionala
+	Word	Palabra
+	removed	eliminada
+	corrected	corrixida
+	unreviewed	sen revisar
+	Corrected text	Texto corrixido
+	Corrected text (Enter commits)	Texto corrixido (Intro confirma)
+	+ Dictionary	+ Dicionario
+	Verified	Verificada
+	Undo the last review change (Ctrl+Z)	Desfacer o último cambio de revisión (Ctrl+Z)
+	Suggestions	Suxestións
+	Switch to List view to change the pages it takes	Cambie á vista de lista para modificar as páxinas que ocupa
+	Card size	Tamaño das tarxetas
+	Drop to add the files	Solte para engadir os ficheiros
+	Modes	Modos
+	No page matches what you typed	Ningunha páxina coincide co que escribiu
+	Split view documents	Documentos en vista dividida
+	Remove from group	Quitar do grupo
+	Move to another group	Mover a outro grupo
+	Add tab to new group	Engadir a pestana a un grupo novo
+	Add tab to group	Engadir a pestana ao grupo
+	New group	Grupo novo
+	Unpin tab	Desafixar a pestana
+	Pin tab	Fixar a pestana
+	Duplicate tab	Duplicar a pestana
+	Close other tabs	Pechar as outras pestanas
+	Close tabs to the right	Pechar as pestanas da dereita
+	Split right	Dividir á dereita
+	Split down	Dividir cara abaixo
+	Pin tools to Home	Fixar ferramentas no Inicio
+	Select tools to display on your Home page for quick access.	Seleccione as ferramentas que se amosarán na súa páxina de inicio para acceder a elas rapidamente.
+	Search tools…	Buscar ferramentas…
+	Pinned	Fixadas
+	Pin	Fixar
+	Let AI agents use this window	Permitir que os axentes de IA usen esta xanela
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Os axentes chegan á xanela aberta mediante pdfcraft-cli mcp, polo porto de control (0: calquera porto libre).
+	In the rail	No panel lateral
+	In a bar at the top	Nunha barra na parte superior
+	The date pattern can't be used.	Non se pode usar o patrón de data.
+	The date language can't be used.	Non se pode usar o idioma da data.
+	Navigation rail side	Lado do panel de navegación
+	Page navigation controls	Controis de navegación de páxina
+	Check for updates when PdfCraft starts	Buscar actualizacións ao iniciar PdfCraft
+	Show validation marks over signed signatures	Amosar marcas de validación sobre as sinaturas asinadas
+	Recent files to keep	Ficheiros recentes que conservar
+	Lowering this forgets the oldest files. At 0 there is no list.	Se o reduce, esquécense os ficheiros máis antigos. Con 0 non hai lista.
+	Show a basic title bar for the window buttons instead of the tab strip.	Amosar unha barra de título básica cos botóns da xanela en lugar da franxa de pestanas.
+	General & Interface	Xeral e interface
+	Show Page Edge Shadows	Amosar as sombras dos bordos da páxina
+	Show form field reminder	Amosar o recordatorio dos campos de formulario
+	Full screen fills the screen with one page at a time	O modo de pantalla completa enche a pantalla cunha páxina de cada vez
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Desactíveo para manter en pantalla completa a visualización de páxinas, como o desprazamento continuo.
+	Esc leaves full screen	Esc sae da pantalla completa
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Desactíveo para que só Ctrl+L (⌘L en macOS) saia da pantalla completa, como nunha pantalla de quiosco.
+	Custom zoom (%)	Zoom personalizado (%)
+	Open web and email addresses written in the page text	Abrir os enderezos web e de correo escritos no texto da páxina
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Só se abren enderezos web (http, https) e de correo, e PdfCraft pregunta antes, como coas outras ligazóns.
+	Footer excluded from text selection (% of page height)	Rodapé excluído da selección de texto (% da altura da páxina)
+	Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page.	Omite o texto da parte inferior de cada páxina ao seleccionar e copiar. Con 0 inclúese toda a páxina.
+	Show art, trim and bleed boxes	Amosar as caixas de arte, recorte e sangrado
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Marcas do bordo das caixas: o sangrado ten unha marca, o recorte dúas e a arte tres.
+	Invert middle-button drag	Invertir o arrastre co botón central
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Desprazar ou desprazarse automaticamente co botón central (roda) move a páxina en sentido contrario.
+	Otherwise, ask on the first save after a signature is placed	En caso contrario, preguntar no primeiro gardado despois de colocar unha sinatura
+	Text opacity	Opacidade do texto
+	Border opacity	Opacidade do bordo
+	Line opacity	Opacidade da liña
+	Fill opacity	Opacidade do recheo
+	Line ending {n}	Fin de liña {n}
+	Changes here apply to all {n} selected comments	Os cambios feitos aquí aplícanse aos {n} comentarios seleccionados
+	Are you Sure you want to delete this page?	Seguro que quere eliminar esta páxina?
+	Are you Sure you want to delete these {n} pages?	Seguro que quere eliminar estas {n} páxinas?
+	Delete page?	Eliminar a páxina?
+	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	A páxina {pages} cambiou despois de engadir o fondo, polo que o seu propio fondo branco queda desactivado. Ten o mesmo aspecto en papel branco.
+	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	As páxinas {pages} cambiaron despois de engadir o fondo, polo que os seus propios fondos brancos quedan desactivados. Teñen o mesmo aspecto en papel branco.
+	Page {pages}	Páxina {pages}
+	Pages {pages}	Páxinas {pages}
+	an older header and footer (replaced with all others on those pages)	un cabeceiro e un pé de páxina anteriores (substitúense xunto con todos os demais desas páxinas)
+	Rotation presets	Valores predefinidos de rotación
+	Header and footer text	Texto do cabeceiro e do pé de páxina
+	Which header and footer:	Que cabeceiro e pé de páxina:
+	Top margin	Marxe superior
+	Bottom margin	Marxe inferior
+	Left margin	Marxe esquerda
+	Right margin	Marxe dereita
+	Page number format	Formato do número de páxina
+	Horizontal offset from centre	Desprazamento horizontal respecto ao centro
+	Vertical offset from centre	Desprazamento vertical respecto ao centro
+	Replace it	Substituílo
+	Checking pages…	Comprobando as páxinas…
+	Page {pages} paints its own white backdrop, which would hide the background. Replace it	A páxina {pages} pinta o seu propio fondo branco, que ocultaría o fondo. Substituílo
+	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	As páxinas {pages} pintan o seu propio fondo branco, que ocultaría o fondo. Substituílo
+	Removing the background puts the page's own backdrop back.	Ao quitar o fondo restitúese o fondo propio da páxina.
+	A picture covers page {pages} (a scan?), so the background won't show there.	Unha imaxe cobre a páxina {pages} (unha dixitalización?), polo que o fondo non se verá alí.
+	Pictures cover pages {pages} (scans?), so the background won't show there.	Hai imaxes que cobren as páxinas {pages} (dixitalizacións?), polo que o fondo non se verá alí.
+	The page can't be previewed	Non se pode previsualizar a páxina
+	Replaces this header and footer, and no other.	Substitúe este cabeceiro e pé de páxina, e ningún outro.
+	Supported files	Ficheiros admitidos
+	CMYK	CMYK
+	Convert to	Converter a
+	By the standard device formulas; profiles are not applied.	Segundo as fórmulas estándar do dispositivo; non se aplican perfís.
+	Preserve black	Conservar o negro
+	pure black stays 100% K or gray 0 instead of a mix	o negro puro permanece 100 % K ou gris 0 en vez dunha mestura
+	Pictures too	Tamén as imaxes
+	re-encoded in the target space; JPEGs stay JPEG	recodificadas no espazo de destino; os JPEG seguen sendo JPEG
+	Comments and form fields	Comentarios e campos de formulario
+	their appearances as well as the page	o seu aspecto, ademais da páxina
+	Convert colours	Converter as cores
+	Paper size	Tamaño do papel
+	Fit: show the whole page inside the size	Axustar: amosa a páxina enteira dentro do tamaño
+	Fill: cover the size, hiding what overflows	Encher: cobre o tamaño e agocha o que sobresae
+	Match each page's orientation	Axustar á orientación de cada páxina
+	Enter a width and a height.	Introduza unha largura e unha altura.
+	Choose at least one page.	Escolla polo menos unha páxina.
+	Scale Pages	Escalar as páxinas
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	Os comentarios, as ligazóns e as medicións móvense co contido; as medicións xeoespaciais non. O que agocha Encher permanece no ficheiro.
+	Use Row Order	Usar a orde de filas
+	Use Column Order	Usar a orde de columnas
+	Use Document Structure	Usar a estrutura do documento
+	Unspecified	Sen especificar
+	Tab Order	Orde de tabulación
+	Page Properties	Propiedades da páxina
+	Edit attachment description	Editar a descrición do anexo
+	could not be read	non se puido ler
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	As comprobacións de PdfCraft xa non atopan problemas para {level}. Isto non é un resultado de validador. Garde para conservar os cambios.
+	Generic coated CMYK (a stand-in, not a measured press)	CMYK xenérico estucado (un substituto, non unha prensa medida)
+	CMYK output intent (for CMYK colour):	Intención de saída CMYK (para cor CMYK):
+	Could not verify: {why}	Non se puido verificar: {why}
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	As comprobacións de PdfCraft non atoparon problemas para {level}. Isto non é un resultado de validador.
+	These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required.	Estas comprobacións cobren só unha parte de PDF/A. Use un validador de PDF/A antes de enviar o ficheiro onde se esixa conformidade.
+	PDF/A problems	Problemas de PDF/A
+	Copy version info	Copiar a información da versión
+	Document view	Vista do documento
+	Trim marks	Marcas de recorte
+	Bleed marks	Marcas de sangrado
+	Registration marks	Marcas de rexistro
+	Colour bars	Barras de cor
+	Page information	Información da páxina
+	All marks	Todas as marcas
+	Line weight	Grosor da liña
+	Widen the page to make room	Ampliar a páxina para facer sitio
+	Room on each side	Sitio a cada lado
+	The trim box is kept where it is, so the printed page cuts the same.	A caixa de recorte mantense onde está, así que a páxina impresa córtase igual.
+	Custom properties	Propiedades personalizadas
+	The document refused these properties. Correct them and try again.	O documento rexeitou estas propiedades. Corríxaas e ténteo de novo.
+	page {list}	páxina {list}
+	pages {list}	páxinas {list}
+	unnamed scale (object {n})	escala sen nome (obxecto {n})
+	The pages are scaled by different amounts, so no one scale matches them all.	As páxinas están escaladas en cantidades distintas, polo que ningunha escala serve para todas.
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Non se atopou ningunha escala coincidente entre as comparadas; o documento ten demasiadas escalas para comparalas todas.
+	No other scale in the document reads the same as the rescaled one.	Ningunha outra escala do documento se le igual que a reescalada.
+	Give these pages their own scale	Dar a estas páxinas a súa propia escala
+	Use an existing scale that matches	Usar unha escala existente que coincida
+	Scaled pages use	As páxinas escaladas usan
+	Instead of {scale}	En lugar de {scale}
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	As páxinas que usan {scale} están escaladas en cantidades distintas, polo que ningunha escala serve para todas e reciben unha escala propia.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	Ningunha outra escala se le como o faría {scale}, así que as súas páxinas reciben unha escala propia de todos os xeitos.
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Pode haber máis escalas coincidentes das que se enumeran: a lista é limitada e a busca detense antes nun documento con moitísimas escalas.
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	Unha escala coincidente le igual salvo cando un valor cae nun paso de arredondamento, que pode mostrarse cun paso de diferenza.
+	Shared Measuring Scale	Escala de medición compartida
+	Rename “{name}”	Renomear «{name}»
+	Save and Rename	Gardar e renomear
+	This document has unsaved changes. They are saved first, then the file is renamed.	Este documento ten cambios sen gardar. Gárdanse primeiro e despois renómease o ficheiro.
+	Narrower than	Máis estreitas que
+	New width	Largura nova
+	Zero-width lines always count as narrower.	As liñas de largura cero contan sempre como máis estreitas.
+	Type 3 font glyphs	Glifos de tipos de letra de tipo 3
+	Pattern strokes	Trazos de padrón
+	Lines drawn inside Type 3 glyphs and tiling patterns; off by default.	Liñas debuxadas dentro de glifos de tipo 3 e padróns en mosaico; desactivado por defecto.
+	Add the files to number.	Engada os ficheiros que numerar.
+	The name ending can't contain / \\ : * ? " < > |	A terminación do nome non pode conter / \\ : * ? " < > |
+	Copies beside the originals need a name ending, so they don't replace them.	As copias xunto aos orixinais necesitan unha terminación do nome para non substituílos.
+	A run numbers at most {n} files.	Unha execución numera como máximo {n} ficheiros.
+	The start number must be at least 1.	O número inicial debe ser polo menos 1.
+	The number of digits must be from 1 to 12.	O número de díxitos debe estar entre 1 e 12.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	O prefixo e o sufixo poden ter como máximo 128 caracteres, e non poden conter # nin >>.
+	Choose where the number goes.	Escolla onde vai o número.
+	Beside each original	Xunto a cada orixinal
+	In a folder I choose	Nun cartafol que escolla
+	Files, numbered in this order	Ficheiros, numerados nesta orde
+	Start number	Número inicial
+	Suffix	Sufixo
+	Copy name ending	Terminación do nome da copia
+	Save copies	Gardar as copias
+	Add Bates Numbering to Files	Engadir numeración Bates aos ficheiros
+	The first page is numbered {label}.	A primeira páxina numérase {label}.
+	Numbered copies are written; the original files are not changed.	Escríbense copias numeradas; os ficheiros orixinais non se modifican.
+	Choose a folder for the numbered copies	Escolla un cartafol para as copias numeradas
+	Nothing was numbered: {reason}	Non se numerou nada: {reason}
+	the copy {name} would replace an original	a copia {name} substituiría un orixinal
+	two copies would be named {name}	dúas copias chamaríanse {name}
+	the numbers run out at {name}	os números esgótanse en {name}
+	couldn't number {name}: {e}	non se puido numerar {name}: {e}
+	the files come to more than {n} MB at {name}	os ficheiros suman máis de {n} MB en {name}
+	couldn't read {name}: {e}	non se puido ler {name}: {e}
+	couldn't open {name}: {e}	non se puido abrir {name}: {e}
+	New bookmarks from text styles	Marcadores novos a partir de estilos de texto
+	This document has no text to make bookmarks from.	Este documento non ten texto a partir do cal crear marcadores.
+	Level {n}	Nivel {n}
+	bold	grosa
+	italic	cursiva
+	1 line	1 liña
+	Split by	Dividir por
+	At most (MB)	Como máximo (MB)
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Orixinal: {n} páxinas. Substitución: páxinas {a} a {b} de {m}.
+	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	Unha sinatura colocada é un comentario ata que se bloquea: calquera persoa cun editor de PDF pode movela ou quitala. Ao bloquear, o texto, as marcas e as sinaturas de Encher e asinar pasan a formar parte da páxina.
+	Lock your signature into the page?	Bloquear a súa sinatura na páxina?
+	Lock and save	Bloquear e gardar
+	Keep editable	Manter editable
+	Signature added. Others can move it until it's locked.	Sinatura engadida. Outras persoas poden movela ata que se bloquee.
+	Lock now	Bloquear agora
+	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	A páxina {page} contén máis contido do que PdfCraft pode ler: parte non se debuxa e só se pode atopar ou copiar parte do seu texto.
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	non se puido calcular unha cor, polo que parte da páxina se pinta cunha cor de reserva
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	a táboa de cores dunha imaxe está mal formada, polo que pode debuxarse mal ou non debuxarse
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	un tipo de letra de tipo 3 non ten anchuras, polo que os seus glifos se espazan segundo os seus procedementos
+	part of the content isn't drawn	parte do contido non se debuxa
+	Page {page}: {what}.	Páxina {page}: {what}.
+	Snapshot area	Área da instantánea
+	Print area…	Área de impresión…
+	Save as image…	Gardar como imaxe…
+	Select Tool	Ferramenta de selección
+	Marquee Zoom	Zoom por marco
+	Paste comments	Pegar comentarios
+	Edit this PDF	Editar este PDF
+	Export this PDF	Exportar este PDF
+	Find text or tools	Buscar texto ou ferramentas
+	Select one field to copy it into a grid	Seleccione un campo para copialo nunha grade
+	Only text fields and check boxes with one export value can be copied into a grid	Só se poden copiar nunha grade os campos de texto e as caixas cun valor de exportación
+	Copy into Grid…	Copiar nunha grade…
+	Page content	Contido da páxina
+	Smaller Thumbnails	Miniaturas máis pequenas
+	Larger Thumbnails	Miniaturas máis grandes
+	Reading the drawing for snapping…	Lendo o debuxo para o axuste…
+	Page length	Lonxitude da páxina
+	Real distance	Distancia real
+	Saved measurements: {n}	Medicións gardadas: {n}
+	Page {page}: {reason}	Páxina {page}: {reason}
+	Unsupported measurements: {n}	Medicións non admitidas: {n}
+	Page {page}: {reading} {label}	Páxina {page}: {reading} {label}
+	Downloaded measurements.	Medicións descargadas.
+	No matches to replace	Non hai coincidencias que substituír
+	Not replaced: {why}	Non se substituíu: {why}
+	Nothing replaced	Non se substituíu nada
+	Replaced {n} on {pages}	Substituíuse {n} en {pages}
+	Added text frame	Engadiuse un marco de texto
+	Text box actions	Accións da caixa de texto
+	Some names are built as it runs	Algúns nomes constrúense durante a execución
+	Reads {name}, which the form doesn't have, so it gets no value there.	Le {name}, que o formulario non ten, polo que alí non obtén valor.
+	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	O seu script tamén le campos cuxos nomes constrúe durante a execución, polo que esas lecturas non se poden comprobar.
+	Missing field	Campo que falta
+	Unchecked reads	Lecturas sen comprobar
+	Calculation order links	Ligazóns da orde de cálculo
+	Inherit Zoom	Herdar o zoom
+	Selected link	Ligazón seleccionada
+	Link Type	Tipo de ligazón
+	Highlight Style	Estilo de realce
+	Line Thickness	Grosor da liña
+	Line Style	Estilo da liña
+	Action	Acción
+	Selected object	Obxecto seleccionado
+	Selected objects	Obxectos seleccionados
+	Camera image	Imaxe da cámara
+	Look	Aspecto
+	Copy into Grid	Copiar nunha grade
+	The field table could not be added.	Non se puido engadir a táboa de campos.
+	Saved signatures	Sinaturas gardadas
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	Este documento ten máis de {n} etiquetas, o máximo que le PdfCraft. As etiquetas posteriores non se enumeran.
+	Tag properties	Propiedades da etiqueta
+	Marked content	Contido marcado
+	My stamps	Os meus telos
+	Add a line filled in when the stamp is placed	Engadir unha liña que se completa ao colocar o telo
+	Custom stamps	Telos personalizados
+	Custom stamp	Telo personalizado
+	PDF/A and PDF/UA	PDF/A e PDF/UA
+	Its {standard} identification was written back on its own.	A súa identificación {standard} volveuse escribir por si soa.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Non se puido conservar a súa identificación {standard}, polo que o ficheiro xa non indica que cumpre {standard}.
+	The document's XMP metadata held the redacted text and was removed.	Os metadatos XMP do documento contiñan o texto censurado e eliminouse.
+	Redacted area	Área censurada
+	Overlay text source	Orixe do texto superposto
+	Custom text	Texto personalizado
+	Code set	Xogo de códigos
+	Search for	Buscar
+	Pictures	Imaxes
+	Picture	Imaxe
+	Remove crop	Quitar o recorte
+	Arrange image	Ordenar a imaxe
+	Bring to front	Traer ao primeiro plano
+	Send to back	Enviar ao fondo
+	Bring forward	Avanzar un nivel
+	Send backward	Retroceder un nivel
+	100% (opaque)	100 % (opaco)
+	The photo could not be read.	Non se puido ler a foto.
+	Choose a photo	Escolla unha foto
+	Signature photo	Foto da sinatura
+	Digital IDs	Identidades dixitais
+	Signature preview	Vista previa da sinatura
+	ID number (NIF)	Número de identificación (NIF)
+	Add a timestamp from a server	Engadir un selo de tempo dun servidor
+	Only a fingerprint of the document is sent to the server, never the document.	Ao servidor só se envía unha pegada do documento, nunca o documento.
+	Certificate chain	Cadea de certificados
+	Certificate details	Detalles do certificado
+	This field is read-only, so it can't be signed.	Este campo é de só lectura, polo que non se pode asinar.
+	Special:	Especial:
+	Validation	Validación
+	Custom calculation script:	Script de cálculo personalizado:
+	Calculation	Cálculo
+	Operation:	Operación:
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Este script é demasiado longo para editalo aquí ({kib} KiB); amósase o seu comezo. Consérvase tal cal.
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Un script editado aquí pode ter como máximo 256 KiB; non se fixo ese cambio.
+	Limit characters:	Limitar os caracteres:
+	Comb characters:	Caracteres en peite:
+	Export value	Valor de exportación
+	Comment under the pointer	Comentario baixo o punteiro
+	Comments: {n}	Comentarios: {n}
+	Mark the selected text instead	Marcar no seu lugar o texto seleccionado
+	Select the text it should mark first	Seleccione primeiro o texto que debe marcar
+	Complete	Completo
+	Undo last point	Desfacer o último punto
+	Cancel drawing	Cancelar o debuxo
+	Move comments	Mover os comentarios
+	Delete comments	Eliminar os comentarios
+	Same as text	Igual que o texto

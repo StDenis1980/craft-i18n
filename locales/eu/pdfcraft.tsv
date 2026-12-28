@@ -2414,3 +2414,547 @@ certificate	SHA-256 digest	SHA-256 laburpena
 	The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different.	Dokumentuaren letra-tipoak ez dauka {letters}{more}. Antzeko letra-tipo batekin jarriko dira, apur bat desberdin ager daitekeena.
 	This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed.	Testu hau editatzean oraindik ezin da bere lekuan mantendu marrazteko moduagatik: paragrafoa orritik kanpo geratuko litzateke, beraz ez da ezer aldatu.
 	The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first.	Editatutako testua luzeagoa da orain eta alboko testuaren gainetik pasatzen da. Laburtu, edo desegin edizioa eta mugitu lehenik beste testua.
+	Page navigation controls moved to the top bar	Orrien nabigazio-kontrolak goiko barrara eraman dira
+	Page navigation controls moved to the rail	Orrien nabigazio-kontrolak alboko panelera eraman dira
+	This document has no comments to export	Dokumentu honek ez dauka esportatzeko iruzkinik
+	This document has no form fields to export	Dokumentu honek ez dauka esportatzeko inprimaki-eremurik
+	printer marks	inprimatze-markak
+	Copying isn't available while preparing a form	Ezin da kopiatu inprimaki bat prestatzen ari den bitartean
+	Select text, a picture or a comment to copy	Hautatu testua, irudi bat edo iruzkin bat kopiatzeko
+	No previous view	Ez dago aurreko ikuspegirik
+	No next view	Ez dago hurrengo ikuspegirik
+	Select a comment to copy	Hautatu iruzkin bat kopiatzeko
+	Switch to a document tab first	Aldatu lehenengo dokumentu-fitxa batera
+	Drop to open the files	Askatu fitxategiak irekitzeko
+	Support	Laguntza
+	Table cells	Taula-gelaxkak
+	Toolbar	Tresna-barra
+	Edit toolbar	Editatu tresna-barra
+	Border:	Ertza:
+	Border shape	Ertzaren forma
+	Border colour	Ertzaren kolorea
+	Show/Hide	Erakutsi/ezkutatu
+	Tab group	Fitxa-taldea
+	Group name	Taldearen izena
+	New tab in group	Fitxa berria taldean
+	Close group	Itxi taldea
+	Document: {name}	Dokumentua: {name}
+	This document's script is asking	Dokumentu honen script-ak hau eskatzen ari da
+	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Eskaera hau dokumentutik dator, ez PdfCraft-etik. Idatzi pasahitz bat dokumentu honetan konfiantza baduzu bakarrik.
+	Answer	Erantzuna
+	Choices	Aukerak
+	Help and support	Laguntza eta babesa
+	Get help, share feedback and follow development.	Lortu laguntza, bidali iradokizunak eta jarraitu garapena.
+	Pinned Tools	Finkatutako tresnak
+	Pin a tool…	Finkatu tresna bat…
+	Pin your favorite tools here for quick access.	Finkatu hemen zure tresna gogokoenak azkar erabiltzeko.
+	The document changed. Reopen Document Properties to edit the current version.	Dokumentua aldatu da. Ireki berriro dokumentuaren propietateak uneko bertsioa editatzeko.
+	Save changes to “{name}” before quitting?	«{name}» fitxategiko aldaketak gorde nahi dituzu irten aurretik?
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	Fitxategi hau posta-eranskin baten aldi baterako kopia da eta gal liteke. Aukeratu non gorde.
+	Held for a capture	Kaptura baterako gordeta
+	Opening {name}…	{name} irekitzen…
+	Office documents	Office dokumentuak
+	This document lists no layers to show.	Dokumentu honek ez du erakusteko geruzarik zehazten.
+	Comments of this kind have no tool to set defaults for	Mota honetako iruzkinek ez dute balio lehenetsiak ezartzeko tresnarik
+	Copy comment	Kopiatu iruzkina
+	Select an image to see its properties.	Hautatu irudi bat haren propietateak ikusteko.
+	Artwork	Ilustrazioa
+	The opacity of this image can't be read.	Irudi honen opakotasuna ezin da irakurri.
+	Lock aspect ratio	Blokeatu aspektu-erlazioa
+	Image rotated counterclockwise	Irudia erlojuaren kontrako norantzan biratu da
+	Image rotated clockwise	Irudia erlojuaren norantzan biratu da
+	Image flipped horizontally	Irudia horizontalki irauli da
+	Image flipped vertically	Irudia bertikalki irauli da
+	Save image as…	Gorde irudia honela…
+	Bookmark	Laster-marka
+	By name at time, date	Izenaren arabera orduan, data
+	Unpin from Home	Askatu Hasieratik
+	Pin to Home	Finkatu Hasieran
+	Coming soon	Laster
+	Items marked {chip} are not available yet.	{chip} duten elementuak ez daude oraindik erabilgarri.
+	Show tab numbers	Erakutsi fitxen zenbakiak
+	Form mode	Inprimaki modua
+	Lock into the page when saving	Blokeatu orrian gordetzean
+	Page actions	Orrien ekintzak
+	The dock does not allow that change to this panel	Atrakatutako panelak ez du onartzen aldaketa hori panel honetan
+	Bold is determined by the selected document font	Lodia dokumentuko letra-tipo hautatuak zehazten du
+	Italic is determined by the selected document font	Etzana dokumentuko letra-tipo hautatuak zehazten du
+	The text is too small to draw as superscript.	Testua txikiegia da goi-indize gisa marrazteko.
+	The text is too small to draw as subscript.	Testua txikiegia da azpiindize gisa marrazteko.
+	the file says {size}	fitxategiak {size} dio
+	Edit description	Editatu deskribapena
+	Duplicate & insert before	Bikoiztu eta txertatu aurretik
+	Duplicate & insert after	Bikoiztu eta txertatu ondoren
+	A script in this form failed.	Inprimaki honetako script batek huts egin du.
+	A script in this form failed: {error}	Inprimaki honetako script batek huts egin du: {error}
+	A script in this document failed.	Dokumentu honetako script batek huts egin du.
+	A script in this document failed: {error}	Dokumentu honetako script batek huts egin du: {error}
+	A document script couldn't run: {detail}	Dokumentuko script bat ezin izan da exekutatu: {detail}
+	Re-reading the region…	Eskualdea berriro irakurtzen…
+	Re-reading the page…	Orria berriro irakurtzen…
+	Downloading the text recognition models…	Testua ezagutzeko ereduak deskargatzen…
+	Couldn't download the text recognition models: {e}	Ezin izan dira testua ezagutzeko ereduak deskargatu: {e}
+	The re-read was cancelled; the words are unchanged	Berrirakurketa bertan behera utzi da; hitzak ez dira aldatu
+	The region was read again; its words were replaced (undo in the panel)	Eskualdea berriro irakurri da; haren hitzak ordezkatu dira (desegin panelean)
+	The page was read again; its words were replaced (undo in the panel)	Orria berriro irakurri da; haren hitzak ordezkatu dira (desegin panelean)
+	Cancelled — {n} words were read on {m} of {t} pages; the rest were not read	Bertan behera utzi da: {n} hitz irakurri dira {t} orrietatik {m} orritan; gainerakoak ez dira irakurri
+	OCR complete — no text recognized on this page.	OCR amaituta: ez da testurik ezagutu orri honetan.
+	Read {n} words on {m} of {t} pages	{n} hitz irakurri dira {t} orrietatik {m} orritan
+	Accept or reject the OCR review of the other document before running OCR here	Onartu edo baztertu beste dokumentuaren OCR berrikuspena hemen OCR exekutatu aurretik
+	The page's words were applied as one undoable step ({n} words)	Orriko hitzak desegin daitekeen urrats bakarrean aplikatu dira ({n} hitz)
+	Recognized text applied ({n} words, one undoable step)	Ezagututako testua aplikatu da ({n} hitz, desegin daitekeen urrats bakarra)
+	Wrote {name}	{name} idatzi da
+	The browser's print dialog decides copies, two-sided printing and colour.	Nabigatzailearen inprimatze-elkarrizketak erabakitzen ditu kopiak, aurrealde-atzealdeko inprimaketa eta kolorea.
+	A form field has text that can't be kept yet.	Inprimaki-eremu batek oraindik gorde ezin den testua du.
+	There is no document to print.	Ez dago inprimatzeko dokumenturik.
+	Built-in	Integratua
+	Tesseract	Tesseract
+	Engine	Motorra
+	Both engines, combined as the Strategy says	Bi motorrak, estrategiak dioenaren arabera konbinatuta
+	Primary only	Nagusia bakarrik
+	Confidence weighted	Konfiantzaren arabera pisatua
+	ROVER vote	ROVER bozketa
+	Editable text	Testu editagarria
+	Writes a new document of visible text; the scan is not changed	Ikusgai dagoen testuzko dokumentu berri bat idazten du; eskaneatzea ez da aldatzen
+	Combine engines	Konbinatu motorrak
+	Straighten pages scanned sideways or upside down	Zuzendu alboetara edo goitik behera eskaneatutako orriak
+	Straighten skewed text lines	Zuzendu okertutako testu-lerroak
+	Remove scan speckle	Kendu eskaneatzearen orbanak
+	Black and white (binarize)	Zuri-beltza (binarizatu)
+	Skip	Saltatu
+	Skip pages that already have text	Saltatu dagoeneko testua duten orriak
+	Pages with renderable text are left alone and reported as skipped	Errenderizatu daitekeen testua duten orriak bere horretan uzten dira eta saltatu direla jakinarazten da
+	Skip files that already have text	Saltatu dagoeneko testua duten fitxategiak
+	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	Fitxategi anitzetan: edozein testu duen fitxategia saltatuen bere multzoa da, eta ez da ezer idazten harentzat
+	Force OCR (override skip options)	Behartu OCR (saltatzeko aukerak gainidatzi)
+	Reads pages and files even where the skip options would leave them alone	Orriak eta fitxategiak irakurtzen ditu saltatzeko aukerek bere horretan utziko lituzketen lekuetan ere
+	Output folder	Irteera-karpeta
+	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Hainbat fitxategik izen bera dute, beraz emaitzak elkarri gainidatziko lioke; ez da ezer idatzi: {list}
+	The output folder already holds files of these names; nothing was written: {list}	Irteera-karpetak izen horietako fitxategiak ditu jada; ez da ezer idatzi: {list}
+	; {n} files already had text	; {n} fitxategik testua zuten jada
+	; cancelled — {n} files were not run	; bertan behera utzi da: {n} fitxategi ez dira exekutatu
+	Action name	Ekintzaren izena
+	Step to add	Gehitzeko urratsa
+	No free file name for {name}	Ez dago {name} izenerako fitxategi-izen librerik
+	CCITT Group 4	CCITT 4. taldea
+	JBIG2 (lossless)	JBIG2 (galerarik gabe)
+	Monochrome Images	Irudi monokromoak
+	Image optimization	Irudien optimizazioa
+	Measuring…	Neurtzen…
+	Optimizing… reading the pages	Optimizatzen… orriak irakurtzen
+	Optimizing… reading page {d} of {t}	Optimizatzen… {t} orritik {d}. orria irakurtzen
+	the file has no content	fitxategiak ez du edukirik
+	this needs {app}, which is not installed; install it from tintaoffice.com	honek {app} behar du, eta ez dago instalatuta; instalatu ezazu tintaoffice.com webgunetik
+	Image resolution	Irudiaren bereizmena
+	DPI	PPP
+	Create PDF from Images	Sortu PDFa irudietatik
+	the new document could not be opened	dokumentu berria ezin izan da ireki
+	Enter valid page numbers	Idatzi baliozko orri-zenbakiak
+	New file, page {p}: {pct}% alike	Fitxategi berria, {p}. orria: %{pct} antzekoa
+	Page similarity	Orrien antzekotasuna
+	Scores by page	Orrika emandako puntuazioak
+	Differences	Desberdintasunak
+	Checking Options ({on} of {all} in all categories)	Egiaztatzeko aukerak ({all} kategoria guztietatik {on})
+	Rules	Arauak
+	Accessibility results	Irisgarritasun-emaitzak
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	Dokumentu honek {n} etiketa baino gehiago ditu, PdfCraft-ek irakurtzen duen gehienezkoa. Ondorengo etiketetako irudiak ez dira zerrendatzen.
+	Figure	Irudia
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	Ez da irudi etiketaturik aurkitu lehen {n} etiketetan. Dokumentu honek PdfCraft-ek irakurtzen dituenak baino etiketa gehiago ditu, beraz ondorengo irudiak ez dira zerrendatzen.
+	JavaScript is turned off (Preferences → JavaScript).	JavaScript desaktibatuta dago (Hobespenak → JavaScript).
+	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	Eskaneatutako irudiak bere lekuan garbitzen ditu: orrietako ezagututako testua, iruzkinak eta estekak berdin geratzen dira.
+	Filters	Iragazkiak
+	Background removal	Atzeko planoa kentzea
+	Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off.	Papera berdintzen du, atzeko plano grisa edo horixka zuri bihur dadin, eta trazu ahulak ilunagotzen ditu. 0 desaktibatuta dago.
+	Edge shadow removal	Ertzetako itzalak kentzea
+	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	Eskaneatzearen ertzetako itzalak argitzen ditu, adibidez liburuaren bizkarrekoak edo fotokopiagailuaren ertz iluna
+	Despeckle	Kendu orbanak
+	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	Isolatutako orban ilunak kentzen ditu, hala nola hautsa eta eskanerraren zarata. Zuri-beltzeko eskaneatzeek onartzen duten iragazki bakarra da.
+	Enhance Scanned File	Hobetu eskaneatutako fitxategia
+	Enhance	Hobetu
+	No scanned pages were cleaned up.	Ez da eskaneatutako orririk garbitu.
+	Enhancing scans… image {d} of {t}	Eskaneatzeak hobetzen… {t} irudietatik {d}.a
+	Columns and rows must each be 1 to 99.	Zutabeek eta errenkadek 1etik 99ra bitartekoak izan behar dute.
+	Detecting paper…	Papera detektatzen…
+	The printer's paper sizes are still being read	Inprimagailuaren paper-tamainak irakurtzen ari dira oraindik
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Paper-tamaina eta orientazioa inprimagailuaren kontrolagailutik hautatzen ditu. Paper-erretilurako, inprimatze-kalitaterako edo kontrolagailuaren beste balio lehenetsietarako, erabili Propietateak…
+	Page setup dialog is not available on this system.	Orri-konfigurazioko elkarrizketa ez dago erabilgarri sistema honetan.
+	Custom…	Pertsonalizatua…
+	Add a paper size of your own to the list	Gehitu zure paper-tamaina bat zerrendara
+	Take this paper size off the list	Kendu paper-tamaina hau zerrendatik
+	Page Setup…	Konfiguratu orria…
+	Selected area (page {page}, {size})	Hautatutako area ({page}. orria, {size})
+	Custom scale	Eskala pertsonalizatua
+	Creep:	Desplazamendua:
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Orri bakoitzeko orriak tolesturara hurbiltzen ditu kanpoko orria baino kantitate honetan gehiago, kuadernoa tolestu eta ebakitakoan marjinak bat etor daitezen.
+	Print colours as black	Inprimatu koloreak beltz gisa
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	Orriak zuri-beltz hutseko irudi gisa inprimatzen ditu: zuria ez den guztia beltz solido gisa ateratzen da, grisen trama gabe.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Desplazamenduak barneko orritik gehiegi urrutiratzen ditu orriak orri-kopuru honetarako. Murriztu desplazamendua.
+	Recognized text	Ezagututako testua
+	The built-in engine (pure Rust)	Motor integratua (Rust hutsa)
+	The tesseract program, run as an external process	tesseract programa, kanpoko prozesu gisa exekutatua
+	Use the chosen engine's reading alone	Erabili aukeratutako motorraren irakurketa soilik
+	Add a second engine's reading when the first is unsure	Gehitu bigarren motor baten irakurketa lehenengoa ziur ez dagoenean
+	Always read with both engines and merge the words	Irakurri beti bi motorrekin eta batu hitzak
+	Strategy	Estrategia
+	Auto-rotate	Biraketa automatikoa
+	Turns pages scanned sideways or upside down upright before reading	Irakurri aurretik zuzen jartzen ditu alboetara edo goitik behera eskaneatutako orriak
+	Deskew	Zuzendu okerdura
+	Straightens skewed text lines before reading	Irakurri aurretik zuzentzen ditu okertutako testu-lerroak
+	Denoise	Kendu zarata
+	A 3×3 median filter against scan speckle	3×3 mediana-iragazkia eskaneatzearen orbanen aurka
+	Binarize	Binarizatu
+	Sauvola binarization: ink to black, paper to white	Sauvola binarizazioa: tinta beltz, papera zuri
+	Pages to read	Irakurri beharreko orriak
+	From page	Orritik
+	To page	Orrira
+	Run OCR	Exekutatu OCR
+	Cancel re-read	Utzi berrirakurketa
+	Accept	Onartu
+	Reject	Baztertu
+	Page verified	Orria egiaztatuta
+	Mark this page as reviewed (Ctrl+T)	Markatu orri hau berrikusita gisa (Ktrl+T)
+	Next uncertain	Hurrengo zalantzazkoa
+	F8: next word to review; Shift+F8 goes back	F8: berrikusteko hurrengo hitza; Maius+F8 atzera doa
+	Previous uncertain	Aurreko zalantzazkoa
+	Shift+F8: the previous word to review	Maius+F8: berrikusteko aurreko hitza
+	OCR options	OCR aukerak
+	PAGE	ORRIA
+	AVG CONFIDENCE	BATEZBESTEKO KONFIANTZA
+	LOW-CONFIDENCE WORDS	KONFIANTZA TXIKIKO HITZAK
+	VERIFIED %	% EGIAZTATUA
+	ENGINE · STRATEGY	MOTORRA · ESTRATEGIA
+	Source page	Iturburu-orria
+	Re-OCR this region	Egin berriro OCR eskualde honetan
+	Re-OCR entire page	Egin berriro OCR orri osoan
+	Accept entire page	Onartu orri osoa
+	Reject entire page	Baztertu orri osoa
+	Click a word to inspect it; drag a rectangle to re-read part of the page	Egin klik hitz batean aztertzeko; arrastatu laukizuzen bat orriaren zati bat berriro irakurtzeko
+	CONFIDENCE	KONFIANTZA
+	HIGH (>= 90%)	HANDIA (>= %90)
+	MEDIUM (70-89%)	ERDIKOA (%70-89)
+	LOW (< 70%)	TXIKIA (< %70)
+	skipped	saltatua
+	verified	egiaztatua
+	The selected word is gone; choose another	Hautatutako hitza desagertu da; aukeratu beste bat
+	Select a word on the page to inspect it	Hautatu orriko hitz bat aztertzeko
+	Word	Hitza
+	removed	kendua
+	corrected	zuzendua
+	unreviewed	berrikusi gabe
+	Corrected text	Zuzendutako testua
+	Corrected text (Enter commits)	Zuzendutako testua (Sartu tekla berresteko)
+	+ Dictionary	+ Hiztegia
+	Verified	Egiaztatua
+	Undo the last review change (Ctrl+Z)	Desegin berrikuspenaren azken aldaketa (Ktrl+Z)
+	Suggestions	Iradokizunak
+	Switch to List view to change the pages it takes	Aldatu zerrenda-ikuspegira hartzen dituen orriak aldatzeko
+	Card size	Txartelen tamaina
+	Drop to add the files	Askatu fitxategiak gehitzeko
+	Modes	Moduak
+	No page matches what you typed	Ez dago idatzitakoarekin bat datorren orririk
+	Split view documents	Ikuspegi zatituko dokumentuak
+	Remove from group	Kendu taldetik
+	Move to another group	Eraman beste talde batera
+	Add tab to new group	Gehitu fitxa talde berri batera
+	Add tab to group	Gehitu fitxa taldera
+	New group	Talde berria
+	Unpin tab	Askatu fitxa
+	Pin tab	Finkatu fitxa
+	Duplicate tab	Bikoiztu fitxa
+	Close other tabs	Itxi beste fitxak
+	Close tabs to the right	Itxi eskuineko fitxak
+	Split right	Zatitu eskuinera
+	Split down	Zatitu behera
+	Pin tools to Home	Finkatu tresnak Hasieran
+	Select tools to display on your Home page for quick access.	Hautatu zure hasiera-orrian erakutsiko diren tresnak, azkar erabiltzeko.
+	Search tools…	Bilatu tresnak…
+	Pinned	Finkatuta
+	Pin	Finkatu
+	Let AI agents use this window	Utzi AA agenteei leiho hau erabiltzen
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Agenteek ireki den leihora iristen dira pdfcraft-cli mcp bidez, kontrol-atakatik (0: edozein ataka libre).
+	In the rail	Alboko panelean
+	In a bar at the top	Goiko barra batean
+	The date pattern can't be used.	Data-eredua ezin da erabili.
+	The date language can't be used.	Datako hizkuntza ezin da erabili.
+	Navigation rail side	Nabigazio-panelaren aldea
+	Page navigation controls	Orrien nabigazio-kontrolak
+	Check for updates when PdfCraft starts	Bilatu eguneraketak PdfCraft abiaraztean
+	Show validation marks over signed signatures	Erakutsi balidazio-markak sinatutako sinaduren gainean
+	Recent files to keep	Gordetzeko azken fitxategiak
+	Lowering this forgets the oldest files. At 0 there is no list.	Hau murrizteak fitxategi zaharrenak ahazten ditu. 0 denean ez dago zerrendarik.
+	Show a basic title bar for the window buttons instead of the tab strip.	Erakutsi izenburu-barra oinarrizko bat leihoko botoiekin fitxa-zerrendaren ordez.
+	General & Interface	Orokorra eta interfazea
+	Show Page Edge Shadows	Erakutsi orrien ertzetako itzalak
+	Show form field reminder	Erakutsi inprimaki-eremuen gogorarazlea
+	Full screen fills the screen with one page at a time	Pantaila osoko moduak orri bat betetzen du pantailan aldi bakoitzean
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Desaktibatu orrien bistaratzea pantaila osoan mantentzeko, adibidez korritze jarraituarena.
+	Esc leaves full screen	Esc teklak pantaila osotik ateratzen du
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Desaktibatu Ktrl+L (macOS-en ⌘L) bakarrik pantaila osotik atera dadin, kiosko-pantaila batean bezala.
+	Custom zoom (%)	Zoom pertsonalizatua (%)
+	Open web and email addresses written in the page text	Ireki orriaren testuan idatzitako web- eta posta-helbideak
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Web-helbideak (http, https) eta posta-helbideak soilik irekitzen dira, eta PdfCraft-ek galdetu egiten du lehenago, beste esteka batzuekin bezala.
+	Footer excluded from text selection (% of page height)	Testu-hautapenetik kanpo geratzen den oina (orriaren altueraren %)
+	Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page.	Orri bakoitzaren beheko aldeko testua alde batera uzten du hautatzean eta kopiatzean. 0 denean orri osoa sartzen da.
+	Show art, trim and bleed boxes	Erakutsi arte-, ebaketa- eta mozketa-koadroak
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Koadroen ertzetako markak: mozketak marka bat du, ebaketak bi eta arteak hiru.
+	Invert middle-button drag	Alderantzikatu erdiko botoiaren arrastatzea
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Erdiko botoiarekin (gurpilarekin) mugitzeak edo automatikoki korritzeak orria kontrako norantzan mugitzen du.
+	Otherwise, ask on the first save after a signature is placed	Bestela, galdetu sinadura bat jarri ondorengo lehen gordetzean
+	Text opacity	Testuaren opakotasuna
+	Border opacity	Ertzaren opakotasuna
+	Line opacity	Lerroaren opakotasuna
+	Fill opacity	Betegarriaren opakotasuna
+	Line ending {n}	{n}. lerro-amaiera
+	Changes here apply to all {n} selected comments	Hemengo aldaketak hautatutako {n} iruzkinei aplikatzen zaizkie
+	Are you Sure you want to delete this page?	Ziur zaude orri hau ezabatu nahi duzula?
+	Are you Sure you want to delete these {n} pages?	Ziur zaude {n} orri hauek ezabatu nahi dituzula?
+	Delete page?	Orria ezabatu?
+	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	{pages}. orria aldatu da atzeko planoa gehitu ondoren, beraz bere atzealde zuria desaktibatuta geratzen da. Berdin ikusten da paper zurian.
+	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	{pages}. orriak aldatu dira atzeko planoa gehitu ondoren, beraz beren atzealde zuriak desaktibatuta geratzen dira. Berdin ikusten dira paper zurian.
+	Page {pages}	{pages}. orria
+	Pages {pages}	{pages}. orriak
+	an older header and footer (replaced with all others on those pages)	goiburu eta orri-oin zahar bat (orri horietako gainerako guztiekin batera ordezkatzen da)
+	Rotation presets	Biraketaren aurrezarpenak
+	Header and footer text	Goiburuaren eta orri-oinaren testua
+	Which header and footer:	Zein goiburu eta orri-oin:
+	Top margin	Goiko marjina
+	Bottom margin	Beheko marjina
+	Left margin	Ezkerreko marjina
+	Right margin	Eskuineko marjina
+	Page number format	Orri-zenbakiaren formatua
+	Horizontal offset from centre	Erdigunearekiko desplazamendu horizontala
+	Vertical offset from centre	Erdigunearekiko desplazamendu bertikala
+	Replace it	Ordeztu
+	Checking pages…	Orriak egiaztatzen…
+	Page {pages} paints its own white backdrop, which would hide the background. Replace it	{pages}. orriak bere atzealde zuria margotzen du, atzeko planoa ezkutatuko lukeena. Ordeztu
+	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	{pages}. orriek beren atzealde zuria margotzen dute, atzeko planoa ezkutatuko lukeena. Ordeztu
+	Removing the background puts the page's own backdrop back.	Atzeko planoa kentzean orriaren berezko atzealdea berrezartzen da.
+	A picture covers page {pages} (a scan?), so the background won't show there.	Irudi batek {pages}. orria estaltzen du (eskaneatze bat?), beraz atzeko planoa ez da han ikusiko.
+	Pictures cover pages {pages} (scans?), so the background won't show there.	Irudiek {pages}. orriak estaltzen dituzte (eskaneatzeak?), beraz atzeko planoa ez da han ikusiko.
+	The page can't be previewed	Orriaren aurrebista ezin da egin
+	Replaces this header and footer, and no other.	Goiburu eta orri-oin hau ordezkatzen du, eta ez beste bat.
+	Supported files	Onartutako fitxategiak
+	CMYK	CMYK
+	Convert to	Bihurtu honetara
+	By the standard device formulas; profiles are not applied.	Gailuaren formula estandarren arabera; profilak ez dira aplikatzen.
+	Preserve black	Mantendu beltza
+	pure black stays 100% K or gray 0 instead of a mix	beltz hutsa %100 K edo 0 grisa izaten da, nahasketa baten ordez
+	Pictures too	Irudiak ere
+	re-encoded in the target space; JPEGs stay JPEG	helburuko espazioan berriro kodetuta; JPEGak JPEG izaten dira
+	Comments and form fields	Iruzkinak eta inprimaki-eremuak
+	their appearances as well as the page	haien itxura, orriarena ez ezik
+	Convert colours	Bihurtu koloreak
+	Paper size	Paper-tamaina
+	Fit: show the whole page inside the size	Doitu: orri osoa tamainaren barruan erakusten du
+	Fill: cover the size, hiding what overflows	Bete: tamaina estaltzen du eta gainezkatzen dena ezkutatzen du
+	Match each page's orientation	Doitu orri bakoitzaren orientaziora
+	Enter a width and a height.	Idatzi zabalera eta altuera.
+	Choose at least one page.	Aukeratu gutxienez orri bat.
+	Scale Pages	Eskalatu orriak
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	Iruzkinak, estekak eta neurketak edukiarekin batera mugitzen dira; neurketa geoespazialak ez. Beteak ezkutatzen duena fitxategian geratzen da.
+	Use Row Order	Erabili errenkaden ordena
+	Use Column Order	Erabili zutabeen ordena
+	Use Document Structure	Erabili dokumentuaren egitura
+	Unspecified	Zehaztu gabe
+	Tab Order	Tabulazio-ordena
+	Page Properties	Orriaren propietateak
+	Edit attachment description	Editatu eranskinaren deskribapena
+	could not be read	ezin izan da irakurri
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	PdfCraft-en egiaztapenek ez dute arazorik aurkitzen {level} mailarako. Hau ez da balidatzaile baten emaitza. Gorde aldaketak mantentzeko.
+	Generic coated CMYK (a stand-in, not a measured press)	CMYK generiko estaldua (ordezko bat, ez neurtutako prentsa bat)
+	CMYK output intent (for CMYK colour):	CMYK irteera-asmoa (CMYK kolorerako):
+	Could not verify: {why}	Ezin izan da egiaztatu: {why}
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	PdfCraft-en egiaztapenek ez dute arazorik aurkitu {level} mailarako. Hau ez da balidatzaile baten emaitza.
+	These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required.	Egiaztapen hauek PDF/A-ren zati bat soilik estaltzen dute. Erabili PDF/A balidatzaile bat fitxategia adostasuna eskatzen den lekura bidali aurretik.
+	PDF/A problems	PDF/A arazoak
+	Copy version info	Kopiatu bertsio-informazioa
+	Document view	Dokumentuaren ikuspegia
+	Trim marks	Mozketa-markak
+	Bleed marks	Mozketa-ertzeko markak
+	Registration marks	Erregistro-markak
+	Colour bars	Kolore-barrak
+	Page information	Orriaren informazioa
+	All marks	Marka guztiak
+	Line weight	Lerro-lodiera
+	Widen the page to make room	Zabaldu orria lekua egiteko
+	Room on each side	Alde bakoitzeko tokia
+	The trim box is kept where it is, so the printed page cuts the same.	Mozketa-koadroa dagoen lekuan mantentzen da, beraz inprimatutako orria berdin mozten da.
+	Custom properties	Propietate pertsonalizatuak
+	The document refused these properties. Correct them and try again.	Dokumentuak propietate hauek baztertu ditu. Zuzendu itzazu eta saiatu berriro.
+	page {list}	{list}. orria
+	pages {list}	{list}. orriak
+	unnamed scale (object {n})	izenik gabeko eskala ({n}. objektua)
+	The pages are scaled by different amounts, so no one scale matches them all.	Orriak kantitate desberdinetan eskalatuta daude, beraz ez dago guztientzat balio duen eskalarik.
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Ez da bat datorren eskalarik aurkitu alderatutakoen artean; dokumentuak eskala gehiegi ditu denak alderatzeko.
+	No other scale in the document reads the same as the rescaled one.	Dokumentuko beste eskalarik ez da berreskalatuaren berdin irakurtzen.
+	Give these pages their own scale	Eman orri hauei beren eskala
+	Use an existing scale that matches	Erabili bat datorren lehendik dagoen eskala bat
+	Scaled pages use	Eskalatutako orriek hau erabiltzen dute
+	Instead of {scale}	{scale} ordez
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	{scale} erabiltzen duten orriak kantitate desberdinetan eskalatuta daude, beraz ez dago guztientzat balio duen eskalarik eta beren eskala jasotzen dute.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	Beste eskalarik ez da {scale} bezala irakurtzen, beraz haren orriek beren eskala jasotzen dute edonola ere.
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Zerrendatzen direnak baino eskala gehiago egon daitezke bat datozenak: zerrenda mugatua da eta bilaketa lehenago gelditzen da eskala oso asko dituen dokumentu batean.
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	Bat datorren eskala batek berdin irakurtzen da balio bat biribiltze-urrats batean erortzen denean izan ezik; kasu horretan urrats bateko aldea ager daiteke.
+	Shared Measuring Scale	Neurtzeko eskala partekatua
+	Rename “{name}”	Aldatu «{name}» izena
+	Save and Rename	Gorde eta aldatu izena
+	This document has unsaved changes. They are saved first, then the file is renamed.	Dokumentu honek gorde gabeko aldaketak ditu. Lehenengo gordetzen dira eta gero fitxategiaren izena aldatzen da.
+	Narrower than	Hau baino meheagoak
+	New width	Zabalera berria
+	Zero-width lines always count as narrower.	Zabalera zeroko lerroak meheago gisa kontatzen dira beti.
+	Type 3 font glyphs	3. motako letra-tipoen glifoak
+	Pattern strokes	Patroi-trazuak
+	Lines drawn inside Type 3 glyphs and tiling patterns; off by default.	3. motako glifoen eta mosaikozko patroien barruan marraztutako lerroak; lehenespenez desaktibatuta.
+	Add the files to number.	Gehitu zenbakitu beharreko fitxategiak.
+	The name ending can't contain / \\ : * ? " < > |	Izenaren amaierak ezin du izan / \\ : * ? " < > |
+	Copies beside the originals need a name ending, so they don't replace them.	Jatorrizkoen ondoko kopiek izen-amaiera bat behar dute, jatorrizkoak ordezka ez ditzaten.
+	A run numbers at most {n} files.	Exekuzio batek gehienez {n} fitxategi zenbakitzen ditu.
+	The start number must be at least 1.	Hasierako zenbakia 1 edo handiagoa izan behar da.
+	The number of digits must be from 1 to 12.	Digitu-kopuruak 1etik 12ra bitartekoa izan behar du.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Aurrizkiak eta atzizkiak gehienez 128 karaktere izan ditzakete, eta ezin dute # edo >> izan.
+	Choose where the number goes.	Aukeratu non doan zenbakia.
+	Beside each original	Jatorrizko bakoitzaren ondoan
+	In a folder I choose	Nik aukeratutako karpeta batean
+	Files, numbered in this order	Fitxategiak, ordena honetan zenbakituak
+	Start number	Hasierako zenbakia
+	Suffix	Atzizkia
+	Copy name ending	Kopiaren izen-amaiera
+	Save copies	Gorde kopiak
+	Add Bates Numbering to Files	Gehitu Bates zenbakitzea fitxategiei
+	The first page is numbered {label}.	Lehen orriari {label} zenbakia ematen zaio.
+	Numbered copies are written; the original files are not changed.	Zenbakitutako kopiak idazten dira; jatorrizko fitxategiak ez dira aldatzen.
+	Choose a folder for the numbered copies	Aukeratu karpeta bat zenbakitutako kopietarako
+	Nothing was numbered: {reason}	Ez da ezer zenbakitu: {reason}
+	the copy {name} would replace an original	{name} kopiak jatorrizko bat ordeztuko luke
+	two copies would be named {name}	bi kopiak {name} izango lukete izena
+	the numbers run out at {name}	zenbakiak {name} fitxategian amaitzen dira
+	couldn't number {name}: {e}	ezin izan da {name} zenbakitu: {e}
+	the files come to more than {n} MB at {name}	fitxategiek {n} MB baino gehiago batzen dituzte {name} fitxategian
+	couldn't read {name}: {e}	ezin izan da {name} irakurri: {e}
+	couldn't open {name}: {e}	ezin izan da {name} ireki: {e}
+	New bookmarks from text styles	Laster-marka berriak testu-estiloetatik
+	This document has no text to make bookmarks from.	Dokumentu honek ez du laster-markak sortzeko testurik.
+	Level {n}	{n}. maila
+	bold	lodia
+	italic	etzana
+	1 line	lerro 1
+	Split by	Zatitu honen arabera
+	At most (MB)	Gehienez (MB)
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Jatorrizkoa: {n} orri. Ordezkoa: {m} orritatik {a}-{b} orriak.
+	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	Jarritako sinadura iruzkin bat da blokeatu arte: PDF editore bat duen edonork mugitu edo kendu dezake. Blokeatzean, zure Bete eta sinatu testua, markak eta sinadurak orriaren zati bihurtzen dira.
+	Lock your signature into the page?	Sinadura orrian blokeatu?
+	Lock and save	Blokeatu eta gorde
+	Keep editable	Mantendu editagarri
+	Signature added. Others can move it until it's locked.	Sinadura gehitu da. Besteek mugitu dezakete blokeatu arte.
+	Lock now	Blokeatu orain
+	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	{page}. orriak PdfCraft-ek irakur dezakeena baino eduki gehiago du: zati bat ez da marrazten eta bere testuaren zati bat bakarrik aurkitu edo kopia daiteke.
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	kolore bat ezin izan da kalkulatu, beraz orriaren zati bat ordezko kolore batekin margotzen da
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	irudi baten kolore-taula gaizki osatuta dago, beraz gaizki marraz daiteke edo batere ez marraztu
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	3. motako letra-tipo batek ez du zabalerarik, beraz haren glifoak prozeduren arabera tartekatzen dira
+	part of the content isn't drawn	edukiaren zati bat ez da marrazten
+	Page {page}: {what}.	{page}. orria: {what}.
+	Snapshot area	Argazkiaren area
+	Print area…	Inprimatze-area…
+	Save as image…	Gorde irudi gisa…
+	Select Tool	Hautapen-tresna
+	Marquee Zoom	Zoom laukizuzenarekin
+	Paste comments	Itsatsi iruzkinak
+	Edit this PDF	Editatu PDF hau
+	Export this PDF	Esportatu PDF hau
+	Find text or tools	Bilatu testua edo tresnak
+	Select one field to copy it into a grid	Hautatu eremu bat sare batean kopiatzeko
+	Only text fields and check boxes with one export value can be copied into a grid	Testu-eremuak eta esportazio-balio bakarra duten laukiak soilik kopia daitezke sare batean
+	Copy into Grid…	Kopiatu sarean…
+	Page content	Orriaren edukia
+	Smaller Thumbnails	Miniatura txikiagoak
+	Larger Thumbnails	Miniatura handiagoak
+	Reading the drawing for snapping…	Marrazkia irakurtzen atxikitzeko…
+	Page length	Orriaren luzera
+	Real distance	Benetako distantzia
+	Saved measurements: {n}	Gordetako neurketak: {n}
+	Page {page}: {reason}	{page}. orria: {reason}
+	Unsupported measurements: {n}	Onartzen ez diren neurketak: {n}
+	Page {page}: {reading} {label}	{page}. orria: {reading} {label}
+	Downloaded measurements.	Neurketak deskargatu dira.
+	No matches to replace	Ez dago ordezteko bat-etortzerik
+	Not replaced: {why}	Ez da ordeztu: {why}
+	Nothing replaced	Ez da ezer ordeztu
+	Replaced {n} on {pages}	{n} ordeztu dira ({pages})
+	Added text frame	Testu-markoa gehitu da
+	Text box actions	Testu-koadroaren ekintzak
+	Some names are built as it runs	Izen batzuk exekuzioan eraikitzen dira
+	Reads {name}, which the form doesn't have, so it gets no value there.	{name} irakurtzen du, baina inprimakiak ez du, beraz ez du baliorik jasotzen han.
+	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Bere script-ak exekuzioan izenak eraikitzen dituen eremuak ere irakurtzen ditu, beraz irakurketa horiek ezin dira egiaztatu.
+	Missing field	Falta den eremua
+	Unchecked reads	Egiaztatu gabeko irakurketak
+	Calculation order links	Kalkulu-ordenaren estekak
+	Inherit Zoom	Oinordetu zooma
+	Selected link	Hautatutako esteka
+	Link Type	Esteka mota
+	Highlight Style	Nabarmentze-estiloa
+	Line Thickness	Lerro-lodiera
+	Line Style	Lerro-estiloa
+	Action	Ekintza
+	Selected object	Hautatutako objektua
+	Selected objects	Hautatutako objektuak
+	Camera image	Kameraren irudia
+	Look	Itxura
+	Copy into Grid	Kopiatu sarean
+	The field table could not be added.	Ezin izan da eremu-taula gehitu.
+	Saved signatures	Gordetako sinadurak
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	Dokumentu honek {n} etiketa baino gehiago ditu, PdfCraft-ek irakurtzen duen gehienezkoa. Ondorengo etiketak ez dira zerrendatzen.
+	Tag properties	Etiketaren propietateak
+	Marked content	Markatutako edukia
+	My stamps	Nire zigiluak
+	Add a line filled in when the stamp is placed	Gehitu zigilua jartzean betetzen den lerro bat
+	Custom stamps	Zigilu pertsonalizatuak
+	Custom stamp	Zigilu pertsonalizatua
+	PDF/A and PDF/UA	PDF/A eta PDF/UA
+	Its {standard} identification was written back on its own.	Bere {standard} identifikazioa berez berriro idatzi da.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Ezin izan da bere {standard} identifikazioa mantendu, beraz fitxategiak ez du jada {standard} betetzen duenik adierazten.
+	The document's XMP metadata held the redacted text and was removed.	Dokumentuaren XMP metadatuek zentsuratutako testua zuten eta kendu egin dira.
+	Redacted area	Zentsuratutako area
+	Overlay text source	Gainjarritako testuaren iturburua
+	Custom text	Testu pertsonalizatua
+	Code set	Kode-multzoa
+	Search for	Bilatu
+	Pictures	Irudiak
+	Picture	Irudia
+	Remove crop	Kendu ebaketa
+	Arrange image	Antolatu irudia
+	Bring to front	Ekarri aurrera
+	Send to back	Bidali atzera
+	Bring forward	Aurreratu maila bat
+	Send backward	Atzeratu maila bat
+	100% (opaque)	%100 (opakoa)
+	The photo could not be read.	Argazkia ezin izan da irakurri.
+	Choose a photo	Aukeratu argazki bat
+	Signature photo	Sinaduraren argazkia
+	Digital IDs	Identitate digitalak
+	Signature preview	Sinaduraren aurrebista
+	ID number (NIF)	Identifikazio-zenbakia (NAN)
+	Add a timestamp from a server	Gehitu zerbitzari baten denbora-zigilua
+	Only a fingerprint of the document is sent to the server, never the document.	Zerbitzarira dokumentuaren hatz-marka bakarrik bidaltzen da, inoiz ez dokumentua.
+	Certificate chain	Ziurtagiri-katea
+	Certificate details	Ziurtagiriaren xehetasunak
+	This field is read-only, so it can't be signed.	Eremu hau irakurtzeko soilik da, beraz ezin da sinatu.
+	Special:	Berezia:
+	Validation	Balidazioa
+	Custom calculation script:	Kalkulu-script pertsonalizatua:
+	Calculation	Kalkulua
+	Operation:	Eragiketa:
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Script hau luzeegia da hemen editatzeko ({kib} KiB); hasiera erakusten da. Dagoen bezala mantentzen da.
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Hemen editatutako script batek gehienez 256 KiB izan ditzake; aldaketa hori ez da egin.
+	Limit characters:	Mugatu karaktereak:
+	Comb characters:	Orrazi-karaktereak:
+	Export value	Esportazio-balioa
+	Comment under the pointer	Erakusleren azpiko iruzkina
+	Comments: {n}	Iruzkinak: {n}
+	Mark the selected text instead	Markatu horren ordez hautatutako testua
+	Select the text it should mark first	Hautatu lehenengo markatu beharreko testua
+	Complete	Osatuta
+	Undo last point	Desegin azken puntua
+	Cancel drawing	Utzi marrazketa
+	Move comments	Mugitu iruzkinak
+	Delete comments	Ezabatu iruzkinak
+	Same as text	Testuaren berdina
