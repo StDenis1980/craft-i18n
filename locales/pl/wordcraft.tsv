@@ -2714,3 +2714,231 @@ preview	Title	Tytuł
 @msg	a diagram holds at most {MAX_ITEMS} items	diagram może zawierać najwyżej {MAX_ITEMS} elementów
 @msg	unknown decorative text style `{id}`	nieznany styl tekstu ozdobnego `{id}`
 	select a shape or decorative text first	najpierw zaznacz kształt lub tekst ozdobny
+	Lasso selection	Zaznaczanie lassem
+	A free, open-source word processor written from scratch in Rust.	Darmowy edytor tekstu o otwartym kodzie, napisany od podstaw w Rust.
+	Get help and support	Uzyskaj pomoc i wsparcie
+	The picture on the clipboard couldn't be read: {error}	Nie można było odczytać obrazu ze schowka: {error}
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	Aktualizacje są wyłączone w tym oknie: WordCraft uruchomiono z ustawieniami AppImage innego programu. Uruchom WordCraft z jego własnej pozycji menu, aby go zaktualizować.
+	Update check is not supported in the web browser.	Sprawdzanie aktualizacji nie jest obsługiwane w przeglądarce internetowej.
+	Select a shape, text box or drawing canvas to format it.	Zaznacz kształt, pole tekstowe lub kanwę rysunku, aby je sformatować.
+	Layout & Properties	Układ i właściwości
+	No line	Brak linii
+	Solid line	Linia ciągła
+	Dash type	Typ kreski
+	Cap type	Typ zakończenia
+	Vertical alignment	Wyrównanie w pionie
+	Text direction	Kierunek tekstu
+	Stop color	Kolor punktu zatrzymania
+	Couldn't get the list of languages: {error}	Nie można było pobrać listy języków: {error}
+	Couldn't install: {error}	Nie można zainstalować: {error}
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Tylko Ty możesz włączyć pobieranie: kliknij przycisk samodzielnie. Agenci mogą instalować po jego włączeniu.
+	Couldn't turn on downloading: {error}	Nie można było włączyć pobierania: {error}
+	Couldn't remove: {error}	Nie można usunąć: {error}
+	Install ({size})	Zainstaluj ({size})
+	Installing… {percent}%	Instalowanie… {percent}%
+	Install	Zainstaluj
+	Getting the list of languages…	Pobieranie listy języków…
+	Licence: {licence}. Source: {source}	Licencja: {licence}. Źródło: {source}
+	Installing turns on downloading of fonts and Language packs from GitHub.	Instalacja włącza pobieranie czcionek i pakietów językowych z GitHub.
+	Language packs come from a test source: {source}	Pakiety językowe pochodzą z testowego źródła: {source}
+	Own name and code	Własna nazwa i kod
+	Installed	Zainstalowano
+	Language packs aren't available in the browser.	Pakiety językowe nie są dostępne w przeglądarce.
+	Language packs need the font store folder, and there is none on this computer.	Pakiety językowe wymagają folderu magazynu czcionek, którego na tym komputerze nie ma.
+	Languages	Języki
+	Language data	Dane językowe
+	The spelling and hyphenation data WordCraft uses, and their licences.	Dane pisowni i dzielenia wyrazów używane przez WordCraft oraz ich licencje.
+	Old menu keys	Stare klawisze menu
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Nie można tu potwierdzić anulowania. Sterownik drukarki może nadal przetwarzać zadanie. Jeśli pojawi się w kolejce wydruku systemu, anuluj je tam.
+	Printing cancelled. Nothing was sent to the printer.	Drukowanie anulowano. Nic nie wysłano do drukarki.
+	The driver did not return settings for the selected printer.	Sterownik nie zwrócił ustawień dla wybranej drukarki.
+	Could not open printer properties: {error}	Nie można otworzyć właściwości drukarki: {error}
+	Printer Properties…	Właściwości drukarki…
+	Cancel printing	Anuluj drukowanie
+	Pages in the range	Strony w zakresie
+	Pages per sheet	Stron na arkusz
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Broszury: dupleks po krótkiej krawędzi. Puste strony są dodawane na końcu.
+	Fonts can't be downloaded in the browser.	Czcionek nie można pobierać w przeglądarce.
+	The download stopped unexpectedly.	Pobieranie zatrzymało się nieoczekiwanie.
+	Check your browser for the font download page.	Sprawdź w przeglądarce stronę pobierania czcionki.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Albo zainstaluj ją dla wszystkich aplikacji: zaznacz pliki czcionek, kliknij prawym przyciskiem i wybierz Zainstaluj, a potem uruchom WordCraft ponownie.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Albo zainstaluj ją dla wszystkich aplikacji: kliknij dwukrotnie każdy plik czcionki i wybierz Zainstaluj w Książce czcionek, a potem uruchom WordCraft ponownie.
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Albo zainstaluj ją dla wszystkich aplikacji: skopiuj pliki czcionek do folderu .local/share/fonts w folderze domowym, a potem uruchom WordCraft ponownie.
+	Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer.	Pobieranie łączy się z Google Fonts po kliknięciu. Czcionki są darmowe i mają otwarty kod, a pozostają na tym komputerze.
+	Downloading…	Pobieranie…
+	Download and Install	Pobierz i zainstaluj
+	Installed: {fonts}	Zainstalowano: {fonts}
+	The download failed: {error}	Pobieranie nie powiodło się: {error}
+	Get the Missing Fonts	Pobierz brakujące czcionki
+	Don't show this again	Nie pokazuj ponownie
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Żadnej z czcionek brakujących w tym dokumencie nie można pobrać bezpłatnie od jej wydawcy.
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Tekst w brakującej czcionce jest wyświetlany inną czcionką, więc może wyglądać inaczej, niż został napisany. Pobieranie jest bezpłatne.
+	Shown as {fonts} · {publisher}	Wyświetlane jako {fonts} · {publisher}
+	Its licence limits who may use it: read the terms first.	Jej licencja ogranicza krąg użytkowników: najpierw przeczytaj warunki.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Czcionki mają warunki licencji. Przeczytaj warunki wydawcy na stronie pobierania: ich przestrzeganie należy do Ciebie.
+	Then add it to WordCraft	Następnie dodaj ją do WordCraft
+	Download the font. If it comes as a .zip file, unpack it.	Pobierz czcionkę. Jeśli przychodzi jako plik .zip, rozpakuj go.
+	Pick the font files:	Wybierz pliki czcionek:
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Otwieranie osadzonych plików nie jest jeszcze dostępne w tym systemie. Zapisz zamiast tego kopię.
+	This kind of file can only be saved, not opened from the document.	Ten rodzaj pliku można tylko zapisać, nie można go otworzyć z dokumentu.
+	Couldn't make a copy to open: {error}	Nie można utworzyć kopii do otwarcia: {error}
+	Choose an app to open the file with.	Wybierz aplikację, w której otworzyć plik.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Nie można pokazać wyboru aplikacji ({error}). Użyj zamiast tego Zapisz jako.
+	Accessibility findings	Ustalenia dotyczące dostępności
+	Screen paper color:	Kolor papieru na ekranie:
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Tylko ekran. Tła dokumentu, drukowanie i eksporty zachowują swoje kolory. Ciemna strona i jawne kolory trybu czytania mają pierwszeństwo.
+	Screen text smoothing:	Wygładzanie tekstu na ekranie:
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Tylko ekran. Wygładzanie podpikselowe czyni krawędzie tekstu strony cieńszymi w poziomie, z delikatnym kolorem, i wymaga więcej czasu rysowania. Drukowanie i eksporty pozostają bez zmian.
+	Tell me when a document's missing fonts can be downloaded	Powiadom mnie, gdy brakujące czcionki dokumentu można pobrać
+	Status bar	Pasek stanu
+	Status bar count:	Licznik paska stanu:
+	You can also right-click the count in the status bar to change it.	Możesz też kliknąć prawym przyciskiem licznik na pasku stanu, aby go zmienić.
+	Dictionary file:	Plik słownika:
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Plik słownika własnych słów (.dic lub zwykły tekst) używany razem ze słownikiem głównym. Puste używa custom-dictionary.txt.
+	Suggest my words	Proponuj moje słowa
+	Default local file location:	Domyślna lokalizacja plików lokalnych:
+	Open, and Save As for a document you have not saved yet, start in this folder.	Otwórz oraz Zapisz jako dla dokumentu, który nie został jeszcze zapisany, zaczynają w tym folderze.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Pliki Hunspell .aff i .dic tutaj (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) są używane przed plikami systemowymi.\nZainstalowany pakiet językowy jest używany po tym folderze.
+	Animation effects are turned off because the window is drawn using software rendering.	Efekty animacji są wyłączone, ponieważ okno jest rysowane programowo.
+	Adjust spaces when pasting after punctuation	Dostosuj spacje przy wklejaniu po znakach interpunkcyjnych
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Włączone: słowa wklejone zaraz po . ! lub ? dostają brakującą spację przed sobą. Wyłącz, aby wklejać kod, adresy lub dane dokładnie tak, jak skopiowano.
+	Linux display server	Serwer wyświetlania Linux
+	Display server:	Serwer wyświetlania:
+	Applies the next time WordCraft starts.	Obowiązuje przy następnym uruchomieniu WordCraft.
+	Mouse wheel scroll speed:	Prędkość przewijania kółkiem myszy:
+	Touchpad scroll speed:	Prędkość przewijania touchpadem:
+	On X11, the touchpad follows the mouse wheel speed.	W X11 touchpad podąża za prędkością kółka myszy.
+	Scrolling	Przewijanie
+	Not set: the system's choice	Nie ustawiono: wybór systemu
+	Gujarati	Gudźarati
+	Agents can't open or save files: there is no agent folder. Choose one below.	Agenci nie mogą otwierać ani zapisywać plików: nie ma folderu agentów. Wybierz go poniżej.
+	Agents can't open or save files: {error}	Agenci nie mogą otwierać ani zapisywać plików: {error}
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Tylko Ty możesz zmienić te ustawienia: kliknięcie lub klawisz wysłane przez klienta automatyzacji się nie liczy.
+	Let AI agents use this window	Zezwalaj agentom AI na używanie tego okna
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	Aplikacje AI na tym komputerze łączą się przez `wordcraft-cli mcp`, mając foldery agentów WordCraft jako katalogi główne (Documents/ArtCraft/Agents/WordCraft, chyba że plik ustawień WordCraft wskazuje inne), i otwierają oraz zapisują pliki tylko tam.
+	Picture source	Źródło obrazu
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Ten dokument ma zawartość, której Markdown nie może pomieścić. Zmiana tekstu tutaj ją usuwa; jedno Cofnij potem ją przywraca.
+	Markdown Source	Źródło Markdown
+	Markdown Source takes up to 2 MB of text	Źródło Markdown mieści do 2 MB tekstu
+	Suggest my words for Tinta's dictionaries	Proponuj moje słowa do słowników Tinta
+	Send by email	Wyślij e-mailem
+	Copy the list	Kopiuj listę
+	Clear the list	Wyczyść listę
+	The email holds {n} of {total} words; send the rest next time, or copy the list.	E-mail zawiera {n} z {total} słów; resztę wyślij następnym razem lub skopiuj listę.
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Zapisano. Edycje w widoku sformatowanym wymagały ponownego zapisania Markdown, więc jego własny układ nie został zachowany.
+	Removed {name} from the recent list	Usunięto {name} z listy ostatnich
+	Removed {count} documents from the recent list	Usunięto {count} dokumentów z listy ostatnich
+	Could not save the preferences: {error}	Nie można zapisać preferencji: {error}
+	Provider	Dostawca
+	Citation Provider	Dostawca cytowań
+	Inverse	Odwrócone
+	Markdown	Markdown
+	Close\nOutline View	Zamknij\nwidok konspektu
+	Fit\nOne Page	Dopasuj\njedną stronę
+	Before	Przed
+	After	Po
+	Record	Nagrywaj
+	Style Sets	Zestawy stylów
+	Set the colors in the Text Pane to use custom colors.	Ustaw kolory w okienku tekstu, aby użyć kolorów niestandardowych.
+	Define New Bullet…	Zdefiniuj nowy punktor…
+	Change to Level {n}	Zmień na poziom {n}
+	Paragraph\nTools	Narzędzia\nakapitu
+	Paragraph Tools	Narzędzia akapitu
+	Type a size in any unit, such as 3 cm or 300 px.	Wpisz rozmiar w dowolnej jednostce, na przykład 3 cm lub 300 px.
+	Expand Selection	Rozszerz zaznaczenie
+	Delete All Comments in Document	Usuń wszystkie komentarze w dokumencie
+	Delete All Resolved Comments	Usuń wszystkie rozwiązane komentarze
+	Support	Pomoc techniczna
+	Exit Focus	Zakończ tryb skupienia
+	Exit Focus (Esc)	Zakończ tryb skupienia (Esc)
+	Comment edits paused. Reopen the comment with the draft.	Edycja komentarza wstrzymana. Otwórz komentarz ponownie z wersją roboczą.
+	Status count	Licznik stanu
+	Shown in substitute fonts. Click for details.	Wyświetlane w czcionkach zastępczych. Kliknij, aby poznać szczegóły.
+	Missing fonts	Brakujące czcionki
+	Not installed — shown as	Niezainstalowana — wyświetlana jako
+	Get the Missing Fonts…	Pobierz brakujące czcionki…
+	Text Size	Rozmiar tekstu
+	set your name in File › Options	ustaw swoje imię i nazwisko w Plik › Opcje
+	Task Panes	Okienka zadań
+	Contextual	Kontekstowe
+	Historical	Historyczne
+	Discretionary	Uznaniowe
+	Navigation views	Widoki nawigacji
+	Reopen this comment to recover its draft.	Otwórz ten komentarz ponownie, aby odzyskać jego wersję roboczą.
+	This comment is resolved. Reopen it to save the draft.	Ten komentarz jest rozwiązany. Otwórz go ponownie, aby zapisać wersję roboczą.
+	The comment was removed. Its draft could not be saved.	Komentarz został usunięty. Jego wersji roboczej nie można było zapisać.
+	Property names are 1–{max} characters.	Nazwy właściwości mają 1–{max} znaków.
+	Property values are at most {max} bytes.	Wartości właściwości mają najwyżej {max} bajtów.
+	Only text properties can be changed.	Można zmieniać tylko właściwości tekstowe.
+	Select a property to change.	Zaznacz właściwość do zmiany.
+	Custom Properties	Właściwości niestandardowe
+	This document has no custom properties.	Ten dokument nie ma właściwości niestandardowych.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Tylko właściwości tekstowe: typy liczbowe, daty i tak/nie z programu Word nie są oferowane.
+	Preferred width	Preferowana szerokość
+	Indent from left	Wcięcie od lewej
+	Text wrapping	Zawijanie tekstu
+	Around	Wokół
+	Table direction	Kierunek tabeli
+	Specify height	Określ wysokość
+	Row height is	Wysokość wiersza to
+	Discard recovery copy	Odrzuć kopię odzyskiwania
+	Radio choices will become locked labels in the Word copy.	Wybory przycisków opcji staną się zablokowanymi etykietami w kopii Word.
+	Export radio choices	Eksportuj wybory przycisków opcji
+	Save as ODT to keep the radio groups editable.	Zapisz jako ODT, aby grupy przycisków opcji pozostały edytowalne.
+	Export copy	Eksportuj kopię
+	Reclaim temporary save backups?	Odzyskać tymczasowe kopie zapasowe zapisu?
+	Reclaim temporary save backups	Odzyskaj tymczasowe kopie zapasowe zapisu
+	Reclaim	Odzyskaj
+	This object holds {name}.	Ten obiekt zawiera {name}.
+	Embedded file	Osadzony plik
+	Opening embedded files isn't available on this system yet. You can save a copy.	Otwieranie osadzonych plików nie jest jeszcze dostępne w tym systemie. Możesz zapisać kopię.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Otwórz za pomocą pokazuje listę aplikacji systemu do wyboru. Zapisz jako zapisuje kopię.
+	Open With…	Otwórz za pomocą…
+	Shape color	Kolor kształtu
+	Style Color	Kolor stylu
+	*Bold* and _italic_ as real formatting	*Pogrubienie* i _kursywa_ jako prawdziwe formatowanie
+	Add a period with double-space	Dodaj kropkę po podwójnej spacji
+	Built-in Heading styles	Wbudowane style nagłówków
+	Automatically as you type	Automatycznie podczas pisania
+	Set left- and first-indent with tabs and backspaces	Ustaw wcięcie lewe i pierwszego wiersza tabulatorami i klawiszem Backspace
+	Stop recording first	Najpierw zatrzymaj nagrywanie
+	Stop Recording	Zatrzymaj nagrywanie
+	Bullet character	Znak punktora
+	Symbol…	Symbol…
+	Show {row}	Pokaż {row}
+	Number of columns	Liczba kolumn
+	Number of rows	Liczba wierszy
+	Field codes	Kody pól
+	PAGE · NUMPAGES · DATE \\@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure	PAGE · NUMPAGES · DATE \\@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure
+	Field Code	Kod pola
+	Put the caret in a table first.	Najpierw umieść kursor w tabeli.
+	Table styles are edited from Table Design.	Style tabeli edytuje się w Projekcie tabeli.
+	Pick a template on the desktop app	Wybierz szablon w aplikacji na komputer
+	Template	Szablon
+	Recipients	Odbiorcy
+	Order	Kolejność
+	Chart types	Typy wykresów
+	Chart data	Dane wykresu
+	<<Selection in document>>	<<Zaznaczenie w dokumencie>>
+	That place is no longer in the document.	Tego miejsca nie ma już w dokumencie.
+	Sheets	Arkusze
+	Records	Rekordy
+	Address part	Część adresu
+	Address parts	Części adresu
+	Mark the whole document as:	Oznacz cały dokument jako:
+	Apply to the whole document	Zastosuj do całego dokumentu
+	Default (field language)	Domyślny (język pola)
+	Cross-reference text:	Tekst odwołania:
+	Bookmark:	Zakładka:
+	Inserted	Wstawione
+	Equation options	Opcje równania
+	Equation frame	Ramka równania
+	Table gridlines	Linie siatki tabeli
+	Comment on: {text}	Komentarz do: {text}
+	Context Menu	Menu kontekstowe
+	Text cursor	Kursor tekstowy
+	Choose a paper size from the selected printer.	Wybierz rozmiar papieru z wybranej drukarki.
+	Sheet {page} of {pages}	Arkusz {page} z {pages}
+	The preview could not be drawn	Nie można było narysować podglądu
+	Previous sheet	Poprzedni arkusz
+	Next sheet	Następny arkusz
