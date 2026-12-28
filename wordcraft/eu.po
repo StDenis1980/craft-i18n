@@ -26,7 +26,7 @@ msgid "(picture or object)"
 msgstr "(irudia edo objektua)"
 
 msgid "*Bold* and _italic_ as real formatting"
-msgstr ""
+msgstr "*Lodia* eta _etzana_ benetako formatu gisa"
 
 msgid "+Bin"
 msgstr ""
@@ -122,7 +122,7 @@ msgid "<< Remove"
 msgstr "<< Kendu"
 
 msgid "<<Selection in document>>"
-msgstr ""
+msgstr "<<Dokumentuko hautapena>>"
 
 msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
 msgstr ""
@@ -146,7 +146,7 @@ msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
-msgstr ""
+msgstr "Hitz pertsonalizatuen hiztegi-fitxategi bat (.dic edo testu soila), hiztegi nagusiarekin batera erabiltzen dena. Hutsik badago, custom-dictionary.txt erabiltzen da."
 
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
@@ -163,7 +163,7 @@ msgid "A file dialog is already open."
 msgstr "Fitxategi-elkarrizketa bat irekita dago dagoeneko."
 
 msgid "A free, open-source word processor written from scratch in Rust."
-msgstr ""
+msgstr "Rust-ez hutsetik idatzitako testu-prozesadore libre eta kode irekikoa."
 
 msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
 msgstr "Rust-en hutsetik idatzitako testu-prozesadore libre eta kode irekikoa.\nArtCraft taldearen Crafting Apps-en parte da."
@@ -259,10 +259,10 @@ msgid "Accept All Changes"
 msgstr "Onartu aldaketa guztiak"
 
 msgid "Accept All Changes and Stop Tracking"
-msgstr ""
+msgstr "Onartu aldaketa guztiak eta utzi aldaketak kontrolatzeari"
 
 msgid "Accept and Move to Next"
-msgstr ""
+msgstr "Onartu eta joan hurrengora"
 
 msgid "Accept This Change"
 msgstr "Onartu aldaketa hau"
@@ -271,7 +271,7 @@ msgid "Accessed on"
 msgstr "Kontsulta-data"
 
 msgid "Accessibility findings"
-msgstr ""
+msgstr "Irisgarritasun-aurkikuntzak"
 
 msgid "Accessibility Pane"
 msgstr "Irisgarritasun-panela"
@@ -286,13 +286,13 @@ msgid "Add >>"
 msgstr "Gehitu >>"
 
 msgid "Add a language"
-msgstr ""
+msgstr "Gehitu hizkuntza bat"
 
 msgid "Add a language…"
-msgstr ""
+msgstr "Gehitu hizkuntza bat…"
 
 msgid "Add a period with double-space"
-msgstr ""
+msgstr "Gehitu puntu bat tarte bikoitzarekin"
 
 msgid "Add a Table"
 msgstr "Gehitu taula bat"
@@ -415,10 +415,10 @@ msgid "Address labels"
 msgstr "Helbide-etiketak"
 
 msgid "Address part"
-msgstr ""
+msgstr "Helbidearen zatia"
 
 msgid "Address parts"
-msgstr ""
+msgstr "Helbidearen zatiak"
 
 msgid "Address:"
 msgstr "Helbidea:"
@@ -427,7 +427,7 @@ msgid "Address\nBlock"
 msgstr "Helbide-\nblokea"
 
 msgid "Adjust spaces when pasting after punctuation"
-msgstr ""
+msgstr "Doitu tarteak puntuazioaren ondoren itsatsitakoan"
 
 msgid "Advanced Find"
 msgstr "Bilaketa aurreratua"
@@ -442,7 +442,7 @@ msgid "Afrikaans"
 msgstr ""
 
 msgid "After"
-msgstr ""
+msgstr "Ondoren"
 
 msgid "After text"
 msgstr ""
@@ -469,10 +469,10 @@ msgid "Agents can't connect: {app} has no settings folder (no home folder)."
 msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
-msgstr ""
+msgstr "Agenteek ezin dituzte fitxategiak ireki edo gorde: ez dago agente-karpetarik. Aukeratu bat azpian."
 
 msgid "Agents can't open or save files: {error}"
-msgstr ""
+msgstr "Agenteek ezin dituzte fitxategiak ireki edo gorde: {error}"
 
 msgid "Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not."
 msgstr "WordCraft-era konektatutako agenteek mezuak erakuts diezazkizukete Laguntzailearen bidez. Isilarazten badituzu, nahiago ez duzula esango zaie."
@@ -484,7 +484,7 @@ msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "A, edizio-fasea. Nire gogokoena. Oso erabakigarria."
 
 msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
-msgstr ""
+msgstr "Ordenagailu honetako AA aplikazioak `wordcraft-cli mcp` bidez konektatzen dira, WordCraft-en agente-karpetak errotzat hartuta (Documents/ArtCraft/Agents/WordCraft, WordCraft-en ezarpen-fitxategiak besterik adierazten ez badu), eta fitxategiak han bakarrik irekitzen eta gordetzen dituzte."
 
 msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
 msgstr ""
@@ -541,7 +541,7 @@ msgid "All Commands"
 msgstr "Komando guztiak"
 
 msgid "All documents based on the Normal template?"
-msgstr ""
+msgstr "Normal txantiloian oinarritutako dokumentu guztiak?"
 
 msgid "All done. We made {n} replacements."
 msgstr ""
@@ -640,7 +640,7 @@ msgid "Animate the caret (it glides and fades)"
 msgstr "Animatu kurtsorea (irristatu eta desagertzen da)"
 
 msgid "Animation effects are turned off because the window is drawn using software rendering."
-msgstr ""
+msgstr "Animazio-efektuak desaktibatuta daude, leihoa software bidezko errenderizazioarekin marrazten delako."
 
 msgid "Animation effects:"
 msgstr "Animazio-efektuak:"
@@ -691,7 +691,7 @@ msgid "APA"
 msgstr "APA"
 
 msgid "Applies the next time WordCraft starts."
-msgstr ""
+msgstr "WordCraft hurrengoan abiaraztean aplikatzen da."
 
 msgid "Apply as you type"
 msgstr "Aplikatu idatzi ahala"
@@ -709,7 +709,7 @@ msgid "Apply Styles"
 msgstr "Aplikatu estiloak"
 
 msgid "Apply to the whole document"
-msgstr ""
+msgstr "Aplikatu dokumentu osoari"
 
 msgid "Arabic"
 msgstr "Arabiera"
@@ -731,7 +731,7 @@ msgid "Armenian"
 msgstr ""
 
 msgid "Around"
-msgstr ""
+msgstr "Inguruan"
 
 msgid "Arrange All"
 msgstr ""
@@ -866,7 +866,7 @@ msgid "Automatically add words to list (INitial CAps)"
 msgstr "Gehitu hitzak zerrendara automatikoki (HAsierako BI maiuskula)"
 
 msgid "Automatically as you type"
-msgstr ""
+msgstr "Automatikoki idatzi ahala"
 
 msgid "Automatically hyphenate document"
 msgstr "Zatitu hitzak automatikoki dokumentuan"
@@ -968,7 +968,7 @@ msgid "Bayes' rule"
 msgstr "Bayesen erregela"
 
 msgid "Before"
-msgstr ""
+msgstr "Aurretik"
 
 msgid "Before text"
 msgstr ""
@@ -1064,7 +1064,7 @@ msgid "Book title"
 msgstr "Liburuaren izenburua"
 
 msgid "Booklets: duplex on the short edge. Blank pages are added at the end."
-msgstr ""
+msgstr "Liburuxkak: aurrealde-atzealdea ertz laburrean. Orri zuriak gehitzen dira amaieran."
 
 msgid "Bookmark"
 msgstr "Laster-marka"
@@ -1076,7 +1076,7 @@ msgid "Bookmark text"
 msgstr "Laster-markaren testua"
 
 msgid "Bookmark:"
-msgstr ""
+msgstr "Laster-marka:"
 
 msgid "Bookmarks"
 msgstr "Laster-markak"
@@ -1181,13 +1181,13 @@ msgid "Building Block Gallery Content Control"
 msgstr "Eraikuntza-blokeen galeriako eduki-kontrola"
 
 msgid "Built in"
-msgstr ""
+msgstr "Integratua"
 
 msgid "Built-In"
 msgstr "Integratua"
 
 msgid "Built-in Heading styles"
-msgstr ""
+msgstr "Izenburu-estilo integratuak"
 
 msgid "Built-in style"
 msgstr "Estilo integratua"
@@ -1199,7 +1199,7 @@ msgid "Bulgarian"
 msgstr ""
 
 msgid "Bullet character"
-msgstr ""
+msgstr "Buletaren karakterea"
 
 msgid "Bullet Library"
 msgstr "Buleta-liburutegia"
@@ -1238,10 +1238,10 @@ msgid "Canada"
 msgstr ""
 
 msgid "Cancel printing"
-msgstr ""
+msgstr "Utzi inprimaketa"
 
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
-msgstr ""
+msgstr "Hemen ezin izan da bertan behera uztea berretsi. Baliteke inprimagailuaren kontrolagailua lana prozesatzen jarraitzea. Sistemaren inprimatze-ilaran agertzen bada, utzi bertan behera han."
 
 msgid "Cannot auto-update this installation type. Please download manually."
 msgstr ""
@@ -1250,7 +1250,7 @@ msgid "Canvas Member"
 msgstr "Oihaleko kidea"
 
 msgid "Cap type"
-msgstr ""
+msgstr "Muturreko mota"
 
 msgid "Capitalize Each Word"
 msgstr "Hitz Bakoitza Maiuskulaz Hasi"
@@ -1412,7 +1412,7 @@ msgid "Change to Level 9"
 msgstr "Aldatu 9. mailara"
 
 msgid "Change to Level {n}"
-msgstr ""
+msgstr "Aldatu {n}. mailara"
 
 msgid "Change to:"
 msgstr ""
@@ -1490,7 +1490,7 @@ msgid "Chart"
 msgstr "Diagrama"
 
 msgid "Chart data"
-msgstr ""
+msgstr "Grafikoaren datuak"
 
 msgid "Chart Design"
 msgstr "Diagramaren diseinua"
@@ -1502,7 +1502,7 @@ msgid "Chart Title"
 msgstr "Diagramaren izenburua"
 
 msgid "Chart types"
-msgstr ""
+msgstr "Grafiko motak"
 
 msgid "charts and diagrams can't be moved or resized yet"
 msgstr "diagramak eta eskemak ezin dira oraindik mugitu edo tamainaz aldatu"
@@ -1528,6 +1528,9 @@ msgstr "Egiaztatu bateragarritasuna"
 msgid "Check for Errors"
 msgstr "Egiaztatu erroreak"
 
+msgid "Check for\\nUpdates…"
+msgstr "Bilatu\neguneraketak…"
+
 msgid "Check for\nUpdates…"
 msgstr ""
 
@@ -1541,7 +1544,7 @@ msgid "Check spelling as you type"
 msgstr "Egiaztatu ortografia idatzi ahala"
 
 msgid "Check your browser for the font download page."
-msgstr ""
+msgstr "Bilatu nabigatzailean letra-tipoaren deskarga-orria."
 
 msgid "Check\nAccessibility"
 msgstr "Egiaztatu\nirisgarritasuna"
@@ -1580,7 +1583,7 @@ msgid "Choose a command"
 msgstr "Aukeratu komando bat"
 
 msgid "Choose a paper size from the selected printer."
-msgstr ""
+msgstr "Aukeratu paper-tamaina bat hautatutako inprimagailutik."
 
 msgid "Choose a shortcut"
 msgstr "Aukeratu lasterbide bat"
@@ -1589,7 +1592,7 @@ msgid "Choose a workspace"
 msgstr ""
 
 msgid "Choose an app to open the file with."
-msgstr ""
+msgstr "Aukeratu fitxategia irekitzeko aplikazio bat."
 
 msgid "Choose date"
 msgstr ""
@@ -1616,7 +1619,7 @@ msgid "Circled Times"
 msgstr "Bider biribildua"
 
 msgid "Citation Provider"
-msgstr ""
+msgstr "Aipuen hornitzailea"
 
 msgid "Citation Style"
 msgstr "Aipu-estiloa"
@@ -1652,7 +1655,7 @@ msgid "Clear Similar Fonts"
 msgstr ""
 
 msgid "Clear the list"
-msgstr ""
+msgstr "Garbitu zerrenda"
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Egin klik bi gelaxken arteko ertzean haiek batzeko. Esc-ek gelditzen du."
@@ -1707,6 +1710,9 @@ msgstr ""
 
 msgid "Close {tab}"
 msgstr ""
+
+msgid "Close\\nOutline View"
+msgstr "Itxi\neskema-ikuspegia"
 
 msgid "Close\nOutline View"
 msgstr ""
@@ -1799,10 +1805,10 @@ msgid "Commas"
 msgstr "Komak"
 
 msgid "Comment edits paused. Reopen the comment with the draft."
-msgstr ""
+msgstr "Iruzkinen edizioa pausatuta. Ireki berriro iruzkina zirriborroarekin."
 
 msgid "Comment on: {text}"
-msgstr ""
+msgstr "Iruzkina honi buruz: {text}"
 
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "Iruzkinak orri bakoitzaren ondoan eta aldaketen jarraipena PDF, inprimaketa eta irudietan; iruzkin-zerrenda bat web-orri, Markdown eta testuaren amaieran."
@@ -1908,10 +1914,10 @@ msgid "Context"
 msgstr "Testuinguruaren araberakoak"
 
 msgid "Context Menu"
-msgstr ""
+msgstr "Testuinguru-menua"
 
 msgid "Contextual"
-msgstr ""
+msgstr "Testuingurukoak"
 
 msgid "Contextual Tabs"
 msgstr ""
@@ -1998,7 +2004,7 @@ msgid "Copy Styles"
 msgstr "Kopiatu estiloak"
 
 msgid "Copy the list"
-msgstr ""
+msgstr "Kopiatu zerrenda"
 
 msgid "Copy to"
 msgstr "Kopiatu hona"
@@ -2007,7 +2013,7 @@ msgid "Copyright Sign"
 msgstr "Copyright ikurra"
 
 msgid "Corporate Author"
-msgstr ""
+msgstr "Erakundearen egilea"
 
 msgid "Correct accidental usage of cAPS LOCK key"
 msgstr "Zuzendu bLOK mAIUS teklaren nahi gabeko erabilera"
@@ -2037,25 +2043,25 @@ msgid "Could not check for updates:\n{error}"
 msgstr ""
 
 msgid "Could not open printer properties: {error}"
-msgstr ""
+msgstr "Ezin izan dira inprimagailuaren propietateak ireki: {error}"
 
 msgid "Could not save the preferences: {error}"
-msgstr ""
+msgstr "Ezin izan dira hobespenak gorde: {error}"
 
 msgid "Couldn't download {name}: {error}"
 msgstr "Ezin izan da {name} deskargatu: {error}"
 
 msgid "Couldn't get the list of languages: {error}"
-msgstr ""
+msgstr "Ezin izan da hizkuntzen zerrenda lortu: {error}"
 
 msgid "Couldn't install: {error}"
-msgstr ""
+msgstr "Ezin izan da instalatu: {error}"
 
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
 msgid "Couldn't make a copy to open: {error}"
-msgstr ""
+msgstr "Ezin izan da irekitzeko kopia bat egin: {error}"
 
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Ezin izan da WordCraft lehenetsi bihurtu: {error}"
@@ -2067,7 +2073,7 @@ msgid "Couldn't publish the agent connection: {error}"
 msgstr ""
 
 msgid "Couldn't remove: {error}"
-msgstr ""
+msgstr "Ezin izan da kendu: {error}"
 
 msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
@@ -2076,10 +2082,10 @@ msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Ezin izan da {name} gorde; irekita jarraitzen du eta ez da ezer galdu: {error}"
 
 msgid "Couldn't show the app chooser ({error}). Use Save As instead."
-msgstr ""
+msgstr "Ezin izan da aplikazio-hautatzailea erakutsi ({error}). Erabili Gorde honela horren ordez."
 
 msgid "Couldn't turn on downloading: {error}"
-msgstr ""
+msgstr "Ezin izan dira deskargak aktibatu: {error}"
 
 msgid "Count by:"
 msgstr "Zenbatu honela:"
@@ -2136,7 +2142,7 @@ msgid "Cross-reference"
 msgstr "Erreferentzia gurutzatua"
 
 msgid "Cross-reference text:"
-msgstr ""
+msgstr "Erreferentzia gurutzatuaren testua:"
 
 msgid "Cross-reference:"
 msgstr "Erreferentzia gurutzatua:"
@@ -2196,7 +2202,7 @@ msgid "Custom mark:"
 msgstr "Marka pertsonalizatua:"
 
 msgid "Custom Properties"
-msgstr ""
+msgstr "Propietate pertsonalizatuak"
 
 msgid "Custom range"
 msgstr "Barruti pertsonalizatua"
@@ -2271,7 +2277,7 @@ msgid "Darkroom"
 msgstr "Gela iluna"
 
 msgid "Dash type"
-msgstr ""
+msgstr "Marra-mota"
 
 msgid "Data Labels"
 msgstr "Datu-etiketak"
@@ -2298,10 +2304,10 @@ msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Objektu apaingarriek interes bisuala soilik gehitzen dute: pantaila-irakurgailuek saltatu egiten dituzte."
 
 msgid "Decorative Text"
-msgstr ""
+msgstr "Testu apaingarria"
 
 msgid "Decorative Text Styles"
-msgstr ""
+msgstr "Testu apaingarriaren estiloak"
 
 msgid "Decrease Indent"
 msgstr "Txikitu koska"
@@ -2310,7 +2316,7 @@ msgid "Deep"
 msgstr "Sakona"
 
 msgid "Default (field language)"
-msgstr ""
+msgstr "Lehenetsia (eremuaren hizkuntza)"
 
 msgid "Default font"
 msgstr ""
@@ -2319,10 +2325,10 @@ msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
-msgstr ""
+msgstr "Formatu lehenetsia"
 
 msgid "Default local file location:"
-msgstr ""
+msgstr "Fitxategi lokalen kokaleku lehenetsia:"
 
 msgid "Default Paragraph Font"
 msgstr "Paragrafoaren letra-tipo lehenetsia"
@@ -2334,7 +2340,7 @@ msgid "Define New Bullet"
 msgstr "Definitu buleta berria"
 
 msgid "Define New Bullet…"
-msgstr ""
+msgstr "Definitu buleta berria…"
 
 msgid "Define New Multilevel List"
 msgstr "Definitu maila anitzeko zerrenda berria"
@@ -2352,10 +2358,10 @@ msgid "Degrees"
 msgstr ""
 
 msgid "Delete All Comments in Document"
-msgstr ""
+msgstr "Ezabatu dokumentuko iruzkin guztiak"
 
 msgid "Delete All Resolved Comments"
-msgstr ""
+msgstr "Ezabatu ebatzitako iruzkin guztiak"
 
 msgid "Delete Around Caret in Equation"
 msgstr "Ezabatu kurtsorearen inguruan ekuazioan"
@@ -2475,7 +2481,7 @@ msgid "Diagram Design"
 msgstr ""
 
 msgid "Diagram Styles"
-msgstr ""
+msgstr "Diagrama-estiloak"
 
 msgid "Dictate"
 msgstr "Diktatu"
@@ -2487,10 +2493,10 @@ msgid "Dictionaries folder:"
 msgstr "Hiztegien karpeta:"
 
 msgid "Dictionary file:"
-msgstr ""
+msgstr "Hiztegi-fitxategia:"
 
 msgid "Dictionary files"
-msgstr ""
+msgstr "Hiztegi-fitxategiak"
 
 msgid "Different First Page"
 msgstr "Lehen orri desberdina"
@@ -2520,7 +2526,7 @@ msgid "Directory"
 msgstr "Direktorioa"
 
 msgid "Discard recovery copy"
-msgstr ""
+msgstr "Baztertu berreskuratze-kopia"
 
 msgid "Discard the recovery copy of {name}?"
 msgstr "{name} fitxategiaren berreskuratze-kopia baztertu nahi duzu?"
@@ -2532,13 +2538,13 @@ msgid "Discord community"
 msgstr "Discord komunitatea"
 
 msgid "Discretionary"
-msgstr ""
+msgstr "Diskrezionalak"
 
 msgid "Display for Review"
 msgstr "Berrikusteko bistaratzea"
 
 msgid "Display server:"
-msgstr ""
+msgstr "Pantaila-zerbitzaria:"
 
 msgid "Display text"
 msgstr "Bistaratzeko testua"
@@ -2670,7 +2676,7 @@ msgid "Don't show me this tip again"
 msgstr "Ez erakutsi aholku hau berriro"
 
 msgid "Don't show this again"
-msgstr ""
+msgstr "Ez erakutsi berriro"
 
 msgid "Dot dash"
 msgstr "Puntua eta marra"
@@ -2748,19 +2754,19 @@ msgid "Doughnut"
 msgstr "Eraztuna"
 
 msgid "Download and Install"
-msgstr ""
+msgstr "Deskargatu eta instalatu"
 
 msgid "Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads."
 msgstr ""
 
 msgid "Download the font. If it comes as a .zip file, unpack it."
-msgstr ""
+msgstr "Deskargatu letra-tipoa. .zip fitxategi gisa badator, deskonprimatu."
 
 msgid "Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer."
-msgstr ""
+msgstr "Deskargak Google Fonts-era konektatzen da klik egitean. Letra-tipoak doakoak eta kode irekikoak dira, eta ordenagailu honetan geratzen dira."
 
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
-msgstr ""
+msgstr "Deskargak desaktibatuta daude. Gehitu hizkuntza bat… edo Instalatu sakatzeak aktibatzen ditu: WordCraft-ek GitHub-etik hizkuntza-paketeak eta letra-tipoak deskargatuko ditu orduan."
 
 msgid "Downloading the {language} dictionary…"
 msgstr ""
@@ -2769,7 +2775,7 @@ msgid "Downloading {name}"
 msgstr ""
 
 msgid "Downloading…"
-msgstr ""
+msgstr "Deskargatzen…"
 
 msgid "DRAFT"
 msgstr "ZIRRIBORROA"
@@ -2931,7 +2937,7 @@ msgid "Elbow Connector"
 msgstr "Ukondo-konektorea"
 
 msgid "Embedded file"
-msgstr ""
+msgstr "Txertatutako fitxategia"
 
 msgid "Emphasis"
 msgstr "Enfasia"
@@ -3006,7 +3012,7 @@ msgid "English (United States)"
 msgstr "Ingelesa (Ameriketako Estatu Batuak)"
 
 msgid "English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation."
-msgstr ""
+msgstr "Ingelesa, dokumentu honen hizkuntzak eta instalatutako hizkuntza-pakete guztiak. Hizkuntza-paketek zuzentzaile ortografikoko hiztegiak eta silabaz banatzea gehitzen dituzte."
 
 msgid "Engrave"
 msgstr "Grabatua"
@@ -3075,7 +3081,7 @@ msgid "Equation"
 msgstr "Ekuazioa"
 
 msgid "Equation frame"
-msgstr ""
+msgstr "Ekuazioaren markoa"
 
 msgid "Equation Gallery"
 msgstr "Ekuazio-galeria"
@@ -3090,7 +3096,7 @@ msgid "Equation Options"
 msgstr "Ekuazio-aukerak"
 
 msgid "Equation options"
-msgstr ""
+msgstr "Ekuazioaren aukerak"
 
 msgid "Equatorial Guinea"
 msgstr ""
@@ -3165,10 +3171,10 @@ msgid "Existing File or Web Page"
 msgstr "Lehendik dagoen fitxategia edo web-orria"
 
 msgid "Exit Focus"
-msgstr ""
+msgstr "Irten fokutik"
 
 msgid "Exit Focus (Esc)"
-msgstr ""
+msgstr "Irten fokutik (Esc)"
 
 msgid "Expand (Alt-click: all groups)"
 msgstr ""
@@ -3183,7 +3189,7 @@ msgid "Expand Panels"
 msgstr ""
 
 msgid "Expand Selection"
-msgstr ""
+msgstr "Zabaldu hautapena"
 
 msgid "Expand {row}"
 msgstr ""
@@ -3198,13 +3204,13 @@ msgid "Export a copy to share (PDF, Word document)"
 msgstr "Esportatu kopia bat partekatzeko (PDF, Word dokumentua)"
 
 msgid "Export copy"
-msgstr ""
+msgstr "Esportatu kopia"
 
 msgid "Export Page as PNG"
 msgstr "Esportatu orria PNG gisa"
 
 msgid "Export radio choices"
-msgstr ""
+msgstr "Esportatu aukera-botoien hautaketak"
 
 msgid "Extend Selection"
 msgstr "Hedatu hautapena"
@@ -3240,7 +3246,7 @@ msgid "Feet & Inches"
 msgstr ""
 
 msgid "Field Code"
-msgstr ""
+msgstr "Eremu-kodea"
 
 msgid "Field code:"
 msgstr "Eremu-kodea:"
@@ -3249,7 +3255,7 @@ msgid "Field Codes"
 msgstr "Eremu-kodeak"
 
 msgid "Field codes"
-msgstr ""
+msgstr "Eremu-kodeak"
 
 msgid "Field codes:"
 msgstr "Eremu-kodeak:"
@@ -3383,6 +3389,9 @@ msgstr "Lehen datu-errenkadak zutabe-goiburuak ditu"
 msgid "Fit One Page"
 msgstr ""
 
+msgid "Fit\\nOne Page"
+msgstr "Doitu\norri batera"
+
 msgid "Fit\nOne Page"
 msgstr ""
 
@@ -3450,10 +3459,10 @@ msgid "Font: {font}"
 msgstr "Letra-tipoa: {font}"
 
 msgid "Fonts can't be downloaded in the browser."
-msgstr ""
+msgstr "Letra-tipoak ezin dira deskargatu nabigatzailean."
 
 msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
-msgstr ""
+msgstr "Letra-tipoek lizentzia-baldintzak dituzte. Irakurri argitaratzailearen baldintzak deskarga-orrian: betetzea zure ardura da."
 
 msgid "Font…"
 msgstr "Letra-tipoa…"
@@ -3525,7 +3534,7 @@ msgid "Formatting marks"
 msgstr "Formatu-markak"
 
 msgid "Formatting saved for new documents:"
-msgstr ""
+msgstr "Dokumentu berrietarako gordetako formatua:"
 
 msgid "Formatting, case changes, white space and tables are compared; the other settings are kept for later."
 msgstr "Formatua, maiuskula-aldaketak, zuriuneak eta taulak konparatzen dira; gainerako ezarpenak geroago erabiltzeko gordetzen dira."
@@ -3624,16 +3633,16 @@ msgid "Get Add-ins"
 msgstr ""
 
 msgid "Get help and support"
-msgstr ""
+msgstr "Lortu laguntza eta babesa"
 
 msgid "Get the list of languages again"
 msgstr ""
 
 msgid "Get the Missing Fonts"
-msgstr ""
+msgstr "Lortu falta diren letra-tipoak"
 
 msgid "Get the Missing Fonts…"
-msgstr ""
+msgstr "Lortu falta diren letra-tipoak…"
 
 msgid "getartcraft.com/apps/wordcraft"
 msgstr "getartcraft.com/apps/wordcraft"
@@ -3642,7 +3651,7 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr ""
 
 msgid "Getting the list of languages…"
-msgstr ""
+msgstr "Hizkuntzen zerrenda lortzen…"
 
 msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
@@ -3699,7 +3708,7 @@ msgid "Gradient stops"
 msgstr "Gradiente-puntuak"
 
 msgid "Grammar built in"
-msgstr ""
+msgstr "Gramatika integratua"
 
 msgid "Grave"
 msgstr "Azentu kamutsa"
@@ -3771,7 +3780,7 @@ msgid "Guatemala"
 msgstr ""
 
 msgid "Gujarati"
-msgstr ""
+msgstr "Gujaratera"
 
 msgid "Gurmukhi"
 msgstr ""
@@ -3919,7 +3928,7 @@ msgid "Hindi"
 msgstr "Hindiak"
 
 msgid "Historical"
-msgstr ""
+msgstr "Historikoak"
 
 msgid "History Brush Source"
 msgstr ""
@@ -3962,6 +3971,9 @@ msgstr ""
 
 msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's."
 msgstr "Hemengo Hunspell .aff eta .dic fitxategiak (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) sistemakoen aurretik erabiltzen dira."
+
+msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\\nAn installed Language pack is used after this folder."
+msgstr "Hemengo Hunspell .aff eta .dic fitxategiak (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) sistemakoen aurretik erabiltzen dira.\nInstalatutako hizkuntza-pakete bat karpeta honen ondoren erabiltzen da."
 
 msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder."
 msgstr ""
@@ -4120,7 +4132,7 @@ msgid "Indent"
 msgstr "Koska"
 
 msgid "Indent from left"
-msgstr ""
+msgstr "Ezkerreko koska"
 
 msgid "Indent from left:"
 msgstr "Ezkerreko koska:"
@@ -4231,7 +4243,7 @@ msgid "Insert Date Field"
 msgstr "Txertatu data-eremua"
 
 msgid "Insert Diagram"
-msgstr ""
+msgstr "Txertatu diagrama"
 
 msgid "Insert Endnote"
 msgstr "Txertatu amaierako oharra"
@@ -4321,7 +4333,7 @@ msgid "Insert\nFootnote"
 msgstr "Txertatu\noin-oharra"
 
 msgid "Inserted"
-msgstr ""
+msgstr "Txertatua"
 
 msgid "Insertions and Deletions"
 msgstr "Txertaketak eta ezabaketak"
@@ -4345,31 +4357,31 @@ msgid "Inspect Styles at Selection"
 msgstr "Ikuskatu hautapeneko estiloak"
 
 msgid "Install"
-msgstr ""
+msgstr "Instalatu"
 
 msgid "Install ({size})"
-msgstr ""
+msgstr "Instalatu ({size})"
 
 msgid "Install Language Pack"
 msgstr ""
 
 msgid "Install spelling ({size})"
-msgstr ""
+msgstr "Instalatu ortografia ({size})"
 
 msgid "Installed"
-msgstr ""
+msgstr "Instalatuta"
 
 msgid "Installed: {fonts}"
-msgstr ""
+msgstr "Instalatuta: {fonts}"
 
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
-msgstr ""
+msgstr "Instalatzeak GitHub-etik letra-tipoak eta hizkuntza-paketeak deskargatzea aktibatzen du."
 
 msgid "Installing…"
 msgstr ""
 
 msgid "Installing… {percent}%"
-msgstr ""
+msgstr "Instalatzen… %{percent}"
 
 msgid "Institution"
 msgstr "Erakundea"
@@ -4423,7 +4435,7 @@ msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Ebakidura azpiindize eta goi-indize mugekin"
 
 msgid "Inverse"
-msgstr ""
+msgstr "Alderantzizkoa"
 
 msgid "Inverse Cosecant Function"
 msgstr "Kosekante alderantzizko funtzioa"
@@ -4504,10 +4516,10 @@ msgid "Item Color"
 msgstr ""
 
 msgid "Its dictionary couldn't be read: {reason}"
-msgstr ""
+msgstr "Bere hiztegia ezin izan da irakurri: {reason}"
 
 msgid "Its licence limits who may use it: read the terms first."
-msgstr ""
+msgstr "Bere lizentziak mugatzen du nork erabil dezakeen: irakurri baldintzak lehenengo."
 
 msgid "Jamaica"
 msgstr ""
@@ -4588,7 +4600,7 @@ msgid "Label:"
 msgstr "Etiketa:"
 
 msgid "Language data"
-msgstr ""
+msgstr "Hizkuntza-datuak"
 
 msgid "Language Packs"
 msgstr ""
@@ -4600,19 +4612,19 @@ msgid "Language packs aren't available in the browser"
 msgstr ""
 
 msgid "Language packs aren't available in the browser."
-msgstr ""
+msgstr "Hizkuntza-paketak ez daude erabilgarri nabigatzailean."
 
 msgid "Language packs come from a test source: {source}"
-msgstr ""
+msgstr "Hizkuntza-paketak proba-iturri batetik datoz: {source}"
 
 msgid "Language packs need the font store folder, and there is none on this computer."
-msgstr ""
+msgstr "Hizkuntza-paketek letra-tipoen biltegiaren karpeta behar dute, eta ordenagailu honetan ez dago bat ere."
 
 msgid "Language Preferences…"
 msgstr "Hizkuntza-hobespenak…"
 
 msgid "Languages"
-msgstr ""
+msgstr "Hizkuntzak"
 
 msgid "Large\nOperator"
 msgstr "Eragile\nhandia"
@@ -4627,7 +4639,7 @@ msgid "Lasso Select"
 msgstr "Lazo-hautapena"
 
 msgid "Lasso selection"
-msgstr ""
+msgstr "Lazo-hautapena"
 
 msgid "Last Column"
 msgstr "Azken zutabea"
@@ -4657,7 +4669,7 @@ msgid "Latvian"
 msgstr ""
 
 msgid "Layout & Properties"
-msgstr ""
+msgstr "Diseinua eta propietateak"
 
 msgid "Layout Summary"
 msgstr "Diseinuaren laburpena"
@@ -4759,7 +4771,7 @@ msgid "Less than or equal"
 msgstr "Txikiagoa edo berdina"
 
 msgid "Let AI agents use this window"
-msgstr ""
+msgstr "Utzi AA agenteei leiho hau erabiltzen"
 
 msgctxt "template"
 msgid "Letter"
@@ -4805,7 +4817,7 @@ msgid "Levels:"
 msgstr "Mailak:"
 
 msgid "Licence: {licence}. Source: {source}"
-msgstr ""
+msgstr "Lizentzia: {licence}. Iturria: {source}"
 
 msgid "License"
 msgstr ""
@@ -4955,7 +4967,7 @@ msgid "Link…"
 msgstr "Esteka…"
 
 msgid "Linux display server"
-msgstr ""
+msgstr "Linux pantaila-zerbitzaria"
 
 msgid "List Definition"
 msgstr "Zerrenda-definizioa"
@@ -5057,7 +5069,7 @@ msgid "Macedonian"
 msgstr ""
 
 msgid "Macro name:"
-msgstr ""
+msgstr "Makroaren izena:"
 
 msgid "Macros"
 msgstr "Makroak"
@@ -5147,7 +5159,7 @@ msgid "Mark selected text as:"
 msgstr "Markatu hautatutako testua honela:"
 
 msgid "Mark the whole document as:"
-msgstr ""
+msgstr "Markatu dokumentu osoa honela:"
 
 msgid "Mark\nCitation"
 msgstr "Markatu\naipua"
@@ -5156,16 +5168,16 @@ msgid "Mark\nEntry"
 msgstr "Markatu\nsarrera"
 
 msgid "Markdown"
-msgstr ""
+msgstr "Markdown"
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
 msgid "Markdown Source"
-msgstr ""
+msgstr "Markdown iturria"
 
 msgid "Markdown Source takes up to 2 MB of text"
-msgstr ""
+msgstr "Markdown iturriak 2 MB arteko testua onartzen du"
 
 msgid "Markdown Source Text"
 msgstr ""
@@ -5261,7 +5273,7 @@ msgid "Missing Fonts"
 msgstr ""
 
 msgid "Missing fonts"
-msgstr ""
+msgstr "Falta diren letra-tipoak"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team eta WordCraft-en laguntzaileak."
@@ -5351,7 +5363,7 @@ msgid "Morocco"
 msgstr ""
 
 msgid "Mouse wheel scroll speed:"
-msgstr ""
+msgstr "Saguaren gurpilaren korritze-abiadura:"
 
 msgid "Move bar"
 msgstr ""
@@ -5459,7 +5471,7 @@ msgid "Navigation Pane"
 msgstr "Nabigazio-panela"
 
 msgid "Navigation views"
-msgstr ""
+msgstr "Nabigazio-ikuspegiak"
 
 msgid "Negated Relations"
 msgstr "Ukatutako erlazioak"
@@ -5498,7 +5510,7 @@ msgid "New documents will use WordCraft's built-in formatting."
 msgstr ""
 
 msgid "New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?"
-msgstr ""
+msgstr "Dokumentu berriek WordCraft-en formatu integratua erabiliko dute. Gordetako lehenetsiak ezin dira berreskuratu. Berrezarri?"
 
 msgid "New Drawing Canvas"
 msgstr "Marrazki-oihal berria"
@@ -5567,7 +5579,7 @@ msgid "Next sentence"
 msgstr "Hurrengo esaldia"
 
 msgid "Next sheet"
-msgstr ""
+msgstr "Hurrengo xafla"
 
 msgid "Nib floats over the window with tips and the occasional remark."
 msgstr "Nib leihoaren gainean dabil aholkuekin eta noizean behingo iruzkinekin."
@@ -5639,13 +5651,13 @@ msgid "No items to show."
 msgstr "Ez dago erakusteko elementurik."
 
 msgid "No language matches your search."
-msgstr ""
+msgstr "Ez dago bilaketarekin bat datorren hizkuntzarik."
 
 msgid "No languages to show yet."
-msgstr ""
+msgstr "Oraindik ez dago erakusteko hizkuntzarik."
 
 msgid "No line"
-msgstr ""
+msgstr "Lerrorik ez"
 
 msgid "No Markup"
 msgstr "Markarik gabe"
@@ -5666,7 +5678,7 @@ msgid "No new sources in that file"
 msgstr "Ez dago iturri berririk fitxategi horretan"
 
 msgid "No other WordCraft windows are open."
-msgstr ""
+msgstr "Ez dago WordCraft-en beste leihorik irekita."
 
 msgid "No Outline"
 msgstr "Ingeradarik gabe"
@@ -5729,7 +5741,7 @@ msgid "Nonbreaking Hyphen"
 msgstr "Marratxo zatiezina"
 
 msgid "None of the fonts this document is missing can be downloaded free of charge from their publisher."
-msgstr ""
+msgstr "Dokumentu honetan falta diren letra-tipoetako bat ere ezin da doan deskargatu argitaratzailearen webgunetik."
 
 msgid "Normal  {size} all"
 msgstr "Arrunta  {size} guztiak"
@@ -5771,7 +5783,7 @@ msgid "Not available right now"
 msgstr "Ez dago erabilgarri une honetan"
 
 msgid "Not available yet"
-msgstr ""
+msgstr "Oraindik ez dago erabilgarri"
 
 msgid "not editing an equation"
 msgstr "ez da ekuaziorik editatzen ari"
@@ -5792,7 +5804,7 @@ msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
-msgstr ""
+msgstr "Instalatu gabe — honela erakusten da"
 
 msgid "Not linked: click a text box"
 msgstr "Estekatu gabe: egin klik testu-koadro batean"
@@ -5810,7 +5822,7 @@ msgid "Not set"
 msgstr "Ezarri gabe"
 
 msgid "Not set: the system's choice"
-msgstr ""
+msgstr "Ezarri gabe: sistemaren aukera"
 
 msgid "Not set: the system's usual places"
 msgstr "Ezarri gabe: sistemaren ohiko kokapenak"
@@ -5858,7 +5870,7 @@ msgid "Number format"
 msgstr "Zenbaki-formatua"
 
 msgid "Number of columns"
-msgstr ""
+msgstr "Zutabe-kopurua"
 
 msgid "Number of columns:"
 msgstr "Zutabe kopurua:"
@@ -5867,7 +5879,7 @@ msgid "Number of Pages"
 msgstr ""
 
 msgid "Number of rows"
-msgstr ""
+msgstr "Errenkada-kopurua"
 
 msgid "Number of rows:"
 msgstr "Errenkada kopurua:"
@@ -5963,7 +5975,7 @@ msgid "Offset: Top Right"
 msgstr "Desplazamendua: gora eskuinera"
 
 msgid "Old menu keys"
-msgstr ""
+msgstr "Menu-tekla zaharrak"
 
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Menu-tekla zaharrak: Alt, {keys}. Jarraitu idazten, edo sakatu Esc bertan behera uzteko."
@@ -5972,7 +5984,7 @@ msgid "Oldstyle"
 msgstr ""
 
 msgid "On X11, the touchpad follows the mouse wheel speed."
-msgstr ""
+msgstr "X11-n, ukipen-panelak saguaren gurpilaren abiadura jarraitzen du."
 
 msgid "On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off."
 msgstr "Aktibatuta: kurtsorea bere leku berrira irristatzen da idaztean edo geziak erabiltzean, eta keinua apaltzen da. Desaktibatuta: jauzi egiten du eta keinuka dabil."
@@ -5981,7 +5993,7 @@ msgid "On: WordCraft opens on File › Home, with a blank document, the template
 msgstr "Aktibatuta: WordCraft Fitxategia › Hasiera atalean irekitzen da, dokumentu huts batekin, txantiloiekin eta azken dokumentuekin. Desaktibatuta: dokumentu huts bat irekitzen du."
 
 msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
-msgstr ""
+msgstr "Aktibatuta: . ! edo ? ondoren zuzenean itsatsitako hitzei falta zaien tartea gehitzen zaie aurrean. Desaktibatu kodea, helbideak edo datuak kopiatu bezala itsatsi nahi badituzu."
 
 msgid "One"
 msgstr "Bat"
@@ -6038,7 +6050,7 @@ msgid "Only label and number"
 msgstr "Etiketa eta zenbakia soilik"
 
 msgid "Only text properties can be changed."
-msgstr ""
+msgstr "Testu-propietateak soilik alda daitezke."
 
 msgid "Only the allowed styles can be applied."
 msgstr "Baimendutako estiloak soilik aplika daitezke."
@@ -6050,10 +6062,10 @@ msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "Web (http, https) eta posta (mailto) estekak soilik jarrai daitezke"
 
 msgid "Only you can change these settings: a click or key an automation client sends doesn't count."
-msgstr ""
+msgstr "Zuk bakarrik alda ditzakezu ezarpen hauek: automatizazio-bezero batek bidalitako klik edo tekla batek ez du balio."
 
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
-msgstr ""
+msgstr "Zuk bakarrik aktiba ditzakezu deskargak: egin klik botoian zeuk. Agenteek instala dezakete aktibatu ondoren."
 
 msgid "opacity, transparency"
 msgstr ""
@@ -6072,16 +6084,16 @@ msgid "Open path"
 msgstr ""
 
 msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
-msgstr ""
+msgstr "Ireki honekin aplikazioen zerrenda erakusten du aukeratzeko. Gorde honela kopia bat gordetzen du."
 
 msgid "Open With…"
-msgstr ""
+msgstr "Ireki honekin…"
 
 msgid "Open {app}"
 msgstr ""
 
 msgid "Open, and Save As for a document you have not saved yet, start in this folder."
-msgstr ""
+msgstr "Ireki eta Gorde honela, oraindik gorde ez duzun dokumentu batentzat, karpeta honetan hasten dira."
 
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument testua (*.odt)"
@@ -6090,10 +6102,10 @@ msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
 msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
-msgstr ""
+msgstr "Txertatutako fitxategiak irekitzea ez dago oraindik erabilgarri sistema honetan. Gorde kopia bat horren ordez."
 
 msgid "Opening embedded files isn't available on this system yet. You can save a copy."
-msgstr ""
+msgstr "Txertatutako fitxategiak irekitzea ez dago oraindik erabilgarri sistema honetan. Kopia bat gorde dezakezu."
 
 msgid "Opening print dialog…"
 msgstr "Inprimatze-elkarrizketa irekitzen…"
@@ -6123,19 +6135,19 @@ msgid "Or"
 msgstr "Edo"
 
 msgid "Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft."
-msgstr ""
+msgstr "Edo instalatu aplikazio guztientzat: kopiatu letra-tipoaren fitxategiak zure karpeta pertsonaleko .local/share/fonts karpetan eta berrabiarazi WordCraft."
 
 msgid "Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft."
-msgstr ""
+msgstr "Edo instalatu aplikazio guztientzat: egin klik bikoitza letra-tipoaren fitxategi bakoitzean, aukeratu Instalatu Letra-tipoen liburuan eta berrabiarazi WordCraft."
 
 msgid "Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft."
-msgstr ""
+msgstr "Edo instalatu aplikazio guztientzat: hautatu letra-tipoaren fitxategiak, egin klik eskuineko botoiarekin, aukeratu Instalatu eta berrabiarazi WordCraft."
 
 msgid "Or save a copy in another format:"
 msgstr "Edo gorde kopia bat beste formatu batean:"
 
 msgid "Order"
-msgstr ""
+msgstr "Ordena"
 
 msgid "Ordinals (1st) as superscript"
 msgstr "Ordinalak (1.) goi-indize gisa"
@@ -6213,7 +6225,7 @@ msgid "Overtype (typing replaces the characters after the caret)"
 msgstr "Gainidaztea (idazteak kurtsorearen ondorengo karaktereak ordezten ditu)"
 
 msgid "Own name and code"
-msgstr ""
+msgstr "Izen eta kode propioak"
 
 msgid "Page Background"
 msgstr "Orriaren atzeko planoa"
@@ -6312,7 +6324,7 @@ msgid "Page\nNumber"
 msgstr "Orri-\nzenbakia"
 
 msgid "Pages in the range"
-msgstr ""
+msgstr "Barrutiko orriak"
 
 msgid "Pages like 1-3, 5"
 msgstr "Orriak, adib. 1-3, 5"
@@ -6321,7 +6333,7 @@ msgid "Pages of bookmark:"
 msgstr "Laster-markaren orriak:"
 
 msgid "Pages per sheet"
-msgstr ""
+msgstr "Orriak xafla bakoitzeko"
 
 msgid "Panama"
 msgstr ""
@@ -6366,10 +6378,13 @@ msgid "Paragraph style"
 msgstr "Paragrafo-estiloa"
 
 msgid "Paragraph Tools"
-msgstr ""
+msgstr "Paragrafo-erremintak"
 
 msgid "Paragraph Up"
 msgstr "Paragrafoa gora"
+
+msgid "Paragraph\\nTools"
+msgstr "Paragrafo\nerremintak"
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6492,13 +6507,13 @@ msgid "Pick a field from the list"
 msgstr "Aukeratu eremu bat zerrendatik"
 
 msgid "Pick a template on the desktop app"
-msgstr ""
+msgstr "Aukeratu txantiloi bat mahaigaineko aplikazioan"
 
 msgid "Pick by"
 msgstr ""
 
 msgid "Pick the font files:"
-msgstr ""
+msgstr "Aukeratu letra-tipoaren fitxategiak:"
 
 msgid "picked"
 msgstr ""
@@ -6522,7 +6537,7 @@ msgid "Picture Format"
 msgstr "Irudiaren formatua"
 
 msgid "Picture source"
-msgstr ""
+msgstr "Irudiaren iturria"
 
 msgid "Picture Styles"
 msgstr "Irudi-estiloak"
@@ -6621,7 +6636,7 @@ msgid "preferences, settings, prefs"
 msgstr ""
 
 msgid "Preferred width"
-msgstr ""
+msgstr "Zabalera hobetsia"
 
 msgid "Preferred width:"
 msgstr "Hobetsitako zabalera:"
@@ -6675,7 +6690,7 @@ msgid "Previous sentence"
 msgstr "Aurreko esaldia"
 
 msgid "Previous sheet"
-msgstr ""
+msgstr "Aurreko xafla"
 
 msgid "Print Documents"
 msgstr "Inprimatu dokumentuak"
@@ -6723,10 +6738,10 @@ msgid "Printer discovery failed."
 msgstr "Inprimagailuen bilaketak huts egin du."
 
 msgid "Printer Properties…"
-msgstr ""
+msgstr "Inprimagailuaren propietateak…"
 
 msgid "Printing cancelled. Nothing was sent to the printer."
-msgstr ""
+msgstr "Inprimaketa bertan behera utzi da. Ez da ezer bidali inprimagailura."
 
 msgid "Privacy for this document"
 msgstr "Dokumentu honen pribatutasuna"
@@ -6777,16 +6792,16 @@ msgid "Proofing language"
 msgstr "Zuzenketa-hizkuntza"
 
 msgid "Property names are 1–{max} characters."
-msgstr ""
+msgstr "Propietate-izenek 1–{max} karaktere dituzte."
 
 msgid "Property values are at most {max} bytes."
-msgstr ""
+msgstr "Propietate-balioek gehienez {max} byte dituzte."
 
 msgid "Protect Document"
 msgstr "Babestu dokumentua"
 
 msgid "Provider"
-msgstr ""
+msgstr "Hornitzailea"
 
 msgid "pt"
 msgstr "pt"
@@ -6801,7 +6816,7 @@ msgid "Put the caret in a content control first."
 msgstr "Jarri kurtsorea eduki-kontrol batean lehenik."
 
 msgid "Put the caret in a table first."
-msgstr ""
+msgstr "Jarri kurtsorea lehenengo taula batean."
 
 msgid "Put the default commands back on the Quick Access Toolbar?"
 msgstr "Komando lehenetsiak berriro jarri nahi dituzu sarbide azkarreko tresna-barran?"
@@ -6837,7 +6852,7 @@ msgid "Radio choice"
 msgstr ""
 
 msgid "Radio choices will become locked labels in the Word copy."
-msgstr ""
+msgstr "Aukera-botoien hautaketak etiketa blokeatu bihurtuko dira Word-en kopian."
 
 msgid "Raised/lowered"
 msgstr "Igoa/jaitsia"
@@ -6909,19 +6924,19 @@ msgid "Recipient lists"
 msgstr "Hartzaileen zerrendak"
 
 msgid "Recipients"
-msgstr ""
+msgstr "Hartzaileak"
 
 msgid "Recipients: {count}"
 msgstr "Hartzaileak: {count}"
 
 msgid "Reclaim"
-msgstr ""
+msgstr "Berreskuratu"
 
 msgid "Reclaim temporary save backups"
-msgstr ""
+msgstr "Berreskuratu gordetzeko aldi baterako babeskopiak"
 
 msgid "Reclaim temporary save backups?"
-msgstr ""
+msgstr "Gordetzeko aldi baterako babeskopiak berreskuratu?"
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Koloreztatu berriro kolore bakarreko irudi bat, ikono bat adibidez"
@@ -6930,16 +6945,16 @@ msgid "Recolor Selected Ink"
 msgstr "Koloreztatu berriro hautatutako tinta"
 
 msgid "Record"
-msgstr ""
+msgstr "Grabatu"
 
 msgid "Record Macro"
 msgstr "Grabatu makroa"
 
 msgid "Records"
-msgstr ""
+msgstr "Erregistroak"
 
 msgid "Record…"
-msgstr ""
+msgstr "Grabatu…"
 
 msgid "Recover documents"
 msgstr "Berreskuratu dokumentuak"
@@ -6993,10 +7008,10 @@ msgid "Reject All Changes"
 msgstr "Baztertu aldaketa guztiak"
 
 msgid "Reject All Changes and Stop Tracking"
-msgstr ""
+msgstr "Baztertu aldaketa guztiak eta utzi aldaketak kontrolatzeari"
 
 msgid "Reject and Move to Next"
-msgstr ""
+msgstr "Baztertu eta joan hurrengora"
 
 msgid "Reject Change"
 msgstr "Baztertu aldaketa"
@@ -7107,10 +7122,10 @@ msgid "remove, delete, erase, clear"
 msgstr ""
 
 msgid "Removed {count} documents from the recent list"
-msgstr ""
+msgstr "{count} dokumentu kendu dira azken fitxategien zerrendatik"
 
 msgid "Removed {name} from the recent list"
-msgstr ""
+msgstr "{name} kendu da azken fitxategien zerrendatik"
 
 msgid "Rename Document"
 msgstr "Aldatu dokumentuaren izena"
@@ -7122,7 +7137,7 @@ msgid "Reopen"
 msgstr "Ireki berriro"
 
 msgid "Reopen this comment to recover its draft."
-msgstr ""
+msgstr "Ireki berriro iruzkin hau bere zirriborroa berreskuratzeko."
 
 msgid "Repeat as header row on each page"
 msgstr "Errepikatu goiburu-errenkada gisa orri bakoitzean"
@@ -7188,7 +7203,7 @@ msgid "Reset Crop"
 msgstr "Berrezarri moztea"
 
 msgid "Reset Default Formatting"
-msgstr ""
+msgstr "Berrezarri formatu lehenetsia"
 
 msgid "Reset Graphic"
 msgstr "Berrezarri grafikoa"
@@ -7380,7 +7395,7 @@ msgid "Row"
 msgstr "Errenkada"
 
 msgid "Row height is"
-msgstr ""
+msgstr "Errenkadaren altuera da"
 
 msgid "Row:"
 msgstr "Errenkada:"
@@ -7431,7 +7446,7 @@ msgid "Save and Update"
 msgstr ""
 
 msgid "Save as ODT to keep the radio groups editable."
-msgstr ""
+msgstr "Gorde ODT gisa aukera-botoien taldeak editagarri mantentzeko."
 
 msgid "Save as Word Template…"
 msgstr "Gorde Word txantiloi gisa…"
@@ -7452,7 +7467,7 @@ msgid "Saved {path}"
 msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
-msgstr ""
+msgstr "Gordeta. Formatudun ikuspegian egindako aldaketek Markdown berriro idaztea ekarri zuten, beraz bere diseinu propioa ez da mantendu."
 
 msgid "Saved. Saved again. Still saved. It's very saved."
 msgstr "Gordeta. Berriro gordeta. Oraindik gordeta. Oso gordeta dago."
@@ -7488,22 +7503,22 @@ msgid "Scatter"
 msgstr "Sakabanaketa"
 
 msgid "Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence."
-msgstr ""
+msgstr "Pantailan bakarrik. Dokumentuaren atzeko planoek, inprimatzeak eta esportazioek beren koloreak mantentzen dituzte. Orri ilunak eta irakurketa-moduaren kolore esplizituek lehentasuna dute."
 
 msgid "Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged."
-msgstr ""
+msgstr "Pantailan bakarrik. Azpipixelen leunketak orriko testuaren ertzak finagoak egiten ditu zeharka, kolore ahul batekin, eta marrazteko denbora gehiago behar du. Inprimatzeak eta esportazioak ez dute aldaketarik."
 
 msgid "Screen Paper Color"
 msgstr ""
 
 msgid "Screen paper color:"
-msgstr ""
+msgstr "Pantailako paper-kolorea:"
 
 msgid "Screen Text Smoothing"
 msgstr ""
 
 msgid "Screen text smoothing:"
-msgstr ""
+msgstr "Pantailako testuaren leunketa:"
 
 msgid "Screenshot"
 msgstr ""
@@ -7524,7 +7539,7 @@ msgid "Scroll ribbon right"
 msgstr "Korritu zinta eskuinera"
 
 msgid "Scrolling"
-msgstr ""
+msgstr "Korritzea"
 
 msgid "Seafoam"
 msgstr ""
@@ -7638,7 +7653,7 @@ msgid "Select a printer"
 msgstr "Hautatu inprimagailu bat"
 
 msgid "Select a property to change."
-msgstr ""
+msgstr "Hautatu aldatzeko propietate bat."
 
 msgid "select a shape first"
 msgstr "hautatu forma bat lehenik"
@@ -7647,7 +7662,7 @@ msgid "select a shape or decorative text first"
 msgstr ""
 
 msgid "Select a shape, text box or drawing canvas to format it."
-msgstr ""
+msgstr "Hautatu forma bat, testu-koadro bat edo marrazki-oihal bat formatua emateko."
 
 msgid "Select a shape, text box or drawing canvas to format its fill."
 msgstr "Hautatu forma, testu-koadro edo marrazki-oihal bat haren betegarriari formatua emateko."
@@ -7746,7 +7761,7 @@ msgid "Semitransparent"
 msgstr ""
 
 msgid "Send by email"
-msgstr ""
+msgstr "Bidali posta elektronikoz"
 
 msgid "Send My Words Automatically"
 msgstr ""
@@ -7767,7 +7782,7 @@ msgid "Separate text at"
 msgstr "Bereizi testua hemen"
 
 msgid "Separate text with"
-msgstr ""
+msgstr "Banandu testua honekin"
 
 msgid "Separator:"
 msgstr "Bereizlea:"
@@ -7797,7 +7812,7 @@ msgid "Set As Default"
 msgstr "Ezarri lehenetsi gisa"
 
 msgid "Set as default"
-msgstr ""
+msgstr "Ezarri lehenetsi gisa"
 
 msgid "Set As Default (Font)"
 msgstr ""
@@ -7824,7 +7839,7 @@ msgid "Set Equation"
 msgstr "Ezarri ekuazioa"
 
 msgid "Set left- and first-indent with tabs and backspaces"
-msgstr ""
+msgstr "Ezarri ezkerreko eta lehen lerroko koska tabuladoreekin eta atzerakoekin"
 
 msgid "Set Numbering Value"
 msgstr "Ezarri zenbakitze-balioa"
@@ -7836,10 +7851,10 @@ msgid "Set Proofing Language…"
 msgstr "Ezarri zuzenketa-hizkuntza…"
 
 msgid "Set the colors in the Text Pane to use custom colors."
-msgstr ""
+msgstr "Ezarri koloreak Testu-panelean kolore pertsonalizatuak erabiltzeko."
 
 msgid "set your name in File › Options"
-msgstr ""
+msgstr "ezarri zure izena Fitxategia › Aukerak atalean"
 
 msgid "Set {row} as History Brush Source"
 msgstr ""
@@ -7854,7 +7869,7 @@ msgid "Shadow, glow and soft edges"
 msgstr "Itzala, distira eta ertz leunak"
 
 msgid "Shape color"
-msgstr ""
+msgstr "Formaren kolorea"
 
 msgid "Shape Fill"
 msgstr "Betegarria"
@@ -7869,10 +7884,10 @@ msgid "Shape Styles"
 msgstr "Forma-estiloak"
 
 msgid "Sheet {page} of {pages}"
-msgstr ""
+msgstr "{pages} xafletatik {page}. xafla"
 
 msgid "Sheets"
-msgstr ""
+msgstr "Orriak"
 
 msgid "Shift+Enter starts a new line without starting a new paragraph."
 msgstr "Maius+Sartu teklak lerro berri bat hasten du paragrafo berririk hasi gabe."
@@ -8046,7 +8061,7 @@ msgid "Show variable fonts"
 msgstr ""
 
 msgid "Show {row}"
-msgstr ""
+msgstr "Erakutsi {row}"
 
 msgid "Show/Hide ¶"
 msgstr "Erakutsi/ezkutatu ¶"
@@ -8064,10 +8079,10 @@ msgid "Showing the first {count} items."
 msgstr "Lehen {count} elementuak erakusten."
 
 msgid "Shown as {fonts} · {publisher}"
-msgstr ""
+msgstr "{fonts} gisa erakusten da · {publisher}"
 
 msgid "Shown in substitute fonts. Click for details."
-msgstr ""
+msgstr "Ordezko letra-tipoekin erakusten da. Egin klik xehetasunak ikusteko."
 
 msgid "Shows a tree: each item below the item it belongs to."
 msgstr "Zuhaitz bat erakusten du: elementu bakoitza dagokion elementuaren azpian."
@@ -8268,7 +8283,7 @@ msgid "Solid fill"
 msgstr "Betegarri trinkoa"
 
 msgid "Solid line"
-msgstr ""
+msgstr "Lerro jarraitua"
 
 msgid "Some preferences were reset"
 msgstr ""
@@ -8352,7 +8367,7 @@ msgid "Special Characters"
 msgstr "Karaktere bereziak"
 
 msgid "Specify height"
-msgstr ""
+msgstr "Zehaztu altuera"
 
 msgid "Specify height:"
 msgstr "Zehaztu altuera:"
@@ -8445,13 +8460,13 @@ msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
 msgid "Status bar"
-msgstr ""
+msgstr "Egoera-barra"
 
 msgid "Status bar count:"
-msgstr ""
+msgstr "Egoera-barrako kontagailua:"
 
 msgid "Status count"
-msgstr ""
+msgstr "Egoera-kontagailua"
 
 msgid "Still rendering…"
 msgstr ""
@@ -8460,7 +8475,7 @@ msgid "Still there? I can hear you thinking."
 msgstr "Hor zaude oraindik? Pentsatzen entzuten zaitut."
 
 msgid "Stop color"
-msgstr ""
+msgstr "Gelditzeko kolorea"
 
 msgid "Stop Protection"
 msgstr "Gelditu babesa"
@@ -8469,10 +8484,10 @@ msgid "Stop Reading"
 msgstr "Utzi irakurtzeari"
 
 msgid "Stop Recording"
-msgstr ""
+msgstr "Gelditu grabazioa"
 
 msgid "Stop recording first"
-msgstr ""
+msgstr "Gelditu grabazioa lehenengo"
 
 msgid "Stopped"
 msgstr "Geldituta"
@@ -8511,7 +8526,7 @@ msgid "Style based on:"
 msgstr "Estiloaren oinarria:"
 
 msgid "Style Color"
-msgstr ""
+msgstr "Estiloaren kolorea"
 
 msgid "Style Inspector"
 msgstr "Estilo-ikuskatzailea"
@@ -8523,7 +8538,7 @@ msgid "Style Set"
 msgstr "Estilo-multzoa"
 
 msgid "Style Sets"
-msgstr ""
+msgstr "Estilo-multzoak"
 
 msgid "Style: APA"
 msgstr "Estiloa: APA"
@@ -8577,10 +8592,10 @@ msgid "Suggest My Words"
 msgstr ""
 
 msgid "Suggest my words"
-msgstr ""
+msgstr "Iradoki nire hitzak"
 
 msgid "Suggest my words for Tinta's dictionaries"
-msgstr ""
+msgstr "Iradoki nire hitzak Tinta-ren hiztegietarako"
 
 msgid "Suggested"
 msgstr "Iradokia"
@@ -8625,7 +8640,7 @@ msgid "Summations"
 msgstr "Batukariak"
 
 msgid "Support"
-msgstr ""
+msgstr "Laguntza"
 
 msgid "Suppress line numbers"
 msgstr "Ezkutatu lerro-zenbakiak"
@@ -8657,6 +8672,9 @@ msgstr "Aldatu moduak"
 msgid "Switch Windows"
 msgstr ""
 
+msgid "Switch\\nWindows"
+msgstr "Aldatu\nleihoz"
+
 msgid "Switch\nModes"
 msgstr "Aldatu\nmoduak"
 
@@ -8667,10 +8685,10 @@ msgid "Switzerland"
 msgstr ""
 
 msgid "Symbol…"
-msgstr ""
+msgstr "Ikurra…"
 
 msgid "Synchronous Scrolling"
-msgstr ""
+msgstr "Aldibereko korritzea"
 
 msgid "Synonyms"
 msgstr "Sinonimoak"
@@ -8683,7 +8701,7 @@ msgid "System"
 msgstr "Sistema"
 
 msgid "System dictionary"
-msgstr ""
+msgstr "Sistemaren hiztegia"
 
 msgid "Tab Character"
 msgstr "Tabulazio-karakterea"
@@ -8710,7 +8728,7 @@ msgid "Table Design"
 msgstr "Taularen diseinua"
 
 msgid "Table direction"
-msgstr ""
+msgstr "Taularen norabidea"
 
 msgid "Table direction:"
 msgstr "Taularen norabidea:"
@@ -8719,7 +8737,7 @@ msgid "Table Grid"
 msgstr "Taula-sareta"
 
 msgid "Table gridlines"
-msgstr ""
+msgstr "Taularen sareta-lerroak"
 
 msgid "Table Layout"
 msgstr "Taularen diseinua"
@@ -8767,7 +8785,7 @@ msgid "Table Styles"
 msgstr "Taula-estiloak"
 
 msgid "Table styles are edited from Table Design."
-msgstr ""
+msgstr "Taula-estiloak Taularen diseinua atalean editatzen dira."
 
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloidea   11,00\" × 17,00\""
@@ -8800,7 +8818,7 @@ msgid "Tangent Function"
 msgstr "Tangente funtzioa"
 
 msgid "Task Panes"
-msgstr ""
+msgstr "Zeregin-panelak"
 
 msgid "TC entry fields"
 msgstr "TC sarrera-eremuak"
@@ -8812,13 +8830,13 @@ msgid "Technology"
 msgstr "Teknologia"
 
 msgid "Tell me when a document's missing fonts can be downloaded"
-msgstr ""
+msgstr "Abisatu dokumentu bateko falta diren letra-tipoak deskarga daitezkeenean"
 
 msgid "Telugu"
 msgstr ""
 
 msgid "Template"
-msgstr ""
+msgstr "Txantiloia"
 
 msgid "Templates and Add-ins"
 msgstr "Txantiloiak eta osagarriak"
@@ -8839,13 +8857,13 @@ msgid "text boxes can't go inside a text box"
 msgstr "testu-koadroak ezin dira testu-koadro baten barruan joan"
 
 msgid "Text cursor"
-msgstr ""
+msgstr "Testu-kurtsorea"
 
 msgid "Text Direction"
 msgstr "Testuaren norabidea"
 
 msgid "Text direction"
-msgstr ""
+msgstr "Testuaren norabidea"
 
 msgid "Text Effects"
 msgstr "Testu-efektuak"
@@ -8863,7 +8881,7 @@ msgid "Text Highlight Color"
 msgstr "Testua nabarmentzeko kolorea"
 
 msgid "Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge."
-msgstr ""
+msgstr "Falta den letra-tipo batean dagoen testua beste letra-tipo batekin erakusten da, beraz agian ez da idatzi zen bezala ikusiko. Deskargak doakoak dira."
 
 msgid "Text indent at:"
 msgstr "Testu-koska hemen:"
@@ -8884,10 +8902,10 @@ msgid "Text Pane"
 msgstr "Testu-panela"
 
 msgid "Text properties only: Word's number, date and yes-no types aren't offered."
-msgstr ""
+msgstr "Testu-propietateak soilik: Word-en zenbaki, data eta bai/ez motak ez dira eskaintzen."
 
 msgid "Text Size"
-msgstr ""
+msgstr "Testuaren tamaina"
 
 msgid "Text size"
 msgstr "Testuaren tamaina"
@@ -8905,7 +8923,7 @@ msgid "Text Wrapping"
 msgstr "Testu-egokitzapena"
 
 msgid "Text wrapping"
-msgstr ""
+msgstr "Testuaren doikuntza"
 
 msgid "text, type"
 msgstr ""
@@ -8929,7 +8947,7 @@ msgid "That password isn't right. Check it (passwords are case-sensitive) and tr
 msgstr "Pasahitza ez da zuzena. Egiaztatu (pasahitzek maiuskulak eta minuskulak bereizten dituzte) eta saiatu berriro."
 
 msgid "That place is no longer in the document."
-msgstr ""
+msgstr "Leku hori ez dago dokumentuan jada."
 
 msgid "The app"
 msgstr ""
@@ -8941,7 +8959,7 @@ msgid "the Clipboard pane is empty"
 msgstr "arbel-panela hutsik dago"
 
 msgid "The comment was removed. Its draft could not be saved."
-msgstr ""
+msgstr "Iruzkina kendu da. Bere zirriborroa ezin izan da gorde."
 
 msgid "the cursor isn't in a table"
 msgstr "kurtsorea ez dago taula batean"
@@ -8974,16 +8992,16 @@ msgid "The document you are editing keeps the names and dates; only the saved fi
 msgstr "Editatzen ari zaren dokumentuak izenak eta datak mantentzen ditu; gordetako fitxategiak soilik kentzen ditu."
 
 msgid "The download failed: {error}"
-msgstr ""
+msgstr "Deskargak huts egin du: {error}"
 
 msgid "The download stopped unexpectedly."
-msgstr ""
+msgstr "Deskarga ustekabean gelditu da."
 
 msgid "The driver did not return settings for the selected printer."
-msgstr ""
+msgstr "Kontrolagailuak ez du hautatutako inprimagailuaren ezarpenik itzuli."
 
 msgid "The email holds {n} of {total} words; send the rest next time, or copy the list."
-msgstr ""
+msgstr "Mezuak {total} hitzetatik {n} ditu; bidali gainerakoak hurrengoan edo kopiatu zerrenda."
 
 msgid "The expression is too big"
 msgstr ""
@@ -9037,13 +9055,13 @@ msgid "The picture could not be read"
 msgstr ""
 
 msgid "The picture on the clipboard couldn't be read: {error}"
-msgstr ""
+msgstr "Arbelean zegoen irudia ezin izan da irakurri: {error}"
 
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
-msgstr ""
+msgstr "Aurrebista ezin izan da marraztu"
 
 msgid "The printer, two-sided printing and pages per sheet are chosen in that dialog."
 msgstr "Inprimagailua, bi aldeko inprimatzea eta orri bakoitzeko orrialdeak elkarrizketa horretan aukeratzen dira."
@@ -9058,7 +9076,7 @@ msgid "The spelling and grammar check is complete."
 msgstr "Ortografia- eta gramatika-egiaztapena osatu da."
 
 msgid "The spelling and hyphenation data WordCraft uses, and their licences."
-msgstr ""
+msgstr "WordCraft-ek erabiltzen dituen ortografia- eta silabaz banatzeko datuak, eta haien lizentziak."
 
 msgid "The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}"
 msgstr "Ezin izan da {language} hizkuntzaren ortografia-hiztegia irakurri, beraz ez da egiaztatzen. Fitxategia: {file}. Arrazoia: {reason}"
@@ -9106,7 +9124,7 @@ msgid "Themes"
 msgstr "Gaiak"
 
 msgid "Then add it to WordCraft"
-msgstr ""
+msgstr "Gero, gehitu WordCraft-i"
 
 msgid "Then by"
 msgstr "Ondoren honen arabera"
@@ -9115,7 +9133,7 @@ msgid "Then insert:"
 msgstr "Orduan txertatu:"
 
 msgid "There are no macros yet. Record one to add it here."
-msgstr ""
+msgstr "Oraindik ez dago makrorik. Grabatu bat hemen gehitzeko."
 
 msgid "there is no ink to replay"
 msgstr "ez dago erreproduzitzeko tintarik"
@@ -9160,7 +9178,7 @@ msgid "this chart was made in another program: WordCraft shows it but can't edit
 msgstr "diagrama hau beste programa batean egin zen: WordCraft-ek erakusten du baina ezin du editatu"
 
 msgid "This comment is resolved. Reopen it to save the draft."
-msgstr ""
+msgstr "Iruzkin hau ebatzita dago. Ireki berriro zirriborroa gordetzeko."
 
 msgid "this diagram can't be edited"
 msgstr ""
@@ -9172,13 +9190,13 @@ msgid "This document"
 msgstr "Dokumentu hau"
 
 msgid "This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back."
-msgstr ""
+msgstr "Dokumentu honek Markdown-ek onartzen ez duen edukia du. Testua hemen aldatzeak kendu egiten du; ondoren Desegin bakarrak berreskuratzen du."
 
 msgid "This document has no custom properties."
-msgstr ""
+msgstr "Dokumentu honek ez du propietate pertsonalizaturik."
 
 msgid "This document only?"
-msgstr ""
+msgstr "Dokumentu hau soilik?"
 
 msgid "This field has no options."
 msgstr "Eremu honek ez du aukerarik."
@@ -9199,10 +9217,10 @@ msgid "this item is already at the top level"
 msgstr "elementu hau goiko mailan dago dagoeneko"
 
 msgid "This kind of file can only be saved, not opened from the document."
-msgstr ""
+msgstr "Fitxategi mota hau gorde daiteke soilik, ezin da dokumentutik ireki."
 
 msgid "This object holds {name}."
-msgstr ""
+msgstr "Objektu honek {name} dauka."
 
 msgid "This page"
 msgstr "Orri hau"
@@ -9326,7 +9344,7 @@ msgid "Total Row"
 msgstr "Guztizkoen errenkada"
 
 msgid "Touchpad scroll speed:"
-msgstr ""
+msgstr "Ukipen-panelaren korritze-abiadura:"
 
 msgid "trace, vectorize"
 msgstr ""
@@ -9437,7 +9455,7 @@ msgid "Type a page number, or +2 / -1."
 msgstr "Idatzi orri-zenbaki bat, edo +2 / -1."
 
 msgid "Type a size in any unit, such as 3 cm or 300 px."
-msgstr ""
+msgstr "Idatzi tamaina edozein unitatetan, adibidez 3 cm edo 300 px."
 
 msgid "Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions."
 msgstr "Idatzi tamaina bat edozein unitatetan, 5 cm edo 300 px adibidez. Beste aldeak jarraitzen dio, irudiak bere proportzioak mantentzeko."
@@ -9598,7 +9616,7 @@ msgid "Update available"
 msgstr ""
 
 msgid "Update check is not supported in the web browser."
-msgstr ""
+msgstr "Eguneraketen bilaketa ez dago erabilgarri web-nabigatzailean."
 
 msgid "Update checks are turned off in {app}."
 msgstr ""
@@ -9634,7 +9652,7 @@ msgid "Update to Match Selection"
 msgstr "Eguneratu hautapenarekin bat etor dadin"
 
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
-msgstr ""
+msgstr "Eguneraketak desaktibatuta daude leiho honetan: WordCraft beste programa baten AppImage ezarpenekin abiarazi da. Abiarazi WordCraft bere menu-sarreratik eguneratzeko."
 
 msgid "Updates have not been checked yet."
 msgstr ""
@@ -9667,13 +9685,13 @@ msgid "Use the browser's full screen (F11)"
 msgstr "Erabili nabigatzailearen pantaila osoa (F11)"
 
 msgid "Use the current style set and theme for all new documents?"
-msgstr ""
+msgstr "Estilo-multzo eta gai oraingoak erabili dokumentu berri guztietarako?"
 
 msgid "Use the Insert key to switch overtype on and off"
 msgstr "Erabili Insert tekla gainidaztea aktibatu eta desaktibatzeko"
 
 msgid "Use this formatting as the default for:"
-msgstr ""
+msgstr "Erabili formatu hau lehenetsi gisa honetarako:"
 
 msgid "Use wildcards"
 msgstr "Erabili komodinak"
@@ -9706,7 +9724,7 @@ msgid "Version {version} ({build})"
 msgstr "{version} bertsioa ({build})"
 
 msgid "Vertical alignment"
-msgstr ""
+msgstr "Lerrokatze bertikala"
 
 msgid "Vertical alignment:"
 msgstr "Lerrokatze bertikala:"
@@ -9727,13 +9745,13 @@ msgid "View Alt Text…"
 msgstr "Ikusi ordezko testua…"
 
 msgid "View and edit the document's custom properties."
-msgstr ""
+msgstr "Ikusi eta editatu dokumentuaren propietate pertsonalizatuak."
 
 msgid "View Gridlines"
 msgstr "Ikusi sareta-lerroak"
 
 msgid "View Side by Side"
-msgstr ""
+msgstr "Ikusi aldeko"
 
 msgid "View State"
 msgstr "Ikuspegiaren egoera"
@@ -9952,7 +9970,7 @@ msgid "Yields"
 msgstr "Ematen du"
 
 msgid "You can also right-click the count in the status bar to change it."
-msgstr ""
+msgstr "Eskuineko botoiarekin klik egin dezakezu egoera-barrako kontagailuan ere, hura aldatzeko."
 
 msgid "You haven't saved in a while, and AutoSave is off. Save now?"
 msgstr "Aspaldi ez duzu gorde, eta gordetze automatikoa desaktibatuta dago. Gorde orain?"
@@ -9964,10 +9982,10 @@ msgid "Your document is now the most saved document in history."
 msgstr "Zure dokumentua historiako dokumenturik gordeena da orain."
 
 msgid "Your languages"
-msgstr ""
+msgstr "Zure hizkuntzak"
 
 msgid "Your own dictionary"
-msgstr ""
+msgstr "Zure hiztegia"
 
 msgid "Your system doesn't report an animation setting, so animation effects stay on."
 msgstr "Sistemak ez du animazio-ezarpenik adierazten, beraz animazio-efektuak aktibatuta jarraitzen dute."

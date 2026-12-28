@@ -50,7 +50,7 @@ msgid "({s} not exported: {first})"
 msgstr ""
 
 msgid "+ Dictionary"
-msgstr ""
+msgstr "+ Hiztegia"
 
 msgid "+ Page {p}"
 msgstr ""
@@ -83,7 +83,7 @@ msgid "1 issue"
 msgstr "Arazo 1"
 
 msgid "1 line"
-msgstr ""
+msgstr "lerro 1"
 
 msgid "1 mark"
 msgstr "Marka 1"
@@ -104,7 +104,7 @@ msgid "1 page was scanned."
 msgstr ""
 
 msgid "100% (opaque)"
-msgstr ""
+msgstr "%100 (opakoa)"
 
 msgid "180 degrees"
 msgstr "180 gradu"
@@ -137,7 +137,7 @@ msgid "; 1 signed file kept its images"
 msgstr ""
 
 msgid "; cancelled — {n} files were not run"
-msgstr ""
+msgstr "; bertan behera utzi da: {n} fitxategi ez dira exekutatu"
 
 msgid "; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A"
 msgstr ""
@@ -164,7 +164,7 @@ msgid "; the document is signed, so its images were left as they are"
 msgstr ""
 
 msgid "; {n} files already had text"
-msgstr ""
+msgstr "; {n} fitxategik testua zuten jada"
 
 msgid "; {n} images downsampled"
 msgstr ""
@@ -194,7 +194,7 @@ msgid "`{command}` {when}"
 msgstr "`{command}` {when}"
 
 msgid "A 3×3 median filter against scan speckle"
-msgstr ""
+msgstr "3×3 mediana-iragazkia eskaneatzearen orbanen aurka"
 
 msgid "A bitmap image is drawn at {} ppi"
 msgstr ""
@@ -212,7 +212,7 @@ msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
 msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
-msgstr ""
+msgstr "kolore bat ezin izan da kalkulatu, beraz orriaren zati bat ordezko kolore batekin margotzen da"
 
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
@@ -254,7 +254,7 @@ msgid "A document needs at least one page: copy instead"
 msgstr "Dokumentu batek orri bat behar du gutxienez: kopiatu horren ordez"
 
 msgid "A document script couldn't run: {detail}"
-msgstr ""
+msgstr "Dokumentuko script bat ezin izan da exekutatu: {detail}"
 
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr ""
@@ -272,7 +272,7 @@ msgid "A form field has additional actions"
 msgstr "Inprimaki-eremu batek ekintza gehigarriak ditu"
 
 msgid "A form field has text that can't be kept yet."
-msgstr ""
+msgstr "Inprimaki-eremu batek oraindik gorde ezin den testua du."
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -350,7 +350,7 @@ msgid "A logo or name at the left of the tabs, where a title bar would show one:
 msgstr ""
 
 msgid "A matching scale reads the same except where a value falls on a rounding step, which can show one step apart."
-msgstr ""
+msgstr "Bat datorren eskala batek berdin irakurtzen da balio bat biribiltze-urrats batean erortzen denean izan ezik; kasu horretan urrats bateko aldea ager daiteke."
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr ""
@@ -368,7 +368,7 @@ msgid "A pattern over RGB or device-independent colour can't be converted to CMY
 msgstr ""
 
 msgid "A picture covers page {pages} (a scan?), so the background won't show there."
-msgstr ""
+msgstr "Irudi batek {pages}. orria estaltzen du (eskaneatze bat?), beraz atzeko planoa ez da han ikusiko."
 
 msgid "A picture with a colour-key mask can't be converted to CMYK yet"
 msgstr ""
@@ -383,7 +383,7 @@ msgid "A picture's data can't be read, so it can't be converted to CMYK"
 msgstr ""
 
 msgid "A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page."
-msgstr ""
+msgstr "Jarritako sinadura iruzkin bat da blokeatu arte: PDF editore bat duen edonork mugitu edo kendu dezake. Blokeatzean, zure Bete eta sinatu testua, markak eta sinadurak orriaren zati bihurtzen dira."
 
 msgid "A PNG or SVG file. It is read from this place each time PdfCraft starts."
 msgstr ""
@@ -395,25 +395,25 @@ msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.17
 msgstr ""
 
 msgid "A run numbers at most {n} files."
-msgstr ""
+msgstr "Exekuzio batek gehienez {n} fitxategi zenbakitzen ditu."
 
 msgid "A script"
 msgstr "Script bat"
 
 msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
-msgstr ""
+msgstr "Hemen editatutako script batek gehienez 256 KiB izan ditzake; aldaketa hori ez da egin."
 
 msgid "A script in this document failed."
-msgstr ""
+msgstr "Dokumentu honetako script batek huts egin du."
 
 msgid "A script in this document failed: {error}"
-msgstr ""
+msgstr "Dokumentu honetako script batek huts egin du: {error}"
 
 msgid "A script in this form failed."
-msgstr ""
+msgstr "Inprimaki honetako script batek huts egin du."
 
 msgid "A script in this form failed: {error}"
-msgstr ""
+msgstr "Inprimaki honetako script batek huts egin du: {error}"
 
 msgid "a second {} in its table"
 msgstr ""
@@ -470,7 +470,7 @@ msgid "A table that runs across pages stays together; the pages follow one anoth
 msgstr ""
 
 msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
-msgstr ""
+msgstr "3. motako letra-tipo batek ez du zabalerarik, beraz haren glifoak prozeduren arabera tartekatzen dira"
 
 msgid "A {} action isn't allowed"
 msgstr "Ez da onartzen {} ekintzarik"
@@ -509,13 +509,13 @@ msgid "Accent-sensitive"
 msgstr ""
 
 msgid "Accept"
-msgstr ""
+msgstr "Onartu"
 
 msgid "Accept entire page"
-msgstr ""
+msgstr "Onartu orri osoa"
 
 msgid "Accept or reject the OCR review of the other document before running OCR here"
-msgstr ""
+msgstr "Onartu edo baztertu beste dokumentuaren OCR berrikuspena hemen OCR exekutatu aurretik"
 
 msgid "Accepted"
 msgstr "Onartua"
@@ -545,7 +545,7 @@ msgid "Accessibility Report"
 msgstr "Irisgarritasun-txostena"
 
 msgid "Accessibility results"
-msgstr ""
+msgstr "Irisgarritasun-emaitzak"
 
 msgid "Acres"
 msgstr ""
@@ -563,10 +563,10 @@ msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X eta berriagoak (256 biteko AES)"
 
 msgid "Action"
-msgstr ""
+msgstr "Ekintza"
 
 msgid "Action name"
-msgstr ""
+msgstr "Ekintzaren izena"
 
 msgid "Action name:"
 msgstr "Ekintzaren izena:"
@@ -614,7 +614,7 @@ msgid "Add a drop-down list"
 msgstr "Gehitu goitibeherako zerrenda bat"
 
 msgid "Add a line filled in when the stamp is placed"
-msgstr ""
+msgstr "Gehitu zigilua jartzean betetzen den lerro bat"
 
 msgid "Add a list box"
 msgstr "Gehitu zerrenda-koadro bat"
@@ -623,7 +623,7 @@ msgid "Add a page from template {name}"
 msgstr ""
 
 msgid "Add a paper size of your own to the list"
-msgstr ""
+msgstr "Gehitu zure paper-tamaina bat zerrendara"
 
 msgid "Add a radio button"
 msgstr "Gehitu aukera-botoi bat"
@@ -632,7 +632,7 @@ msgid "Add a reply"
 msgstr "Gehitu erantzun bat"
 
 msgid "Add a second engine's reading when the first is unsure"
-msgstr ""
+msgstr "Gehitu bigarren motor baten irakurketa lehenengoa ziur ez dagoenean"
 
 msgid "Add a stamp"
 msgstr "Gehitu zigilu bat"
@@ -650,7 +650,7 @@ msgid "Add a text field"
 msgstr "Gehitu testu-eremu bat"
 
 msgid "Add a timestamp from a server"
-msgstr ""
+msgstr "Gehitu zerbitzari baten denbora-zigilua"
 
 msgid "Add alternate text"
 msgstr "Gehitu ordezko testua"
@@ -680,7 +680,7 @@ msgid "Add background…"
 msgstr "Gehitu atzeko planoa…"
 
 msgid "Add Bates Numbering to Files"
-msgstr ""
+msgstr "Gehitu Bates zenbakitzea fitxategiei"
 
 msgid "Add Bates numbering…"
 msgstr "Gehitu Bates zenbakitzea…"
@@ -848,10 +848,10 @@ msgid "Add strikethrough"
 msgstr "Gehitu marratua"
 
 msgid "Add tab to group"
-msgstr ""
+msgstr "Gehitu fitxa taldera"
 
 msgid "Add tab to new group"
-msgstr ""
+msgstr "Gehitu fitxa talde berri batera"
 
 msgid "Add text"
 msgstr "Gehitu testua"
@@ -869,7 +869,7 @@ msgid "Add the files to combine"
 msgstr "Gehitu konbinatu beharreko fitxategiak"
 
 msgid "Add the files to number."
-msgstr ""
+msgstr "Gehitu zenbakitu beharreko fitxategiak."
 
 msgid "Add the PDFs to combine"
 msgstr "Gehitu konbinatu nahi dituzun PDFak"
@@ -917,7 +917,7 @@ msgid "Added text"
 msgstr "Gehitutako testua"
 
 msgid "Added text frame"
-msgstr ""
+msgstr "Testu-markoa gehitu da"
 
 msgid "Added the first {n} files in {folder}"
 msgstr "{folder} karpetako lehen {n} fitxategiak gehitu dira"
@@ -968,7 +968,7 @@ msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's wind
 msgstr ""
 
 msgid "Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port)."
-msgstr ""
+msgstr "Agenteek ireki den leihora iristen dira pdfcraft-cli mcp bidez, kontrol-atakatik (0: edozein ataka libre)."
 
 msgid "AI Assistant"
 msgstr ""
@@ -1013,7 +1013,7 @@ msgid "All form fields have description"
 msgstr "Inprimaki-eremu guztiek deskribapena dute"
 
 msgid "All marks"
-msgstr ""
+msgstr "Marka guztiak"
 
 msgid "All multimedia objects are tagged"
 msgstr "Multimedia-objektu guztiak etiketatuta daude"
@@ -1097,7 +1097,7 @@ msgid "Alternate text that will never be read"
 msgstr "Inoiz irakurriko ez den ordezko testua"
 
 msgid "Always read with both engines and merge the words"
-msgstr ""
+msgstr "Irakurri beti bi motorrekin eta batu hitzak"
 
 msgid "Always use my default zoom and page layout"
 msgstr "Erabili beti nire zoom eta orri-diseinu lehenetsiak"
@@ -1130,7 +1130,7 @@ msgid "An image uses {} colour"
 msgstr ""
 
 msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
-msgstr ""
+msgstr "irudi baten kolore-taula gaizki osatuta dago, beraz gaizki marraz daiteke edo batere ez marraztu"
 
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
@@ -1145,7 +1145,7 @@ msgid "An object has additional actions (/AA)"
 msgstr ""
 
 msgid "an older header and footer (replaced with all others on those pages)"
-msgstr ""
+msgstr "goiburu eta orri-oin zahar bat (orri horietako gainerako guztiekin batera ordezkatzen da)"
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Kode irekiko PDF lan-mahaia: lokala, pribatua eta scriptekin kontrolagarria."
@@ -1178,7 +1178,7 @@ msgid "Another link request is awaiting your permission. Respond to it, then try
 msgstr ""
 
 msgid "Answer"
-msgstr ""
+msgstr "Erantzuna"
 
 msgid "Any except extracting pages"
 msgstr "Edozein, orriak ateratzea izan ezik"
@@ -1263,10 +1263,10 @@ msgid "Archive documents"
 msgstr "Artxibatu dokumentuak"
 
 msgid "Are you Sure you want to delete these {n} pages?"
-msgstr ""
+msgstr "Ziur zaude {n} orri hauek ezabatu nahi dituzula?"
 
 msgid "Are you Sure you want to delete this page?"
-msgstr ""
+msgstr "Ziur zaude orri hau ezabatu nahi duzula?"
 
 msgid "Area unit"
 msgstr ""
@@ -1278,10 +1278,10 @@ msgid "Area…"
 msgstr ""
 
 msgid "Arrange image"
-msgstr ""
+msgstr "Antolatu irudia"
 
 msgid "Artwork"
-msgstr ""
+msgstr "Ilustrazioa"
 
 msgid "As declared in the PDF"
 msgstr ""
@@ -1344,7 +1344,7 @@ msgid "At most"
 msgstr "Gehienez"
 
 msgid "At most (MB)"
-msgstr ""
+msgstr "Gehienez (MB)"
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1414,7 +1414,7 @@ msgid "Auto-detect"
 msgstr ""
 
 msgid "Auto-rotate"
-msgstr ""
+msgstr "Biraketa automatikoa"
 
 msgid "Auto-rotate pages"
 msgstr "Biratu orriak automatikoki"
@@ -1444,7 +1444,7 @@ msgid "average"
 msgstr "batez bestekoa"
 
 msgid "AVG CONFIDENCE"
-msgstr ""
+msgstr "BATEZBESTEKO KONFIANTZA"
 
 msgid "Azimuth"
 msgstr ""
@@ -1483,7 +1483,7 @@ msgid "Background opacity:"
 msgstr ""
 
 msgid "Background removal"
-msgstr ""
+msgstr "Atzeko planoa kentzea"
 
 msgid "Balanced"
 msgstr ""
@@ -1514,7 +1514,7 @@ msgid "Behind text and images"
 msgstr ""
 
 msgid "Beside each original"
-msgstr ""
+msgstr "Jatorrizko bakoitzaren ondoan"
 
 msgid "Best for: a step up in quality, still light"
 msgstr ""
@@ -1541,7 +1541,7 @@ msgid "Bicubic downsampling to"
 msgstr "Laginketa bikubiko murriztua honela:"
 
 msgid "Binarize"
-msgstr ""
+msgstr "Binarizatu"
 
 msgid "Binding"
 msgstr "Koadernaketa"
@@ -1556,7 +1556,7 @@ msgid "Black & White Document"
 msgstr ""
 
 msgid "Black and white (binarize)"
-msgstr ""
+msgstr "Zuri-beltza (binarizatu)"
 
 msgid "Black on white"
 msgstr "Beltza zurian"
@@ -1568,16 +1568,16 @@ msgid "Bleed"
 msgstr ""
 
 msgid "Bleed marks"
-msgstr ""
+msgstr "Mozketa-ertzeko markak"
 
 msgid "Blend with page content"
 msgstr ""
 
 msgid "bold"
-msgstr ""
+msgstr "lodia"
 
 msgid "Bold is determined by the selected document font"
-msgstr ""
+msgstr "Lodia dokumentuko letra-tipo hautatuak zehazten du"
 
 msgid "Booklet"
 msgstr "Liburuxka"
@@ -1586,7 +1586,7 @@ msgid "Booklet subset:"
 msgstr "Liburuxkaren azpimultzoa:"
 
 msgid "Bookmark"
-msgstr ""
+msgstr "Laster-marka"
 
 msgid "Bookmark options"
 msgstr "Laster-marken aukerak"
@@ -1607,28 +1607,28 @@ msgid "Border Color:"
 msgstr "Ertzaren kolorea:"
 
 msgid "Border colour"
-msgstr ""
+msgstr "Ertzaren kolorea"
 
 msgid "Border opacity"
-msgstr ""
+msgstr "Ertzaren opakotasuna"
 
 msgid "Border shape"
-msgstr ""
+msgstr "Ertzaren forma"
 
 msgid "Border:"
-msgstr ""
+msgstr "Ertza:"
 
 msgid "Borders and Colors"
 msgstr "Ertzak eta koloreak"
 
 msgid "Both engines, combined as the Strategy says"
-msgstr ""
+msgstr "Bi motorrak, estrategiak dioenaren arabera konbinatuta"
 
 msgid "Bottom left"
 msgstr ""
 
 msgid "Bottom margin"
-msgstr ""
+msgstr "Beheko marjina"
 
 msgid "Bottom right"
 msgstr ""
@@ -1646,16 +1646,16 @@ msgid "Box"
 msgstr "Koadroa"
 
 msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
-msgstr ""
+msgstr "Koadroen ertzetako markak: mozketak marka bat du, ebaketak bi eta arteak hiru."
 
 msgid "Bring All to Front"
 msgstr ""
 
 msgid "Bring forward"
-msgstr ""
+msgstr "Aurreratu maila bat"
 
 msgid "Bring to front"
-msgstr ""
+msgstr "Ekarri aurrera"
 
 msgid "Bring your own model (off by default)"
 msgstr "Erabili zure eredua (lehenespenez desaktibatuta)"
@@ -1664,7 +1664,7 @@ msgid "Browser's print dialog"
 msgstr "Nabigatzailearen inprimatze-elkarrizketa"
 
 msgid "Built-in"
-msgstr ""
+msgstr "Integratua"
 
 msgid "Bulleted list"
 msgstr "Buletadun zerrenda"
@@ -1691,10 +1691,10 @@ msgid "by"
 msgstr ""
 
 msgid "By name at time, date"
-msgstr ""
+msgstr "Izenaren arabera orduan, data"
 
 msgid "By the standard device formulas; profiles are not applied."
-msgstr ""
+msgstr "Gailuaren formula estandarren arabera; profilak ez dira aplikatzen."
 
 msgid "Bytes"
 msgstr "Byteak"
@@ -1706,13 +1706,13 @@ msgid "CAdES signature envelope"
 msgstr ""
 
 msgid "Calculation"
-msgstr ""
+msgstr "Kalkulua"
 
 msgid "Calculation order"
 msgstr "Kalkulu-ordena"
 
 msgid "Calculation order links"
-msgstr ""
+msgstr "Kalkulu-ordenaren estekak"
 
 msgid "Calibrate from two points"
 msgstr "Kalibratu bi puntutatik"
@@ -1727,7 +1727,7 @@ msgid "Callout"
 msgstr "Bunbuiloa"
 
 msgid "Camera image"
-msgstr ""
+msgstr "Kameraren irudia"
 
 msgid "Can't be read: {e}"
 msgstr "Ezin da irakurri: {e}"
@@ -1739,10 +1739,10 @@ msgid "Cancel caption placement"
 msgstr ""
 
 msgid "Cancel drawing"
-msgstr ""
+msgstr "Utzi marrazketa"
 
 msgid "Cancel re-read"
-msgstr ""
+msgstr "Utzi berrirakurketa"
 
 msgid "Cancel reverse sides"
 msgstr ""
@@ -1754,7 +1754,7 @@ msgid "Cancelled"
 msgstr "Bertan behera utzia"
 
 msgid "Cancelled — {n} words were read on {m} of {t} pages; the rest were not read"
-msgstr ""
+msgstr "Bertan behera utzi da: {n} hitz irakurri dira {t} orrietatik {m} orritan; gainerakoak ez dira irakurri"
 
 msgid "Cancelling…"
 msgstr "Bertan behera uzten…"
@@ -1766,13 +1766,13 @@ msgid "Card PIN"
 msgstr ""
 
 msgid "Card size"
-msgstr ""
+msgstr "Txartelen tamaina"
 
 msgid "Case-sensitive"
 msgstr "Maiuskulak eta minuskulak bereizi"
 
 msgid "CCITT Group 4"
-msgstr ""
+msgstr "CCITT 4. taldea"
 
 msgid "Center Footer Text"
 msgstr "Erdiko orri-oinaren testua"
@@ -1808,10 +1808,10 @@ msgid "Certificate authority"
 msgstr "Ziurtapen-autoritatea"
 
 msgid "Certificate chain"
-msgstr ""
+msgstr "Ziurtagiri-katea"
 
 msgid "Certificate details"
-msgstr ""
+msgstr "Ziurtagiriaren xehetasunak"
 
 msgid "Certificate encryption will be applied when you save"
 msgstr ""
@@ -1922,7 +1922,7 @@ msgid "Changes allowed"
 msgstr "Aldaketak baimenduta"
 
 msgid "Changes here apply to all {n} selected comments"
-msgstr ""
+msgstr "Hemengo aldaketak hautatutako {n} iruzkinei aplikatzen zaizkie"
 
 msgid "Changing the document"
 msgstr "Dokumentua aldatzea"
@@ -1970,7 +1970,7 @@ msgid "Check for accessibility…"
 msgstr "Egiaztatu irisgarritasuna…"
 
 msgid "Check for updates when PdfCraft starts"
-msgstr ""
+msgstr "Bilatu eguneraketak PdfCraft abiaraztean"
 
 msgid "Check for updates…"
 msgstr "Bilatu eguneratzeak…"
@@ -2033,10 +2033,10 @@ msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Egiaztatze-aukerak (32tik {on} kategoria guztietan)"
 
 msgid "Checking Options ({on} of {all} in all categories)"
-msgstr ""
+msgstr "Egiaztatzeko aukerak ({all} kategoria guztietatik {on})"
 
 msgid "Checking pages…"
-msgstr ""
+msgstr "Orriak egiaztatzen…"
 
 msgid "Checking the scanner…"
 msgstr ""
@@ -2060,7 +2060,7 @@ msgid "Chinese (Simplified) and English"
 msgstr ""
 
 msgid "Choices"
-msgstr ""
+msgstr "Aukerak"
 
 msgid "Choose a control point inside the viewport."
 msgstr ""
@@ -2081,7 +2081,7 @@ msgid "Choose a folder for the extracted pages"
 msgstr "Aukeratu karpeta bat ateratako orrietarako"
 
 msgid "Choose a folder for the numbered copies"
-msgstr ""
+msgstr "Aukeratu karpeta bat zenbakitutako kopietarako"
 
 msgid "Choose a folder for the results"
 msgstr "Aukeratu karpeta bat emaitzetarako"
@@ -2105,7 +2105,7 @@ msgid "Choose a logo"
 msgstr ""
 
 msgid "Choose a photo"
-msgstr ""
+msgstr "Aukeratu argazki bat"
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Aukeratu PNG edo JPEG irudi bat (gehienez 4 MiB). Gardentasuna gordetzen da."
@@ -2141,7 +2141,7 @@ msgid "Choose another file: the original is kept as it is, and the version witho
 msgstr ""
 
 msgid "Choose at least one page."
-msgstr ""
+msgstr "Aukeratu gutxienez orri bat."
 
 msgid "Choose background image…"
 msgstr ""
@@ -2195,7 +2195,7 @@ msgid "Choose three points on the circle."
 msgstr ""
 
 msgid "Choose where the number goes."
-msgstr ""
+msgstr "Aukeratu non doan zenbakia."
 
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr ""
@@ -2219,7 +2219,7 @@ msgid "Cleaning up scans"
 msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
-msgstr ""
+msgstr "Eskaneatutako irudiak bere lekuan garbitzen ditu: orrietako ezagututako testua, iruzkinak eta estekak berdin geratzen dira."
 
 msgid "Clear all"
 msgstr "Garbitu dena"
@@ -2255,7 +2255,7 @@ msgid "Clear the jam and load the sheets squarely, then choose Try again."
 msgstr ""
 
 msgid "Click a word to inspect it; drag a rectangle to re-read part of the page"
-msgstr ""
+msgstr "Egin klik hitz batean aztertzeko; arrastatu laukizuzen bat orriaren zati bat berriro irakurtzeko"
 
 msgid "Click Continue to enter token PIN and sign."
 msgstr ""
@@ -2312,7 +2312,7 @@ msgid "Close file"
 msgstr "Itxi fitxategia"
 
 msgid "Close group"
-msgstr ""
+msgstr "Itxi taldea"
 
 msgid "Close menu"
 msgstr ""
@@ -2321,7 +2321,7 @@ msgid "Close Other Tabs"
 msgstr ""
 
 msgid "Close other tabs"
-msgstr ""
+msgstr "Itxi beste fitxak"
 
 msgid "Close panel"
 msgstr "Itxi panela"
@@ -2333,7 +2333,7 @@ msgid "Close Tabs to the Right"
 msgstr ""
 
 msgid "Close tabs to the right"
-msgstr ""
+msgstr "Itxi eskuineko fitxak"
 
 msgid "Close the feeder cover and check the paper, then choose Continue."
 msgstr ""
@@ -2357,19 +2357,19 @@ msgid "CloudSigner (mSzafir) is found by itself when it is installed: start it a
 msgstr ""
 
 msgid "CMYK"
-msgstr ""
+msgstr "CMYK"
 
 msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
 msgid "CMYK output intent (for CMYK colour):"
-msgstr ""
+msgstr "CMYK irteera-asmoa (CMYK kolorerako):"
 
 msgid "Code sent"
 msgstr ""
 
 msgid "Code set"
-msgstr ""
+msgstr "Kode-multzoa"
 
 msgid "Collapse all"
 msgstr "Tolestu dena"
@@ -2408,7 +2408,7 @@ msgid "Color Spaces"
 msgstr "Kolore-espazioak"
 
 msgid "Colour bars"
-msgstr ""
+msgstr "Kolore-barrak"
 
 msgid "Colour images"
 msgstr ""
@@ -2432,10 +2432,10 @@ msgid "Column {n}"
 msgstr "{n}. zutabea"
 
 msgid "Columns and rows must each be 1 to 99."
-msgstr ""
+msgstr "Zutabeek eta errenkadek 1etik 99ra bitartekoak izan behar dute."
 
 msgid "Comb characters:"
-msgstr ""
+msgstr "Orrazi-karaktereak:"
 
 msgid "Comb of"
 msgstr "Orrazia:"
@@ -2444,7 +2444,7 @@ msgid "Comb of characters"
 msgstr "Karaktere-orrazia"
 
 msgid "Combine engines"
-msgstr ""
+msgstr "Konbinatu motorrak"
 
 msgid "Combine files"
 msgstr "Konbinatu fitxategiak"
@@ -2471,7 +2471,7 @@ msgid "Coming in milestone {m}. Items marked Ready work today."
 msgstr "{m} mugarrian dator. Prest gisa markatutako elementuek gaur funtzionatzen dute."
 
 msgid "Coming soon"
-msgstr ""
+msgstr "Laster"
 
 msgid "Comment and form data"
 msgstr "Iruzkinen eta inprimakien datuak"
@@ -2483,7 +2483,7 @@ msgid "Comment list"
 msgstr "Iruzkinen zerrenda"
 
 msgid "Comment under the pointer"
-msgstr ""
+msgstr "Erakusleren azpiko iruzkina"
 
 msgid "Commenting"
 msgstr "Iruzkintzea"
@@ -2501,13 +2501,13 @@ msgid "Comments & Markup"
 msgstr ""
 
 msgid "Comments and form fields"
-msgstr ""
+msgstr "Iruzkinak eta inprimaki-eremuak"
 
 msgid "Comments and markups"
 msgstr "Iruzkinak eta markak"
 
 msgid "Comments of this kind have no tool to set defaults for"
-msgstr ""
+msgstr "Mota honetako iruzkinek ez dute balio lehenetsiak ezartzeko tresnarik"
 
 msgid "Comments only"
 msgstr "Iruzkinak soilik"
@@ -2522,10 +2522,10 @@ msgid "Comments, links and fields must be in the tag tree to be announced. Tag t
 msgstr "Iruzkinak, estekak eta eremuak etiketa-zuhaitzean egon behar dute iragartzeko. Etiketatu oharpenak."
 
 msgid "Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file."
-msgstr ""
+msgstr "Iruzkinak, estekak eta neurketak edukiarekin batera mugitzen dira; neurketa geoespazialak ez. Beteak ezkutatzen duena fitxategian geratzen da."
 
 msgid "Comments: {n}"
-msgstr ""
+msgstr "Iruzkinak: {n}"
 
 msgid "Commercial print (CMYK)"
 msgstr ""
@@ -2561,7 +2561,7 @@ msgid "Compare this file with an older version: Compare files… in All tools."
 msgstr "Konparatu fitxategi hau bertsio zaharrago batekin: Konparatu fitxategiak… Tresna guztiak atalean."
 
 msgid "Complete"
-msgstr ""
+msgstr "Osatuta"
 
 msgid "Completed"
 msgstr "Osatua"
@@ -2579,10 +2579,10 @@ msgid "Compressing combined PDF…"
 msgstr ""
 
 msgid "CONFIDENCE"
-msgstr ""
+msgstr "KONFIANTZA"
 
 msgid "Confidence weighted"
-msgstr ""
+msgstr "Konfiantzaren arabera pisatua"
 
 msgid "Configure a Digital ID for Signing"
 msgstr "Konfiguratu sinatzeko ID digital bat"
@@ -2654,7 +2654,7 @@ msgid "Convert colors"
 msgstr "Bihurtu koloreak"
 
 msgid "Convert colours"
-msgstr ""
+msgstr "Bihurtu koloreak"
 
 msgid "Convert colours…"
 msgstr ""
@@ -2663,7 +2663,7 @@ msgid "Convert mode"
 msgstr ""
 
 msgid "Convert to"
-msgstr ""
+msgstr "Bihurtu honetara"
 
 msgid "Convert to PDF and email…"
 msgstr ""
@@ -2708,7 +2708,7 @@ msgid "Copied!"
 msgstr ""
 
 msgid "Copies beside the originals need a name ending, so they don't replace them."
-msgstr ""
+msgstr "Jatorrizkoen ondoko kopiek izen-amaiera bat behar dute, jatorrizkoak ordezka ez ditzaten."
 
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Kopiak, bi aldeko inprimatzea eta kolorea nabigatzailearen inprimatze-elkarrizketan aukeratzen dira."
@@ -2720,7 +2720,7 @@ msgid "Copy a text box or an image first"
 msgstr ""
 
 msgid "Copy comment"
-msgstr ""
+msgstr "Kopiatu iruzkina"
 
 msgid "Copy comments"
 msgstr ""
@@ -2738,13 +2738,13 @@ msgid "Copy Image in Original Format"
 msgstr "Kopiatu irudia jatorrizko formatuan"
 
 msgid "Copy into Grid"
-msgstr ""
+msgstr "Kopiatu sarean"
 
 msgid "Copy into Grid…"
-msgstr ""
+msgstr "Kopiatu sarean…"
 
 msgid "Copy name ending"
-msgstr ""
+msgstr "Kopiaren izen-amaiera"
 
 msgid "Copy or cut pages first"
 msgstr "Kopiatu edo ebaki orriak lehenik"
@@ -2771,10 +2771,10 @@ msgid "Copy to clipboard"
 msgstr "Kopiatu arbelean"
 
 msgid "Copy version info"
-msgstr ""
+msgstr "Kopiatu bertsio-informazioa"
 
 msgid "Copying isn't available while preparing a form"
-msgstr ""
+msgstr "Ezin da kopiatu inprimaki bat prestatzen ari den bitartean"
 
 msgid "Copyright info URL"
 msgstr ""
@@ -2795,19 +2795,19 @@ msgid "Correct scans"
 msgstr ""
 
 msgid "corrected"
-msgstr ""
+msgstr "zuzendua"
 
 msgid "Corrected scan"
 msgstr ""
 
 msgid "Corrected text"
-msgstr ""
+msgstr "Zuzendutako testua"
 
 msgid "Corrected text (Enter commits)"
-msgstr ""
+msgstr "Zuzendutako testua (Sartu tekla berresteko)"
 
 msgid "could not be read"
-msgstr ""
+msgstr "ezin izan da irakurri"
 
 msgid "Could not copy the selection because text could not be read on every page"
 msgstr ""
@@ -2819,7 +2819,7 @@ msgid "Could not save: {e}"
 msgstr "Ezin izan da gorde: {e}"
 
 msgid "Could not verify: {why}"
-msgstr ""
+msgstr "Ezin izan da egiaztatu: {why}"
 
 msgid "Couldn't add {name}: {e}"
 msgstr "Ezin izan da {name} gehitu: {e}"
@@ -2843,7 +2843,7 @@ msgid "Couldn't create a PDF: {e}"
 msgstr "Ezin izan da PDFrik sortu: {e}"
 
 msgid "Couldn't download the text recognition models: {e}"
-msgstr ""
+msgstr "Ezin izan dira testua ezagutzeko ereduak deskargatu: {e}"
 
 msgid "Couldn't download {name}: {e}"
 msgstr "Ezin izan da {name} deskargatu: {e}"
@@ -2876,7 +2876,7 @@ msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
 msgid "couldn't number {name}: {e}"
-msgstr ""
+msgstr "ezin izan da {name} zenbakitu: {e}"
 
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Ezin izan da {n}. berrikuspena ireki: {e}"
@@ -2897,7 +2897,7 @@ msgid "Couldn't open Windows default app settings: {error}"
 msgstr ""
 
 msgid "couldn't open {name}: {e}"
-msgstr ""
+msgstr "ezin izan da {name} ireki: {e}"
 
 msgid "Couldn't optimize the file"
 msgstr "Ezin izan da fitxategia optimizatu"
@@ -2921,7 +2921,7 @@ msgid "Couldn't read {name}: {e}"
 msgstr "Ezin izan da {name} irakurri: {e}"
 
 msgid "couldn't read {name}: {e}"
-msgstr ""
+msgstr "ezin izan da {name} irakurri: {e}"
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Ezin izan da {name} berreskuratu: {e}"
@@ -3050,7 +3050,7 @@ msgid "Create PDF from file…"
 msgstr "Sortu PDFa fitxategitik…"
 
 msgid "Create PDF from Images"
-msgstr ""
+msgstr "Sortu PDFa irudietatik"
 
 msgid "Create PDF from images"
 msgstr "Sortu PDFa irudietatik"
@@ -3110,7 +3110,7 @@ msgid "Credit Cards"
 msgstr "Kreditu-txartelak"
 
 msgid "Creep:"
-msgstr ""
+msgstr "Desplazamendua:"
 
 msgid "CRL Signing"
 msgstr "CRL sinadura"
@@ -3159,7 +3159,7 @@ msgid "Cursor coordinates"
 msgstr ""
 
 msgid "Custom calculation script:"
-msgstr ""
+msgstr "Kalkulu-script pertsonalizatua:"
 
 msgid "Custom Color"
 msgstr ""
@@ -3171,13 +3171,13 @@ msgid "Custom page…"
 msgstr ""
 
 msgid "Custom properties"
-msgstr ""
+msgstr "Propietate pertsonalizatuak"
 
 msgid "Custom role"
 msgstr ""
 
 msgid "Custom scale"
-msgstr ""
+msgstr "Eskala pertsonalizatua"
 
 msgid "Custom scale:"
 msgstr "Eskala pertsonalizatua:"
@@ -3189,16 +3189,16 @@ msgid "Custom size"
 msgstr ""
 
 msgid "Custom stamp"
-msgstr ""
+msgstr "Zigilu pertsonalizatua"
 
 msgid "Custom stamps"
-msgstr ""
+msgstr "Zigilu pertsonalizatuak"
 
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Zigilu pertsonalizatuak webera iritsiko dira irudi-fitxategien hautatzaileekin"
 
 msgid "Custom text"
-msgstr ""
+msgstr "Testu pertsonalizatua"
 
 msgid "Custom text:"
 msgstr "Testu pertsonalizatua:"
@@ -3207,7 +3207,7 @@ msgid "Custom theme"
 msgstr ""
 
 msgid "Custom zoom (%)"
-msgstr ""
+msgstr "Zoom pertsonalizatua (%)"
 
 msgid "Custom:"
 msgstr "Pertsonalizatua:"
@@ -3216,7 +3216,7 @@ msgid "Customize & Automate"
 msgstr "Pertsonalizatu eta automatizatu"
 
 msgid "Custom…"
-msgstr ""
+msgstr "Pertsonalizatua…"
 
 msgid "Cut and stack"
 msgstr "Moztu eta pilatu"
@@ -3356,7 +3356,7 @@ msgid "Delete comment"
 msgstr "Ezabatu iruzkina"
 
 msgid "Delete comments"
-msgstr ""
+msgstr "Ezabatu iruzkinak"
 
 msgid "Delete content"
 msgstr "Ezabatu edukia"
@@ -3404,7 +3404,7 @@ msgid "Delete page {label}"
 msgstr "Ezabatu {label} orria"
 
 msgid "Delete page?"
-msgstr ""
+msgstr "Orria ezabatu?"
 
 msgid "Delete pages"
 msgstr "Ezabatu orriak"
@@ -3458,7 +3458,7 @@ msgid "Deleted page"
 msgstr ""
 
 msgid "Denoise"
-msgstr ""
+msgstr "Kendu zarata"
 
 msgid "Denominator"
 msgstr ""
@@ -3470,13 +3470,13 @@ msgid "Description writer"
 msgstr ""
 
 msgid "Deskew"
-msgstr ""
+msgstr "Zuzendu okerdura"
 
 msgid "Deskew pages"
 msgstr ""
 
 msgid "Despeckle"
-msgstr ""
+msgstr "Kendu orbanak"
 
 msgid "Detached signature file"
 msgstr ""
@@ -3497,7 +3497,7 @@ msgid "Detected {n} form fields"
 msgstr "{n} inprimaki-eremu detektatu dira"
 
 msgid "Detecting paper…"
-msgstr ""
+msgstr "Papera detektatzen…"
 
 msgid "Detecting…"
 msgstr ""
@@ -3524,7 +3524,7 @@ msgid "Diagnostic details"
 msgstr "Diagnostiko-xehetasunak"
 
 msgid "Differences"
-msgstr ""
+msgstr "Desberdintasunak"
 
 msgid "Digital ID"
 msgstr "ID digitala"
@@ -3536,7 +3536,7 @@ msgid "Digital ID required"
 msgstr ""
 
 msgid "Digital IDs"
-msgstr ""
+msgstr "Identitate digitalak"
 
 msgid "Digital Signature"
 msgstr "Sinadura digitala"
@@ -3728,10 +3728,10 @@ msgid "Document title is showing in title bar"
 msgstr "Dokumentuaren izenburua izenburu-barran agertzen da"
 
 msgid "Document view"
-msgstr ""
+msgstr "Dokumentuaren ikuspegia"
 
 msgid "Document: {name}"
-msgstr ""
+msgstr "Dokumentua: {name}"
 
 msgid "Documents and view"
 msgstr "Dokumentuak eta ikuspegia"
@@ -3779,7 +3779,7 @@ msgid "Download with Ollama"
 msgstr ""
 
 msgid "Downloaded measurements."
-msgstr ""
+msgstr "Neurketak deskargatu dira."
 
 msgid "Downloaded {name}"
 msgstr "{name} deskargatu da"
@@ -3797,7 +3797,7 @@ msgid "Downloading form detection…"
 msgstr ""
 
 msgid "Downloading the text recognition models…"
-msgstr ""
+msgstr "Testua ezagutzeko ereduak deskargatzen…"
 
 msgid "Downloading… {pct}% — {note}"
 msgstr ""
@@ -3812,7 +3812,7 @@ msgid "Downsample to"
 msgstr "Laginketa murriztu honela:"
 
 msgid "DPI"
-msgstr ""
+msgstr "PPP"
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPIak inprimatutako orriaren tamaina ezartzen du irudia birlaginketarik gabe."
@@ -3926,10 +3926,10 @@ msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Jaregin hemen PDFak, irudiak, testu-fitxategiak edo karpetak, edo aukeratu."
 
 msgid "Drop to add the files"
-msgstr ""
+msgstr "Askatu fitxategiak gehitzeko"
 
 msgid "Drop to open the files"
-msgstr ""
+msgstr "Askatu fitxategiak irekitzeko"
 
 msgid "Drop-down list"
 msgstr "Goitibeherako zerrenda"
@@ -3947,10 +3947,10 @@ msgid "Duplicate \"{name}\" onto:"
 msgstr "Bikoiztu «{name}» hemen:"
 
 msgid "Duplicate & insert after"
-msgstr ""
+msgstr "Bikoiztu eta txertatu ondoren"
 
 msgid "Duplicate & insert before"
-msgstr ""
+msgstr "Bikoiztu eta txertatu aurretik"
 
 msgid "Duplicate Field"
 msgstr "Bikoiztu eremua"
@@ -3977,7 +3977,7 @@ msgid "Duplicate Tab"
 msgstr ""
 
 msgid "Duplicate tab"
-msgstr ""
+msgstr "Bikoiztu fitxa"
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Bere txantiloitik diseinatutako XFA inprimaki dinamikoa: {pages}, {fields}."
@@ -4040,7 +4040,7 @@ msgid "Easting"
 msgstr ""
 
 msgid "Edge shadow removal"
-msgstr ""
+msgstr "Ertzetako itzalak kentzea"
 
 msgid "Edge snapping"
 msgstr ""
@@ -4056,7 +4056,7 @@ msgid "Edit Action"
 msgstr "Editatu ekintza"
 
 msgid "Edit attachment description"
-msgstr ""
+msgstr "Editatu eranskinaren deskribapena"
 
 msgid "Edit comment"
 msgstr "Editatu iruzkina"
@@ -4068,7 +4068,7 @@ msgid "Edit content"
 msgstr "Editatu edukia"
 
 msgid "Edit description"
-msgstr ""
+msgstr "Editatu deskribapena"
 
 msgid "Edit document JavaScript"
 msgstr "Editatu dokumentuaren JavaScript-a"
@@ -4104,16 +4104,16 @@ msgid "Edit text…"
 msgstr "Editatu testua…"
 
 msgid "Edit this PDF"
-msgstr ""
+msgstr "Editatu PDF hau"
 
 msgid "Edit toolbar"
-msgstr ""
+msgstr "Editatu tresna-barra"
 
 msgid "Edit {field}'s formula"
 msgstr "Editatu {field} eremuaren formula"
 
 msgid "Editable text"
-msgstr ""
+msgstr "Testu editagarria"
 
 msgid "Editorial"
 msgstr ""
@@ -4186,16 +4186,16 @@ msgid "Endpoints"
 msgstr "Muturrak"
 
 msgid "Engine"
-msgstr ""
+msgstr "Motorra"
 
 msgid "ENGINE · STRATEGY"
-msgstr ""
+msgstr "MOTORRA · ESTRATEGIA"
 
 msgid "English"
 msgstr "Ingelesa"
 
 msgid "Enhance"
-msgstr ""
+msgstr "Hobetu"
 
 msgid "Enhance camera image"
 msgstr "Hobetu kameraren irudia"
@@ -4204,7 +4204,7 @@ msgid "Enhance page"
 msgstr "Hobetu orria"
 
 msgid "Enhance Scanned File"
-msgstr ""
+msgstr "Hobetu eskaneatutako fitxategia"
 
 msgid "Enhance scanned file"
 msgstr "Hobetu eskaneatutako fitxategia"
@@ -4213,7 +4213,7 @@ msgid "Enhance scanned file…"
 msgstr ""
 
 msgid "Enhancing scans… image {d} of {t}"
-msgstr ""
+msgstr "Eskaneatzeak hobetzen… {t} irudietatik {d}.a"
 
 msgid "Enhancing the scanned pages was cancelled"
 msgstr ""
@@ -4231,7 +4231,7 @@ msgid "Enter a URL"
 msgstr "Idatzi URL bat"
 
 msgid "Enter a width and a height."
-msgstr ""
+msgstr "Idatzi zabalera eta altuera."
 
 msgid "Enter Full Screen"
 msgstr ""
@@ -4261,7 +4261,7 @@ msgid "Enter token PIN"
 msgstr ""
 
 msgid "Enter valid page numbers"
-msgstr ""
+msgstr "Idatzi baliozko orri-zenbakiak"
 
 msgid "Entire page"
 msgstr "Orri osoa"
@@ -4286,7 +4286,7 @@ msgid "Esc"
 msgstr "Esc"
 
 msgid "Esc leaves full screen"
-msgstr ""
+msgstr "Esc teklak pantaila osotik ateratzen du"
 
 msgid "Estimated size: about {size}"
 msgstr ""
@@ -4304,7 +4304,7 @@ msgid "Even Pages Only"
 msgstr "Orri bikoitiak soilik"
 
 msgid "Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off."
-msgstr ""
+msgstr "Papera berdintzen du, atzeko plano grisa edo horixka zuri bihur dadin, eta trazu ahulak ilunagotzen ditu. 0 desaktibatuta dago."
 
 msgid "Every field calculates after the fields it reads."
 msgstr "Eremu bakoitza irakurtzen dituen eremuen ondoren kalkulatzen da."
@@ -4436,7 +4436,7 @@ msgid "Export stopped: {e}"
 msgstr "Esportazioa gelditu da: {e}"
 
 msgid "Export this PDF"
-msgstr ""
+msgstr "Esportatu PDF hau"
 
 msgid "Export to EPUB"
 msgstr ""
@@ -4481,7 +4481,7 @@ msgid "Export to Word…"
 msgstr "Esportatu Wordera…"
 
 msgid "Export value"
-msgstr ""
+msgstr "Esportazio-balioa"
 
 msgid "Export Value: {on}"
 msgstr "Esportazio-balioa: {on}"
@@ -4550,7 +4550,7 @@ msgid "Eye strain background: {mode} (click to cycle, right-click for tint setti
 msgstr ""
 
 msgid "F8: next word to review; Shift+F8 goes back"
-msgstr ""
+msgstr "F8: berrikusteko hurrengo hitza; Maius+F8 atzera doa"
 
 msgid "Failed"
 msgstr "Huts egin du"
@@ -4633,7 +4633,7 @@ msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Berrezarri beharreko eremuak (komaz bereizita; hutsik: guztiak)"
 
 msgid "Figure"
-msgstr ""
+msgstr "Irudia"
 
 msgid "Figure {i} of {n}{page}"
 msgstr "{i}. irudia {n}(e)tik{page}"
@@ -4678,7 +4678,7 @@ msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "PdfCraft-en irekitzen dituzun fitxategiak hemen agertzen dira. Jaregin PDF bat edonon irekitzeko."
 
 msgid "Files, numbered in this order"
-msgstr ""
+msgstr "Fitxategiak, ordena honetan zenbakituak"
 
 msgid "Fill & Sign"
 msgstr "Bete eta sinatu"
@@ -4753,10 +4753,10 @@ msgid "Fill in {name}"
 msgstr "Bete {name}"
 
 msgid "Fill opacity"
-msgstr ""
+msgstr "Betegarriaren opakotasuna"
 
 msgid "Fill: cover the size, hiding what overflows"
-msgstr ""
+msgstr "Bete: tamaina estaltzen du eta gainezkatzen dena ezkutatzen du"
 
 msgid "Filling in form fields and signing existing signature fields"
 msgstr "Inprimaki-eremuak betetzea eta lehendik dauden sinadura-eremuak sinatzea"
@@ -4768,7 +4768,7 @@ msgid "Filter comments"
 msgstr "Iragazi iruzkinak"
 
 msgid "Filters"
-msgstr ""
+msgstr "Iragazkiak"
 
 msgid "Find a command"
 msgstr ""
@@ -4798,7 +4798,7 @@ msgid "Find text in the toolbar"
 msgstr ""
 
 msgid "Find text or tools"
-msgstr ""
+msgstr "Bilatu testua edo tresnak"
 
 msgid "Find tools and commands"
 msgstr "Bilatu tresnak eta komandoak"
@@ -4870,7 +4870,7 @@ msgid "Fit Width"
 msgstr "Doitu zabalera"
 
 msgid "Fit: show the whole page inside the size"
-msgstr ""
+msgstr "Doitu: orri osoa tamainaren barruan erakusten du"
 
 msgid "Fits this machine"
 msgstr ""
@@ -5092,7 +5092,7 @@ msgid "Fonts not embedded"
 msgstr ""
 
 msgid "Footer excluded from text selection (% of page height)"
-msgstr ""
+msgstr "Testu-hautapenetik kanpo geratzen den oina (orriaren altueraren %)"
 
 msgid "for images above"
 msgstr "honetatik gorako irudietarako:"
@@ -5107,7 +5107,7 @@ msgid "For the rulers, the grid, page sizes and margins. Clicking the corner bet
 msgstr ""
 
 msgid "Force OCR (override skip options)"
-msgstr ""
+msgstr "Behartu OCR (saltatzeko aukerak gainidatzi)"
 
 msgid "Form data and PDF forms"
 msgstr "Inprimaki-datuak eta PDF inprimakiak"
@@ -5143,7 +5143,7 @@ msgid "Form fill-in and digital signatures"
 msgstr "Inprimakiak betetzea eta sinadura digitalak"
 
 msgid "Form mode"
-msgstr ""
+msgstr "Inprimaki modua"
 
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
@@ -5207,7 +5207,7 @@ msgid "From Finder: select files, then right-click > Quick Actions > Combine fil
 msgstr ""
 
 msgid "From page"
-msgstr ""
+msgstr "Orritik"
 
 msgid "From scanner…"
 msgstr ""
@@ -5237,7 +5237,7 @@ msgid "Full area"
 msgstr ""
 
 msgid "Full screen fills the screen with one page at a time"
-msgstr ""
+msgstr "Pantaila osoko moduak orri bat betetzen du pantailan aldi bakoitzean"
 
 msgid "Full screen mode"
 msgstr "Pantaila osoko modua"
@@ -5252,13 +5252,13 @@ msgid "Future placements use this size. Existing signatures are unchanged."
 msgstr ""
 
 msgid "General & Interface"
-msgstr ""
+msgstr "Orokorra eta interfazea"
 
 msgid "Generate styled PDF"
 msgstr ""
 
 msgid "Generic coated CMYK (a stand-in, not a measured press)"
-msgstr ""
+msgstr "CMYK generiko estaldua (ordezko bat, ez neurtutako prentsa bat)"
 
 msgid "Geographic"
 msgstr ""
@@ -5273,10 +5273,10 @@ msgid "Get help, share feedback and follow development on Discord."
 msgstr "Lortu laguntza, partekatu iritziak eta jarraitu garapena Discorden."
 
 msgid "Get help, share feedback and follow development."
-msgstr ""
+msgstr "Lortu laguntza, bidali iradokizunak eta jarraitu garapena."
 
 msgid "Give these pages their own scale"
-msgstr ""
+msgstr "Eman orri hauei beren eskala"
 
 msgid "Go"
 msgstr ""
@@ -5333,7 +5333,7 @@ msgid "Grid offset from top edge"
 msgstr ""
 
 msgid "Group name"
-msgstr ""
+msgstr "Taldearen izena"
 
 msgid "Group select"
 msgstr ""
@@ -5381,7 +5381,7 @@ msgid "Header and footer"
 msgstr "Goiburua eta orri-oina"
 
 msgid "Header and footer text"
-msgstr ""
+msgstr "Goiburuaren eta orri-oinaren testua"
 
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Goiburu-gelaxkek (TH) entzuleei zutabe edo errenkada bakoitzak zer duen esaten diete. Markatu goiburu-gelaxkak."
@@ -5414,10 +5414,10 @@ msgid "Held by the printer"
 msgstr ""
 
 msgid "Held for a capture"
-msgstr ""
+msgstr "Kaptura baterako gordeta"
 
 msgid "Help and support"
-msgstr ""
+msgstr "Laguntza eta babesa"
 
 msgid "Help…"
 msgstr "Laguntza…"
@@ -5483,7 +5483,7 @@ msgid "Hides annotation"
 msgstr "Oharpena ezkutatzen du"
 
 msgid "HIGH (>= 90%)"
-msgstr ""
+msgstr "HANDIA (>= %90)"
 
 msgid "Higher image quality trades off against smaller file size. A copy is saved only if it is smaller."
 msgstr ""
@@ -5507,7 +5507,7 @@ msgid "Highlight fields"
 msgstr "Nabarmendu eremuak"
 
 msgid "Highlight Style"
-msgstr ""
+msgstr "Nabarmentze-estiloa"
 
 msgid "Highlight Style:"
 msgstr "Nabarmentze-estiloa:"
@@ -5541,7 +5541,7 @@ msgid "Horizontal coordinates"
 msgstr ""
 
 msgid "Horizontal offset from centre"
-msgstr ""
+msgstr "Erdigunearekiko desplazamendu horizontala"
 
 msgid "Horizontal reversed"
 msgstr "Horizontal alderantzikatua"
@@ -5580,7 +5580,7 @@ msgid "ICP-Brasil Seal"
 msgstr ""
 
 msgid "ID number (NIF)"
-msgstr ""
+msgstr "Identifikazio-zenbakia (NAN)"
 
 msgid "Identity"
 msgstr "Identitatea"
@@ -5592,25 +5592,25 @@ msgid "Image field"
 msgstr "Irudi-eremua"
 
 msgid "Image flipped horizontally"
-msgstr ""
+msgstr "Irudia horizontalki irauli da"
 
 msgid "Image flipped vertically"
-msgstr ""
+msgstr "Irudia bertikalki irauli da"
 
 msgid "Image optimization"
-msgstr ""
+msgstr "Irudien optimizazioa"
 
 msgid "Image pasted"
 msgstr "Irudia itsatsi da"
 
 msgid "Image resolution"
-msgstr ""
+msgstr "Irudiaren bereizmena"
 
 msgid "Image rotated clockwise"
-msgstr ""
+msgstr "Irudia erlojuaren norantzan biratu da"
 
 msgid "Image rotated counterclockwise"
-msgstr ""
+msgstr "Irudia erlojuaren kontrako norantzan biratu da"
 
 msgid "Image-only PDF"
 msgstr "Irudi hutsezko PDFa"
@@ -5652,16 +5652,16 @@ msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Datuak inportatzea webera iritsiko da datu-fitxategien hautatzaileekin"
 
 msgid "In a bar at the top"
-msgstr ""
+msgstr "Goiko barra batean"
 
 msgid "In a folder I choose"
-msgstr ""
+msgstr "Nik aukeratutako karpeta batean"
 
 msgid "In multiple files"
 msgstr "Hainbat fitxategitan"
 
 msgid "In multiple files: a file with any text is its own skipped bucket, and nothing is written for it"
-msgstr ""
+msgstr "Fitxategi anitzetan: edozein testu duen fitxategia saltatuen bere multzoa da, eta ez da ezer idazten harentzat"
 
 msgid "In new window"
 msgstr ""
@@ -5673,7 +5673,7 @@ msgid "In tab order"
 msgstr ""
 
 msgid "In the rail"
-msgstr ""
+msgstr "Alboko panelean"
 
 msgid "In this file"
 msgstr "Fitxategi honetan"
@@ -5703,7 +5703,7 @@ msgid "Information"
 msgstr "Informazioa"
 
 msgid "Inherit Zoom"
-msgstr ""
+msgstr "Oinordetu zooma"
 
 msgid "Initial View"
 msgstr "Hasierako ikuspegia"
@@ -5823,7 +5823,7 @@ msgid "Installed version: {v}"
 msgstr ""
 
 msgid "Instead of {scale}"
-msgstr ""
+msgstr "{scale} ordez"
 
 msgid "Instruction"
 msgstr ""
@@ -5866,7 +5866,7 @@ msgid "Invert everything"
 msgstr ""
 
 msgid "Invert middle-button drag"
-msgstr ""
+msgstr "Alderantzikatu erdiko botoiaren arrastatzea"
 
 msgid "Invert tones"
 msgstr ""
@@ -5932,10 +5932,10 @@ msgid "it was still in the document afterwards, so the change was undone"
 msgstr ""
 
 msgid "italic"
-msgstr ""
+msgstr "etzana"
 
 msgid "Italic is determined by the selected document font"
-msgstr ""
+msgstr "Etzana dokumentuko letra-tipo hautatuak zehazten du"
 
 msgid "Item List"
 msgstr "Elementuen zerrenda"
@@ -5947,7 +5947,7 @@ msgid "Items marked Ready work today."
 msgstr "Prest gisa markatutako elementuek gaur funtzionatzen dute."
 
 msgid "Items marked {chip} are not available yet."
-msgstr ""
+msgstr "{chip} duten elementuak ez daude oraindik erabilgarri."
 
 msgid "its alternate text is inside another element's and will never be read"
 msgstr "bere testu alternatiboa beste elementu batenaren barruan dago eta ez da inoiz irakurriko"
@@ -5962,16 +5962,16 @@ msgid "its language (Lang) isn't a language tag"
 msgstr ""
 
 msgid "Its script also reads fields whose names it builds as it runs, so those reads can't be checked."
-msgstr ""
+msgstr "Bere script-ak exekuzioan izenak eraikitzen dituen eremuak ere irakurtzen ditu, beraz irakurketa horiek ezin dira egiaztatu."
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Bere segurtasun-ezarpenek ez dute orriak kopiatzea baimentzen"
 
 msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
-msgstr ""
+msgstr "Ezin izan da bere {standard} identifikazioa mantendu, beraz fitxategiak ez du jada {standard} betetzen duenik adierazten."
 
 msgid "Its {standard} identification was written back on its own."
-msgstr ""
+msgstr "Bere {standard} identifikazioa berez berriro idatzi da."
 
 msgid "January"
 msgstr "urtarrila"
@@ -5993,7 +5993,7 @@ msgid "JavaScript console…"
 msgstr "JavaScript kontsola…"
 
 msgid "JavaScript is turned off (Preferences → JavaScript)."
-msgstr ""
+msgstr "JavaScript desaktibatuta dago (Hobespenak → JavaScript)."
 
 msgid "JavaScript is turned off (Preferences ▸ JavaScript)."
 msgstr "JavaScript desaktibatuta dago (Hobespenak > JavaScript)."
@@ -6005,7 +6005,7 @@ msgid "JavaScript, e.g. getField(\"total\").value"
 msgstr "JavaScript, adib. getField(\"total\").value"
 
 msgid "JBIG2 (lossless)"
-msgstr ""
+msgstr "JBIG2 (galerarik gabe)"
 
 msgid "Join the ArtCraft community"
 msgstr "Batu ArtCraft komunitatera"
@@ -6040,7 +6040,7 @@ msgid "Keep an empty signature field to sign again"
 msgstr ""
 
 msgid "Keep editable"
-msgstr ""
+msgstr "Mantendu editagarri"
 
 msgid "Keep only how the signatures look, as page content (a name or date they show stays visible)"
 msgstr ""
@@ -6128,7 +6128,7 @@ msgid "Larger than 512 MiB"
 msgstr ""
 
 msgid "Larger Thumbnails"
-msgstr ""
+msgstr "Miniatura handiagoak"
 
 msgid "Larger thumbnails"
 msgstr "Miniatura handiagoak"
@@ -6194,7 +6194,7 @@ msgid "Left image"
 msgstr ""
 
 msgid "Left margin"
-msgstr ""
+msgstr "Ezkerreko marjina"
 
 msgid "Left out: {names}"
 msgstr "Kanpoan geratu dira: {names}"
@@ -6212,10 +6212,10 @@ msgid "less than a minute left"
 msgstr ""
 
 msgid "Let AI agents use this window"
-msgstr ""
+msgstr "Utzi AA agenteei leiho hau erabiltzen"
 
 msgid "Level {n}"
-msgstr ""
+msgstr "{n}. maila"
 
 msgid "LI must be a child of L"
 msgstr "LI elementuak L elementuaren ume izan behar du"
@@ -6230,13 +6230,13 @@ msgid "Light theme"
 msgstr "Gai argia"
 
 msgid "Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border"
-msgstr ""
+msgstr "Eskaneatzearen ertzetako itzalak argitzen ditu, adibidez liburuaren bizkarrekoak edo fotokopiagailuaren ertz iluna"
 
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr ""
 
 msgid "Limit characters:"
-msgstr ""
+msgstr "Mugatu karaktereak:"
 
 msgid "Limit of"
 msgstr "Muga:"
@@ -6251,19 +6251,19 @@ msgid "Line ending"
 msgstr "Lerro-amaiera"
 
 msgid "Line ending {n}"
-msgstr ""
+msgstr "{n}. lerro-amaiera"
 
 msgid "Line opacity"
-msgstr ""
+msgstr "Lerroaren opakotasuna"
 
 msgid "Line Style"
-msgstr ""
+msgstr "Lerro-estiloa"
 
 msgid "Line Style:"
 msgstr "Lerro-estiloa:"
 
 msgid "Line Thickness"
-msgstr ""
+msgstr "Lerro-lodiera"
 
 msgid "Line thickness"
 msgstr "Lerroaren lodiera"
@@ -6272,7 +6272,7 @@ msgid "Line Thickness:"
 msgstr "Lerroaren lodiera:"
 
 msgid "Line weight"
-msgstr ""
+msgstr "Lerro-lodiera"
 
 msgid "Line weights"
 msgstr ""
@@ -6281,7 +6281,7 @@ msgid "Line width"
 msgstr ""
 
 msgid "Lines drawn inside Type 3 glyphs and tiling patterns; off by default."
-msgstr ""
+msgstr "3. motako glifoen eta mosaikozko patroien barruan marraztutako lerroak; lehenespenez desaktibatuta."
 
 msgid "Link Action"
 msgstr "Estekaren ekintza"
@@ -6296,7 +6296,7 @@ msgid "Link Properties"
 msgstr "Estekaren propietateak"
 
 msgid "Link Type"
-msgstr ""
+msgstr "Esteka mota"
 
 msgid "Link Type:"
 msgstr "Esteka mota:"
@@ -6371,22 +6371,22 @@ msgid "Location: "
 msgstr "Kokapena: "
 
 msgid "Lock and save"
-msgstr ""
+msgstr "Blokeatu eta gorde"
 
 msgid "Lock aspect ratio"
-msgstr ""
+msgstr "Blokeatu aspektu-erlazioa"
 
 msgid "Lock comment"
 msgstr "Blokeatu iruzkina"
 
 msgid "Lock into the page when saving"
-msgstr ""
+msgstr "Blokeatu orrian gordetzean"
 
 msgid "Lock now"
-msgstr ""
+msgstr "Blokeatu orain"
 
 msgid "Lock your signature into the page?"
-msgstr ""
+msgstr "Sinadura orrian blokeatu?"
 
 msgid "locked field"
 msgstr ""
@@ -6404,7 +6404,7 @@ msgid "Longitude"
 msgstr ""
 
 msgid "Look"
-msgstr ""
+msgstr "Itxura"
 
 msgid "Look at the scanner for a message or an open door or cover, fix what it shows, then choose Continue."
 msgstr ""
@@ -6434,7 +6434,7 @@ msgid "Loupe tool"
 msgstr ""
 
 msgid "LOW (< 70%)"
-msgstr ""
+msgstr "TXIKIA (< %70)"
 
 msgid "Low resolution"
 msgstr "Bereizmen txikia"
@@ -6443,10 +6443,10 @@ msgid "Low Resolution (150 dpi)"
 msgstr "Bereizmen txikia (150 dpi)"
 
 msgid "LOW-CONFIDENCE WORDS"
-msgstr ""
+msgstr "KONFIANTZA TXIKIKO HITZAK"
 
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
-msgstr ""
+msgstr "Hau murrizteak fitxategi zaharrenak ahazten ditu. 0 denean ez dago zerrendarik."
 
 msgid "Make accessible"
 msgstr "Bihurtu irisgarri"
@@ -6546,10 +6546,10 @@ msgid "Mark pages for redaction"
 msgstr "Markatu orriak zentsuratzeko"
 
 msgid "Mark the selected text instead"
-msgstr ""
+msgstr "Markatu horren ordez hautatutako testua"
 
 msgid "Mark this page as reviewed (Ctrl+T)"
-msgstr ""
+msgstr "Markatu orri hau berrikusita gisa (Ktrl+T)"
 
 msgid "Mark with checkmark"
 msgstr "Markatu egiaztatze-markarekin"
@@ -6558,7 +6558,7 @@ msgid "Marked"
 msgstr "Markatuta"
 
 msgid "Marked content"
-msgstr ""
+msgstr "Markatutako edukia"
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6576,7 +6576,7 @@ msgid "Markup text"
 msgstr ""
 
 msgid "Marquee Zoom"
-msgstr ""
+msgstr "Zoom laukizuzenarekin"
 
 msgid "Marquee zoom"
 msgstr "Markoko zooma"
@@ -6585,7 +6585,7 @@ msgid "Mask:"
 msgstr "Maskara:"
 
 msgid "Match each page's orientation"
-msgstr ""
+msgstr "Doitu orri bakoitzaren orientaziora"
 
 msgid "Match field sizes"
 msgstr "Berdindu eremuen tamainak"
@@ -6649,10 +6649,10 @@ msgid "Measuring tool"
 msgstr "Neurtzeko tresna"
 
 msgid "Measuring…"
-msgstr ""
+msgstr "Neurtzen…"
 
 msgid "MEDIUM (70-89%)"
-msgstr ""
+msgstr "ERDIKOA (%70-89)"
 
 msgid "Menu"
 msgstr "Menua"
@@ -6706,7 +6706,7 @@ msgid "Mirror the page"
 msgstr ""
 
 msgid "Missing field"
-msgstr ""
+msgstr "Falta den eremua"
 
 msgid "Missing from the calculation order saved in the PDF: other PDF viewers may not calculate it."
 msgstr "Ez dago PDFan gordetako kalkulu-ordenan: beste PDF ikustaile batzuek agian ez dute kalkulatuko."
@@ -6725,7 +6725,7 @@ msgid "Modern print"
 msgstr ""
 
 msgid "Modes"
-msgstr ""
+msgstr "Moduak"
 
 msgid "Modify page"
 msgstr "Aldatu orria"
@@ -6734,7 +6734,7 @@ msgid "Module (.dylib, .so, .dll)"
 msgstr ""
 
 msgid "Monochrome Images"
-msgstr ""
+msgstr "Irudi monokromoak"
 
 msgid "More options"
 msgstr "Aukera gehiago"
@@ -6743,7 +6743,7 @@ msgid "More options:"
 msgstr "Aukera gehiago:"
 
 msgid "More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales."
-msgstr ""
+msgstr "Zerrendatzen direnak baino eskala gehiago egon daitezke bat datozenak: zerrenda mugatua da eta bilaketa lehenago gelditzen da eskala oso asko dituen dokumentu batean."
 
 msgid "more than one H heading in it"
 msgstr ""
@@ -6782,7 +6782,7 @@ msgid "Move comment pop-up"
 msgstr ""
 
 msgid "Move comments"
-msgstr ""
+msgstr "Mugitu iruzkinak"
 
 msgid "Move down"
 msgstr "Jaitsi"
@@ -6845,7 +6845,7 @@ msgid "Move the format bar"
 msgstr ""
 
 msgid "Move to another group"
-msgstr ""
+msgstr "Eraman beste talde batera"
 
 msgid "Move to group"
 msgstr "Eraman taldera"
@@ -6869,7 +6869,7 @@ msgid "Moved page"
 msgstr ""
 
 msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
-msgstr ""
+msgstr "Orri bakoitzeko orriak tolesturara hurbiltzen ditu kanpoko orria baino kantitate honetan gehiago, kuadernoa tolestu eta ebakitakoan marjinak bat etor daitezen."
 
 msgid "Moves only what must move"
 msgstr "Mugitu behar dena soilik mugitzen du"
@@ -6893,7 +6893,7 @@ msgid "Multiplies the background with the page: white areas show it and text sta
 msgstr ""
 
 msgid "My stamps"
-msgstr ""
+msgstr "Nire zigiluak"
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N edo {row} errenkada-zenbakia da, {col} zutabe-zenbakia, {seq} gelaxka-zenbakia. Horietako bat ere ez badago, errenkada-zenbakia amaieran doa."
@@ -6908,7 +6908,7 @@ msgid "Named Destinations"
 msgstr "Helmuga izendunak"
 
 msgid "Narrower than"
-msgstr ""
+msgstr "Hau baino meheagoak"
 
 msgid "Native tabs (as in Finder on macOS and File Explorer on Windows)"
 msgstr ""
@@ -6923,7 +6923,7 @@ msgid "Navigation links are not repetitive"
 msgstr "Nabigazio-estekak ez dira errepikakorrak"
 
 msgid "Navigation rail side"
-msgstr ""
+msgstr "Nabigazio-panelaren aldea"
 
 msgid "Navigation tab"
 msgstr "Nabigazio-fitxa"
@@ -6980,7 +6980,7 @@ msgid "New bookmarks from structure"
 msgstr "Laster-marka berriak egituratik"
 
 msgid "New bookmarks from text styles"
-msgstr ""
+msgstr "Laster-marka berriak testu-estiloetatik"
 
 msgid "New bookmarks from text styles…"
 msgstr ""
@@ -6992,7 +6992,7 @@ msgid "New file only"
 msgstr "Fitxategi berria soilik"
 
 msgid "New file, page {p}: {pct}% alike"
-msgstr ""
+msgstr "Fitxategi berria, {p}. orria: %{pct} antzekoa"
 
 msgid "New file:"
 msgstr "Fitxategi berria:"
@@ -7001,10 +7001,10 @@ msgid "New file: {name}"
 msgstr "Fitxategi berria: {name}"
 
 msgid "New group"
-msgstr ""
+msgstr "Talde berria"
 
 msgid "New tab in group"
-msgstr ""
+msgstr "Fitxa berria taldean"
 
 msgid "New tag"
 msgstr ""
@@ -7013,7 +7013,7 @@ msgid "New viewport"
 msgstr ""
 
 msgid "New width"
-msgstr ""
+msgstr "Zabalera berria"
 
 msgid "New window"
 msgstr ""
@@ -7046,7 +7046,7 @@ msgid "Next tab and Previous tab"
 msgstr ""
 
 msgid "Next uncertain"
-msgstr ""
+msgstr "Hurrengo zalantzazkoa"
 
 msgid "Next view"
 msgstr "Hurrengo ikuspegia"
@@ -7139,7 +7139,7 @@ msgid "No form fields were detected"
 msgstr "Ez da inprimaki-eremurik detektatu"
 
 msgid "No free file name for {name}"
-msgstr ""
+msgstr "Ez dago {name} izenerako fitxategi-izen librerik"
 
 msgid "No guide set has the shortcut {n}"
 msgstr ""
@@ -7175,10 +7175,10 @@ msgid "No matches"
 msgstr "Bat-etortzerik ez"
 
 msgid "No matches to replace"
-msgstr ""
+msgstr "Ez dago ordezteko bat-etortzerik"
 
 msgid "No matching scale was found among the ones compared; the document has too many scales to compare them all."
-msgstr ""
+msgstr "Ez da bat datorren eskalarik aurkitu alderatutakoen artean; dokumentuak eskala gehiegi ditu denak alderatzeko."
 
 msgid "No matching tools"
 msgstr "Ez dago bat datorren tresnarik"
@@ -7190,7 +7190,7 @@ msgid "No model installed yet — see the Models tab."
 msgstr ""
 
 msgid "No next view"
-msgstr ""
+msgstr "Ez dago hurrengo ikuspegirik"
 
 msgid "No openly licensed document fonts found. Load a font file."
 msgstr "Ez da lizentzia irekiko dokumentu-letra-tiporik aurkitu. Kargatu letra-tipo fitxategi bat."
@@ -7199,10 +7199,10 @@ msgid "No order can fix a loop. Change one of the formulas."
 msgstr "Ordena batek ere ez du begizta konpontzen. Aldatu formuletako bat."
 
 msgid "No other scale in the document reads the same as the rescaled one."
-msgstr ""
+msgstr "Dokumentuko beste eskalarik ez da berreskalatuaren berdin irakurtzen."
 
 msgid "No other scale reads as {scale} would, so its pages get their own scale either way."
-msgstr ""
+msgstr "Beste eskalarik ez da {scale} bezala irakurtzen, beraz haren orriek beren eskala jasotzen dute edonola ere."
 
 msgid "no output folder was chosen"
 msgstr "ez da irteera-karpetarik aukeratu"
@@ -7211,7 +7211,7 @@ msgid "No page has text: the document appears to be images of pages"
 msgstr "Orri batek ere ez du testurik: dokumentua orrien irudiz osatuta dagoela dirudi"
 
 msgid "No page matches what you typed"
-msgstr ""
+msgstr "Ez dago idatzitakoarekin bat datorren orririk"
 
 msgid "No pages match those choices"
 msgstr "Ez dago aukera horiekin bat datorren orririk"
@@ -7250,7 +7250,7 @@ msgid "No preview"
 msgstr "Aurrebistarik ez"
 
 msgid "No previous view"
-msgstr ""
+msgstr "Ez dago aurreko ikuspegirik"
 
 msgid "No printers match."
 msgstr ""
@@ -7286,7 +7286,7 @@ msgid "No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or pu
 msgstr ""
 
 msgid "No scanned pages were cleaned up."
-msgstr ""
+msgstr "Ez da eskaneatutako orririk garbitu."
 
 msgid "No scanner found"
 msgstr ""
@@ -7331,7 +7331,7 @@ msgid "no summary"
 msgstr "laburpenik ez"
 
 msgid "No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed."
-msgstr ""
+msgstr "Ez da irudi etiketaturik aurkitu lehen {n} etiketetan. Dokumentu honek PdfCraft-ek irakurtzen dituenak baino etiketa gehiago ditu, beraz ondorengo irudiak ez dira zerrendatzen."
 
 msgid "No tools are shown. Choose them in Preferences."
 msgstr ""
@@ -7449,7 +7449,7 @@ msgid "Not rated"
 msgstr ""
 
 msgid "Not replaced: {why}"
-msgstr ""
+msgstr "Ez da ordeztu: {why}"
 
 msgid "Not searched: {n}"
 msgstr ""
@@ -7473,7 +7473,7 @@ msgid "Nothing on those pages needed converting"
 msgstr ""
 
 msgid "Nothing replaced"
-msgstr ""
+msgstr "Ez da ezer ordeztu"
 
 msgid "Nothing to redo"
 msgstr "Ez dago berregiteko ezer"
@@ -7488,7 +7488,7 @@ msgid "nothing to undo"
 msgstr "ez dago desegiteko ezer"
 
 msgid "Nothing was numbered: {reason}"
-msgstr ""
+msgstr "Ez da ezer zenbakitu: {reason}"
 
 msgid "November"
 msgstr "azaroa"
@@ -7513,16 +7513,16 @@ msgid "Number pages…"
 msgstr "Zenbakitu orriak…"
 
 msgid "Numbered copies are written; the original files are not changed."
-msgstr ""
+msgstr "Zenbakitutako kopiak idazten dira; jatorrizko fitxategiak ez dira aldatzen."
 
 msgid "Numbered list"
 msgstr "Zenbakidun zerrenda"
 
 msgid "OCR complete — no text recognized on this page."
-msgstr ""
+msgstr "OCR amaituta: ez da testurik ezagutu orri honetan."
 
 msgid "OCR options"
-msgstr ""
+msgstr "OCR aukerak"
 
 msgid "OCR results rejected."
 msgstr ""
@@ -7569,7 +7569,7 @@ msgid "Off, a document's request to open in Full Screen mode is ignored. You can
 msgstr ""
 
 msgid "Office documents"
-msgstr ""
+msgstr "Office dokumentuak"
 
 msgid "Offset from centre"
 msgstr "Desplazamendua erditik"
@@ -7624,7 +7624,7 @@ msgid "One-time code (OTP)"
 msgstr ""
 
 msgid "Only a fingerprint of the document is sent to the server, never the document."
-msgstr ""
+msgstr "Zerbitzarira dokumentuaren hatz-marka bakarrik bidaltzen da, inoiz ez dokumentua."
 
 msgid "Only allow this if you trust the source document."
 msgstr "Baimendu soilik jatorrizko dokumentuaz fidatzen bazara."
@@ -7657,7 +7657,7 @@ msgid "Only send if you trust this document and destination. The form values lea
 msgstr ""
 
 msgid "Only text fields and check boxes with one export value can be copied into a grid"
-msgstr ""
+msgstr "Testu-eremuak eta esportazio-balio bakarra duten laukiak soilik kopia daitezke sare batean"
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
 msgstr "Dokumentuaren jabeak soilik alda dezake bere segurtasuna (ireki baimenen pasahitzarekin)"
@@ -7672,7 +7672,7 @@ msgid "Only the recipients can open the document, each with the private key of t
 msgstr ""
 
 msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
-msgstr ""
+msgstr "Web-helbideak (http, https) eta posta-helbideak soilik irekitzen dira, eta PdfCraft-ek galdetu egiten du lehenago, beste esteka batzuekin bezala."
 
 msgid "Open a document first"
 msgstr "Ireki dokumentu bat lehenik"
@@ -7777,7 +7777,7 @@ msgid "Open Units and guides"
 msgstr ""
 
 msgid "Open web and email addresses written in the page text"
-msgstr ""
+msgstr "Ireki orriaren testuan idatzitako web- eta posta-helbideak"
 
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr ""
@@ -7801,7 +7801,7 @@ msgid "Opening the browser's print dialog…"
 msgstr "Nabigatzailearen inprimatze-elkarrizketa irekitzen…"
 
 msgid "Opening {name}…"
-msgstr ""
+msgstr "{name} irekitzen…"
 
 msgid "Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply."
 msgstr "Inprimagailuaren kontrolatzailearen hobespenak irekitzen ditu. Ordenagailu honetako inprimatze guztietarako gordetzen dira; hemen aukeratutako kopiek, bi aldeek, gris-eskalak eta paperak aplikatzen jarraitzen dute."
@@ -7810,7 +7810,7 @@ msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
 msgid "Operation:"
-msgstr ""
+msgstr "Eragiketa:"
 
 msgid "Optical resolution {x} × {y} dpi."
 msgstr ""
@@ -7852,10 +7852,10 @@ msgid "Optimizing… merging image fragments"
 msgstr "Optimizatzen… irudi-zatiak batzen"
 
 msgid "Optimizing… reading page {d} of {t}"
-msgstr ""
+msgstr "Optimizatzen… {t} orritik {d}. orria irakurtzen"
 
 msgid "Optimizing… reading the pages"
-msgstr ""
+msgstr "Optimizatzen… orriak irakurtzen"
 
 msgid "Optimizing… removing user data"
 msgstr "Optimizatzen… erabiltzailearen datuak kentzen"
@@ -7903,7 +7903,7 @@ msgid "Original: replace pages"
 msgstr "Jatorrizkoa: ordeztu orriak"
 
 msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
-msgstr ""
+msgstr "Jatorrizkoa: {n} orri. Ordezkoa: {m} orritatik {a}-{b} orriak."
 
 msgid "other changes"
 msgstr "beste aldaketa batzuk"
@@ -7930,7 +7930,7 @@ msgid "Other signatures remain, so the removed one is still in the file's earlie
 msgstr ""
 
 msgid "Otherwise, ask on the first save after a signature is placed"
-msgstr ""
+msgstr "Bestela, galdetu sinadura bat jarri ondorengo lehen gordetzean"
 
 msgid "Outdent"
 msgstr "Txikitu koska"
@@ -7948,7 +7948,7 @@ msgid "Output appears here."
 msgstr "Irteera hemen agertzen da."
 
 msgid "Output folder"
-msgstr ""
+msgstr "Irteera-karpeta"
 
 msgid "Output intent profile:"
 msgstr ""
@@ -7963,7 +7963,7 @@ msgid "Output preview"
 msgstr "Irteeraren aurrebista"
 
 msgid "Overlay text source"
-msgstr ""
+msgstr "Gainjarritako testuaren iturburua"
 
 msgid "Owner password (no restrictions apply)"
 msgstr "Jabearen pasahitza (ez da murriztapenik aplikatzen)"
@@ -7972,10 +7972,10 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
-msgstr ""
+msgstr "ORRIA"
 
 msgid "Page actions"
-msgstr ""
+msgstr "Orrien ekintzak"
 
 msgid "Page background"
 msgstr "Orriaren atzeko planoa"
@@ -7990,7 +7990,7 @@ msgid "Page Content"
 msgstr "Orriaren edukia"
 
 msgid "Page content"
-msgstr ""
+msgstr "Orriaren edukia"
 
 msgid "page content"
 msgstr "orriaren edukia"
@@ -8008,7 +8008,7 @@ msgid "Page grid"
 msgstr "Orri-sareta"
 
 msgid "Page information"
-msgstr ""
+msgstr "Orriaren informazioa"
 
 msgid "Page labels"
 msgstr "Orri-etiketak"
@@ -8017,7 +8017,7 @@ msgid "Page layout"
 msgstr "Orri-diseinua"
 
 msgid "Page length"
-msgstr ""
+msgstr "Orriaren luzera"
 
 msgid "Page maximum: {n}%"
 msgstr ""
@@ -8026,19 +8026,19 @@ msgid "Page navigation"
 msgstr "Orrien nabigazioa"
 
 msgid "Page navigation controls"
-msgstr ""
+msgstr "Orrien nabigazio-kontrolak"
 
 msgid "Page navigation controls moved to the rail"
-msgstr ""
+msgstr "Orrien nabigazio-kontrolak alboko panelera eraman dira"
 
 msgid "Page navigation controls moved to the top bar"
-msgstr ""
+msgstr "Orrien nabigazio-kontrolak goiko barrara eraman dira"
 
 msgid "Page number"
 msgstr "Orri-zenbakia"
 
 msgid "Page number format"
-msgstr ""
+msgstr "Orri-zenbakiaren formatua"
 
 msgid "Page Only"
 msgstr "Orria soilik"
@@ -8053,7 +8053,7 @@ msgid "Page order:"
 msgstr "Orrien ordena:"
 
 msgid "Page Properties"
-msgstr ""
+msgstr "Orriaren propietateak"
 
 msgid "Page properties"
 msgstr "Orriaren propietateak"
@@ -8068,13 +8068,13 @@ msgid "Page Range Options"
 msgstr "Orri-barrutiaren aukerak"
 
 msgid "Page setup dialog is not available on this system."
-msgstr ""
+msgstr "Orri-konfigurazioko elkarrizketa ez dago erabilgarri sistema honetan."
 
 msgid "Page Setup…"
-msgstr ""
+msgstr "Konfiguratu orria…"
 
 msgid "Page similarity"
-msgstr ""
+msgstr "Orrien antzekotasuna"
 
 msgid "Page size"
 msgstr "Orri-tamaina"
@@ -8098,7 +8098,7 @@ msgid "Page transitions"
 msgstr "Orri-trantsizioak"
 
 msgid "Page verified"
-msgstr ""
+msgstr "Orria egiaztatuta"
 
 msgid "Page will not cause screen flicker"
 msgstr "Orriak ez du pantailaren dirdirarik eragingo"
@@ -8113,7 +8113,7 @@ msgid "Page {label}"
 msgstr "{label} orria"
 
 msgid "page {list}"
-msgstr ""
+msgstr "{list}. orria"
 
 msgid "Page {n}"
 msgstr "{n}. orria"
@@ -8128,25 +8128,25 @@ msgid "Page {old} → Page {new}"
 msgstr ""
 
 msgid "Page {pages}"
-msgstr ""
+msgstr "{pages}. orria"
 
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
-msgstr ""
+msgstr "{pages}. orria aldatu da atzeko planoa gehitu ondoren, beraz bere atzealde zuria desaktibatuta geratzen da. Berdin ikusten da paper zurian."
 
 msgid "Page {pages} paints its own white backdrop, which would hide the background. Replace it"
-msgstr ""
+msgstr "{pages}. orriak bere atzealde zuria margotzen du, atzeko planoa ezkutatuko lukeena. Ordeztu"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
-msgstr ""
+msgstr "{page}. orriak PdfCraft-ek irakur dezakeena baino eduki gehiago du: zati bat ez da marrazten eta bere testuaren zati bat bakarrik aurkitu edo kopia daiteke."
 
 msgid "Page {page}: {reading} {label}"
-msgstr ""
+msgstr "{page}. orria: {reading} {label}"
 
 msgid "Page {page}: {reason}"
-msgstr ""
+msgstr "{page}. orria: {reason}"
 
 msgid "Page {page}: {what}."
-msgstr ""
+msgstr "{page}. orria: {what}."
 
 msgid "Page {p}"
 msgstr ""
@@ -8236,7 +8236,7 @@ msgid "Pages to Print"
 msgstr "Inprimatu beharreko orriak"
 
 msgid "Pages to read"
-msgstr ""
+msgstr "Irakurri beharreko orriak"
 
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr ""
@@ -8245,22 +8245,22 @@ msgid "Pages with links, comments or fields should tab in structure order. The f
 msgstr "Esteka, iruzkin edo eremuak dituzten orriek egitura-ordenan tabulatu behar lukete. Konponketak orri bakoitzaren tabulazio-ordena Erabili dokumentuaren egitura gisa ezartzen du."
 
 msgid "Pages with renderable text are left alone and reported as skipped"
-msgstr ""
+msgstr "Errenderizatu daitekeen testua duten orriak bere horretan uzten dira eta saltatu direla jakinarazten da"
 
 msgid "Pages without a TrimBox"
 msgstr ""
 
 msgid "pages {list}"
-msgstr ""
+msgstr "{list}. orriak"
 
 msgid "Pages {pages}"
-msgstr ""
+msgstr "{pages}. orriak"
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
-msgstr ""
+msgstr "{pages}. orriak aldatu dira atzeko planoa gehitu ondoren, beraz beren atzealde zuriak desaktibatuta geratzen dira. Berdin ikusten dira paper zurian."
 
 msgid "Pages {pages} paint their own white backdrop, which would hide the background. Replace it"
-msgstr ""
+msgstr "{pages}. orriek beren atzealde zuria margotzen dute, atzeko planoa ezkutatuko lukeena. Ordeztu"
 
 msgid "Pages:"
 msgstr "Orriak:"
@@ -8278,13 +8278,13 @@ msgid "Panel move was not applied: {error}"
 msgstr "Ez da panelaren mugimendua aplikatu: {error}"
 
 msgid "Panning or auto-scrolling with the middle (wheel) button moves the page the other way."
-msgstr ""
+msgstr "Erdiko botoiarekin (gurpilarekin) mugitzeak edo automatikoki korritzeak orria kontrako norantzan mugitzen du."
 
 msgid "Paper & Ink"
 msgstr ""
 
 msgid "Paper size"
-msgstr ""
+msgstr "Paper-tamaina"
 
 msgid "Paper:"
 msgstr "Papera:"
@@ -8296,7 +8296,7 @@ msgid "Part of"
 msgstr "Honen parte:"
 
 msgid "part of the content isn't drawn"
-msgstr ""
+msgstr "edukiaren zati bat ez da marrazten"
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr ""
@@ -8329,7 +8329,7 @@ msgid "Paste bookmarks"
 msgstr ""
 
 msgid "Paste comments"
-msgstr ""
+msgstr "Itsatsi iruzkinak"
 
 msgid "Paste field"
 msgstr ""
@@ -8344,7 +8344,7 @@ msgid "Paste pages"
 msgstr "Itsatsi orriak"
 
 msgid "Pattern strokes"
-msgstr ""
+msgstr "Patroi-trazuak"
 
 msgid "Patterns"
 msgstr "Ereduak"
@@ -8395,7 +8395,7 @@ msgid "PDF, images, text and Office documents"
 msgstr ""
 
 msgid "PDF/A and PDF/UA"
-msgstr ""
+msgstr "PDF/A eta PDF/UA"
 
 msgid "PDF/A and standards advice"
 msgstr ""
@@ -8404,7 +8404,7 @@ msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr ""
 
 msgid "PDF/A problems"
-msgstr ""
+msgstr "PDF/A arazoak"
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -8449,10 +8449,10 @@ msgid "PdfCraft {v} is available."
 msgstr "PdfCraft {v} erabilgarri dago."
 
 msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
-msgstr ""
+msgstr "PdfCraft-en egiaztapenek ez dute arazorik aurkitu {level} mailarako. Hau ez da balidatzaile baten emaitza."
 
 msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
-msgstr ""
+msgstr "PdfCraft-en egiaztapenek ez dute arazorik aurkitzen {level} mailarako. Hau ez da balidatzaile baten emaitza. Gorde aldaketak mantentzeko."
 
 msgid "PdfCraft's own"
 msgstr ""
@@ -8488,13 +8488,13 @@ msgid "Picked picture"
 msgstr ""
 
 msgid "Picture"
-msgstr ""
+msgstr "Irudia"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Irudiak"
 
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
-msgstr ""
+msgstr "Irudiek {pages}. orriak estaltzen dituzte (eskaneatzeak?), beraz atzeko planoa ez da han ikusiko."
 
 msgid "Pictures need alternate text that describes them, or must be marked decorative. Add alternate text to each figure."
 msgstr "Irudiek deskribatzen dituen ordezko testua behar dute, edo apaingarri gisa markatu behar dira. Gehitu ordezko testua irudi bakoitzari."
@@ -8503,13 +8503,13 @@ msgid "Pictures on those pages are recognized too; words already in the page's t
 msgstr "Orri horietako irudiak ere ezagutzen dira; orriaren testuan dauden hitzak ez dira berriro gehitzen"
 
 msgid "Pictures too"
-msgstr ""
+msgstr "Irudiak ere"
 
 msgid "PIN"
 msgstr ""
 
 msgid "Pin"
-msgstr ""
+msgstr "Finkatu"
 
 msgid "Pin a folder to Home"
 msgstr "Ainguratu karpeta bat Hasieran"
@@ -8521,31 +8521,31 @@ msgid "Pin a folder…"
 msgstr "Ainguratu karpeta bat…"
 
 msgid "Pin a tool…"
-msgstr ""
+msgstr "Finkatu tresna bat…"
 
 msgid "Pin folder to Home…"
 msgstr "Ainguratu karpeta Hasieran…"
 
 msgid "Pin tab"
-msgstr ""
+msgstr "Finkatu fitxa"
 
 msgid "Pin to Home"
-msgstr ""
+msgstr "Finkatu Hasieran"
 
 msgid "Pin tools to Home"
-msgstr ""
+msgstr "Finkatu tresnak Hasieran"
 
 msgid "Pin your favorite tools here for quick access."
-msgstr ""
+msgstr "Finkatu hemen zure tresna gogokoenak azkar erabiltzeko."
 
 msgid "Pinned"
-msgstr ""
+msgstr "Finkatuta"
 
 msgid "Pinned folders need the desktop app"
 msgstr "Ainguratutako karpetek mahaigaineko aplikazioa behar dute"
 
 msgid "Pinned Tools"
-msgstr ""
+msgstr "Finkatutako tresnak"
 
 msgid "Pinned {folder} to Home"
 msgstr "{folder} Hasieran ainguratu da"
@@ -8674,7 +8674,7 @@ msgid "Presentation (.pptx)"
 msgstr "Aurkezpena (.pptx)"
 
 msgid "Preserve black"
-msgstr ""
+msgstr "Mantendu beltza"
 
 msgid "Preset Swatches"
 msgstr ""
@@ -8716,7 +8716,7 @@ msgid "Previous tab"
 msgstr "Aurreko fitxa"
 
 msgid "Previous uncertain"
-msgstr ""
+msgstr "Aurreko zalantzazkoa"
 
 msgid "Previous view"
 msgstr "Aurreko ikuspegia"
@@ -8725,7 +8725,7 @@ msgid "Primary language"
 msgstr "Hizkuntza nagusia"
 
 msgid "Primary only"
-msgstr ""
+msgstr "Nagusia bakarrik"
 
 msgid "Print ({key})"
 msgstr "Inprimatu ({key})"
@@ -8734,13 +8734,13 @@ msgid "Print (⌘P)"
 msgstr "Inprimatu (⌘P)"
 
 msgid "Print area…"
-msgstr ""
+msgstr "Inprimatze-area…"
 
 msgid "Print as image"
 msgstr "Inprimatu irudi gisa"
 
 msgid "Print colours as black"
-msgstr ""
+msgstr "Inprimatu koloreak beltz gisa"
 
 msgid "Print in grayscale"
 msgstr "Inprimatu gris-eskalan"
@@ -8776,7 +8776,7 @@ msgid "Printer default"
 msgstr "Inprimagailuaren lehenetsia"
 
 msgid "printer marks"
-msgstr ""
+msgstr "inprimatze-markak"
 
 msgid "Printer marks added"
 msgstr ""
@@ -8806,7 +8806,7 @@ msgid "Prints only the area you dragged on the page, fitted to the sheet without
 msgstr ""
 
 msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
-msgstr ""
+msgstr "Orriak zuri-beltz hutseko irudi gisa inprimatzen ditu: zuria ez den guztia beltz solido gisa ateratzen da, grisen trama gabe."
 
 msgid "Privacy"
 msgstr "Pribatutasuna"
@@ -8867,7 +8867,7 @@ msgid "Pure Black"
 msgstr ""
 
 msgid "pure black stays 100% K or gray 0 instead of a mix"
-msgstr ""
+msgstr "beltz hutsa %100 K edo 0 grisa izaten da, nahasketa baten ordez"
 
 msgid "PushButton"
 msgstr "Botoia"
@@ -8918,19 +8918,19 @@ msgid "Raw:"
 msgstr ""
 
 msgid "re-encoded in the target space; JPEGs stay JPEG"
-msgstr ""
+msgstr "helburuko espazioan berriro kodetuta; JPEGak JPEG izaten dira"
 
 msgid "Re-OCR entire page"
-msgstr ""
+msgstr "Egin berriro OCR orri osoan"
 
 msgid "Re-OCR this region"
-msgstr ""
+msgstr "Egin berriro OCR eskualde honetan"
 
 msgid "Re-reading the page…"
-msgstr ""
+msgstr "Orria berriro irakurtzen…"
 
 msgid "Re-reading the region…"
-msgstr ""
+msgstr "Eskualdea berriro irakurtzen…"
 
 msgid "Re-type Password"
 msgstr "Idatzi berriro pasahitza"
@@ -8969,7 +8969,7 @@ msgid "Read to end of document"
 msgstr ""
 
 msgid "Read {n} words on {m} of {t} pages"
-msgstr ""
+msgstr "{n} hitz irakurri dira {t} orrietatik {m} orritan"
 
 msgid "Reading colours"
 msgstr "Irakurtzeko koloreak"
@@ -8990,7 +8990,7 @@ msgid "Reading preferences…"
 msgstr ""
 
 msgid "Reading the drawing for snapping…"
-msgstr ""
+msgstr "Marrazkia irakurtzen atxikitzeko…"
 
 msgid "Reading the printer's settings…"
 msgstr "Inprimagailuaren ezarpenak irakurtzen…"
@@ -9002,7 +9002,7 @@ msgid "Reading theme"
 msgstr ""
 
 msgid "Reads pages and files even where the skip options would leave them alone"
-msgstr ""
+msgstr "Orriak eta fitxategiak irakurtzen ditu saltatzeko aukerek bere horretan utziko lituzketen lekuetan ere"
 
 msgid "Reads {names}, which read it back. No order can fix a loop: change one of the formulas."
 msgstr "{names} irakurtzen ditu, eta haiek hura irakurtzen dute. Ordena batek ere ez du begizta konpontzen: aldatu formuletako bat."
@@ -9011,10 +9011,10 @@ msgid "Reads {name}, which calculates later, so it shows an old value."
 msgstr "{name} irakurtzen du, geroago kalkulatzen dena, beraz balio zahar bat erakusten du."
 
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
-msgstr ""
+msgstr "{name} irakurtzen du, baina inprimakiak ez du, beraz ez du baliorik jasotzen han."
 
 msgid "Real distance"
-msgstr ""
+msgstr "Benetako distantzia"
 
 msgid "Real length"
 msgstr ""
@@ -9035,7 +9035,7 @@ msgid "Recent colours"
 msgstr "Azken koloreak"
 
 msgid "Recent files to keep"
-msgstr ""
+msgstr "Gordetzeko azken fitxategiak"
 
 msgid "Recipients"
 msgstr ""
@@ -9068,10 +9068,10 @@ msgid "Recognized 1 word"
 msgstr "Hitz 1 ezagutu da"
 
 msgid "Recognized text"
-msgstr ""
+msgstr "Ezagututako testua"
 
 msgid "Recognized text applied ({n} words, one undoable step)"
-msgstr ""
+msgstr "Ezagututako testua aplikatu da ({n} hitz, desegin daitekeen urrats bakarra)"
 
 msgid "Recognized {n} words"
 msgstr "{n} hitz ezagutu dira"
@@ -9122,7 +9122,7 @@ msgid "Redact text and images"
 msgstr "Zentsuratu testua eta irudiak"
 
 msgid "Redacted area"
-msgstr ""
+msgstr "Zentsuratutako area"
 
 msgid "Redacted area fill colour:"
 msgstr "Zentsuratutako eremuaren betegarri-kolorea:"
@@ -9194,7 +9194,7 @@ msgid "Region in inches. Leave the width or the height at zero to scan the whole
 msgstr ""
 
 msgid "Registration marks"
-msgstr ""
+msgstr "Erregistro-markak"
 
 msgid "Registration residual"
 msgstr ""
@@ -9203,10 +9203,10 @@ msgid "Regularity"
 msgstr "Erregulartasuna"
 
 msgid "Reject"
-msgstr ""
+msgstr "Baztertu"
 
 msgid "Reject entire page"
-msgstr ""
+msgstr "Baztertu orri osoa"
 
 msgid "Rejected"
 msgstr "Baztertua"
@@ -9263,10 +9263,10 @@ msgid "Remove Crop"
 msgstr "Kendu moztea"
 
 msgid "Remove crop"
-msgstr ""
+msgstr "Kendu ebaketa"
 
 msgid "Remove from group"
-msgstr ""
+msgstr "Kendu taldetik"
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -9311,7 +9311,7 @@ msgid "Remove saved {what}"
 msgstr "Kendu gordetako {what}"
 
 msgid "Remove scan speckle"
-msgstr ""
+msgstr "Kendu eskaneatzearen orbanak"
 
 msgid "Remove security"
 msgstr "Kendu segurtasuna"
@@ -9377,7 +9377,7 @@ msgid "Remove {standard} identification"
 msgstr "Kendu {standard} identifikazioa"
 
 msgid "removed"
-msgstr ""
+msgstr "kendua"
 
 msgid "Removed 1 hidden item. Save to remove them from the file."
 msgstr "Elementu ezkutu 1 kendu da. Gorde fitxategitik kentzeko."
@@ -9401,10 +9401,10 @@ msgid "Removed {n} links"
 msgstr "{n} esteka kendu dira"
 
 msgid "Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take."
-msgstr ""
+msgstr "Isolatutako orban ilunak kentzen ditu, hala nola hautsa eta eskanerraren zarata. Zuri-beltzeko eskaneatzeek onartzen duten iragazki bakarra da."
 
 msgid "Removing the background puts the page's own backdrop back."
-msgstr ""
+msgstr "Atzeko planoa kentzean orriaren berezko atzealdea berrezartzen da."
 
 msgid "Removing this signature changes the document and invalidates this signature in the version that results. It can affect the other signatures and certifications. The original file is kept as it is."
 msgstr ""
@@ -9419,7 +9419,7 @@ msgid "Rename bookmark"
 msgstr "Berrizendatu laster-marka"
 
 msgid "Rename “{name}”"
-msgstr ""
+msgstr "Aldatu «{name}» izena"
 
 msgid "Renamed to {name}"
 msgstr ""
@@ -9470,7 +9470,7 @@ msgid "Replace Image…"
 msgstr "Ordeztu irudia…"
 
 msgid "Replace it"
-msgstr ""
+msgstr "Ordeztu"
 
 msgid "Replace page"
 msgstr "Ordeztu orria"
@@ -9504,7 +9504,7 @@ msgid "Replaced"
 msgstr "Ordeztua"
 
 msgid "Replaced {n} on {pages}"
-msgstr ""
+msgstr "{n} ordeztu dira ({pages})"
 
 msgid "Replacement text"
 msgstr "Ordezko testua"
@@ -9520,7 +9520,7 @@ msgid "Replaces the existing one on those pages."
 msgstr "Orri horietan dagoena ordezten du."
 
 msgid "Replaces this header and footer, and no other."
-msgstr ""
+msgstr "Goiburu eta orri-oin hau ordezkatzen du, eta ez beste bat."
 
 msgid "Replace…"
 msgstr ""
@@ -9694,7 +9694,7 @@ msgid "Right Header Text"
 msgstr "Eskuineko goiburuaren testua"
 
 msgid "Right margin"
-msgstr ""
+msgstr "Eskuineko marjina"
 
 msgid "Right to left (RTL)"
 msgstr ""
@@ -9721,7 +9721,7 @@ msgid "Role map entry {} leads round in a circle"
 msgstr ""
 
 msgid "Room on each side"
-msgstr ""
+msgstr "Alde bakoitzeko tokia"
 
 msgid "Rotate Clockwise"
 msgstr "Biratu erlojuaren norabidean"
@@ -9793,13 +9793,13 @@ msgid "Rotate view counterclockwise"
 msgstr "Biratu ikuspegia erlojuaren aurkako norabidean"
 
 msgid "Rotation presets"
-msgstr ""
+msgstr "Biraketaren aurrezarpenak"
 
 msgid "Rounded"
 msgstr ""
 
 msgid "ROVER vote"
-msgstr ""
+msgstr "ROVER bozketa"
 
 msgid "Row spacing"
 msgstr "Errenkaden arteko tartea"
@@ -9820,7 +9820,7 @@ msgid "Rulers, guides and grid"
 msgstr ""
 
 msgid "Rules"
-msgstr ""
+msgstr "Arauak"
 
 msgid "Run"
 msgstr "Exekutatu"
@@ -9835,7 +9835,7 @@ msgid "Run JavaScript"
 msgstr "Exekutatu JavaScript"
 
 msgid "Run OCR"
-msgstr ""
+msgstr "Exekutatu OCR"
 
 msgid "Running action… file {d} of {t}"
 msgstr "Ekintza exekutatzen… {d}/{t} fitxategia"
@@ -9860,7 +9860,7 @@ msgid "Same as interface ({language})"
 msgstr "Interfazearen berdina ({language})"
 
 msgid "Same as text"
-msgstr ""
+msgstr "Testuaren berdina"
 
 msgid "Sanitize"
 msgstr "Garbitu"
@@ -9884,7 +9884,7 @@ msgid "Sanitizing removes hidden information from the document: metadata, file a
 msgstr "Garbiketak dokumentuaren informazio ezkutua kentzen du: metadatuak, fitxategi erantsiak, iruzkinak, inprimaki-eremuak (berdinduta), testu eta geruza ezkutuak, laster-markak, estekak, ekintzak eta scriptak, eta aplikazioen datu pribatuak."
 
 msgid "Sauvola binarization: ink to black, paper to white"
-msgstr ""
+msgstr "Sauvola binarizazioa: tinta beltz, papera zuri"
 
 msgid "Save & Close"
 msgstr "Gorde eta itxi"
@@ -9899,7 +9899,7 @@ msgid "Save a signature first"
 msgstr ""
 
 msgid "Save and Rename"
-msgstr ""
+msgstr "Gorde eta aldatu izena"
 
 msgid "Save anyway"
 msgstr "Gorde hala ere"
@@ -9908,7 +9908,7 @@ msgid "Save as image"
 msgstr ""
 
 msgid "Save as image…"
-msgstr ""
+msgstr "Gorde irudi gisa…"
 
 msgid "Save As optimizes for Fast Web View"
 msgstr ""
@@ -9956,13 +9956,13 @@ msgid "Save changes to “{name}” before closing?"
 msgstr "«{name}» fitxategiko aldaketak gorde itxi aurretik?"
 
 msgid "Save changes to “{name}” before quitting?"
-msgstr ""
+msgstr "«{name}» fitxategiko aldaketak gorde nahi dituzu irten aurretik?"
 
 msgid "Save changes?"
 msgstr "Aldaketak gorde?"
 
 msgid "Save copies"
-msgstr ""
+msgstr "Gorde kopiak"
 
 msgid "Save email draft…"
 msgstr ""
@@ -9983,7 +9983,7 @@ msgid "Save Image As…"
 msgstr "Gorde irudia honela…"
 
 msgid "Save image as…"
-msgstr ""
+msgstr "Gorde irudia honela…"
 
 msgid "Save initials first"
 msgstr ""
@@ -10046,13 +10046,13 @@ msgid "Saved measurements."
 msgstr "Gordetako neurketak."
 
 msgid "Saved measurements: {n}"
-msgstr ""
+msgstr "Gordetako neurketak: {n}"
 
 msgid "Saved Settings"
 msgstr ""
 
 msgid "Saved signatures"
-msgstr ""
+msgstr "Gordetako sinadurak"
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "Inprimatzeko prest dagoen PDFa hemen gorde da: {path}"
@@ -10106,13 +10106,13 @@ msgid "Scale object"
 msgstr ""
 
 msgid "Scale Pages"
-msgstr ""
+msgstr "Eskalatu orriak"
 
 msgid "Scale relative to target page"
 msgstr "Eskalatu helburuko orriarekiko"
 
 msgid "Scaled pages use"
-msgstr ""
+msgstr "Eskalatutako orriek hau erabiltzen dute"
 
 msgid "Scan"
 msgstr "Eskaneatu"
@@ -10208,7 +10208,7 @@ msgid "Scanning…"
 msgstr ""
 
 msgid "Scores by page"
-msgstr ""
+msgstr "Orrika emandako puntuazioak"
 
 msgid "Screen / email"
 msgstr ""
@@ -10277,7 +10277,7 @@ msgid "Search complete."
 msgstr ""
 
 msgid "Search for"
-msgstr ""
+msgstr "Bilatu"
 
 msgid "Search panel"
 msgstr ""
@@ -10298,7 +10298,7 @@ msgid "Search tools and commands…"
 msgstr "Bilatu tresnak eta komandoak…"
 
 msgid "Search tools…"
-msgstr ""
+msgstr "Bilatu tresnak…"
 
 msgid "Searchable Image"
 msgstr ""
@@ -10349,7 +10349,7 @@ msgid "Select (V)"
 msgstr "Hautatu (V)"
 
 msgid "Select a comment to copy"
-msgstr ""
+msgstr "Hautatu iruzkin bat kopiatzeko"
 
 msgid "Select a file first"
 msgstr "Hautatu fitxategi bat lehenik"
@@ -10370,7 +10370,7 @@ msgid "Select a word"
 msgstr "Hautatu hitz bat"
 
 msgid "Select a word on the page to inspect it"
-msgstr ""
+msgstr "Hautatu orriko hitz bat aztertzeko"
 
 msgid "Select Action:"
 msgstr "Hautatu ekintza:"
@@ -10382,7 +10382,7 @@ msgid "Select all pages (Organize)"
 msgstr "Hautatu orri guztiak (Antolatu)"
 
 msgid "Select an image to see its properties."
-msgstr ""
+msgstr "Hautatu irudi bat haren propietateak ikusteko."
 
 msgid "Select at least one other page."
 msgstr ""
@@ -10403,7 +10403,7 @@ msgid "Select Icon"
 msgstr "Hautatu ikonoa"
 
 msgid "Select one field to copy it into a grid"
-msgstr ""
+msgstr "Hautatu eremu bat sare batean kopiatzeko"
 
 msgid "Select page {label}"
 msgstr "Hautatu {label} orria"
@@ -10415,7 +10415,7 @@ msgid "Select text on one page to use this action"
 msgstr ""
 
 msgid "Select text, a picture or a comment to copy"
-msgstr ""
+msgstr "Hautatu testua, irudi bat edo iruzkin bat kopiatzeko"
 
 msgid "Select text, a text box or an image first"
 msgstr ""
@@ -10424,19 +10424,19 @@ msgid "Select the items to remove from this document."
 msgstr "Hautatu dokumentu honetatik kendu beharreko elementuak."
 
 msgid "Select the text it should mark first"
-msgstr ""
+msgstr "Hautatu lehenengo markatu beharreko testua"
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr ""
 
 msgid "Select Tool"
-msgstr ""
+msgstr "Hautapen-tresna"
 
 msgid "Select tool"
 msgstr ""
 
 msgid "Select tools to display on your Home page for quick access."
-msgstr ""
+msgstr "Hautatu zure hasiera-orrian erakutsiko diren tresnak, azkar erabiltzeko."
 
 msgid "Select Trigger:"
 msgstr "Hautatu abiarazlea:"
@@ -10445,19 +10445,19 @@ msgid "Selected area"
 msgstr ""
 
 msgid "Selected area (page {page}, {size})"
-msgstr ""
+msgstr "Hautatutako area ({page}. orria, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "Hautatutako irudi-fitxategiak: {count}"
 
 msgid "Selected link"
-msgstr ""
+msgstr "Hautatutako esteka"
 
 msgid "Selected object"
-msgstr ""
+msgstr "Hautatutako objektua"
 
 msgid "Selected objects"
-msgstr ""
+msgstr "Hautatutako objektuak"
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10469,7 +10469,7 @@ msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
-msgstr ""
+msgstr "Paper-tamaina eta orientazioa inprimagailuaren kontrolagailutik hautatzen ditu. Paper-erretilurako, inprimatze-kalitaterako edo kontrolagailuaren beste balio lehenetsietarako, erabili Propietateak…"
 
 msgid "Self-signed"
 msgstr "Norberak sinatua"
@@ -10482,7 +10482,7 @@ msgid "Send"
 msgstr ""
 
 msgid "Send backward"
-msgstr ""
+msgstr "Atzeratu maila bat"
 
 msgid "Send by email…"
 msgstr ""
@@ -10491,7 +10491,7 @@ msgid "Send code"
 msgstr ""
 
 msgid "Send to back"
-msgstr ""
+msgstr "Bidali atzera"
 
 msgid "Sending by email isn't available in the browser"
 msgstr ""
@@ -10655,7 +10655,7 @@ msgid "Settings this source offers. Leave a control alone to keep the driver’s
 msgstr ""
 
 msgid "Several files have the same name, so their results would overwrite each other; nothing was written: {list}"
-msgstr ""
+msgstr "Hainbat fitxategik izen bera dute, beraz emaitzak elkarri gainidatziko lioke; ez da ezer idatzi: {list}"
 
 msgid "SHA-1 digest"
 msgstr "SHA-1 laburpena"
@@ -10678,7 +10678,7 @@ msgid "Shared Field Properties"
 msgstr "Eremuen propietate partekatuak"
 
 msgid "Shared Measuring Scale"
-msgstr ""
+msgstr "Neurtzeko eskala partekatua"
 
 msgid "Sheet {s} of {n}"
 msgstr "{s}. orrialdea {n}(e)tik"
@@ -10703,7 +10703,7 @@ msgid "Shift drags freely"
 msgstr ""
 
 msgid "Shift+F8: the previous word to review"
-msgstr ""
+msgstr "Maius+F8: berrikusteko aurreko hitza"
 
 msgid "Shift- or Ctrl/Command-click to select several fields."
 msgstr "Egin klik Maius edo Ctrl/Komando sakatuta hainbat eremu hautatzeko."
@@ -10715,7 +10715,7 @@ msgid "ships in milestone {m}"
 msgstr "{m} mugarrian dator"
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip."
-msgstr ""
+msgstr "Erakutsi izenburu-barra oinarrizko bat leihoko botoiekin fitxa-zerrendaren ordez."
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Erakutsi titulu-barra oinarrizko bat leihoaren botoietarako fitxa-zerrendaren ordez. GNOMEk ez die aplikazioei titulu-barrarik marrazten, beraz honek ez du bere gaia jarraitzen."
@@ -10733,7 +10733,7 @@ msgid "Show all comments"
 msgstr "Erakutsi iruzkin guztiak"
 
 msgid "Show art, trim and bleed boxes"
-msgstr ""
+msgstr "Erakutsi arte-, ebaketa- eta mozketa-koadroak"
 
 msgid "Show certificate…"
 msgstr "Erakutsi ziurtagiria…"
@@ -10748,7 +10748,7 @@ msgid "Show cover page in two-page view"
 msgstr "Erakutsi azala bi orriko ikuspegian"
 
 msgid "Show form field reminder"
-msgstr ""
+msgstr "Erakutsi inprimaki-eremuen gogorarazlea"
 
 msgid "Show gaps between pages"
 msgstr "Erakutsi orrien arteko tarteak"
@@ -10796,7 +10796,7 @@ msgid "Show or hide toolbars and panels"
 msgstr ""
 
 msgid "Show Page Edge Shadows"
-msgstr ""
+msgstr "Erakutsi orrien ertzetako itzalak"
 
 msgid "Show password"
 msgstr "Erakutsi pasahitza"
@@ -10805,7 +10805,7 @@ msgid "Show Report"
 msgstr "Erakutsi txostena"
 
 msgid "Show tab numbers"
-msgstr ""
+msgstr "Erakutsi fitxen zenbakiak"
 
 msgid "Show template {name}"
 msgstr ""
@@ -10829,7 +10829,7 @@ msgid "Show this dialog when the Checker starts"
 msgstr "Erakutsi elkarrizketa-koadro hau egiaztatzailea abiaraztean"
 
 msgid "Show validation marks over signed signatures"
-msgstr ""
+msgstr "Erakutsi balidazio-markak sinatutako sinaduren gainean"
 
 msgid "Show when displaying on screen"
 msgstr ""
@@ -10841,7 +10841,7 @@ msgid "Show {n} more"
 msgstr "Erakutsi beste {n}"
 
 msgid "Show/Hide"
-msgstr ""
+msgstr "Erakutsi/ezkutatu"
 
 msgid "Showing the first 2,000 results — more matches may exist."
 msgstr ""
@@ -10892,7 +10892,7 @@ msgid "signature"
 msgstr "sinadura"
 
 msgid "Signature added. Others can move it until it's locked."
-msgstr ""
+msgstr "Sinadura gehitu da. Besteek mugitu dezakete blokeatu arte."
 
 msgid "Signature cleanup stopped unexpectedly."
 msgstr ""
@@ -10922,10 +10922,10 @@ msgid "Signature panel"
 msgstr "Sinadura-panela"
 
 msgid "Signature photo"
-msgstr ""
+msgstr "Sinaduraren argazkia"
 
 msgid "Signature preview"
-msgstr ""
+msgstr "Sinaduraren aurrebista"
 
 msgid "Signature valid"
 msgstr ""
@@ -11045,25 +11045,25 @@ msgid "Single word or phrase"
 msgstr "Hitz edo esaldi bakarra"
 
 msgid "Skip"
-msgstr ""
+msgstr "Saltatu"
 
 msgid "Skip files that already have text"
-msgstr ""
+msgstr "Saltatu dagoeneko testua duten fitxategiak"
 
 msgid "Skip pages that already have text"
-msgstr ""
+msgstr "Saltatu dagoeneko testua duten orriak"
 
 msgid "Skip Rule"
 msgstr "Saltatu araua"
 
 msgid "Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page."
-msgstr ""
+msgstr "Orri bakoitzaren beheko aldeko testua alde batera uzten du hautatzean eta kopiatzean. 0 denean orri osoa sartzen da."
 
 msgid "Skipped"
 msgstr "Saltatua"
 
 msgid "skipped"
-msgstr ""
+msgstr "saltatua"
 
 msgid "Slash"
 msgstr "Barra"
@@ -11082,7 +11082,7 @@ msgid "Smaller text"
 msgstr ""
 
 msgid "Smaller Thumbnails"
-msgstr ""
+msgstr "Miniatura txikiagoak"
 
 msgid "Smaller thumbnails"
 msgstr "Miniatura txikiagoak"
@@ -11115,7 +11115,7 @@ msgid "Snapping"
 msgstr "Atxikitzea"
 
 msgid "Snapshot area"
-msgstr ""
+msgstr "Argazkiaren area"
 
 msgid "Social Security Number"
 msgstr "Gizarte Segurantzako zenbakia"
@@ -11145,7 +11145,7 @@ msgid "Some content could not be read for device colour"
 msgstr ""
 
 msgid "Some names are built as it runs"
-msgstr ""
+msgstr "Izen batzuk exekuzioan eraikitzen dira"
 
 msgid "Some page content couldn't be read; snapping uses the rest."
 msgstr "Orriaren edukiaren zati bat ezin izan da irakurri; atxikitzeak gainerakoa erabiltzen du."
@@ -11169,7 +11169,7 @@ msgid "sorted descending"
 msgstr "beheranzko ordena"
 
 msgid "Source page"
-msgstr ""
+msgstr "Iturburu-orria"
 
 msgctxt "key"
 msgid "Space"
@@ -11188,7 +11188,7 @@ msgid "spans two paragraphs"
 msgstr ""
 
 msgid "Special:"
-msgstr ""
+msgstr "Berezia:"
 
 msgid "Speed:"
 msgstr ""
@@ -11209,7 +11209,7 @@ msgid "Spelling suggestions"
 msgstr ""
 
 msgid "Split by"
-msgstr ""
+msgstr "Zatitu honen arabera"
 
 msgid "Split document"
 msgstr "Zatitu dokumentua"
@@ -11218,16 +11218,16 @@ msgid "Split document…"
 msgstr "Zatitu dokumentua…"
 
 msgid "Split down"
-msgstr ""
+msgstr "Zatitu behera"
 
 msgid "Split into files…"
 msgstr "Zatitu fitxategitan…"
 
 msgid "Split right"
-msgstr ""
+msgstr "Zatitu eskuinera"
 
 msgid "Split view documents"
-msgstr ""
+msgstr "Ikuspegi zatituko dokumentuak"
 
 msgid "Spot colour {}"
 msgstr ""
@@ -11304,13 +11304,13 @@ msgid "Start Checking"
 msgstr "Hasi egiaztatzen"
 
 msgid "Start number"
-msgstr ""
+msgstr "Hasierako zenbakia"
 
 msgid "Start page number"
 msgstr "Hasierako orri-zenbakia"
 
 msgid "Step to add"
-msgstr ""
+msgstr "Gehitzeko urratsa"
 
 msgid "Steps"
 msgstr "Urratsak"
@@ -11352,7 +11352,7 @@ msgid "Straighten a page that is curved, folded or photographed at an angle, so 
 msgstr ""
 
 msgid "Straighten pages scanned sideways or upside down"
-msgstr ""
+msgstr "Zuzendu alboetara edo goitik behera eskaneatutako orriak"
 
 msgid "Straighten scanned page"
 msgstr ""
@@ -11361,16 +11361,16 @@ msgid "Straighten skewed scans"
 msgstr ""
 
 msgid "Straighten skewed text lines"
-msgstr ""
+msgstr "Zuzendu okertutako testu-lerroak"
 
 msgid "Straighten the page"
 msgstr ""
 
 msgid "Straightens skewed text lines before reading"
-msgstr ""
+msgstr "Irakurri aurretik zuzentzen ditu okertutako testu-lerroak"
 
 msgid "Strategy"
-msgstr ""
+msgstr "Estrategia"
 
 msgid "Strength: {s}"
 msgstr "Sendotasuna: {s}"
@@ -11423,13 +11423,13 @@ msgid "Success"
 msgstr "Arrakasta"
 
 msgid "Suffix"
-msgstr ""
+msgstr "Atzizkia"
 
 msgid "Suggest edits"
 msgstr ""
 
 msgid "Suggestions"
-msgstr ""
+msgstr "Iradokizunak"
 
 msgid "sum (+)"
 msgstr "batura (+)"
@@ -11450,10 +11450,10 @@ msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
 msgid "Support"
-msgstr ""
+msgstr "Laguntza"
 
 msgid "Supported files"
-msgstr ""
+msgstr "Onartutako fitxategiak"
 
 msgid "Surfaces"
 msgstr ""
@@ -11474,10 +11474,10 @@ msgid "Switch the scanner off and on again, wait until it is ready, then choose 
 msgstr ""
 
 msgid "Switch to a document tab first"
-msgstr ""
+msgstr "Aldatu lehenengo dokumentu-fitxa batera"
 
 msgid "Switch to List view to change the pages it takes"
-msgstr ""
+msgstr "Aldatu zerrenda-ikuspegira hartzen dituen orriak aldatzeko"
 
 msgid "Switch to List view to change the pages it takes."
 msgstr "Aldatu Zerrenda ikuspegira hartzen dituen orriak aldatzeko."
@@ -11495,10 +11495,10 @@ msgid "System print dialog…"
 msgstr ""
 
 msgid "Tab group"
-msgstr ""
+msgstr "Fitxa-taldea"
 
 msgid "Tab Order"
-msgstr ""
+msgstr "Tabulazio-ordena"
 
 msgid "Tab order"
 msgstr "Tabulazio-ordena"
@@ -11528,7 +11528,7 @@ msgid "Tab: the next target under the pointer"
 msgstr ""
 
 msgid "Table cells"
-msgstr ""
+msgstr "Taula-gelaxkak"
 
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Taula-gelaxkak errenkada batekoak dira. Konpondu taularen etiketak."
@@ -11558,7 +11558,7 @@ msgid "Tag form fields"
 msgstr "Etiketatu inprimaki-eremuak"
 
 msgid "Tag properties"
-msgstr ""
+msgstr "Etiketaren propietateak"
 
 msgid "Tag type"
 msgstr "Etiketa mota"
@@ -11591,13 +11591,13 @@ msgid "Take a snapshot"
 msgstr "Atera argazki bat"
 
 msgid "Take this paper size off the list"
-msgstr ""
+msgstr "Kendu paper-tamaina hau zerrendatik"
 
 msgid "Task"
 msgstr ""
 
 msgid "Tesseract"
-msgstr ""
+msgstr "Tesseract"
 
 msgid "Test voice"
 msgstr ""
@@ -11615,7 +11615,7 @@ msgid "Text box"
 msgstr "Testu-koadroa"
 
 msgid "Text box actions"
-msgstr ""
+msgstr "Testu-koadroaren ekintzak"
 
 msgid "Text box width"
 msgstr ""
@@ -11672,7 +11672,7 @@ msgid "Text only, keep images"
 msgstr ""
 
 msgid "Text opacity"
-msgstr ""
+msgstr "Testuaren opakotasuna"
 
 msgid "Text recognition cancelled. {summary}"
 msgstr ""
@@ -11757,10 +11757,10 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
-msgstr ""
+msgstr "Nabigatzailearen inprimatze-elkarrizketak erabakitzen ditu kopiak, aurrealde-atzealdeko inprimaketa eta kolorea."
 
 msgid "The built-in engine (pure Rust)"
-msgstr ""
+msgstr "Motor integratua (Rust hutsa)"
 
 msgctxt "@plural"
 msgid "The calculation order has {n} entry that calculates nothing. Fix order removes it."
@@ -11823,16 +11823,16 @@ msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
 msgid "the copy {name} would replace an original"
-msgstr ""
+msgstr "{name} kopiak jatorrizko bat ordeztuko luke"
 
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
-msgstr ""
+msgstr "Desplazamenduak barneko orritik gehiegi urrutiratzen ditu orriak orri-kopuru honetarako. Murriztu desplazamendua."
 
 msgid "The date language can't be used."
-msgstr ""
+msgstr "Datako hizkuntza ezin da erabili."
 
 msgid "The date pattern can't be used."
-msgstr ""
+msgstr "Data-eredua ezin da erabili."
 
 msgid "The default optional content configuration (D) has no Name"
 msgstr ""
@@ -11847,7 +11847,7 @@ msgid "The display datum transformation is approximate."
 msgstr ""
 
 msgid "The dock does not allow that change to this panel"
-msgstr ""
+msgstr "Atrakatutako panelak ez du onartzen aldaketa hori panel honetan"
 
 msgid "The Dock shows it the next time PdfCraft opens."
 msgstr ""
@@ -11871,7 +11871,7 @@ msgid "The document changed while you were editing field properties."
 msgstr "Dokumentua aldatu egin da eremuen propietateak editatzen ari zinen bitartean."
 
 msgid "The document changed. Reopen Document Properties to edit the current version."
-msgstr ""
+msgstr "Dokumentua aldatu da. Ireki berriro dokumentuaren propietateak uneko bertsioa editatzeko."
 
 msgid "The document couldn't be prepared"
 msgstr ""
@@ -11961,7 +11961,7 @@ msgid "The document opens without a password; this password is needed to change 
 msgstr "Dokumentua pasahitzik gabe irekitzen da; pasahitz hau murriztapenak aldatzeko behar da. Gordetzean aplikatzen da."
 
 msgid "The document refused these properties. Correct them and try again."
-msgstr ""
+msgstr "Dokumentuak propietate hauek baztertu ditu. Zuzendu itzazu eta saiatu berriro."
 
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
@@ -12012,7 +12012,7 @@ msgid "The document's security settings don't allow this change"
 msgstr "Dokumentuaren segurtasun-ezarpenek ez dute aldaketa hau baimentzen"
 
 msgid "The document's XMP metadata held the redacted text and was removed."
-msgstr ""
+msgstr "Dokumentuaren XMP metadatuek zentsuratutako testua zuten eta kendu egin dira."
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -12060,7 +12060,7 @@ msgid "The field properties dialog is no longer open."
 msgstr "Eremuen propietateen elkarrizketa-koadroa jada ez dago irekita."
 
 msgid "The field table could not be added."
-msgstr ""
+msgstr "Ezin izan da eremu-taula gehitu."
 
 msgid "The field {name} no longer exists."
 msgstr "{name} eremua jada ez dago."
@@ -12075,7 +12075,7 @@ msgid "The file has a reference XObject (Ref)"
 msgstr ""
 
 msgid "the file has no content"
-msgstr ""
+msgstr "fitxategiak ez du edukirik"
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
 msgstr ""
@@ -12096,19 +12096,19 @@ msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
 msgid "the file says {size}"
-msgstr ""
+msgstr "fitxategiak {size} dio"
 
 msgid "The file trailer has no document ID"
 msgstr ""
 
 msgid "the files come to more than {n} MB at {name}"
-msgstr ""
+msgstr "fitxategiek {n} MB baino gehiago batzen dituzte {name} fitxategian"
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "lehen izenburua H{n} da; izenburuek ez dute mailarik saltatu behar"
 
 msgid "The first page is numbered {label}."
-msgstr ""
+msgstr "Lehen orriari {label} zenbakia ematen zaio."
 
 msgid "the first row number can be at most {max}"
 msgstr "lehen errenkadaren zenbakia gehienez {max} izan daiteke"
@@ -12240,13 +12240,13 @@ msgid "The module's tokens hold no digital ID PdfCraft can sign with."
 msgstr ""
 
 msgid "The name ending can't contain / \\ : * ? \" < > |"
-msgstr ""
+msgstr "Izenaren amaierak ezin du izan / \\ : * ? \" < > |"
 
 msgid "the name is not a plain file name"
 msgstr "izena ez da fitxategi-izen soil bat"
 
 msgid "the new document could not be opened"
-msgstr ""
+msgstr "dokumentu berria ezin izan da ireki"
 
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr ""
@@ -12255,16 +12255,16 @@ msgid "The newest {n} of {total} PDFs"
 msgstr "{total} PDFetatik berrienak, {n}"
 
 msgid "The number of digits must be from 1 to 12."
-msgstr ""
+msgstr "Digitu-kopuruak 1etik 12ra bitartekoa izan behar du."
 
 msgid "the numbers run out at {name}"
-msgstr ""
+msgstr "zenbakiak {name} fitxategian amaitzen dira"
 
 msgid "The objects are already aligned."
 msgstr ""
 
 msgid "The opacity of this image can't be read."
-msgstr ""
+msgstr "Irudi honen opakotasuna ezin da irakurri."
 
 msgid "The operation failed."
 msgstr "Eragiketak huts egin du."
@@ -12279,7 +12279,7 @@ msgid "The other signatures ({names}) will report that the document changed afte
 msgstr ""
 
 msgid "The output folder already holds files of these names; nothing was written: {list}"
-msgstr ""
+msgstr "Irteera-karpetak izen horietako fitxategiak ditu jada; ez da ezer idatzi: {list}"
 
 msgid "The output folder can't be one of the folders being read, or contain one."
 msgstr ""
@@ -12306,7 +12306,7 @@ msgid "The output profile can't convert colour to CMYK ({})"
 msgstr ""
 
 msgid "The page can't be previewed"
-msgstr ""
+msgstr "Orriaren aurrebista ezin da egin"
 
 msgid "The page could not be separated: {error}"
 msgstr ""
@@ -12333,10 +12333,10 @@ msgid "The page is a transparency group"
 msgstr ""
 
 msgid "The page was read again; its words were replaced (undo in the panel)"
-msgstr ""
+msgstr "Orria berriro irakurri da; haren hitzak ordezkatu dira (desegin panelean)"
 
 msgid "The page's words were applied as one undoable step ({n} words)"
-msgstr ""
+msgstr "Orriko hitzak desegin daitekeen urrats bakarrean aplikatu dira ({n} hitz)"
 
 msgid "The page's words were cleared (undo in the panel)"
 msgstr ""
@@ -12345,10 +12345,10 @@ msgid "The pages already scanned were kept in the document."
 msgstr ""
 
 msgid "The pages are scaled by different amounts, so no one scale matches them all."
-msgstr ""
+msgstr "Orriak kantitate desberdinetan eskalatuta daude, beraz ez dago guztientzat balio duen eskalarik."
 
 msgid "The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale."
-msgstr ""
+msgstr "{scale} erabiltzen duten orriak kantitate desberdinetan eskalatuta daude, beraz ez dago guztientzat balio duen eskalarik eta beren eskala jasotzen dute."
 
 msgid "The pages use {} spot colours"
 msgstr ""
@@ -12393,7 +12393,7 @@ msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
 msgid "The photo could not be read."
-msgstr ""
+msgstr "Argazkia ezin izan da irakurri."
 
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr ""
@@ -12405,7 +12405,7 @@ msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr ""
 
 msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
-msgstr ""
+msgstr "Aurrizkiak eta atzizkiak gehienez 128 karaktere izan ditzakete, eta ezin dute # edo >> izan."
 
 msgid "The preview could not be shown."
 msgstr ""
@@ -12444,7 +12444,7 @@ msgid "The printer stopped the job"
 msgstr ""
 
 msgid "The printer's paper sizes are still being read"
-msgstr ""
+msgstr "Inprimagailuaren paper-tamainak irakurtzen ari dira oraindik"
 
 msgid "The printer's reply couldn't be understood"
 msgstr ""
@@ -12462,7 +12462,7 @@ msgid "The re-read found no text; the existing words are unchanged"
 msgstr ""
 
 msgid "The re-read was cancelled; the words are unchanged"
-msgstr ""
+msgstr "Berrirakurketa bertan behera utzi da; hitzak ez dira aldatu"
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr ""
@@ -12471,7 +12471,7 @@ msgid "The redirect URI must be http://127.0.0.1 or http://localhost with a port
 msgstr ""
 
 msgid "The region was read again; its words were replaced (undo in the panel)"
-msgstr ""
+msgstr "Eskualdea berriro irakurri da; haren hitzak ordezkatu dira (desegin panelean)"
 
 msgid "The release has ambiguous packages. Choose a package on the official release page."
 msgstr ""
@@ -12588,7 +12588,7 @@ msgid "The selected scale could not be read."
 msgstr ""
 
 msgid "The selected word is gone; choose another"
-msgstr ""
+msgstr "Hautatutako hitza desagertu da; aukeratu beste bat"
 
 msgid "The selection changed. Select the signature again."
 msgstr ""
@@ -12744,7 +12744,7 @@ msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
 msgid "The start number must be at least 1."
-msgstr ""
+msgstr "Hasierako zenbakia 1 edo handiagoa izan behar da."
 
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
@@ -12756,16 +12756,16 @@ msgid "the tesseract program was not found (install it, or add it to the PATH)"
 msgstr ""
 
 msgid "The tesseract program, run as an external process"
-msgstr ""
+msgstr "tesseract programa, kanpoko prozesu gisa exekutatua"
 
 msgid "The text is the same"
 msgstr "Testua berdina da"
 
 msgid "The text is too small to draw as subscript."
-msgstr ""
+msgstr "Testua txikiegia da azpiindize gisa marrazteko."
 
 msgid "The text is too small to draw as superscript."
-msgstr ""
+msgstr "Testua txikiegia da goi-indize gisa marrazteko."
 
 msgid "the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)"
 msgstr "testu-ezagutzako ereduak ez daude instalatuta (berrinstalatu PdfCraft, edo ezarri PDFCRAFT_MODELS haiek dituen karpetara)"
@@ -12831,7 +12831,7 @@ msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr ""
 
 msgid "The trim box is kept where it is, so the printed page cuts the same."
-msgstr ""
+msgstr "Mozketa-koadroa dagoen lekuan mantentzen da, beraz inprimatutako orria berdin mozten da."
 
 msgid "The value is shown as typed."
 msgstr "Balioa idatzi bezala erakusten da."
@@ -12897,7 +12897,7 @@ msgid "The {} extends beyond the MediaBox"
 msgstr ""
 
 msgid "their appearances as well as the page"
-msgstr ""
+msgstr "haien itxura, orriarena ez ezik"
 
 msgid "There are no other pages in that range."
 msgstr ""
@@ -12918,7 +12918,7 @@ msgid "There is more than one PDF/X output intent"
 msgstr ""
 
 msgid "There is no document to print."
-msgstr ""
+msgstr "Ez dago inprimatzeko dokumenturik."
 
 msgid "There is no folder to save the digital ID in."
 msgstr "Ez dago ID digitala gordetzeko karpetarik."
@@ -12930,7 +12930,7 @@ msgid "There is no selectable text on this page. If it is a scan or a picture of
 msgstr ""
 
 msgid "These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required."
-msgstr ""
+msgstr "Egiaztapen hauek PDF/A-ren zati bat soilik estaltzen dute. Erabili PDF/A balidatzaile bat fitxategia adostasuna eskatzen den lekura bidali aurretik."
 
 msgid "These files can't be read, so they won't be in the combined PDF:"
 msgstr "Fitxategi hauek ezin dira irakurri, beraz ez dira konbinatutako PDFan egongo:"
@@ -13005,16 +13005,16 @@ msgid "This document does not allow measurement edits."
 msgstr ""
 
 msgid "This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed."
-msgstr ""
+msgstr "Dokumentu honek {n} etiketa baino gehiago ditu, PdfCraft-ek irakurtzen duen gehienezkoa. Ondorengo etiketetako irudiak ez dira zerrendatzen."
 
 msgid "This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed."
-msgstr ""
+msgstr "Dokumentu honek {n} etiketa baino gehiago ditu, PdfCraft-ek irakurtzen duen gehienezkoa. Ondorengo etiketak ez dira zerrendatzen."
 
 msgid "This document has no attachments."
 msgstr "Dokumentu honek ez du eranskinik."
 
 msgid "This document has no comments to export"
-msgstr ""
+msgstr "Dokumentu honek ez dauka esportatzeko iruzkinik"
 
 msgid "This document has no comments to flatten"
 msgstr "Dokumentu honek ez du berdintzeko iruzkinik"
@@ -13026,7 +13026,7 @@ msgid "This document has no editable structure tags."
 msgstr "Dokumentu honek ez du egitura-etiketa editagarririk."
 
 msgid "This document has no form fields to export"
-msgstr ""
+msgstr "Dokumentu honek ez dauka esportatzeko inprimaki-eremurik"
 
 msgid "This document has no form fields to flatten"
 msgstr "Dokumentu honek ez du berdintzeko inprimaki-eremurik"
@@ -13059,7 +13059,7 @@ msgid "This document has no tagged figures."
 msgstr "Dokumentu honek ez du irudi etiketaturik."
 
 msgid "This document has no text to make bookmarks from."
-msgstr ""
+msgstr "Dokumentu honek ez du laster-markak sortzeko testurik."
 
 msgid "This document has no XMP metadata."
 msgstr ""
@@ -13074,7 +13074,7 @@ msgid "This document has not been modified since this timestamp was applied."
 msgstr "Dokumentu hau ez da aldatu denbora-zigilu hau aplikatu zenetik."
 
 msgid "This document has unsaved changes. They are saved first, then the file is renamed."
-msgstr ""
+msgstr "Dokumentu honek gorde gabeko aldaketak ditu. Lehenengo gordetzen dira eta gero fitxategiaren izena aldatzen da."
 
 msgid "This document hasn't been checked yet."
 msgstr "Dokumentu hau ez da oraindik egiaztatu."
@@ -13107,10 +13107,10 @@ msgid "This document isn't password-protected"
 msgstr "Dokumentu hau ez dago pasahitzez babestuta"
 
 msgid "This document lists no layers to show."
-msgstr ""
+msgstr "Dokumentu honek ez du erakusteko geruzarik zehazten."
 
 msgid "This document's script is asking"
-msgstr ""
+msgstr "Dokumentu honen script-ak hau eskatzen ari da"
 
 msgid "This drawing exceeds the snapping limit; only the first paths are used."
 msgstr "Marrazki honek atxikitze-muga gainditzen du; lehen bideak soilik erabiltzen dira."
@@ -13119,7 +13119,7 @@ msgid "This field is locked. Unlock it to change its properties."
 msgstr "Eremu hau blokeatuta dago. Desblokeatu bere propietateak aldatzeko."
 
 msgid "This field is read-only, so it can't be signed."
-msgstr ""
+msgstr "Eremu hau irakurtzeko soilik da, beraz ezin da sinatu."
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Eremu honen letra-tipoak ezin du “{c}” ({code}) marraztu, beraz PdfCraft-ek ? erakusten du haren ordez. Balioa gordetzen da, eta beste PDF ikustaile batzuek eremua hortik marrazten dute berriro."
@@ -13137,7 +13137,7 @@ msgid "This file changed on disk. Reload shows the new version and drops your un
 msgstr "Fitxategi hau diskoan aldatu da. Berriro kargatzeak bertsio berria erakusten du eta gorde gabeko aldaketak baztertzen ditu; Gordetzeak bertsio honekin ordezten du."
 
 msgid "This file is a temporary copy of an email attachment and could be lost. Choose where to save it."
-msgstr ""
+msgstr "Fitxategi hau posta-eranskin baten aldi baterako kopia da eta gal liteke. Aukeratu non gorde."
 
 msgid "This file is already as small as it can be made ({size}). No copy was saved."
 msgstr "Fitxategi hau ezin da txikiagoa egin ({size}). Ez da kopiarik gorde."
@@ -13209,7 +13209,7 @@ msgid "This measurement needs at least {n} points."
 msgstr "Neurketa honek gutxienez {n} puntu behar ditu."
 
 msgid "this needs {app}, which is not installed; install it from tintaoffice.com"
-msgstr ""
+msgstr "honek {app} behar du, eta ez dago instalatuta; instalatu ezazu tintaoffice.com webgunetik"
 
 msgid "This page contains objects that cannot be selected together."
 msgstr "Orri honek batera hauta ezin daitezkeen objektuak ditu."
@@ -13263,10 +13263,10 @@ msgid "This printer's driver doesn't take two-sided settings from other programs
 msgstr "Inprimagailu honen kontrolatzaileak ez ditu beste programen bi aldeko ezarpenak hartzen, beraz berea aplikatzen da. Aldatu hemen: Propietateak…"
 
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
-msgstr ""
+msgstr "Eskaera hau dokumentutik dator, ez PdfCraft-etik. Idatzi pasahitz bat dokumentu honetan konfiantza baduzu bakarrik."
 
 msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
-msgstr ""
+msgstr "Script hau luzeegia da hemen editatzeko ({kib} KiB); hasiera erakusten da. Dagoen bezala mantentzen da."
 
 msgid "this signature can't be removed on its own"
 msgstr ""
@@ -13341,7 +13341,7 @@ msgid "To change locked fields, also set Locked to No."
 msgstr "Blokeatutako eremuak aldatzeko, ezarri Blokeatuta ere Ez aukeran."
 
 msgid "To page"
-msgstr ""
+msgstr "Orrira"
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr ""
@@ -13389,7 +13389,7 @@ msgid "Took too long to read"
 msgstr ""
 
 msgid "Toolbar"
-msgstr ""
+msgstr "Tresna-barra"
 
 msgid "Toolbar size"
 msgstr ""
@@ -13410,7 +13410,7 @@ msgid "Top left"
 msgstr ""
 
 msgid "Top margin"
-msgstr ""
+msgstr "Goiko marjina"
 
 msgid "Top right"
 msgstr ""
@@ -13449,7 +13449,7 @@ msgid "Trapped key"
 msgstr ""
 
 msgid "Trim marks"
-msgstr ""
+msgstr "Mozketa-markak"
 
 msgid "Trim the picture with its handles; Enter or Done applies"
 msgstr "Moztu irudia bere heldulekuekin; Sartu edo Eginda aukerak aplikatzen du"
@@ -13480,10 +13480,10 @@ msgid "Turn off continuous scrolling"
 msgstr ""
 
 msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
-msgstr ""
+msgstr "Desaktibatu Ktrl+L (macOS-en ⌘L) bakarrik pantaila osotik atera dadin, kiosko-pantaila batean bezala."
 
 msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
-msgstr ""
+msgstr "Desaktibatu orrien bistaratzea pantaila osoan mantentzeko, adibidez korritze jarraituarena."
 
 msgid "Turn on continuous scrolling"
 msgstr ""
@@ -13501,13 +13501,13 @@ msgid "Turned off by your administrator."
 msgstr ""
 
 msgid "Turns pages scanned sideways or upside down upright before reading"
-msgstr ""
+msgstr "Irakurri aurretik zuzen jartzen ditu alboetara edo goitik behera eskaneatutako orriak"
 
 msgid "two cells would both be named {name}"
 msgstr "bi gelaxkak {name} izena izango lukete"
 
 msgid "two copies would be named {name}"
-msgstr ""
+msgstr "bi kopiak {name} izango lukete izena"
 
 msgid "Two-page view"
 msgstr "Bi orriko ikuspegia"
@@ -13532,7 +13532,7 @@ msgid "Type"
 msgstr "Idatzi"
 
 msgid "Type 3 font glyphs"
-msgstr ""
+msgstr "3. motako letra-tipoen glifoak"
 
 msgid "Type a password."
 msgstr "Idatzi pasahitz bat."
@@ -13556,7 +13556,7 @@ msgid "Unchecked"
 msgstr "Markatu gabea"
 
 msgid "Unchecked reads"
-msgstr ""
+msgstr "Egiaztatu gabeko irakurketak"
 
 msgid "Underline text"
 msgstr "Azpimarratu testua"
@@ -13568,10 +13568,10 @@ msgid "Undo ({key})"
 msgstr ""
 
 msgid "Undo last point"
-msgstr ""
+msgstr "Desegin azken puntua"
 
 msgid "Undo the last review change (Ctrl+Z)"
-msgstr ""
+msgstr "Desegin berrikuspenaren azken aldaketa (Ktrl+Z)"
 
 msgid "Ungroup artwork"
 msgstr ""
@@ -13628,16 +13628,16 @@ msgid "Unlock…"
 msgstr "Desblokeatu…"
 
 msgid "unnamed scale (object {n})"
-msgstr ""
+msgstr "izenik gabeko eskala ({n}. objektua)"
 
 msgid "Unpin"
 msgstr "Askatu"
 
 msgid "Unpin from Home"
-msgstr ""
+msgstr "Askatu Hasieratik"
 
 msgid "Unpin tab"
-msgstr ""
+msgstr "Askatu fitxa"
 
 msgid "Unpin tool"
 msgstr ""
@@ -13652,7 +13652,7 @@ msgid "Unplaced"
 msgstr "Kokatu gabea"
 
 msgid "unreviewed"
-msgstr ""
+msgstr "berrikusi gabe"
 
 msgid "Unsaved changes to this document are saved in the new file too."
 msgstr ""
@@ -13664,13 +13664,13 @@ msgid "Unsigned signature field: {name}"
 msgstr "Sinatu gabeko sinadura-eremua: {name}"
 
 msgid "Unspecified"
-msgstr ""
+msgstr "Zehaztu gabe"
 
 msgid "Unsupported measurements"
 msgstr "Onartzen ez diren neurketak"
 
 msgid "Unsupported measurements: {n}"
-msgstr ""
+msgstr "Onartzen ez diren neurketak: {n}"
 
 msgid "Untagged content"
 msgstr ""
@@ -13736,13 +13736,13 @@ msgid "Use a smart card or token"
 msgstr ""
 
 msgid "Use an existing scale that matches"
-msgstr ""
+msgstr "Erabili bat datorren lehendik dagoen eskala bat"
 
 msgid "Use basic detection"
 msgstr ""
 
 msgid "Use Column Order"
-msgstr ""
+msgstr "Erabili zutabeen ordena"
 
 msgid "Use Current Properties as New Defaults"
 msgstr ""
@@ -13754,7 +13754,7 @@ msgid "Use default font"
 msgstr ""
 
 msgid "Use Document Structure"
-msgstr ""
+msgstr "Erabili dokumentuaren egitura"
 
 msgid "Use each image's embedded DPI; use 72 DPI when it is absent."
 msgstr "Erabili irudi bakoitzean txertatutako DPIa; erabili 72 DPI ez dagoenean."
@@ -13787,7 +13787,7 @@ msgid "Use projected coordinate matrix"
 msgstr ""
 
 msgid "Use Row Order"
-msgstr ""
+msgstr "Erabili errenkaden ordena"
 
 msgid "Use system setting"
 msgstr "Erabili sistemaren ezarpena"
@@ -13796,7 +13796,7 @@ msgid "Use system title bar"
 msgstr "Erabili sistemaren titulu-barra"
 
 msgid "Use the chosen engine's reading alone"
-msgstr ""
+msgstr "Erabili aukeratutako motorraren irakurketa soilik"
 
 msgid "Use the default"
 msgstr ""
@@ -13879,7 +13879,7 @@ msgid "validated: validity unknown"
 msgstr ""
 
 msgid "Validation"
-msgstr ""
+msgstr "Balidazioa"
 
 msgid "Validity ends"
 msgstr "Baliozkotasunaren amaiera"
@@ -13905,13 +13905,13 @@ msgid "Value is the"
 msgstr "Balioa hau da:"
 
 msgid "Verified"
-msgstr ""
+msgstr "Egiaztatua"
 
 msgid "verified"
-msgstr ""
+msgstr "egiaztatua"
 
 msgid "VERIFIED %"
-msgstr ""
+msgstr "% EGIAZTATUA"
 
 msgid "Verifies the file against the standard, without changing it"
 msgstr ""
@@ -13948,7 +13948,7 @@ msgid "Vertical layout"
 msgstr ""
 
 msgid "Vertical offset from centre"
-msgstr ""
+msgstr "Erdigunearekiko desplazamendu bertikala"
 
 msgid "Vertical resolution"
 msgstr ""
@@ -14075,7 +14075,7 @@ msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
 msgid "Which header and footer:"
-msgstr ""
+msgstr "Zein goiburu eta orri-oin:"
 
 msgid "White on black"
 msgstr "Zuria beltzean"
@@ -14088,7 +14088,7 @@ msgid "Wide"
 msgstr ""
 
 msgid "Widen the page to make room"
-msgstr ""
+msgstr "Zabaldu orria lekua egiteko"
 
 msgid "Width between lines"
 msgstr ""
@@ -14115,7 +14115,7 @@ msgid "WKT definition"
 msgstr ""
 
 msgid "Word"
-msgstr ""
+msgstr "Hitza"
 
 msgid "Word count"
 msgstr "Hitz-kontaketa"
@@ -14145,7 +14145,7 @@ msgid "Write this email?"
 msgstr "Mezu hau idatzi?"
 
 msgid "Writes a new document of visible text; the scan is not changed"
-msgstr ""
+msgstr "Ikusgai dagoen testuzko dokumentu berri bat idazten du; eskaneatzea ez da aldatzen"
 
 msgid "Wrong password"
 msgstr "Pasahitz okerra"
@@ -14154,7 +14154,7 @@ msgid "Wrote 1 file to {dir}"
 msgstr "Fitxategi 1 idatzi da hemen: {dir}"
 
 msgid "Wrote {name}"
-msgstr ""
+msgstr "{name} idatzi da"
 
 msgid "Wrote {n} files to {dir}"
 msgstr "{n} fitxategi idatzi dira hemen: {dir}"
@@ -14223,7 +14223,7 @@ msgid "yyyy or yy year · m or mm month · mmm or mmmm month name · d or dd day
 msgstr "yyyy edo yy urtea · m edo mm hilabetea · mmm edo mmmm hilabetearen izena · d edo dd eguna · ddd edo dddd asteko eguna. H, h, M, s eta t ordu-letrak dira eta ezin dira bakarrik erabili: jarri {escape} letra baten aurretik den bezala erakusteko."
 
 msgid "Zero-width lines always count as narrower."
-msgstr ""
+msgstr "Zabalera zeroko lerroak meheago gisa kontatzen dira beti."
 
 msgid "ZIP"
 msgstr "ZIP"
