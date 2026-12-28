@@ -2591,3 +2591,246 @@ preview	Title	Pavadinimas
 @msg	a diagram holds at most {MAX_ITEMS} items	diagramoje gali būti ne daugiau kaip {MAX_ITEMS} elementų
 @msg	unknown decorative text style `{id}`	nežinomas dekoratyviojo teksto stilius `{id}`
 	select a shape or decorative text first	pirmiausia pažymėkite figūrą arba dekoratyvųjį tekstą
+	Lasso selection	Laso žymėjimas
+	A free, open-source word processor written from scratch in Rust.	Laisvas atvirojo kodo teksto redaktorius, parašyta nuo nulio Rust kalba.
+	Get help and support	Gauti pagalbos
+	The picture on the clipboard couldn't be read: {error}	Paveikslėlio iš iškarpinės perskaityti nepavyko: {error}
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	Atnaujinimai šiame lange išjungti: WordCraft paleista su kitos programos AppImage nustatymais. Paleiskite WordCraft iš jos pačios meniu įrašo, kad ją atnaujintumėte.
+	Update check is not supported in the web browser.	Naujinių tikrinimas naršyklėje nepalaikomas.
+	Select a shape, text box or drawing canvas to format it.	Pažymėkite figūrą, teksto laukelį ar piešimo drobę, kad ją formatuotumėte.
+	Layout & Properties	Maketas ir ypatybės
+	No line	Be linijos
+	Solid line	Ištisinė linija
+	Dash type	Brūkšnio tipas
+	Cap type	Galo tipas
+	Vertical alignment	Vertikalus lygiavimas
+	Text direction	Teksto kryptis
+	Stop color	Sustojimo spalva
+	Couldn't get the list of languages: {error}	Gauti kalbų sąrašo nepavyko: {error}
+	Couldn't install: {error}	Įdiegti nepavyko: {error}
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Atsisiuntimą gali įjungti tik jūs: spustelėkite mygtuką patys. Agentai gali diegti, kai jis įjungtas.
+	Couldn't turn on downloading: {error}	Atsisiuntimo įjungti nepavyko: {error}
+	Couldn't remove: {error}	Pašalinti nepavyko: {error}
+	Install ({size})	Įdiegti ({size})
+	Installing… {percent}%	Diegiama… {percent} %
+	Install	Įdiegti
+	Getting the list of languages…	Gaunamas kalbų sąrašas…
+	Licence: {licence}. Source: {source}	Licencija: {licence}. Šaltinis: {source}
+	Installing turns on downloading of fonts and Language packs from GitHub.	Įdiegus įjungiamas šriftų ir kalbų paketų atsisiuntimas iš GitHub.
+	Language packs come from a test source: {source}	Kalbų paketai gaunami iš bandomojo šaltinio: {source}
+	Own name and code	Savas pavadinimas ir kodas
+	Installed	Įdiegta
+	Language packs aren't available in the browser.	Kalbų paketai naršyklėje neprieinami.
+	Language packs need the font store folder, and there is none on this computer.	Kalbų paketams reikia šriftų saugyklos aplanko, o šiame kompiuteryje jo nėra.
+	Languages	Kalbos
+	Language data	Kalbos duomenys
+	The spelling and hyphenation data WordCraft uses, and their licences.	Rašybos ir skiemenavimo duomenys, kuriuos naudoja WordCraft, ir jų licencijos.
+	Old menu keys	Seni meniu klavišai
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Čia atšaukimo patvirtinti nepavyko. Spausdintuvo tvarkyklė gali vis dar apdoroti užduotį. Jei ji rodoma sistemos spausdinimo eilėje, atšaukite ją ten.
+	Printing cancelled. Nothing was sent to the printer.	Spausdinimas atšauktas. Į spausdintuvą nieko neišsiųsta.
+	The driver did not return settings for the selected printer.	Tvarkyklė negrąžino pasirinkto spausdintuvo nuostatų.
+	Could not open printer properties: {error}	Spausdintuvo ypatybių atverti nepavyko: {error}
+	Printer Properties…	Spausdintuvo ypatybės…
+	Cancel printing	Atšaukti spausdinimą
+	Pages in the range	Intervalo puslapiai
+	Pages per sheet	Puslapių lape
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Brošiūros: dvipusis spausdinimas trumpuoju kraštu. Pabaigoje pridedami tušti puslapiai.
+	Fonts can't be downloaded in the browser.	Šriftų naršyklėje atsisiųsti negalima.
+	The download stopped unexpectedly.	Atsisiuntimas netikėtai sustojo.
+	Check your browser for the font download page.	Šrifto atsisiuntimo puslapio ieškokite naršyklėje.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Arba įdiekite jį visoms programoms: pažymėkite šrifto failus, spustelėkite dešiniuoju pelės mygtuku, pasirinkite Įdiegti ir iš naujo paleiskite WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Arba įdiekite jį visoms programoms: dukart spustelėkite kiekvieną šrifto failą, Šriftų knygoje pasirinkite Įdiegti ir iš naujo paleiskite WordCraft.
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Arba įdiekite jį visoms programoms: nukopijuokite šrifto failus į .local/share/fonts aplanką savo namų aplanke ir iš naujo paleiskite WordCraft.
+	Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer.	Atsisiunčiant prisijungiama prie Google Fonts, kai spustelite. Šriftai nemokami, atvirojo kodo ir lieka šiame kompiuteryje.
+	Downloading…	Atsisiunčiama…
+	Download and Install	Atsisiųsti ir įdiegti
+	Installed: {fonts}	Įdiegta: {fonts}
+	The download failed: {error}	Atsisiųsti nepavyko: {error}
+	Get the Missing Fonts	Gauti trūkstamus šriftus
+	Don't show this again	Daugiau nerodyti
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Nė vieno šio dokumento trūkstamo šrifto negalima atsisiųsti nemokamai iš jo leidėjo.
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Trūkstamo šrifto tekstas rodomas kitu šriftu, todėl gali atrodyti ne taip, kaip parašytas. Atsisiuntimai nemokami.
+	Shown as {fonts} · {publisher}	Rodoma kaip {fonts} · {publisher}
+	Its licence limits who may use it: read the terms first.	Jo licencija riboja, kas gali jį naudoti: pirmiausia perskaitykite sąlygas.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Šriftai turi licencijos sąlygas. Perskaitykite leidėjo sąlygas atsisiuntimo puslapyje: jų laikytis turite jūs.
+	Then add it to WordCraft	Tada pridėkite jį į WordCraft
+	Download the font. If it comes as a .zip file, unpack it.	Atsisiųskite šriftą. Jei jis pateikiamas kaip .zip failas, išpakuokite jį.
+	Pick the font files:	Pasirinkite šrifto failus:
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Įterptų failų atvėrimas šioje sistemoje dar neprieinamas. Vietoj to įrašykite kopiją.
+	This kind of file can only be saved, not opened from the document.	Šio tipo failą galima tik įrašyti, bet ne atverti iš dokumento.
+	Couldn't make a copy to open: {error}	Nepavyko sukurti kopijos atverti: {error}
+	Choose an app to open the file with.	Pasirinkite programą, kuria atversite failą.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Programos parinkiklio parodyti nepavyko ({error}). Vietoj to naudokite Įrašyti kaip.
+	Accessibility findings	Prieinamumo radiniai
+	Screen paper color:	Ekrano popieriaus spalva:
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Tik ekrane. Dokumento fonai, spausdinimas ir eksportas išlaiko savo spalvas. Tamsus puslapis ir aiškios skaitymo režimo spalvos turi pirmenybę.
+	Screen text smoothing:	Ekrano teksto glotninimas:
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Tik ekrane. Subpikselių glotninimas daro puslapio teksto kraštus plonesnius šonuose, su blyškia spalva juose, ir piešiamas ilgiau. Spausdinimas ir eksportas nekeičiami.
+	Tell me when a document's missing fonts can be downloaded	Pranešti, kai galima atsisiųsti dokumento trūkstamus šriftus
+	Status bar	Būsenos juosta
+	Status bar count:	Būsenos juostos skaičiavimas:
+	You can also right-click the count in the status bar to change it.	Skaičių būsenos juostoje taip pat galite spustelėti dešiniuoju pelės mygtuku, kad jį pakeistumėte.
+	Dictionary file:	Žodyno failas:
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Pasirinktinių žodžių žodyno failas (.dic arba grynasis tekstas), naudojamas kartu su pagrindiniu žodynu. Jei tuščias, naudojamas custom-dictionary.txt.
+	Suggest my words	Siūlyti mano žodžius
+	Default local file location:	Numatytoji vietinių failų vieta:
+	Open, and Save As for a document you have not saved yet, start in this folder.	Atverti ir Įrašyti kaip dar neįrašytam dokumentui pradedami šiame aplanke.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\\nAn installed Language pack is used after this folder.	Čia esantys Hunspell .aff ir .dic failai (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) naudojami prieš sistemos failus.\nĮdiegtas kalbos paketas naudojamas po šio aplanko.
+	Animation effects are turned off because the window is drawn using software rendering.	Animacijos efektai išjungti, nes langas piešiamas programiniu atvaizdavimu.
+	Adjust spaces when pasting after punctuation	Koreguoti tarpus įklijuojant po skyrybos ženklo
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Įjungta: žodžiams, įklijuotiems iškart po . ! ar ?, prieš juos pridedamas trūkstamas tarpas. Išjunkite, kad kodas, adresai ar duomenys būtų įklijuoti tiksliai taip, kaip nukopijuoti.
+	Linux display server	Linux ekrano serveris
+	Display server:	Ekrano serveris:
+	Applies the next time WordCraft starts.	Taikoma kitą kartą paleidus WordCraft.
+	Mouse wheel scroll speed:	Pelės ratuko slinkimo greitis:
+	Touchpad scroll speed:	Jutiklinės plokštės slinkimo greitis:
+	On X11, the touchpad follows the mouse wheel speed.	X11 sistemoje jutiklinė plokštė laikosi pelės ratuko greičio.
+	Scrolling	Slinkimas
+	Not set: the system's choice	Nenustatyta: sistemos pasirinkimas
+	Gujarati	Gudžaratų
+	Agents can't open or save files: there is no agent folder. Choose one below.	Agentai negali atverti ar įrašyti failų: nėra agentų aplanko. Pasirinkite jį žemiau.
+	Agents can't open or save files: {error}	Agentai negali atverti ar įrašyti failų: {error}
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Šias nuostatas gali keisti tik jūs: automatizavimo kliento išsiųstas spustelėjimas ar klavišas neskaičiuojamas.
+	Let AI agents use this window	Leisti DI agentams naudoti šį langą
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	Šio kompiuterio DI programos jungiasi per `wordcraft-cli mcp`, kaip šaknis nurodydamos WordCraft agentų aplankus (Documents/ArtCraft/Agents/WordCraft, nebent WordCraft nuostatų faile nurodyti kiti), ir atveria bei įrašo failus tik ten.
+	Picture source	Paveikslėlio šaltinis
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Šiame dokumente yra turinio, kurio Markdown negali išsaugoti. Pakeitus tekstą čia jis pašalinamas; vienas Anuliuoti vėliau jį sugrąžina.
+	Markdown Source	Markdown šaltinis
+	Markdown Source takes up to 2 MB of text	Markdown šaltinyje telpa iki 2 MB teksto
+	Suggest my words for Tinta's dictionaries	Siūlyti mano žodžius Tinta žodynams
+	Send by email	Siųsti el. paštu
+	Copy the list	Kopijuoti sąrašą
+	Clear the list	Išvalyti sąrašą
+	The email holds {n} of {total} words; send the rest next time, or copy the list.	Laiške yra {n} iš {total} žodžių; likusius išsiųskite kitą kartą arba nukopijuokite sąrašą.
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Įrašyta. Dėl pakeitimų formatuotame rodinyje Markdown teko rašyti iš naujo, todėl jo paties išdėstymas neišsaugotas.
+	Removed {name} from the recent list	{name} pašalintas iš neseniai naudotų sąrašo
+	Removed {count} documents from the recent list	Pašalinta dokumentų iš neseniai naudotų sąrašo: {count}
+	Could not save the preferences: {error}	Nuostatų įrašyti nepavyko: {error}
+	Provider	Teikėjas
+	Citation Provider	Citatų teikėjas
+	Inverse	Atvirkštinis
+	Markdown	Markdown
+	View Side by Side	Rodyti greta
+	Synchronous Scrolling	Sinchroninis slinkimas
+	Switch\\nWindows	Perjungti\nlangus
+	Close\\nOutline View	Užverti\nstruktūros rodinį
+	No other WordCraft windows are open.	Kitų WordCraft langų neatverta.
+	Fit\\nOne Page	Pritaikyti\nprie vieno puslapio
+	Before	Prieš
+	After	Po
+	Record	Įrašyti
+	Style Sets	Stilių rinkiniai
+	Set the colors in the Text Pane to use custom colors.	Nustatykite spalvas teksto srityje, kad naudotumėte pasirinktines spalvas.
+	Define New Bullet…	Apibrėžti naują ženklelį…
+	Change to Level {n}	Keisti į {n} lygį
+	Paragraph\\nTools	Pastraipos\nįrankiai
+	Paragraph Tools	Pastraipos įrankiai
+	Type a size in any unit, such as 3 cm or 300 px.	Įveskite dydį bet kokiais vienetais, pavyzdžiui, 3 cm arba 300 px.
+	Expand Selection	Išplėsti žymėjimą
+	Delete All Comments in Document	Naikinti visus dokumento komentarus
+	Delete All Resolved Comments	Naikinti visus išspręstus komentarus
+	Accept and Move to Next	Priimti ir pereiti prie kito
+	Accept All Changes and Stop Tracking	Priimti visus pakeitimus ir nebesekti
+	Reject and Move to Next	Atmesti ir pereiti prie kito
+	Reject All Changes and Stop Tracking	Atmesti visus pakeitimus ir nebesekti
+	Check for\\nUpdates…	Tikrinti\nnaujinius…
+	Support	Pagalba
+	Exit Focus	Išeiti iš fokuso
+	Exit Focus (Esc)	Išeiti iš fokuso (Esc)
+	Comment edits paused. Reopen the comment with the draft.	Komentarų redagavimas pristabdytas. Dar kartą atverkite komentarą su juodraščiu.
+	Status count	Būsenos skaičius
+	Shown in substitute fonts. Click for details.	Rodoma pakaitiniais šriftais. Spustelėkite, kad pamatytumėte informaciją.
+	Missing fonts	Trūkstami šriftai
+	Not installed — shown as	Neįdiegta — rodoma kaip
+	Get the Missing Fonts…	Gauti trūkstamus šriftus…
+	Text Size	Teksto dydis
+	set your name in File › Options	nustatykite savo vardą skiltyje Failas › Parinktys
+	Task Panes	Užduočių sritys
+	Contextual	Kontekstinės
+	Historical	Istorinės
+	Discretionary	Pasirinktinės
+	Navigation views	Naršymo rodiniai
+	Reopen this comment to recover its draft.	Dar kartą atverkite šį komentarą, kad atkurtumėte jo juodraštį.
+	This comment is resolved. Reopen it to save the draft.	Šis komentaras išspręstas. Dar kartą atverkite jį, kad įrašytumėte juodraštį.
+	The comment was removed. Its draft could not be saved.	Komentaras pašalintas. Jo juodraščio įrašyti nepavyko.
+	Property names are 1–{max} characters.	Ypatybių pavadinimai yra 1–{max} simbolių.
+	Property values are at most {max} bytes.	Ypatybių reikšmės yra ne ilgesnės nei {max} baitų.
+	Only text properties can be changed.	Pakeisti galima tik teksto ypatybes.
+	Select a property to change.	Pasirinkite ypatybę, kurią norite pakeisti.
+	Custom Properties	Pasirinktinės ypatybės
+	This document has no custom properties.	Šiame dokumente nėra pasirinktinių ypatybių.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Tik teksto ypatybės: Word skaičiaus, datos ir taip/ne tipai nesiūlomi.
+	Preferred width	Pageidaujamas plotis
+	Indent from left	Įtrauka iš kairės
+	Text wrapping	Teksto laužymas
+	Around	Aplink
+	Table direction	Lentelės kryptis
+	Specify height	Nurodyti aukštį
+	Row height is	Eilutės aukštis yra
+	Discard recovery copy	Atmesti atkūrimo kopiją
+	Radio choices will become locked labels in the Word copy.	Radijo pasirinkimai Word kopijoje taps užrakintomis etiketėmis.
+	Export radio choices	Eksportuoti radijo pasirinkimus
+	Save as ODT to keep the radio groups editable.	Įrašykite kaip ODT, kad radijo grupės išliktų redaguojamos.
+	Export copy	Eksportuoti kopiją
+	Reclaim temporary save backups?	Atgauti laikinąsias įrašymo atsargines kopijas?
+	Reclaim temporary save backups	Atgauti laikinąsias įrašymo atsargines kopijas
+	Reclaim	Atgauti
+	This object holds {name}.	Šiame objekte yra {name}.
+	Embedded file	Įterptas failas
+	Opening embedded files isn't available on this system yet. You can save a copy.	Įterptų failų atvėrimas šioje sistemoje dar neprieinamas. Galite įrašyti kopiją.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Atverti naudojant parodo jūsų sistemos programų sąrašą pasirinkti. Įrašyti kaip įrašo kopiją.
+	Open With…	Atverti naudojant…
+	Shape color	Figūros spalva
+	Style Color	Stiliaus spalva
+	*Bold* and _italic_ as real formatting	*Pusjuodis* ir _pasvirasis_ kaip tikras formatavimas
+	Add a period with double-space	Pridėti tašką dvigubu tarpu
+	Built-in Heading styles	Įtaisytieji antraščių stiliai
+	Automatically as you type	Automatiškai rašant
+	Set left- and first-indent with tabs and backspaces	Nustatyti kairiąją ir pirmosios eilutės įtrauką tabuliacijomis ir naikinimo klavišu
+	Stop recording first	Pirmiausia sustabdykite įrašymą
+	Stop Recording	Stabdyti įrašymą
+	Record…	Įrašyti…
+	Macro name:	Makrokomandos pavadinimas:
+	There are no macros yet. Record one to add it here.	Makrokomandų dar nėra. Įrašykite vieną, kad ji čia atsirastų.
+	Bullet character	Ženklelio simbolis
+	Symbol…	Simbolis…
+	Show {row}	Rodyti {row}
+	Number of columns	Stulpelių skaičius
+	Number of rows	Eilučių skaičius
+	Field codes	Lauko kodai
+	Field Code	Lauko kodas
+	Put the caret in a table first.	Pirmiausia padėkite žymeklį lentelėje.
+	Table styles are edited from Table Design.	Lentelių stiliai redaguojami skiltyje Lentelės dizainas.
+	Pick a template on the desktop app	Pasirinkite šabloną darbalaukio programoje
+	Template	Šablonas
+	Recipients	Gavėjai
+	Order	Tvarka
+	Chart types	Diagramų tipai
+	Chart data	Diagramos duomenys
+	<<Selection in document>>	<<Žymėjimas dokumente>>
+	That place is no longer in the document.	Tos vietos dokumente nebėra.
+	Sheets	Lapai
+	Records	Įrašai
+	Address part	Adreso dalis
+	Address parts	Adreso dalys
+	Mark the whole document as:	Pažymėti visą dokumentą kaip:
+	Apply to the whole document	Taikyti visam dokumentui
+	Separate text with	Atskirti tekstą
+	Default (field language)	Numatytoji (lauko kalba)
+	Cross-reference text:	Kryžminės nuorodos tekstas:
+	Bookmark:	Žymelė:
+	Corporate Author	Organizacijos autorius
+	Inserted	Įterpta
+	Rulers	Liniuotės
+	Equation options	Lygties parinktys
+	Equation frame	Lygties rėmelis
+	Table gridlines	Lentelės tinklelio linijos
+	Comment on: {text}	Komentaras apie: {text}
+	Context Menu	Kontekstinis meniu
+	Text cursor	Teksto žymeklis
+	Choose a paper size from the selected printer.	Pasirinkite popieriaus dydį iš pasirinkto spausdintuvo.
+	View and edit the document's custom properties.	Peržiūrėti ir redaguoti dokumento pasirinktines ypatybes.
+	Sheet {page} of {pages}	{page} lapas iš {pages}
+	The preview could not be drawn	Peržiūros nupiešti nepavyko
+	Previous sheet	Ankstesnis lapas
+	Next sheet	Kitas lapas
