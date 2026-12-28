@@ -598,3 +598,10 @@ Not reviewed by a native speaker.
 The rows about automatic error reports in the 15 `tintapartitura.tsv` catalogs: the AI translations
 GridCraft already uses for the same question, adjusted with Claude Code (no technical log, the Help
 tab instead of the Options page). Not reviewed by native speakers.
+
+## Tinta Partitura: new editing commands (2026-12-28)
+
+Rows for articulations, hairpins, repeats, copying measures, words and tempo, clefs, pickup, title and
+composer, and transposing, in the fifteen `tintapartitura.tsv` catalogs: AI-translated with Claude Code from
+the English source; not yet reviewed by a native speaker.
+
