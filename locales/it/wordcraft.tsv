@@ -2706,3 +2706,226 @@ preview	Title	Esempio
 @msg	a diagram holds at most {MAX_ITEMS} items	un diagramma può contenere al massimo {MAX_ITEMS} elementi
 @msg	unknown decorative text style `{id}`	stile di testo decorativo sconosciuto `{id}`
 	select a shape or decorative text first	seleziona prima una forma o del testo decorativo
+	Lasso selection	Selezione a mano libera
+	A free, open-source word processor written from scratch in Rust.	Un elaboratore di testi libero e open source scritto da zero in Rust.
+	Get help and support	Ottieni aiuto e supporto
+	The picture on the clipboard couldn't be read: {error}	Non è stato possibile leggere l'immagine negli appunti: {error}
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	Gli aggiornamenti sono disattivati in questa finestra: WordCraft è stato avviato con le impostazioni AppImage di un altro programma. Avvia WordCraft dalla sua voce di menu per aggiornarlo.
+	Select a shape, text box or drawing canvas to format it.	Seleziona una forma, una casella di testo o un'area di disegno per formattarla.
+	Layout & Properties	Layout e proprietà
+	No line	Nessuna linea
+	Solid line	Linea continua
+	Dash type	Tipo di tratteggio
+	Cap type	Tipo di estremità
+	Vertical alignment	Allineamento verticale
+	Text direction	Direzione del testo
+	Stop color	Colore del punto di interruzione
+	Couldn't get the list of languages: {error}	Non è stato possibile ottenere l'elenco delle lingue: {error}
+	Couldn't install: {error}	Non è stato possibile installare: {error}
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Solo tu puoi attivare il download: fai clic sul pulsante. Gli agenti possono installare una volta attivato.
+	Couldn't turn on downloading: {error}	Non è stato possibile attivare il download: {error}
+	Couldn't remove: {error}	Non è stato possibile rimuovere: {error}
+	Install ({size})	Installa ({size})
+	Installing… {percent}%	Installazione… {percent}%
+	Install	Installa
+	Getting the list of languages…	Recupero dell'elenco delle lingue…
+	Licence: {licence}. Source: {source}	Licenza: {licence}. Origine: {source}
+	Installing turns on downloading of fonts and Language packs from GitHub.	L'installazione attiva il download di caratteri e pacchetti lingua da GitHub.
+	Language packs come from a test source: {source}	I pacchetti lingua provengono da un'origine di prova: {source}
+	Own name and code	Nome e codice propri
+	Installed	Installato
+	Language packs aren't available in the browser.	I pacchetti lingua non sono disponibili nel browser.
+	Language packs need the font store folder, and there is none on this computer.	I pacchetti lingua richiedono la cartella dell'archivio dei caratteri, che su questo computer non esiste.
+	Languages	Lingue
+	Language data	Dati linguistici
+	The spelling and hyphenation data WordCraft uses, and their licences.	I dati di controllo ortografico e sillabazione usati da WordCraft, e le relative licenze.
+	Old menu keys	Vecchi tasti del menu
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Non è stato possibile confermare l'annullamento qui. Il driver della stampante potrebbe ancora elaborare il lavoro. Se compare nella coda di stampa del sistema, annullalo da lì.
+	Printing cancelled. Nothing was sent to the printer.	Stampa annullata. Non è stato inviato nulla alla stampante.
+	The driver did not return settings for the selected printer.	Il driver non ha restituito le impostazioni per la stampante selezionata.
+	Could not open printer properties: {error}	Non è stato possibile aprire le proprietà della stampante: {error}
+	Printer Properties…	Proprietà stampante…
+	Cancel printing	Annulla stampa
+	Pages per sheet	Pagine per foglio
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Opuscoli: fronte/retro sul lato corto. Le pagine vuote vengono aggiunte alla fine.
+	Fonts can't be downloaded in the browser.	I caratteri non possono essere scaricati nel browser.
+	The download stopped unexpectedly.	Il download si è interrotto inaspettatamente.
+	Check your browser for the font download page.	Controlla nel browser la pagina di download del carattere.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Oppure installalo per tutte le app: seleziona i file del carattere, fai clic con il pulsante destro e scegli Installa, poi riavvia WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Oppure installalo per tutte le app: fai doppio clic su ogni file del carattere e scegli Installa in Libro Font, poi riavvia WordCraft.
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Oppure installalo per tutte le app: copia i file del carattere nella cartella .local/share/fonts della tua cartella home, poi riavvia WordCraft.
+	Downloading connects to Google Fonts, once you click. The fonts are free and open source, and stay on this computer.	Il download si collega a Google Fonts, una volta che fai clic. I caratteri sono gratuiti e open source e restano su questo computer.
+	Download and Install	Scarica e installa
+	Installed: {fonts}	Installati: {fonts}
+	The download failed: {error}	Download non riuscito: {error}
+	Get the Missing Fonts	Ottieni i caratteri mancanti
+	Don't show this again	Non mostrare più
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Nessuno dei caratteri mancanti in questo documento può essere scaricato gratuitamente dal suo editore.
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Il testo in un carattere mancante viene mostrato in un altro carattere, quindi potrebbe non apparire come è stato scritto. I download sono gratuiti.
+	Shown as {fonts} · {publisher}	Mostrato come {fonts} · {publisher}
+	Its licence limits who may use it: read the terms first.	La sua licenza limita chi può usarlo: leggi prima i termini.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	I caratteri hanno termini di licenza. Leggi i termini dell'editore nella pagina di download: rispettarli spetta a te.
+	Then add it to WordCraft	Poi aggiungilo a WordCraft
+	Download the font. If it comes as a .zip file, unpack it.	Scarica il carattere. Se arriva come file .zip, decomprimilo.
+	Pick the font files:	Scegli i file del carattere:
+	Opening embedded files isn't available on this system yet. Save a copy instead.	L'apertura dei file incorporati non è ancora disponibile su questo sistema. Salva invece una copia.
+	This kind of file can only be saved, not opened from the document.	Questo tipo di file può solo essere salvato, non aperto dal documento.
+	Couldn't make a copy to open: {error}	Non è stato possibile creare una copia da aprire: {error}
+	Choose an app to open the file with.	Scegli un'app con cui aprire il file.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Non è stato possibile mostrare la selezione dell'app ({error}). Usa invece Salva con nome.
+	Accessibility findings	Rilevamenti sull'accessibilità
+	Screen paper color:	Colore della carta sullo schermo:
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Solo schermo. Gli sfondi del documento, la stampa e le esportazioni mantengono i loro colori. La pagina scura e i colori espliciti della modalità lettura hanno la precedenza.
+	Screen text smoothing:	Smussatura del testo sullo schermo:
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Solo schermo. La smussatura subpixel rende più fini i bordi del testo della pagina in orizzontale, con un lieve colore, e richiede più tempo per il disegno. Stampa ed esportazioni non cambiano.
+	Tell me when a document's missing fonts can be downloaded	Avvisami quando i caratteri mancanti di un documento possono essere scaricati
+	Status bar	Barra di stato
+	Status bar count:	Conteggio della barra di stato:
+	You can also right-click the count in the status bar to change it.	Puoi anche fare clic con il pulsante destro sul conteggio nella barra di stato per cambiarlo.
+	Dictionary file:	File del dizionario:
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Un file di dizionario di parole personalizzate (.dic o testo semplice) usato insieme al dizionario principale. Vuoto usa custom-dictionary.txt.
+	Suggest my words	Suggerisci le mie parole
+	Default local file location:	Posizione predefinita dei file locali:
+	Open, and Save As for a document you have not saved yet, start in this folder.	Apri, e Salva con nome per un documento non ancora salvato, partono da questa cartella.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\\nAn installed Language pack is used after this folder.	I file Hunspell .aff e .dic qui (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) sono usati prima di quelli del sistema.\nUn pacchetto lingua installato viene usato dopo questa cartella.
+	Animation effects are turned off because the window is drawn using software rendering.	Gli effetti di animazione sono disattivati perché la finestra è disegnata con rendering software.
+	Adjust spaces when pasting after punctuation	Correggi gli spazi incollando dopo la punteggiatura
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Attivo: le parole incollate subito dopo . ! o ? ricevono lo spazio mancante davanti. Disattiva per incollare codice, indirizzi o dati esattamente come copiati.
+	Linux display server	Server di visualizzazione Linux
+	Display server:	Server di visualizzazione:
+	Applies the next time WordCraft starts.	Si applica al prossimo avvio di WordCraft.
+	Mouse wheel scroll speed:	Velocità di scorrimento della rotellina:
+	Touchpad scroll speed:	Velocità di scorrimento del touchpad:
+	On X11, the touchpad follows the mouse wheel speed.	Su X11, il touchpad segue la velocità della rotellina del mouse.
+	Scrolling	Scorrimento
+	Not set: the system's choice	Non impostato: scelta del sistema
+	Gujarati	Gujarati
+	Agents can't open or save files: there is no agent folder. Choose one below.	Gli agenti non possono aprire né salvare file: non c'è una cartella per gli agenti. Scegline una qui sotto.
+	Agents can't open or save files: {error}	Gli agenti non possono aprire né salvare file: {error}
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Solo tu puoi cambiare queste impostazioni: un clic o un tasto inviato da un client di automazione non conta.
+	Let AI agents use this window	Consenti agli agenti IA di usare questa finestra
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	Le app IA su questo computer si collegano tramite `wordcraft-cli mcp` con le cartelle degli agenti di WordCraft come radici (Documents/ArtCraft/Agents/WordCraft, salvo che il file delle impostazioni di WordCraft ne indichi altre), e aprono e salvano file solo lì.
+	Picture source	Origine dell'immagine
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Questo documento ha contenuti che Markdown non può contenere. Cambiare il testo qui li rimuove; un solo Annulla subito dopo li ripristina.
+	Markdown Source	Sorgente Markdown
+	Markdown Source takes up to 2 MB of text	La sorgente Markdown accetta fino a 2 MB di testo
+	Suggest my words for Tinta's dictionaries	Suggerisci le mie parole per i dizionari di Tinta
+	Send by email	Invia per e-mail
+	Copy the list	Copia l'elenco
+	Clear the list	Svuota l'elenco
+	The email holds {n} of {total} words; send the rest next time, or copy the list.	L'e-mail contiene {n} parole su {total}; invia le altre la prossima volta, oppure copia l'elenco.
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Salvato. Le modifiche nella vista formattata hanno richiesto di riscrivere il Markdown, quindi il suo layout originale non è stato conservato.
+	Removed {name} from the recent list	{name} rimosso dall'elenco dei recenti
+	Removed {count} documents from the recent list	{count} documenti rimossi dall'elenco dei recenti
+	Could not save the preferences: {error}	Non è stato possibile salvare le preferenze: {error}
+	Provider	Fornitore
+	Citation Provider	Fornitore delle citazioni
+	Inverse	Inverso
+	Markdown	Markdown
+	Close\\nOutline View	Chiudi\nvisualizzazione struttura
+	Fit\\nOne Page	Adatta\nuna pagina
+	Before	Prima
+	After	Dopo
+	Record	Registra
+	Style Sets	Set di stili
+	Set the colors in the Text Pane to use custom colors.	Imposta i colori nel riquadro del testo per usare colori personalizzati.
+	Define New Bullet…	Definisci nuovo elenco puntato…
+	Change to Level {n}	Passa al livello {n}
+	Paragraph\\nTools	Strumenti\nparagrafo
+	Paragraph Tools	Strumenti paragrafo
+	Type a size in any unit, such as 3 cm or 300 px.	Digita una dimensione in qualsiasi unità, come 3 cm o 300 px.
+	Expand Selection	Espandi selezione
+	Delete All Comments in Document	Elimina tutti i commenti nel documento
+	Delete All Resolved Comments	Elimina tutti i commenti risolti
+	Accept and Move to Next	Accetta e vai al successivo
+	Accept All Changes and Stop Tracking	Accetta tutte le modifiche e interrompi il controllo
+	Reject and Move to Next	Rifiuta e vai al successivo
+	Reject All Changes and Stop Tracking	Rifiuta tutte le modifiche e interrompi il controllo
+	Check for\\nUpdates…	Cerca\naggiornamenti…
+	Support	Supporto
+	Exit Focus	Esci dalla modalità Focus
+	Exit Focus (Esc)	Esci dalla modalità Focus (Esc)
+	Comment edits paused. Reopen the comment with the draft.	Modifiche del commento in pausa. Riapri il commento con la bozza.
+	Status count	Conteggio di stato
+	Shown in substitute fonts. Click for details.	Mostrato con caratteri sostitutivi. Fai clic per i dettagli.
+	Missing fonts	Caratteri mancanti
+	Not installed — shown as	Non installato — mostrato come
+	Get the Missing Fonts…	Ottieni i caratteri mancanti…
+	set your name in File › Options	imposta il tuo nome in File › Opzioni
+	Task Panes	Riquadri attività
+	Contextual	Contestuali
+	Historical	Storiche
+	Discretionary	Discrezionali
+	Navigation views	Visualizzazioni di navigazione
+	Reopen this comment to recover its draft.	Riapri questo commento per recuperarne la bozza.
+	This comment is resolved. Reopen it to save the draft.	Questo commento è risolto. Riaprilo per salvare la bozza.
+	The comment was removed. Its draft could not be saved.	Il commento è stato rimosso. La sua bozza non è stata salvata.
+	Custom Properties	Proprietà personalizzate
+	Preferred width	Larghezza preferita
+	Indent from left	Rientro da sinistra
+	Text wrapping	Disposizione del testo
+	Around	Intorno
+	Table direction	Direzione della tabella
+	Specify height	Specifica altezza
+	Row height is	L'altezza della riga è
+	Discard recovery copy	Scarta la copia di ripristino
+	Radio choices will become locked labels in the Word copy.	Le scelte con pulsanti di opzione diventeranno etichette bloccate nella copia Word.
+	Export radio choices	Esporta le scelte con pulsanti di opzione
+	Save as ODT to keep the radio groups editable.	Salva come ODT per mantenere modificabili i gruppi di pulsanti di opzione.
+	Export copy	Esporta copia
+	Reclaim temporary save backups?	Recuperare i backup di salvataggio temporanei?
+	Reclaim temporary save backups	Recupera i backup di salvataggio temporanei
+	Reclaim	Recupera
+	This object holds {name}.	Questo oggetto contiene {name}.
+	Embedded file	File incorporato
+	Opening embedded files isn't available on this system yet. You can save a copy.	L'apertura dei file incorporati non è ancora disponibile su questo sistema. Puoi salvare una copia.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Apri con mostra l'elenco di app del sistema tra cui scegliere. Salva con nome salva una copia.
+	Open With…	Apri con…
+	Shape color	Colore della forma
+	Style Color	Colore dello stile
+	Automatically as you type	Automaticamente durante la digitazione
+	Stop recording first	Interrompi prima la registrazione
+	Stop Recording	Interrompi registrazione
+	Record…	Registra…
+	Macro name:	Nome della macro:
+	There are no macros yet. Record one to add it here.	Non ci sono ancora macro. Registrane una per aggiungerla qui.
+	Bullet character	Carattere dell'elenco puntato
+	Symbol…	Simbolo…
+	Show {row}	Mostra {row}
+	Number of columns	Numero di colonne
+	Number of rows	Numero di righe
+	Field codes	Codici di campo
+	PAGE · NUMPAGES · DATE \\@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure	PAGE · NUMPAGES · DATE \\@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure
+	Field Code	Codice di campo
+	Put the caret in a table first.	Posiziona prima il cursore in una tabella.
+	Table styles are edited from Table Design.	Gli stili di tabella si modificano da Struttura tabella.
+	Pick a template on the desktop app	Scegli un modello nell'app desktop
+	Template	Modello
+	Recipients	Destinatari
+	Order	Ordine
+	Chart types	Tipi di grafico
+	Chart data	Dati del grafico
+	<<Selection in document>>	<<Selezione nel documento>>
+	That place is no longer in the document.	Quella posizione non è più nel documento.
+	Sheets	Fogli
+	Records	Record
+	Address part	Parte dell'indirizzo
+	Address parts	Parti dell'indirizzo
+	Mark the whole document as:	Contrassegna l'intero documento come:
+	Apply to the whole document	Applica all'intero documento
+	Separate text with	Separa il testo con
+	Default (field language)	Predefinita (lingua del campo)
+	Cross-reference text:	Testo del riferimento incrociato:
+	Bookmark:	Segnalibro:
+	Inserted	Inserito
+	Equation options	Opzioni equazione
+	Equation frame	Cornice dell'equazione
+	Table gridlines	Linee della griglia della tabella
+	Comment on: {text}	Commento su: {text}
+	Context Menu	Menu contestuale
+	Text cursor	Cursore di testo
+	Choose a paper size from the selected printer.	Scegli un formato carta dalla stampante selezionata.
+	Sheet {page} of {pages}	Foglio {page} di {pages}
+	The preview could not be drawn	Non è stato possibile disegnare l'anteprima
+	Previous sheet	Foglio precedente
+	Next sheet	Foglio successivo
