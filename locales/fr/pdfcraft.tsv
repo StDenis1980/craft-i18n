@@ -4517,7 +4517,6 @@ review-suggestion	Replacement text	Texte de remplacement
 	Issued by:	Émis par :
 	Keychain  ·	Trousseau  ·
 	Page order	Ordre des pages
-	This page couldn't be displayed.\\n{e}	Cette page ne peut pas être affichée.\\n{e}
 	Windows store  ·	Magasin Windows  ·
 	· not fixable here	· non corrigeable ici
 	· password-protected	· protégé par mot de passe
@@ -4646,3 +4645,281 @@ review-suggestion	Replacement text	Texte de remplacement
 	The document's font does not have {letters}{more}. They will be set in a similar font, which may look a little different.	La police du document n'a pas {letters}{more}. Ces lettres seront composées dans une police proche, qui peut paraître un peu différente.
 	This text is drawn in a way that can't yet be kept in place when it is edited: the paragraph would end up off the page, so nothing was changed.	Ce texte est dessiné d'une manière qu'on ne sait pas encore garder en place lors de la modification : le paragraphe se retrouverait hors de la page, rien n'a donc été modifié.
 	The edited text is now longer and runs over the text next to it. Shorten it, or undo the edit and move the other text first.	Le texte modifié est maintenant plus long et passe sur le texte voisin. Raccourcissez-le, ou annulez la modification et déplacez d'abord l'autre texte.
+	Page navigation controls moved to the top bar	Les commandes de navigation des pages ont été déplacées dans la barre supérieure
+	Page navigation controls moved to the rail	Les commandes de navigation des pages ont été déplacées dans le volet latéral
+	This document has no comments to export	Ce document n'a aucun commentaire à exporter
+	This document has no form fields to export	Ce document n'a aucun champ de formulaire à exporter
+	Copying isn't available while preparing a form	La copie n'est pas disponible pendant la préparation d'un formulaire
+	Select text, a picture or a comment to copy	Sélectionnez du texte, une image ou un commentaire à copier
+	No previous view	Aucune vue précédente
+	No next view	Aucune vue suivante
+	Select a comment to copy	Sélectionnez un commentaire à copier
+	Switch to a document tab first	Passez d'abord à un onglet de document
+	Drop to open the files	Déposez pour ouvrir les fichiers
+	Support	Assistance
+	Table cells	Cellules du tableau
+	Toolbar	Barre d'outils
+	Edit toolbar	Barre d'outils de modification
+	Tab group	Groupe d'onglets
+	Group name	Nom du groupe
+	New tab in group	Nouvel onglet dans le groupe
+	Close group	Fermer le groupe
+	Answer	Réponse
+	Choices	Choix
+	Help and support	Aide et assistance
+	Get help, share feedback and follow development.	Obtenez de l'aide, donnez votre avis et suivez le développement.
+	Save changes to “{name}” before quitting?	Enregistrer les modifications de « {name} » avant de quitter ?
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	Ce fichier est une copie temporaire d'une pièce jointe et pourrait être perdu. Choisissez où l'enregistrer.
+	Held for a capture	En attente d'une capture
+	This document lists no layers to show.	Ce document ne liste aucun calque à afficher.
+	Comments of this kind have no tool to set defaults for	Les commentaires de ce type n'ont pas d'outil pour définir des valeurs par défaut
+	Select an image to see its properties.	Sélectionnez une image pour voir ses propriétés.
+	Artwork	Illustration
+	The opacity of this image can't be read.	L'opacité de cette image ne peut pas être lue.
+	Lock aspect ratio	Verrouiller les proportions
+	Image rotated counterclockwise	Image pivotée dans le sens antihoraire
+	Image rotated clockwise	Image pivotée dans le sens horaire
+	Image flipped horizontally	Image retournée horizontalement
+	Image flipped vertically	Image retournée verticalement
+	Save image as…	Enregistrer l'image sous…
+	Bookmark	Signet
+	By name at time, date	Par nom à l'heure, date
+	Items marked {chip} are not available yet.	Les éléments marqués {chip} ne sont pas encore disponibles.
+	Form mode	Mode formulaire
+	Page actions	Actions de la page
+	The dock does not allow that change to this panel	Le dock n'autorise pas cette modification pour ce panneau
+	Bold is determined by the selected document font	Le gras est déterminé par la police de document sélectionnée
+	Italic is determined by the selected document font	L'italique est déterminé par la police de document sélectionnée
+	The text is too small to draw as superscript.	Le texte est trop petit pour être dessiné en exposant.
+	The text is too small to draw as subscript.	Le texte est trop petit pour être dessiné en indice.
+	the file says {size}	le fichier indique {size}
+	Duplicate & insert before	Dupliquer et insérer avant
+	Duplicate & insert after	Dupliquer et insérer après
+	A script in this form failed.	Un script de ce formulaire a échoué.
+	A script in this form failed: {error}	Un script de ce formulaire a échoué : {error}
+	A script in this document failed.	Un script de ce document a échoué.
+	A script in this document failed: {error}	Un script de ce document a échoué : {error}
+	A document script couldn't run: {detail}	Un script du document n'a pas pu s'exécuter : {detail}
+	The browser's print dialog decides copies, two-sided printing and colour.	La boîte de dialogue d'impression du navigateur décide des copies, du recto verso et de la couleur.
+	A form field has text that can't be kept yet.	Un champ de formulaire contient du texte qui ne peut pas encore être conservé.
+	There is no document to print.	Il n'y a aucun document à imprimer.
+	Built-in	Intégré
+	Tesseract	Tesseract
+	Engine	Moteur
+	Combine engines	Combiner les moteurs
+	Straighten pages scanned sideways or upside down	Redresser les pages numérisées de côté ou à l'envers
+	Straighten skewed text lines	Redresser les lignes de texte inclinées
+	Remove scan speckle	Supprimer les taches de numérisation
+	Black and white (binarize)	Noir et blanc (binarisation)
+	Skip	Ignorer
+	Action name	Nom de l'action
+	Step to add	Étape à ajouter
+	No free file name for {name}	Aucun nom de fichier libre pour {name}
+	Image optimization	Optimisation des images
+	Measuring…	Mesure…
+	the file has no content	le fichier n'a aucun contenu
+	this needs {app}, which is not installed; install it from tintaoffice.com	cela nécessite {app}, qui n'est pas installé ; installez-le depuis tintaoffice.com
+	DPI	PPP
+	Create PDF from Images	Créer un PDF à partir d'images
+	the new document could not be opened	le nouveau document n'a pas pu être ouvert
+	Enter valid page numbers	Saisissez des numéros de page valides
+	New file, page {p}: {pct}% alike	Nouveau fichier, page {p} : {pct} % de similarité
+	Page similarity	Similarité des pages
+	Scores by page	Scores par page
+	Differences	Différences
+	Checking Options ({on} of {all} in all categories)	Options de vérification ({on} sur {all} dans toutes les catégories)
+	Rules	Règles
+	Accessibility results	Résultats d'accessibilité
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	Ce document comporte plus de {n} balises, le maximum que lit PdfCraft. Les figures des balises suivantes ne sont pas listées.
+	Figure	Figure
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	Aucune figure balisée n'a été trouvée dans les {n} premières balises. Ce document comporte plus de balises que PdfCraft n'en lit, donc les figures suivantes ne sont pas listées.
+	The printer's paper sizes are still being read	Les formats de papier de l'imprimante sont encore en cours de lecture
+	Print colours as black	Imprimer les couleurs en noir
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	Imprime les pages en images noir et blanc pur : tout ce qui n'est pas blanc sort en noir uni, sans trame grise.
+	Strategy	Stratégie
+	Pages to read	Pages à lire
+	From page	De la page
+	To page	À la page
+	OCR options	Options de l'OCR
+	Corrected text	Texte corrigé
+	Switch to List view to change the pages it takes	Passez à l'affichage en liste pour changer les pages qu'il occupe
+	Card size	Taille des cartes
+	Drop to add the files	Déposez pour ajouter les fichiers
+	Modes	Modes
+	No page matches what you typed	Aucune page ne correspond à votre saisie
+	Split view documents	Documents en affichage fractionné
+	Remove from group	Retirer du groupe
+	Move to another group	Déplacer vers un autre groupe
+	Add tab to new group	Ajouter l'onglet à un nouveau groupe
+	Add tab to group	Ajouter l'onglet au groupe
+	New group	Nouveau groupe
+	Unpin tab	Désépingler l'onglet
+	Pin tab	Épingler l'onglet
+	Duplicate tab	Dupliquer l'onglet
+	Let AI agents use this window	Autoriser les agents IA à utiliser cette fenêtre
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Les agents atteignent la fenêtre ouverte via pdfcraft-cli mcp, sur le port de contrôle (0 : n'importe quel port libre).
+	In the rail	Dans le volet latéral
+	In a bar at the top	Dans une barre en haut
+	The date pattern can't be used.	Le modèle de date ne peut pas être utilisé.
+	The date language can't be used.	La langue de date ne peut pas être utilisée.
+	Page navigation controls	Commandes de navigation des pages
+	Show a basic title bar for the window buttons instead of the tab strip.	Afficher une barre de titre simple avec les boutons de la fenêtre au lieu de la bande d'onglets.
+	Custom zoom (%)	Zoom personnalisé (%)
+	Footer excluded from text selection (% of page height)	Pied de page exclu de la sélection de texte (% de la hauteur de page)
+	Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page.	Ignorer le texte du bas de chaque page lors de la sélection et de la copie. Mettez 0 pour inclure toute la page.
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Repères des bords de zone : le fond perdu a un trait, la coupe en a deux et la zone graphique trois.
+	Line ending {n}	Fin de ligne {n}
+	Are you Sure you want to delete this page?	Voulez-vous vraiment supprimer cette page ?
+	Are you Sure you want to delete these {n} pages?	Voulez-vous vraiment supprimer ces {n} pages ?
+	Delete page?	Supprimer la page ?
+	Page {pages}	Page {pages}
+	Pages {pages}	Pages {pages}
+	an older header and footer (replaced with all others on those pages)	un en-tête et pied de page plus ancien (remplacé avec tous les autres sur ces pages)
+	Rotation presets	Préréglages de rotation
+	Header and footer text	Texte de l'en-tête et du pied de page
+	Which header and footer:	Quel en-tête et pied de page :
+	Top margin	Marge supérieure
+	Bottom margin	Marge inférieure
+	Left margin	Marge gauche
+	Right margin	Marge droite
+	Page number format	Format du numéro de page
+	Horizontal offset from centre	Décalage horizontal par rapport au centre
+	Vertical offset from centre	Décalage vertical par rapport au centre
+	Replace it	Le remplacer
+	The page can't be previewed	La page ne peut pas être prévisualisée
+	Replaces this header and footer, and no other.	Remplace cet en-tête et pied de page, et aucun autre.
+	Supported files	Fichiers pris en charge
+	Fit: show the whole page inside the size	Ajuster : afficher toute la page dans le format
+	Fill: cover the size, hiding what overflows	Remplir : couvrir le format, en masquant ce qui dépasse
+	Match each page's orientation	Respecter l'orientation de chaque page
+	Enter a width and a height.	Saisissez une largeur et une hauteur.
+	Choose at least one page.	Choisissez au moins une page.
+	Scale Pages	Mettre les pages à l'échelle
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	Les commentaires, liens et mesures se déplacent avec le contenu ; les mesures géospatiales non. Ce que Remplir masque reste dans le fichier.
+	could not be read	n'a pas pu être lu
+	Generic coated CMYK (a stand-in, not a measured press)	CMYK couché générique (un substitut, pas une presse mesurée)
+	CMYK output intent (for CMYK colour):	Intention de sortie CMYK (pour la couleur CMYK) :
+	Could not verify: {why}	Vérification impossible : {why}
+	These checks cover only part of PDF/A. Use a PDF/A validator before sending the file where conformance is required.	Ces vérifications ne couvrent qu'une partie de PDF/A. Utilisez un validateur PDF/A avant d'envoyer le fichier là où la conformité est exigée.
+	PDF/A problems	Problèmes PDF/A
+	Copy version info	Copier les informations de version
+	Document view	Affichage du document
+	Custom properties	Propriétés personnalisées
+	The document refused these properties. Correct them and try again.	Le document a refusé ces propriétés. Corrigez-les et réessayez.
+	page {list}	page {list}
+	pages {list}	pages {list}
+	unnamed scale (object {n})	échelle sans nom (objet {n})
+	The pages are scaled by different amounts, so no one scale matches them all.	Les pages sont mises à l'échelle de façon différente, donc aucune échelle ne les convient toutes.
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Aucune échelle correspondante n'a été trouvée parmi celles comparées ; le document a trop d'échelles pour toutes les comparer.
+	No other scale in the document reads the same as the rescaled one.	Aucune autre échelle du document ne se lit comme l'échelle modifiée.
+	Give these pages their own scale	Donner à ces pages leur propre échelle
+	Use an existing scale that matches	Utiliser une échelle existante correspondante
+	Scaled pages use	Les pages mises à l'échelle utilisent
+	Instead of {scale}	Au lieu de {scale}
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	Les pages qui utilisent {scale} sont mises à l'échelle de façon différente, donc aucune échelle ne les convient toutes et elles reçoivent leur propre échelle.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	Aucune autre échelle ne se lit comme {scale}, donc ses pages reçoivent de toute façon leur propre échelle.
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Davantage d'échelles peuvent correspondre que celles listées : la liste est limitée et la recherche s'arrête tôt dans un document comptant énormément d'échelles.
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	Une échelle correspondante se lit de la même façon, sauf quand une valeur tombe sur un palier d'arrondi, ce qui peut montrer un écart d'un palier.
+	Shared Measuring Scale	Échelle de mesure partagée
+	Add the files to number.	Ajoutez les fichiers à numéroter.
+	The name ending can't contain / \\ : * ? " < > |	Le suffixe de nom ne peut pas contenir / \\ : * ? " < > |
+	Copies beside the originals need a name ending, so they don't replace them.	Les copies à côté des originaux nécessitent un suffixe de nom, pour ne pas les remplacer.
+	A run numbers at most {n} files.	Une exécution numérote au plus {n} fichiers.
+	The start number must be at least 1.	Le numéro de départ doit être au moins 1.
+	The number of digits must be from 1 to 12.	Le nombre de chiffres doit être compris entre 1 et 12.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Le préfixe et le suffixe peuvent avoir au plus 128 caractères, sans # ni >>.
+	Choose where the number goes.	Choisissez où va le numéro.
+	Beside each original	À côté de chaque original
+	In a folder I choose	Dans un dossier que je choisis
+	Files, numbered in this order	Fichiers, numérotés dans cet ordre
+	Start number	Numéro de départ
+	Suffix	Suffixe
+	Copy name ending	Suffixe du nom de la copie
+	Save copies	Enregistrer les copies
+	Add Bates Numbering to Files	Ajouter une numérotation Bates aux fichiers
+	The first page is numbered {label}.	La première page est numérotée {label}.
+	Numbered copies are written; the original files are not changed.	Des copies numérotées sont écrites ; les fichiers originaux ne sont pas modifiés.
+	Choose a folder for the numbered copies	Choisissez un dossier pour les copies numérotées
+	Nothing was numbered: {reason}	Rien n'a été numéroté : {reason}
+	the copy {name} would replace an original	la copie {name} remplacerait un original
+	two copies would be named {name}	deux copies s'appelleraient {name}
+	the numbers run out at {name}	les numéros s'arrêtent à {name}
+	couldn't number {name}: {e}	impossible de numéroter {name} : {e}
+	the files come to more than {n} MB at {name}	les fichiers dépassent {n} Mo à {name}
+	couldn't read {name}: {e}	impossible de lire {name} : {e}
+	couldn't open {name}: {e}	impossible d'ouvrir {name} : {e}
+	Split by	Diviser par
+	At most (MB)	Au plus (Mo)
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Original : {n} pages. Remplacement : pages {a} à {b} sur {m}.
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	une couleur n'a pas pu être calculée, donc une partie de la page est peinte dans une couleur de repli
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	la table de couleurs d'une image est mal formée, donc elle peut être mal dessinée ou ne pas l'être du tout
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	une police Type 3 n'a pas de largeurs, donc ses glyphes sont espacés par leurs procédures
+	part of the content isn't drawn	une partie du contenu n'est pas dessinée
+	Page {page}: {what}.	Page {page} : {what}.
+	Snapshot area	Zone d'instantané
+	Select one field to copy it into a grid	Sélectionnez un champ pour le copier dans une grille
+	Only text fields and check boxes with one export value can be copied into a grid	Seuls les champs de texte et les cases à cocher à une seule valeur d'exportation peuvent être copiés dans une grille
+	Copy into Grid…	Copier dans la grille…
+	Page content	Contenu de la page
+	Smaller Thumbnails	Vignettes plus petites
+	Larger Thumbnails	Vignettes plus grandes
+	Page length	Longueur de la page
+	Real distance	Distance réelle
+	Saved measurements: {n}	Mesures enregistrées : {n}
+	Page {page}: {reason}	Page {page} : {reason}
+	Unsupported measurements: {n}	Mesures non prises en charge : {n}
+	Page {page}: {reading} {label}	Page {page} : {reading} {label}
+	Downloaded measurements.	Mesures téléchargées.
+	Added text frame	Cadre de texte ajouté
+	Text box actions	Actions de la zone de texte
+	Calculation order links	Liens de l'ordre de calcul
+	Selected link	Lien sélectionné
+	Link Type	Type de lien
+	Highlight Style	Style de surbrillance
+	Line Thickness	Épaisseur de ligne
+	Line Style	Style de ligne
+	Action	Action
+	Selected object	Objet sélectionné
+	Selected objects	Objets sélectionnés
+	Camera image	Image de la caméra
+	Copy into Grid	Copier dans la grille
+	The field table could not be added.	Le tableau des champs n'a pas pu être ajouté.
+	Saved signatures	Signatures enregistrées
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	Ce document comporte plus de {n} balises, le maximum que lit PdfCraft. Les balises suivantes ne sont pas listées.
+	Tag properties	Propriétés de la balise
+	Marked content	Contenu marqué
+	My stamps	Mes tampons
+	Custom stamps	Tampons personnalisés
+	Custom stamp	Tampon personnalisé
+	PDF/A and PDF/UA	PDF/A et PDF/UA
+	Its {standard} identification was written back on its own.	Son identification {standard} a été réécrite automatiquement.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Son identification {standard} n'a pas pu être conservée, donc le fichier n'indique plus qu'il est conforme à {standard}.
+	The document's XMP metadata held the redacted text and was removed.	Les métadonnées XMP du document contenaient le texte caviardé et ont été supprimées.
+	Redacted area	Zone caviardée
+	Overlay text source	Source du texte de superposition
+	Custom text	Texte personnalisé
+	Code set	Jeu de codes
+	Search for	Rechercher
+	Pictures	Images
+	Picture	Image
+	100% (opaque)	100 % (opaque)
+	The photo could not be read.	La photo n'a pas pu être lue.
+	Choose a photo	Choisir une photo
+	Signature photo	Photo de signature
+	Digital IDs	Identifiants numériques
+	Signature preview	Aperçu de la signature
+	ID number (NIF)	Numéro d'identification (NIF)
+	Add a timestamp from a server	Ajouter un horodatage depuis un serveur
+	Only a fingerprint of the document is sent to the server, never the document.	Seule une empreinte du document est envoyée au serveur, jamais le document.
+	Certificate chain	Chaîne de certificats
+	Certificate details	Détails du certificat
+	This field is read-only, so it can't be signed.	Ce champ est en lecture seule, donc il ne peut pas être signé.
+	Special:	Spécial :
+	Validation	Validation
+	Calculation	Calcul
+	Operation:	Opération :
+	Limit characters:	Limiter les caractères :
+	Comb characters:	Caractères en peigne :
+	Comment under the pointer	Commentaire sous le pointeur
+	Mark the selected text instead	Marquer plutôt le texte sélectionné
+	Select the text it should mark first	Sélectionnez d'abord le texte à marquer
