@@ -149,7 +149,6 @@
 	Remove “{name}”	Šalinti „{name}“
 	Slur	Legato lygė
 	Remove slur	Šalinti lygę
-	the meter of a measure with notes cannot be changed	takto su natomis metro pakeisti negalima
 	there is no note to slur to	nėra natos, iki kurios vesti lygę
 	Dynamic pp	Dinamika pp
 	Dynamic p	Dinamika p
@@ -215,3 +214,83 @@
 	what was copied has another time signature	nukopijuoto turinio kitas metras
 	Part	Partija
 	All parts	Visos partijos
+	First ending	Pirmoji volta
+	Second ending	Antroji volta
+	Rehearsal mark	Repeticijos žymė
+	A letter or a number. Enter: done, Esc: cancel	Raidė arba skaičius. Enter: atlikta, Esc: atšaukti
+	Breath mark	Kvėpavimo ženklas
+	Trill	Trelė
+	Up bow	Stryku aukštyn
+	Down bow	Stryku žemyn
+	Save a part as PDF…	Įrašyti partiją kaip PDF…
+	Save a part as PDF	Įrašyti partiją kaip PDF
+	Restore unsaved work?	Atkurti neįrašytą darbą?
+	The program closed before this score was saved.	Programa užsidarė, kol ši partitūra dar nebuvo įrašyta.
+	Delete the copy	Ištrinti kopiją
+	Ask later	Klausti vėliau
+	Recent files	Naujausi failai
+	New line	Nauja eilutė
+	New page	Naujas puslapis
+	Start a new line here	Čia pradėti naują eilutę
+	Start a new page here	Čia pradėti naują puslapį
+	Double bar	Dvigubas brūkšnys
+	Double bar line	Dvigubas takto brūkšnys
+	Coda	Koda
+	Page setup…	Puslapio sąranka…
+	Page setup	Puslapio sąranka
+	As in the file	Kaip faile
+	A4 landscape	A4 gulsčias
+	Letter landscape	Letter gulsčias
+	Staff height, mm	Penklinės aukštis, mm
+	Quintuplet	Kvintolė
+	Sextuplet	Sekstolė
+	Grace note	Foršlagas
+	Second voice	Antras balsas
+	Concert pitch	Tikrasis skambėjimas
+	Concert pitch: as the instruments sound	Tikrasis skambėjimas: kaip skamba instrumentai
+	Concert pitch is for looking: switch it off to edit	Tikrasis skambėjimas tik peržiūrai: norėdami redaguoti išjunkite
+	No instrument of this score transposes	Nė vienas šios partitūros instrumentas netransponuojantis
+	a repeat already ends this measure	šį taktą jau užbaigia repriza
+	8va line	8va linija
+	8vb line	8vb linija
+	Pedal line	Pedalo linija
+	a line already runs here	čia jau eina linija
+	a tuplet, repeat or double bar stands where the new bar lines would go	naujų takto brūkšnių vietoje yra triolė, repriza arba dvigubas brūkšnys
+	Save all parts as PDF…	Įrašyti visas partijas kaip PDF…
+	Check before printing…	Patikrinti prieš spausdinant…
+	Check before printing	Patikra prieš spausdinant
+	Nothing to correct was found	Nieko taisytino nerasta
+	Ranges of the instruments	Instrumentų diapazonai
+	Lowest	Žemiausia
+	Highest	Aukščiausia
+	Nobody plays: measure {measure}	Niekas negroja: taktas {measure}
+	{part}, measure {measure}: {note} is outside the range	{part}, taktas {measure}: {note} už diapazono ribų
+	{part}, measure {measure}: the notes do not fill the time signature	{part}, taktas {measure}: natos neužpildo metro
+	{part}, measure {measure}: a tie has no other end	{part}, taktas {measure}: lyga be kito galo
+	{part}, measure {measure}: a slur has no other end	{part}, taktas {measure}: frazavimo lyga be kito galo
+	{part}, measure {measure}: lettering overlaps	{part}, taktas {measure}: užrašai persidengia
+	Save as template…	Įrašyti kaip šabloną…
+	Save as template	Įrašyti kaip šabloną
+	Keeps the instruments, key, time signature and page, without the music.	Išsaugo instrumentus, tonaciją, metrą ir puslapį, be natų.
+	Template	Šablonas
+	Delete	Ištrinti
+	Rehearsal letters every 8 measures	Repeticijos raidės kas 8 taktus
+	Rehearsal letters after double bars	Repeticijos raidės po dvigubų brūkšnių
+	Letters every 8 measures	Raidės kas 8 taktus
+	Letters after double bars	Raidės po dvigubų brūkšnių
+	The score is too short for that.	Partitūra tam per trumpa.
+	The score has no double bar lines.	Partitūroje nėra dvigubų brūkšnių.
+	Select the passage first.	Pirmiausia pažymėkite atkarpą.
+	Combine instruments into chords	Sujungti instrumentus į akordus
+	Combine instruments into chords…	Sujungti instrumentus į akordus…
+	Combine into chords…	Sujungti į akordus…
+	Spread chords over instruments	Paskirstyti akordus instrumentams
+	Spread chords over instruments…	Paskirstyti akordus instrumentams…
+	Spread chords…	Paskirstyti akordus…
+	The chords are written for {name}.	Akordai užrašomi instrumentui: {name}.
+	The chords are read from {name}, the top note first.	Akordai skaitomi iš partijos {name}, pirmiausia viršutinė nata.
+	Measures {measures}	Taktai {measures}
+	What these instruments have there is replaced.	Tai, ką šie instrumentai ten turi, bus pakeista.
+	choose instruments with one staff each	pasirinkite instrumentus su viena penkline
+	measure {measure} has a second voice or staff: the parts cannot be rearranged there	takte {measure} yra antras balsas ar penklinė: ten partijų perskirstyti negalima
+	the parts have different rhythms in measure {measure}	partijų ritmas takte {measure} skiriasi

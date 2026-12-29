@@ -148,7 +148,6 @@
 	Remove “{name}”	Kendu «{name}»
 	Slur	Legatoa
 	Remove slur	Kendu legatoa
-	the meter of a measure with notes cannot be changed	notak dituen konpas baten konpas-adierazlea ezin da aldatu
 	there is no note to slur to	ez dago legatoa eramateko notarik
 	Dynamic pp	pp dinamika
 	Dynamic p	p dinamika
@@ -213,3 +212,84 @@
 	what was copied has another time signature	kopiatutakoak beste konpas-marka bat du
 	Part	Partea
 	All parts	Parte guztiak
+	First ending	Lehen amaiera
+	Second ending	Bigarren amaiera
+	Rehearsal mark	Entsegu-marka
+	A letter or a number. Enter: done, Esc: cancel	Letra bat edo zenbaki bat. Sartu: eginda, Esc: utzi
+	Breath mark	Arnasa-marka
+	Trill	Trinua
+	Up bow	Arkua gora
+	Down bow	Arkua behera
+	Save a part as PDF…	Gorde parte bat PDF gisa…
+	Save a part as PDF	Gorde parte bat PDF gisa
+	Restore unsaved work?	Gorde gabeko lana berreskuratu?
+	The program closed before this score was saved.	Programa partitura hau gorde aurretik itxi zen.
+	Restore	Berreskuratu
+	Delete the copy	Ezabatu kopia
+	Ask later	Galdetu geroago
+	Recent files	Azken fitxategiak
+	New line	Lerro berria
+	New page	Orrialde berria
+	Start a new line here	Hasi lerro berria hemen
+	Start a new page here	Hasi orrialde berria hemen
+	Double bar	Barra bikoitza
+	Double bar line	Konpas-barra bikoitza
+	Segno	Segnoa
+	Coda	Koda
+	Page setup…	Orriaren ezarpenak…
+	Page setup	Orriaren ezarpenak
+	As in the file	Fitxategian bezala
+	A4 landscape	A4 horizontala
+	Letter landscape	Letter horizontala
+	Staff height, mm	Pentagramaren altuera, mm
+	Quintuplet	Kintoa
+	Sextuplet	Seikoa
+	Grace note	Apaindura-nota
+	Second voice	Bigarren ahotsa
+	Concert pitch	Benetako soinua
+	Concert pitch: as the instruments sound	Benetako soinua: tresnek jotzen duten bezala
+	Concert pitch is for looking: switch it off to edit	Benetako soinua ikusteko soilik da: desaktibatu editatzeko
+	No instrument of this score transposes	Partitura honetako tresna batek ere ez du transposatzen
+	a repeat already ends this measure	errepikapen batek ixten du konpas hau dagoeneko
+	8va line	8va marra
+	8vb line	8vb marra
+	Pedal line	Pedal marra
+	a line already runs here	hemen lerro bat dago dagoeneko
+	a tuplet, repeat or double bar stands where the new bar lines would go	barra berriak joango liratekeen lekuan multzo irregularra, errepikapena edo barra bikoitza dago
+	Save all parts as PDF…	Gorde parte guztiak PDF gisa…
+	Check before printing…	Egiaztatu inprimatu aurretik…
+	Check before printing	Inprimatu aurreko egiaztapena
+	Nothing to correct was found	Ez da zuzentzekorik aurkitu
+	Ranges of the instruments	Instrumentuen tesiturak
+	Lowest	Baxuena
+	Highest	Altuena
+	Nobody plays: measure {measure}	Inork ez du jotzen: {measure}. konpasa
+	{part}, measure {measure}: {note} is outside the range	{part}, {measure}. konpasa: {note} tesituratik kanpo dago
+	{part}, measure {measure}: the notes do not fill the time signature	{part}, {measure}. konpasa: figurek ez dute konpasa betetzen
+	{part}, measure {measure}: a tie has no other end	{part}, {measure}. konpasa: lotura-ligadura bat beste muturrik gabe
+	{part}, measure {measure}: a slur has no other end	{part}, {measure}. konpasa: adierazpen-ligadura bat beste muturrik gabe
+	{part}, measure {measure}: lettering overlaps	{part}, {measure}. konpasa: testuak gainjarrita daude
+	Save as template…	Gorde txantiloi gisa…
+	Save as template	Gorde txantiloi gisa
+	Keeps the instruments, key, time signature and page, without the music.	Instrumentuak, tonalitatea, konpasa eta orria gordetzen ditu, musikarik gabe.
+	Template	Txantiloia
+	Rehearsal letters every 8 measures	Entsegu-letrak 8 konpasero
+	Rehearsal letters after double bars	Entsegu-letrak barra bikoitzen ondoren
+	Letters every 8 measures	Letrak 8 konpasero
+	Letters after double bars	Letrak barra bikoitzen ondoren
+	The score is too short for that.	Partitura laburregia da horretarako.
+	The score has no double bar lines.	Partiturak ez du barra bikoitzik.
+	Select the passage first.	Lehenengo hautatu pasartea.
+	Combine instruments into chords	Konbinatu instrumentuak akordeetan
+	Combine instruments into chords…	Konbinatu instrumentuak akordeetan…
+	Combine into chords…	Konbinatu akordeetan…
+	Spread chords over instruments	Banatu akordeak instrumentuetan
+	Spread chords over instruments…	Banatu akordeak instrumentuetan…
+	Spread chords…	Banatu akordeak…
+	The chords are written for {name}.	Akordeak {name} instrumenturako idazten dira.
+	The chords are read from {name}, the top note first.	Akordeak {name} partetik irakurtzen dira, goiko nota lehenik.
+	Measures {measures}	{measures} konpasak
+	What these instruments have there is replaced.	Instrumentu hauek hor dutena ordeztu egiten da.
+	choose instruments with one staff each	aukeratu pentagrama bakarreko instrumentuak
+	measure {measure} has a second voice or staff: the parts cannot be rearranged there	{measure}. konpasak bigarren ahotsa edo pentagrama du: han ezin dira parteak berrantolatu
+	the parts have different rhythms in measure {measure}	parteek erritmo desberdina dute {measure}. konpasean

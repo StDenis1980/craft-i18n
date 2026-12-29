@@ -605,3 +605,8 @@ Rows for articulations, hairpins, repeats, copying measures, words and tempo, cl
 composer, and transposing, in the fifteen `tintapartitura.tsv` catalogs: AI-translated with Claude Code from
 the English source; not yet reviewed by a native speaker.
 
+
+## Tinta Partitura: second batch of features (2026-12-29)
+
+New rows in every `tintapartitura.tsv` for the features of StDenis1980/tintapartitura that follow craft-libs#38:
+AI-translated with Claude Code from the plain English. Not reviewed by a native speaker.

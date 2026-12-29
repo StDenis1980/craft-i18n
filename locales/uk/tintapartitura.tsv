@@ -150,7 +150,6 @@
 	Remove “{name}”	Вилучити «{name}»
 	Slur	Легато
 	Remove slur	Прибрати легато
-	the meter of a measure with notes cannot be changed	розмір такту з нотами змінити не можна
 	there is no note to slur to	немає ноти, до якої провести легато
 	Dynamic pp	Динаміка pp
 	Dynamic p	Динаміка p
@@ -215,3 +214,85 @@
 	what was copied has another time signature	у скопійованому інший розмір
 	Part	Партія
 	All parts	Усі партії
+	First ending	Перша вольта
+	Second ending	Друга вольта
+	Rehearsal mark	Літера репетиції
+	A letter or a number. Enter: done, Esc: cancel	Літера або число. Enter: готово, Esc: скасувати
+	Breath mark	Знак дихання
+	Trill	Трель
+	Up bow	Смичок угору
+	Down bow	Смичок униз
+	Save a part as PDF…	Зберегти партію в PDF…
+	Save a part as PDF	Зберегти партію в PDF
+	Restore unsaved work?	Відновити незбережену роботу?
+	The program closed before this score was saved.	Програма закрилася раніше, ніж партитуру було збережено.
+	Delete the copy	Видалити копію
+	Ask later	Запитати пізніше
+	Recent files	Останні файли
+	New line	Новий рядок
+	New page	Нова сторінка
+	Start a new line here	Почати тут новий рядок
+	Start a new page here	Почати тут нову сторінку
+	Double bar	Подвійна риска
+	Double bar line	Подвійна тактова риска
+	Segno	Сеньйо
+	Coda	Кода
+	Page setup…	Параметри сторінки…
+	Page setup	Параметри сторінки
+	As in the file	Як у файлі
+	A4 landscape	A4 альбомна
+	Letter landscape	Letter альбомна
+	Staff height, mm	Висота нотоносця, мм
+	Quintuplet	Квінтоль
+	Sextuplet	Секстоль
+	Grace note	Форшлаг
+	Second voice	Другий голос
+	Concert pitch	Реальне звучання
+	Concert pitch: as the instruments sound	Реальне звучання: як звучать інструменти
+	Concert pitch is for looking: switch it off to edit	Реальне звучання лише для перегляду: вимкніть, щоб редагувати
+	No instrument of this score transposes	У цій партитурі немає транспонуючих інструментів
+	a repeat already ends this measure	цей такт уже закінчується репризою
+	8va line	Лінія 8va
+	8vb line	Лінія 8vb
+	Pedal line	Лінія педалі
+	a line already runs here	тут уже проходить лінія
+	a tuplet, repeat or double bar stands where the new bar lines would go	там, де мали б стати нові тактові риски, є тріоль, реприза або подвійна риска
+	Save all parts as PDF…	Зберегти всі партії у PDF…
+	Check before printing…	Перевірити перед друком…
+	Check before printing	Перевірка перед друком
+	Nothing to correct was found	Нічого виправляти не знайдено
+	Ranges of the instruments	Діапазони інструментів
+	Lowest	Найнижча
+	Highest	Найвища
+	Nobody plays: measure {measure}	Ніхто не грає: такт {measure}
+	{part}, measure {measure}: {note} is outside the range	{part}, такт {measure}: {note} поза діапазоном
+	{part}, measure {measure}: the notes do not fill the time signature	{part}, такт {measure}: тривалості не відповідають розміру
+	{part}, measure {measure}: a tie has no other end	{part}, такт {measure}: ліга тривалості без другого кінця
+	{part}, measure {measure}: a slur has no other end	{part}, такт {measure}: фразувальна ліга без другого кінця
+	{part}, measure {measure}: lettering overlaps	{part}, такт {measure}: написи налазять один на одного
+	Save as template…	Зберегти як шаблон…
+	Save as template	Зберегти як шаблон
+	Keeps the instruments, key, time signature and page, without the music.	Зберігає інструменти, тональність, розмір і сторінку, без нот.
+	Template	Шаблон
+	Name	Назва
+	None	Без шаблону
+	Rehearsal letters every 8 measures	Літери репетиції кожні 8 тактів
+	Rehearsal letters after double bars	Літери репетиції після подвійних рисок
+	Letters every 8 measures	Літери кожні 8 тактів
+	Letters after double bars	Літери після подвійних рисок
+	The score is too short for that.	Партитура для цього закоротка.
+	The score has no double bar lines.	У партитурі немає подвійних рисок.
+	Select the passage first.	Спочатку виділіть уривок.
+	Combine instruments into chords	Звести інструменти в акорди
+	Combine instruments into chords…	Звести інструменти в акорди…
+	Combine into chords…	Звести в акорди…
+	Spread chords over instruments	Розкласти акорди по інструментах
+	Spread chords over instruments…	Розкласти акорди по інструментах…
+	Spread chords…	Розкласти акорди…
+	The chords are written for {name}.	Акорди буде записано для: {name}.
+	The chords are read from {name}, the top note first.	Акорди беруться з партії {name}, спершу верхня нота.
+	Measures {measures}	Такти {measures}
+	What these instruments have there is replaced.	Те, що ці інструменти мають у цих тактах, буде замінено.
+	choose instruments with one staff each	виберіть інструменти з одним нотним станом
+	measure {measure} has a second voice or staff: the parts cannot be rearranged there	у такті {measure} є другий голос або стан: там партії не можна перерозподілити
+	the parts have different rhythms in measure {measure}	у такті {measure} партії мають різний ритм
