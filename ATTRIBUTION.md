@@ -610,3 +610,7 @@ the English source; not yet reviewed by a native speaker.
 
 New rows in every `tintapartitura.tsv` for the features of StDenis1980/tintapartitura that follow craft-libs#38:
 AI-translated with Claude Code from the plain English. Not reviewed by a native speaker.
+
+## Tinta Partitura: note selection, ornaments and What's new (2026-12-29)
+
+New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assistance (Claude); no native speaker has reviewed them.
