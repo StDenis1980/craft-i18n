@@ -1334,3 +1334,102 @@ unit	{n} TiB	{n} Tio
 	The settings could not be saved: {error}	Impossible d'enregistrer les paramètres : {error}
 	Use it here	L'utiliser ici
 	{key} already belongs to {action}.	{key} est déjà attribué à {action}.
+	A key is saved for this connection.	Une clé est enregistrée pour cette connexion.
+	API key	Clé d’API
+	Accept all	Tout accepter
+	Add a connection:	Ajouter une connexion :
+	Address	Adresse
+	Allow	Autoriser
+	Allow this step?	Autoriser cette étape ?
+	Apply small edits (spelling, formatting) without asking; Undo still reverts them	Appliquer les petites modifications (orthographe, mise en forme) sans demander ; Annuler peut toujours les défaire
+	Ask	Demander
+	Ask for changes to the open document from inside the program. Off until you turn it on.	Demandez des modifications au document ouvert depuis l’application. Désactivé tant que vous ne l’activez pas.
+	Ask the assistant	Demander à l’assistant
+	Assistant	Assistant
+	Built-in assistant	Assistant intégré
+	Changes the copy of the document	Modifie la copie du document
+	Check connection	Vérifier la connexion
+	Checking…	Vérification…
+	Cloud: {}	Cloud : {}
+	Connection: {}	Connexion : {}
+	Connections	Connexions
+	Ctrl+Enter. One undo step.	Ctrl+Entrée. Une seule étape d’annulation.
+	Delete key	Supprimer la clé
+	Failed: {}	Échec : {}
+	Get the program	Obtenir l’application
+	Key deleted.	Clé supprimée.
+	Key saved in the system keychain.	Clé enregistrée dans le trousseau du système.
+	Lists the models and sends one short test message. No document text is sent.	Liste les modèles et envoie un court message de test. Aucun texte du document n’est envoyé.
+	Local: the text stays on this computer.	Local : le texte reste sur cet ordinateur.
+	Local: {}	Local : {}
+	Monthly limit, in tokens (empty: no limit)	Limite mensuelle, en jetons (vide : sans limite)
+	Next change	Modification suivante
+	No connection yet. Add one below: a local model keeps everything on this computer.	Aucune connexion pour l’instant. Ajoutez-en une ci-dessous : un modèle local garde tout sur cet ordinateur.
+	No key saved.	Aucune clé enregistrée.
+	Not allowed in this program	Non autorisé dans cette application
+	Not checked yet whether this model can use the program's commands.	On ne sait pas encore si ce modèle peut utiliser les commandes de l’application.
+	Not now	Pas maintenant
+	Paste the key	Collez la clé
+	Permission withdrawn.	Autorisation retirée.
+	Proposed changes: {}	Modifications proposées : {}
+	Provider's data terms	Conditions du fournisseur sur les données
+	Reads or writes files on this computer	Lit ou écrit des fichiers sur cet ordinateur
+	Reads the document	Lit le document
+	Refine the proposal	Affiner la proposition
+	Refine…	Affiner…
+	Reject	Rejeter
+	Remove this connection	Supprimer cette connexion
+	Remove {}	Supprimer {}
+	Replaces the whole document copy	Remplace toute la copie du document
+	Save key	Enregistrer la clé
+	Saved. Type a new key to replace it.	Enregistrée. Saisissez une nouvelle clé pour la remplacer.
+	Send text to {}?	Envoyer le texte à {} ?
+	Sent with the request:	Envoyé avec la requête :
+	Skip	Passer
+	Skipped by you	Ignoré par vous
+	Stopped at the step limit; what was done so far is kept.	Arrêté à la limite d’étapes ; ce qui a été fait jusque-là est conservé.
+	Stopped.	Arrêté.
+	The assistant answered.	L’assistant a répondu.
+	The assistant asks to allow a step.	L’assistant demande l’autorisation d’une étape.
+	The assistant proposes changes.	L’assistant propose des modifications.
+	The connection works.	La connexion fonctionne.
+	The provider answered but lists no models. Type the model name.	Le fournisseur a répondu mais n’indique aucun modèle. Saisissez le nom du modèle.
+	The text is sent to this provider.	Le texte est envoyé à ce fournisseur.
+	The text stays on this computer.	Le texte reste sur cet ordinateur.
+	Thinking…	Réflexion…
+	This model can only answer in text; it cannot change the document.	Ce modèle ne peut répondre que par du texte ; il ne peut pas modifier le document.
+	This model can use the program's commands.	Ce modèle peut utiliser les commandes de l’application.
+	Turn on the built-in assistant	Activer l’assistant intégré
+	Use a local model instead	Utiliser plutôt un modèle local
+	Used this month: {} tokens	Utilisé ce mois-ci : {} jetons
+	Using: {}	Utilisation : {}
+	What should I do? Enter to ask, Esc to close	Que dois-je faire ? Entrée pour demander, Échap pour fermer
+	Where to get a key	Où obtenir une clé
+	Whole document	Document entier
+	Withdraw permission	Retirer l’autorisation
+	You	Vous
+	You allowed sending text to this provider.	Vous avez autorisé l’envoi de texte à ce fournisseur.
+	You will be asked before the first text is sent to this provider.	On vous demandera avant l’envoi du premier texte à ce fournisseur.
+	{} (in use)	{} (utilisé)
+	{} added.	{} ajouté.
+	{} removed.	{} supprimé.
+	Allow sending text to this provider first.	Autorisez d’abord l’envoi de texte à ce fournisseur.
+	Could not reach the provider.	Impossible de joindre le fournisseur.
+	Could not save the assistant settings.	Impossible d’enregistrer les réglages de l’assistant.
+	The answer was cut off.	La réponse a été coupée.
+	The assistant is not set up yet.	L’assistant n’est pas encore configuré.
+	The assistant reached its limit for this task.	L’assistant a atteint sa limite pour cette tâche.
+	The document could not be prepared or changed.	Le document n’a pas pu être préparé ou modifié.
+	The model declined this request.	Le modèle a refusé cette demande.
+	The provider asks to wait, or the account has no credit left.	Le fournisseur demande d’attendre, ou le compte n’a plus de crédit.
+	The provider did not accept the API key.	Le fournisseur n’a pas accepté la clé d’API.
+	The provider does not know this model or address.	Le fournisseur ne connaît pas ce modèle ou cette adresse.
+	The provider is unavailable right now.	Le fournisseur est indisponible pour le moment.
+	The provider rejected the request.	Le fournisseur a rejeté la requête.
+	The provider's answer could not be read.	La réponse du fournisseur n’a pas pu être lue.
+	This connection needs an API key.	Cette connexion nécessite une clé d’API.
+	This model cannot use the program's commands.	Ce modèle ne peut pas utiliser les commandes de l’application.
+	Built-in assistant (experimental)	Assistant intégré (expérimental)
+	The built-in assistant is not available in the web version.	L’assistant intégré n’est pas disponible dans la version web.
+	Changes applied as one undo step.	Modifications appliquées en une seule étape d’annulation.
+	Changes rejected.	Modifications rejetées.

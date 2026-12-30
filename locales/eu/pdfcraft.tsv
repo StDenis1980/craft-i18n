@@ -2183,11 +2183,9 @@ animation effects	Off	Desaktibatuta
 	Recognize Text…	Ezagutu testua…
 	Use system title bar	Erabili sistemaren titulu-barra
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Erakutsi titulu-barra oinarrizko bat leihoaren botoietarako fitxa-zerrendaren ordez. GNOMEk ez die aplikazioei titulu-barrarik marrazten, beraz honek ez du bere gaia jarraitzen.
-	Allow	Baimendu
 	Only allow this if you trust the source document.	Baimendu soilik jatorrizko dokumentuaz fidatzen bazara.
 	Open in Full Screen mode?	Pantaila osoko moduan ireki?
 	This document asks to open in Full Screen mode: the page fills the screen and nothing else shows. Press Esc at any time to leave it.	Dokumentu honek pantaila osoko moduan irekitzeko eskatzen du: orriak pantaila betetzen du eta ez da beste ezer erakusten. Sakatu Esc edozein unetan irteteko.
-	Not now	Orain ez
 	Open this local PDF?	PDF lokal hau ireki?
 	This document is trying to open a local file:	Dokumentu hau fitxategi lokal bat irekitzen saiatzen ari da:
 	Move tag earlier	Eraman etiketa aurrerago
@@ -2521,7 +2519,6 @@ certificate	SHA-256 digest	SHA-256 laburpena
 	Straighten skewed text lines	Zuzendu okertutako testu-lerroak
 	Remove scan speckle	Kendu eskaneatzearen orbanak
 	Black and white (binarize)	Zuri-beltza (binarizatu)
-	Skip	Saltatu
 	Skip pages that already have text	Saltatu dagoeneko testua duten orriak
 	Pages with renderable text are left alone and reported as skipped	Errenderizatu daitekeen testua duten orriak bere horretan uzten dira eta saltatu direla jakinarazten da
 	Skip files that already have text	Saltatu dagoeneko testua duten fitxategiak
@@ -2610,7 +2607,6 @@ certificate	SHA-256 digest	SHA-256 laburpena
 	Run OCR	Exekutatu OCR
 	Cancel re-read	Utzi berrirakurketa
 	Accept	Onartu
-	Reject	Baztertu
 	Page verified	Orria egiaztatuta
 	Mark this page as reviewed (Ctrl+T)	Markatu orri hau berrikusita gisa (Ktrl+T)
 	Next uncertain	Hurrengo zalantzazkoa
@@ -2958,3 +2954,6 @@ certificate	SHA-256 digest	SHA-256 laburpena
 	Move comments	Mugitu iruzkinak
 	Delete comments	Ezabatu iruzkinak
 	Same as text	Testuaren berdina
+	The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations.	Laguntzaile integratua desaktibatuta dago. Aktibatu eta aukeratu konexio bat eta eredu bat Hobespenak › AA integrazioak atalean.
+	Open a document first.	Ireki lehenik dokumentu bat.
+@plural	Selection: {n} character|Selection: {n} characters	Hautapena: karaktere {n}|Hautapena: {n} karaktere

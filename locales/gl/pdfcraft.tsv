@@ -2182,11 +2182,9 @@ animation effects	Off	Desactivados
 	Recognize Text…	Recoñecer texto…
 	Use system title bar	Usar a barra de título do sistema
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Mostrar unha barra de título básica para os botóns da xanela en vez da tira de lapelas. GNOME non debuxa barras de título para as aplicacións, así que esta non segue o seu tema.
-	Allow	Permitir
 	Only allow this if you trust the source document.	Permítao só se confía no documento de orixe.
 	Open in Full Screen mode?	Abrir en modo de pantalla completa?
 	This document asks to open in Full Screen mode: the page fills the screen and nothing else shows. Press Esc at any time to leave it.	Este documento pide abrirse en modo de pantalla completa: a páxina enche a pantalla e non se mostra nada máis. Prema Esc en calquera momento para saír.
-	Not now	Agora non
 	Open this local PDF?	Abrir este PDF local?
 	This document is trying to open a local file:	Este documento intenta abrir un ficheiro local:
 	Move tag earlier	Mover a etiqueta antes
@@ -2520,7 +2518,6 @@ certificate	SHA-256 digest	Resumo SHA-256
 	Straighten skewed text lines	Endereitar as liñas de texto torcidas
 	Remove scan speckle	Quitar as motas da dixitalización
 	Black and white (binarize)	Branco e negro (binarizar)
-	Skip	Omitir
 	Skip pages that already have text	Omitir as páxinas que xa teñen texto
 	Pages with renderable text are left alone and reported as skipped	As páxinas con texto renderizable déixanse tal cal e infórmase de que se omitiron
 	Skip files that already have text	Omitir os ficheiros que xa teñen texto
@@ -2609,7 +2606,6 @@ certificate	SHA-256 digest	Resumo SHA-256
 	Run OCR	Executar o OCR
 	Cancel re-read	Cancelar a relectura
 	Accept	Aceptar
-	Reject	Rexeitar
 	Page verified	Páxina verificada
 	Mark this page as reviewed (Ctrl+T)	Marcar esta páxina como revisada (Ctrl+T)
 	Next uncertain	Seguinte dubidosa
@@ -2957,3 +2953,6 @@ certificate	SHA-256 digest	Resumo SHA-256
 	Move comments	Mover os comentarios
 	Delete comments	Eliminar os comentarios
 	Same as text	Igual que o texto
+	The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations.	O asistente integrado está desactivado. Actívao e escolle unha conexión e un modelo en Preferencias › Integracións de IA.
+	Open a document first.	Abre primeiro un documento.
+@plural	Selection: {n} character|Selection: {n} characters	Selección: {n} carácter|Selección: {n} caracteres
