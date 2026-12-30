@@ -405,9 +405,6 @@ msgstr "Pievienotie fonti"
 msgid "Added {n} fonts"
 msgstr "Pievienoti {n} fonti"
 
-msgid "Address"
-msgstr "Adrese"
-
 msgid "Address Block"
 msgstr "Adreses bloks"
 
@@ -765,9 +762,6 @@ msgstr "Āzijas tipogrāfija"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Palīgs"
 
 msgid "Assistant Suggestions"
 msgstr "Palīga ieteikumi"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Nav saistīts: noklikšķiniet uz teksta lodziņa"
 
-msgid "Not now"
-msgstr "Ne tagad"
-
 msgid "Not saved"
 msgstr "Nav saglabāts"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Rindkopa uz augšu"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Reģistrētas preču zīmes simbols"
 msgid "Regular expressions"
 msgstr "Regulārās izteiksmes"
 
-msgid "Reject"
-msgstr "Noraidīt"
-
 msgid "Reject All Changes"
 msgstr "Noraidīt visas izmaiņas"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Aizstāt dokumenta tekstu"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Atlasītais teksts"
 
 msgid "Selection Pane"
 msgstr "Atlases rūts"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr ""
@@ -8540,6 +8537,9 @@ msgstr "Stilu rūts"
 msgid "Styles Pane Position"
 msgstr "Stilu rūts novietojums"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stili:"
 
@@ -8772,6 +8772,9 @@ msgstr "Tabulas stili"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11.00\" × 17.00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Tukšā vieta"
 msgid "Who the document properties name as author"
 msgstr "Kuru dokumenta rekvizīti norāda kā autoru"
 
-msgid "Whole document"
-msgstr "Viss dokuments"
-
 msgid "Whole page"
 msgstr "Visa lapa"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} netika atrasts."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

@@ -405,9 +405,6 @@ msgstr "גופנים שנוספו"
 msgid "Added {n} fonts"
 msgstr "נוספו גופנים: {n}"
 
-msgid "Address"
-msgstr "כתובת"
-
 msgid "Address Block"
 msgstr "גוש כתובת"
 
@@ -765,9 +762,6 @@ msgstr "טיפוגרפיה אסייתית"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "עוזר"
 
 msgid "Assistant Suggestions"
 msgstr "הצעות העוזר"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "לא מקושר: יש ללחוץ על תיבת טקסט"
 
-msgid "Not now"
-msgstr "לא עכשיו"
-
 msgid "Not saved"
 msgstr "לא נשמר"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "פסקה למעלה"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "סימן רשום"
 msgid "Regular expressions"
 msgstr "ביטויים רגולריים"
 
-msgid "Reject"
-msgstr "דחייה"
-
 msgid "Reject All Changes"
 msgstr "דחיית כל השינויים"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "החלפת טקסט המסמך"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "הטקסט שנבחר"
 
 msgid "Selection Pane"
 msgstr "חלונית הבחירה"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "שקוף למחצה"
@@ -8540,6 +8537,9 @@ msgstr "חלונית הסגנונות"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "סגנונות:"
 
@@ -8772,6 +8772,9 @@ msgstr "סגנונות טבלה"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11.00\" × 17.00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "רווח לבן"
 msgid "Who the document properties name as author"
 msgstr "מי שמאפייני המסמך מציינים כמחבר"
 
-msgid "Whole document"
-msgstr "המסמך כולו"
-
 msgid "Whole page"
 msgstr "עמוד שלם"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} לא נמצא."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

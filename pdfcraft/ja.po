@@ -1039,9 +1039,6 @@ msgstr "すべての権限"
 msgid "All tools"
 msgstr "すべてのツール"
 
-msgid "Allow"
-msgstr "許可"
-
 msgid "Allow Rich Text Formatting"
 msgstr "リッチテキスト書式を許可"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "PDF の宣言どおり"
 
-msgid "Ask"
-msgstr "質問"
-
 msgid "Ask about this document"
 msgstr "この文書について質問"
 
@@ -1327,9 +1321,6 @@ msgstr "{server} に問い合わせています…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "GitHub で最新リリースを確認します。自動でダウンロードやインストールは行いません。"
-
-msgid "Assistant"
-msgstr "アシスタント"
 
 msgid "Associated with content"
 msgstr "コンテンツとの関連付け"
@@ -7435,9 +7426,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "順序にない"
 
-msgid "Not now"
-msgstr "今はしない"
-
 msgid "Not present"
 msgstr "なし"
 
@@ -7672,6 +7660,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "先に文書を開いてください"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "ファイルなしで新しいメッセージを開いてください。PdfCraft が {name} をフォルダーに表示するので、ご自身で添付できます。"
@@ -9198,9 +9189,6 @@ msgstr "位置合わせの残差"
 msgid "Regularity"
 msgstr "規則性"
 
-msgid "Reject"
-msgstr "拒否"
-
 msgid "Reject entire page"
 msgstr "ページ全体を拒否"
 
@@ -10464,6 +10452,11 @@ msgstr "選択した単位"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "結果を選ぶと、移動先の文書の検索にこの検索語句が適用されます。"
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11039,9 +11032,6 @@ msgstr "単一ページ（連続）"
 
 msgid "Single word or phrase"
 msgstr "単語または語句"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "テキストがあるファイルをスキップ"
@@ -11753,6 +11743,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

@@ -1039,9 +1039,6 @@ msgstr "Minden engedély"
 msgid "All tools"
 msgstr "Minden eszköz"
 
-msgid "Allow"
-msgstr "Engedélyezés"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Formázott szöveg engedélyezése"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "A PDF-ben megadott módon"
 
-msgid "Ask"
-msgstr "Kérdezés"
-
 msgid "Ask about this document"
 msgstr "Kérdezz erről a dokumentumról"
 
@@ -1327,9 +1321,6 @@ msgstr "Lekérdezés: {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "A GitHubtól kéri le a legújabb kiadást. Semmi sem töltődik le vagy települ automatikusan."
-
-msgid "Assistant"
-msgstr "Asszisztens"
 
 msgid "Associated with content"
 msgstr "Tartalomhoz társítva"
@@ -7439,9 +7430,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "Nincs a sorrendben"
 
-msgid "Not now"
-msgstr "Most nem"
-
 msgid "Not present"
 msgstr "Nincs megadva"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Előbb nyiss meg egy dokumentumot"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Nyiss egy új üzenetet nélküle, és a PdfCraft megmutatja a(z) {name} fájlt a mappájában, hogy magad csatolhasd."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Szabályosság"
 
-msgid "Reject"
-msgstr "Elvetés"
-
 msgid "Reject entire page"
 msgstr "Teljes oldal elvetése"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Egy találat kiválasztása ezt a lekérdezést alkalmazza a céldokumentum keresésében."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "Egy oldal, folyamatos"
 
 msgid "Single word or phrase"
 msgstr "Egy szó vagy kifejezés"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "A már szöveget tartalmazó fájlok kihagyása"
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

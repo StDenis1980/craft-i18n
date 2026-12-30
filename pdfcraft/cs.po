@@ -1039,9 +1039,6 @@ msgstr "Všechna oprávnění"
 msgid "All tools"
 msgstr "Všechny nástroje"
 
-msgid "Allow"
-msgstr "Povolit"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Povolit formátovaný text"
 
@@ -1286,9 +1283,6 @@ msgstr "Grafika"
 msgid "As declared in the PDF"
 msgstr "Podle deklarace v PDF"
 
-msgid "Ask"
-msgstr "Zeptat se"
-
 msgid "Ask about this document"
 msgstr "Zeptat se na tento dokument"
 
@@ -1327,9 +1321,6 @@ msgstr "Dotaz na {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Zjistí na GitHubu nejnovější vydání. Nic se automaticky nestahuje ani neinstaluje."
-
-msgid "Assistant"
-msgstr "Asistent"
 
 msgid "Associated with content"
 msgstr "Spojen s obsahem"
@@ -7443,9 +7434,6 @@ msgstr "není v LI (položka seznamu)"
 msgid "Not in order"
 msgstr "Mimo pořadí"
 
-msgid "Not now"
-msgstr "Teď ne"
-
 msgid "Not present"
 msgstr "Není uvedeno"
 
@@ -7680,6 +7668,9 @@ msgstr "Otevírají se jen webové (http, https) a e-mailové adresy a PdfCraft 
 
 msgid "Open a document first"
 msgstr "Nejdřív otevřete dokument"
+
+msgid "Open a document first."
+msgstr "Nejprve otevřete dokument."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Otevřete novou zprávu bez něj a PdfCraft zobrazí {name} v jeho složce, abyste jej mohli přiložit sami."
@@ -9206,9 +9197,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Pravidelnost"
 
-msgid "Reject"
-msgstr "Zamítnout"
-
 msgid "Reject entire page"
 msgstr "Zamítnout celou stránku"
 
@@ -10472,6 +10460,13 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Výběr výsledku použije tento dotaz při hledání v cílovém dokumentu."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Výběr: {n} znak"
+msgstr[1] "Výběr: {n} znaky"
+msgstr[2] "Výběr: {n} znaků"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Vybere velikost papíru a orientaci z ovladače tiskárny. Pro zásobník papíru, kvalitu tisku nebo jiné výchozí hodnoty ovladače použijte Vlastnosti…"
 
@@ -11047,9 +11042,6 @@ msgstr "Jedna stránka souvisle"
 
 msgid "Single word or phrase"
 msgstr "Jedno slovo nebo fráze"
-
-msgid "Skip"
-msgstr "Přeskočit"
 
 msgid "Skip files that already have text"
 msgstr "Přeskočit soubory, které už mají text"
@@ -11762,6 +11754,9 @@ msgstr "Záložky nemají jazyk: dokument žádný nenastavuje (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "O kopiích, oboustranném tisku a barvě rozhoduje tiskový dialog prohlížeče."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "Vestavěný asistent je vypnutý. Zapněte ho a vyberte připojení a model v části Předvolby › Integrace AI."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Vestavěný engine (čisté Rust)"

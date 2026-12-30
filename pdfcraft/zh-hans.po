@@ -1039,9 +1039,6 @@ msgstr "所有权限"
 msgid "All tools"
 msgstr "所有工具"
 
-msgid "Allow"
-msgstr "允许"
-
 msgid "Allow Rich Text Formatting"
 msgstr "允许富文本格式"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "按 PDF 中的声明"
 
-msgid "Ask"
-msgstr "询问"
-
 msgid "Ask about this document"
 msgstr "询问本文档"
 
@@ -1327,9 +1321,6 @@ msgstr "正在询问 {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "向 GitHub 查询最新版本。不会自动下载或安装任何内容。"
-
-msgid "Assistant"
-msgstr "助手"
 
 msgid "Associated with content"
 msgstr "与内容关联"
@@ -7435,9 +7426,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "不在顺序中"
 
-msgid "Not now"
-msgstr "暂不"
-
 msgid "Not present"
 msgstr "不存在"
 
@@ -7672,6 +7660,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "请先打开文档"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "请打开一封不带附件的新邮件，PdfCraft 会在文件夹中显示 {name}，以便你自行附加。"
@@ -9198,9 +9189,6 @@ msgstr "配准残差"
 msgid "Regularity"
 msgstr "规则性"
 
-msgid "Reject"
-msgstr "放弃"
-
 msgid "Reject entire page"
 msgstr "放弃整页"
 
@@ -10464,6 +10452,11 @@ msgstr "所选单位"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "选择结果会将此查询应用于目标文档的查找。"
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11039,9 +11032,6 @@ msgstr "单页连续"
 
 msgid "Single word or phrase"
 msgstr "单个词或短语"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "跳过已包含文本的文件"
@@ -11753,6 +11743,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

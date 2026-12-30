@@ -1039,9 +1039,6 @@ msgstr "Tüm izinler"
 msgid "All tools"
 msgstr "Tüm araçlar"
 
-msgid "Allow"
-msgstr "İzin ver"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Zengin Metin Biçimlendirmesine İzin Ver"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "PDF'te belirtildiği gibi"
 
-msgid "Ask"
-msgstr "Sor"
-
 msgid "Ask about this document"
 msgstr "Bu belge hakkında soru sor"
 
@@ -1327,9 +1321,6 @@ msgstr "{server} sorgulanıyor…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "En son sürüm için GitHub'ı sorgular. Hiçbir şey otomatik olarak indirilmez veya kurulmaz."
-
-msgid "Assistant"
-msgstr "Yardımcı"
 
 msgid "Associated with content"
 msgstr "İçerikle ilişkili"
@@ -7439,9 +7430,6 @@ msgstr "bir LI (liste öğesi) içinde değil"
 msgid "Not in order"
 msgstr "Sırada değil"
 
-msgid "Not now"
-msgstr "Şimdi değil"
-
 msgid "Not present"
 msgstr "Mevcut değil"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Önce bir belge açın"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Dosya olmadan yeni bir ileti açın; PdfCraft, {name} dosyasını klasöründe gösterecek, böylece kendiniz ekleyebilirsiniz."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Düzenlilik"
 
-msgid "Reject"
-msgstr "Reddet"
-
 msgid "Reject entire page"
 msgstr "Tüm sayfayı reddet"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Bir sonuç seçmek bu sorguyu hedef belgenin Bul özelliğine uygular."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "Tek Sayfa Sürekli"
 
 msgid "Single word or phrase"
 msgstr "Tek sözcük veya kelime öbeği"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "Zaten metin içeren dosyaları atla"
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

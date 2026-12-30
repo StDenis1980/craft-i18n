@@ -1039,9 +1039,6 @@ msgstr "Semua izin"
 msgid "All tools"
 msgstr "Semua alat"
 
-msgid "Allow"
-msgstr "Izinkan"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Izinkan Pemformatan Teks Kaya"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "Tanyakan tentang dokumen ini"
 
@@ -1327,9 +1321,6 @@ msgstr "Menanyakan {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Meminta rilis terbaru dari GitHub. Tidak ada yang diunduh atau dipasang secara otomatis."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "terkait dengan konten"
@@ -7435,9 +7426,6 @@ msgstr "bukan di dalam LI (item daftar)"
 msgid "Not in order"
 msgstr "Belum masuk urutan"
 
-msgid "Not now"
-msgstr "Jangan sekarang"
-
 msgid "Not present"
 msgstr "Tidak ada"
 
@@ -7672,6 +7660,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Buka dokumen terlebih dahulu"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Buka pesan baru tanpanya, dan PdfCraft akan menampilkan {name} di foldernya agar Anda dapat melampirkannya sendiri."
@@ -9198,9 +9189,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Keteraturan"
 
-msgid "Reject"
-msgstr ""
-
 msgid "Reject entire page"
 msgstr ""
 
@@ -10464,6 +10452,11 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11039,9 +11032,6 @@ msgstr "Halaman Tunggal Berurutan"
 
 msgid "Single word or phrase"
 msgstr "Satu kata atau frasa"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr ""
@@ -11753,6 +11743,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

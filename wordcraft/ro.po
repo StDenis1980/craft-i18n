@@ -405,9 +405,6 @@ msgstr "Fonturi adăugate"
 msgid "Added {n} fonts"
 msgstr "S-au adăugat {n} fonturi"
 
-msgid "Address"
-msgstr "Adresă"
-
 msgid "Address Block"
 msgstr "Bloc de adresă"
 
@@ -765,9 +762,6 @@ msgstr "Tipografie asiatică"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Asistent"
 
 msgid "Assistant Suggestions"
 msgstr "Sugestii de la Asistent"
@@ -5797,9 +5791,6 @@ msgstr "Neinstalat — afișat ca"
 msgid "Not linked: click a text box"
 msgstr "Nelegat: fă clic pe o casetă de text"
 
-msgid "Not now"
-msgstr "Nu acum"
-
 msgid "Not saved"
 msgstr "Nesalvat"
 
@@ -6373,6 +6364,9 @@ msgstr "Instrumente pentru paragraf"
 
 msgid "Paragraph Up"
 msgstr "Paragraf în sus"
+
+msgid "Paragraph {n} changed"
+msgstr "Paragraful {n} modificat"
 
 msgid "Paragraph\nTools"
 msgstr "Instrumente\npentru paragraf"
@@ -6989,9 +6983,6 @@ msgstr "Semnul de marcă înregistrată"
 msgid "Regular expressions"
 msgstr "Expresii regulate"
 
-msgid "Reject"
-msgstr "Respingere"
-
 msgid "Reject All Changes"
 msgstr "Respingere toate modificările"
 
@@ -7153,6 +7144,9 @@ msgstr "Înlocuire text document"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Înlocuiește textul selectat"
 
 msgid "Replace text as you type"
 msgstr "Înlocuiți textul pe măsură ce scrieți"
@@ -7744,6 +7738,9 @@ msgstr "Text selectat"
 
 msgid "Selection Pane"
 msgstr "Panou de selecție"
+
+msgid "Selection: {n} words"
+msgstr "Selecție: {n} cuvinte"
 
 msgid "Semitransparent"
 msgstr "Semitransparent"
@@ -8540,6 +8537,9 @@ msgstr "Panou stiluri"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "S-au modificat stiluri, anteturi, subsoluri, comentarii sau setări ale documentului"
+
 msgid "Styles:"
 msgstr "Stiluri:"
 
@@ -8772,6 +8772,9 @@ msgstr "Stiluri de tabel"
 msgid "Table styles are edited from Table Design."
 msgstr "Stilurile de tabel se editează din Proiectare tabel."
 
+msgid "Table {n} changed"
+msgstr "Tabelul {n} modificat"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11,00\" × 17,00\""
 
@@ -8936,6 +8939,9 @@ msgstr "Acel loc nu mai există în document."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Asistentul integrat este dezactivat. Activează-l și alege o conexiune și un model în Fișier › Opțiuni › Agenți."
 
 msgid "The clipboard is empty."
 msgstr "Clipboardul este gol."
@@ -9840,9 +9846,6 @@ msgstr "Spațiu alb"
 msgid "Who the document properties name as author"
 msgstr "Cine este numit autor în proprietățile documentului"
 
-msgid "Whole document"
-msgstr "Tot documentul"
-
 msgid "Whole page"
 msgstr "Toată pagina"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} nu a fost găsit."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} blocuri de la blocul {p} înlocuite cu {m}"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "Încă {n} modificări în text"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} paragrafe sau tabele adăugate după blocul {p}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} paragrafe sau tabele eliminate de la blocul {p}"
 
 msgid "{n} pica"
 msgstr ""

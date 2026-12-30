@@ -405,9 +405,6 @@ msgstr "Tipus de lletra afegits"
 msgid "Added {n} fonts"
 msgstr "S'han afegit {n} tipus de lletra"
 
-msgid "Address"
-msgstr "Adreça"
-
 msgid "Address Block"
 msgstr "Bloc d'adreça"
 
@@ -765,9 +762,6 @@ msgstr "Tipografia asiàtica"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Suggeriments de l'Assistent"
@@ -5797,9 +5791,6 @@ msgstr "No instal·lat — es mostra com a"
 msgid "Not linked: click a text box"
 msgstr "Sense enllaç: feu clic a un quadre de text"
 
-msgid "Not now"
-msgstr "Ara no"
-
 msgid "Not saved"
 msgstr "No desat"
 
@@ -6373,6 +6364,9 @@ msgstr "Eines de paràgraf"
 
 msgid "Paragraph Up"
 msgstr "Paràgraf amunt"
+
+msgid "Paragraph {n} changed"
+msgstr "Paràgraf {n} canviat"
 
 msgid "Paragraph\nTools"
 msgstr "Eines de\nparàgraf"
@@ -6989,9 +6983,6 @@ msgstr "Signe de marca registrada"
 msgid "Regular expressions"
 msgstr "Expressions regulars"
 
-msgid "Reject"
-msgstr "Rebutja"
-
 msgid "Reject All Changes"
 msgstr "Rebutja tots els canvis"
 
@@ -7153,6 +7144,9 @@ msgstr "Substitueix el text del document"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Substitueix el text seleccionat"
 
 msgid "Replace text as you type"
 msgstr "Substitueix el text mentre escrius"
@@ -7744,6 +7738,9 @@ msgstr "Text seleccionat"
 
 msgid "Selection Pane"
 msgstr "Tauler de selecció"
+
+msgid "Selection: {n} words"
+msgstr "Selecció: {n} paraules"
 
 msgid "Semitransparent"
 msgstr ""
@@ -8540,6 +8537,9 @@ msgstr "Tauler d'estils"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "S'han canviat estils, capçaleres, peus de pàgina, comentaris o paràmetres del document"
+
 msgid "Styles:"
 msgstr "Estils:"
 
@@ -8772,6 +8772,9 @@ msgstr "Estils de taula"
 msgid "Table styles are edited from Table Design."
 msgstr "Els estils de taula s'editen des de Disseny de taula."
 
+msgid "Table {n} changed"
+msgstr "Taula {n} canviada"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloide   11,00\" × 17,00\""
 
@@ -8936,6 +8939,9 @@ msgstr "Aquest lloc ja no és al document."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "L'assistent integrat està desactivat. Activa'l i tria una connexió i un model a Fitxer › Opcions › Agents."
 
 msgid "The clipboard is empty."
 msgstr "El porta-retalls és buit."
@@ -9840,9 +9846,6 @@ msgstr "Espai en blanc"
 msgid "Who the document properties name as author"
 msgstr "Qui consta com a autor a les propietats del document"
 
-msgid "Whole document"
-msgstr "Tot el document"
-
 msgid "Whole page"
 msgstr "Pàgina sencera"
 
@@ -10188,6 +10191,9 @@ msgstr "No s'ha trobat {name}."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} blocs des del bloc {p} substituïts per {m}"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "{n} canvis més al text"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} paràgrafs o taules afegits després del bloc {p}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} paràgrafs o taules eliminats des del bloc {p}"
 
 msgid "{n} pica"
 msgstr ""

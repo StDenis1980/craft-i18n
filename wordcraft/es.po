@@ -405,9 +405,6 @@ msgstr "Fuentes agregadas"
 msgid "Added {n} fonts"
 msgstr "{n} fuentes añadidas"
 
-msgid "Address"
-msgstr "Dirección"
-
 msgid "Address Block"
 msgstr "Bloque de dirección"
 
@@ -765,9 +762,6 @@ msgstr "Tipografía asiática"
 
 msgid "Ask to open {app}"
 msgstr "Preguntar para abrir {app}"
-
-msgid "Assistant"
-msgstr "Asistente"
 
 msgid "Assistant Suggestions"
 msgstr "Sugerencias del asistente"
@@ -5797,9 +5791,6 @@ msgstr "No instalada — se muestra como"
 msgid "Not linked: click a text box"
 msgstr "Sin vincular: haga clic en un cuadro de texto"
 
-msgid "Not now"
-msgstr "Ahora no"
-
 msgid "Not saved"
 msgstr "Sin guardar"
 
@@ -6373,6 +6364,9 @@ msgstr "Herramientas de párrafo"
 
 msgid "Paragraph Up"
 msgstr "Párrafo arriba"
+
+msgid "Paragraph {n} changed"
+msgstr "Párrafo {n} modificado"
 
 msgid "Paragraph\nTools"
 msgstr "Herramientas\nde párrafo"
@@ -6989,9 +6983,6 @@ msgstr "Signo de marca registrada"
 msgid "Regular expressions"
 msgstr "Expresiones regulares"
 
-msgid "Reject"
-msgstr "Rechazar"
-
 msgid "Reject All Changes"
 msgstr "Rechazar todos los cambios"
 
@@ -7153,6 +7144,9 @@ msgstr "Reemplazar texto del documento"
 
 msgid "Replace Fonts"
 msgstr "Reemplazar fuentes"
+
+msgid "Replace selected text"
+msgstr "Reemplazar el texto seleccionado"
 
 msgid "Replace text as you type"
 msgstr "Reemplazar texto mientras escribe"
@@ -7744,6 +7738,9 @@ msgstr "Texto seleccionado"
 
 msgid "Selection Pane"
 msgstr "Panel de selección"
+
+msgid "Selection: {n} words"
+msgstr "Selección: {n} palabras"
 
 msgid "Semitransparent"
 msgstr "Semitransparente"
@@ -8540,6 +8537,9 @@ msgstr "Panel de estilos"
 msgid "Styles Pane Position"
 msgstr "Posición del panel de estilos"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Se cambiaron estilos, encabezados, pies de página, comentarios o ajustes del documento"
+
 msgid "Styles:"
 msgstr "Estilos:"
 
@@ -8772,6 +8772,9 @@ msgstr "Estilos de tabla"
 msgid "Table styles are edited from Table Design."
 msgstr "Los estilos de tabla se editan desde Diseño de tabla."
 
+msgid "Table {n} changed"
+msgstr "Tabla {n} modificada"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8936,6 +8939,9 @@ msgstr "Ese lugar ya no está en el documento."
 
 msgid "The app"
 msgstr "La aplicación"
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "El asistente integrado está desactivado. Actívalo y elige una conexión y un modelo en Archivo › Opciones › Agentes."
 
 msgid "The clipboard is empty."
 msgstr "El portapapeles está vacío."
@@ -9840,9 +9846,6 @@ msgstr "Espacios en blanco"
 msgid "Who the document properties name as author"
 msgstr "El autor del documento"
 
-msgid "Whole document"
-msgstr "Todo el documento"
-
 msgid "Whole page"
 msgstr "Página completa"
 
@@ -10188,6 +10191,9 @@ msgstr "No se encontró {name}."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} bloques desde el bloque {p} sustituidos por {m}"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr "{n} min"
 msgid "{n} mm"
 msgstr "{n} mm"
 
+msgid "{n} more changes in the text"
+msgstr "{n} cambios más en el texto"
+
 msgid "{n} ms"
 msgstr "{n} ms"
 
 msgid "{n} of {total}"
 msgstr "{n} de {total}"
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} párrafos o tablas añadidos después del bloque {p}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} párrafos o tablas eliminados desde el bloque {p}"
 
 msgid "{n} pica"
 msgstr "{n} picas"

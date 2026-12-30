@@ -1039,9 +1039,6 @@ msgstr "모든 권한"
 msgid "All tools"
 msgstr "모든 도구"
 
-msgid "Allow"
-msgstr "허용"
-
 msgid "Allow Rich Text Formatting"
 msgstr "리치 텍스트 서식 허용"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "이 문서에 대해 질문"
 
@@ -1327,9 +1321,6 @@ msgstr "{server}에 확인 중…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "GitHub에 최신 릴리스를 요청합니다. 어떤 것도 자동으로 다운로드하거나 설치하지 않습니다."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "콘텐츠와 연결됨"
@@ -7435,9 +7426,6 @@ msgstr "LI(목록 항목) 안에 없음"
 msgid "Not in order"
 msgstr "Not in order"
 
-msgid "Not now"
-msgstr "지금은 안 함"
-
 msgid "Not present"
 msgstr "없음"
 
@@ -7672,6 +7660,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "먼저 문서를 열어 주세요"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "첨부 없이 새 메시지를 열면 PdfCraft가 {name} 파일이 있는 폴더를 표시하므로 직접 첨부할 수 있습니다."
@@ -9198,9 +9189,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "규칙성"
 
-msgid "Reject"
-msgstr ""
-
 msgid "Reject entire page"
 msgstr ""
 
@@ -10464,6 +10452,11 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11039,9 +11032,6 @@ msgstr "단일 연속 페이지"
 
 msgid "Single word or phrase"
 msgstr "단어 또는 구문 하나"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr ""
@@ -11753,6 +11743,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

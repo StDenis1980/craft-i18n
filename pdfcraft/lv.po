@@ -1039,9 +1039,6 @@ msgstr "Visas atļaujas"
 msgid "All tools"
 msgstr "Visi rīki"
 
-msgid "Allow"
-msgstr "Atļaut"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Atļaut bagātinātā teksta formatējumu"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "Kā norādīts PDF failā"
 
-msgid "Ask"
-msgstr "Jautāt"
-
 msgid "Ask about this document"
 msgstr "Jautāt par šo dokumentu"
 
@@ -1327,9 +1321,6 @@ msgstr "Vaicā {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Vaicā GitHub par jaunāko laidienu. Nekas netiek automātiski lejupielādēts vai instalēts."
-
-msgid "Assistant"
-msgstr "Palīgs"
 
 msgid "Associated with content"
 msgstr "Saistīts ar saturu"
@@ -7443,9 +7434,6 @@ msgstr "nav LI elementā (saraksta vienumā)"
 msgid "Not in order"
 msgstr "Nav secībā"
 
-msgid "Not now"
-msgstr "Ne tagad"
-
 msgid "Not present"
 msgstr "Nav"
 
@@ -7680,6 +7668,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Vispirms atveriet dokumentu"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Atveriet jaunu ziņojumu bez tā, un PdfCraft parādīs {name} tā mapē, lai varētu to pievienot pats."
@@ -9206,9 +9197,6 @@ msgstr "Reģistrācijas atlikums"
 msgid "Regularity"
 msgstr "Regularitāte"
 
-msgid "Reject"
-msgstr "Noraidīt"
-
 msgid "Reject entire page"
 msgstr "Noraidīt visu lapu"
 
@@ -10472,6 +10460,13 @@ msgstr "Atlasītā vienība"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Atlasot rezultātu, šis vaicājums tiek lietots galamērķa meklēšanā."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11047,9 +11042,6 @@ msgstr "Viena lapa nepārtraukti"
 
 msgid "Single word or phrase"
 msgstr "Viens vārds vai frāze"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "Izlaist failus, kuros jau ir teksts"
@@ -11761,6 +11753,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Grāmatzīmēm nav valodas: dokuments to nenorāda (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

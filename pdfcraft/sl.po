@@ -1039,9 +1039,6 @@ msgstr "Vsa dovoljenja"
 msgid "All tools"
 msgstr "Vsa orodja"
 
-msgid "Allow"
-msgstr "Dovoli"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Dovoli oblikovano besedilo (Rich Text)"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "Kot je navedeno v PDF-ju"
 
-msgid "Ask"
-msgstr "Vprašaj"
-
 msgid "Ask about this document"
 msgstr "Vprašaj o tem dokumentu"
 
@@ -1327,9 +1321,6 @@ msgstr "Poizvedba pri {server} …"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Vpraša GitHub za najnovejšo izdajo. Ničesar se ne prenese ali namesti samodejno."
-
-msgid "Assistant"
-msgstr "Pomočnik"
 
 msgid "Associated with content"
 msgstr "Povezano z vsebino"
@@ -7447,9 +7438,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "Ni v vrstnem redu"
 
-msgid "Not now"
-msgstr "Ne zdaj"
-
 msgid "Not present"
 msgstr "Ni prisotno"
 
@@ -7684,6 +7672,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Najprej odprite dokument"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Odprite novo sporočilo brez nje in PdfCraft bo prikazal {name} v njeni mapi, da jo priložite sami."
@@ -9210,9 +9201,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Pravilnost"
 
-msgid "Reject"
-msgstr "Zavrni"
-
 msgid "Reject entire page"
 msgstr "Zavrni celo stran"
 
@@ -10476,6 +10464,14 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Izbira rezultata uporabi to poizvedbo pri iskanju v ciljnem dokumentu."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11051,9 +11047,6 @@ msgstr "Ena stran, neprekinjeno"
 
 msgid "Single word or phrase"
 msgstr "Ena beseda ali besedna zveza"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "Preskoči datoteke, ki že vsebujejo besedilo"
@@ -11765,6 +11758,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

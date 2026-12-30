@@ -405,9 +405,6 @@ msgstr "Toegevoegde lettertypen"
 msgid "Added {n} fonts"
 msgstr "{n} lettertypen toegevoegd"
 
-msgid "Address"
-msgstr "Adres"
-
 msgid "Address Block"
 msgstr "Adresblok"
 
@@ -765,9 +762,6 @@ msgstr "Aziatische typografie"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Suggesties van de Assistent"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Niet gekoppeld: klik op een tekstvak"
 
-msgid "Not now"
-msgstr "Niet nu"
-
 msgid "Not saved"
 msgstr "Niet opgeslagen"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Alinea omhoog"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Geregistreerd handelsmerksteken"
 msgid "Regular expressions"
 msgstr "Reguliere expressies"
 
-msgid "Reject"
-msgstr "Weigeren"
-
 msgid "Reject All Changes"
 msgstr "Alle wijzigingen weigeren"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Documenttekst vervangen"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Geselecteerde tekst"
 
 msgid "Selection Pane"
 msgstr "Selectievenster"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Halfdoorzichtig"
@@ -8540,6 +8537,9 @@ msgstr "Stijlenvenster"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stijlen:"
 
@@ -8772,6 +8772,9 @@ msgstr "Tabelstijlen"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Witruimte"
 msgid "Who the document properties name as author"
 msgstr "Auteur volgens documenteigenschappen"
 
-msgid "Whole document"
-msgstr "Hele document"
-
 msgid "Whole page"
 msgstr "Hele pagina"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} is niet gevonden."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

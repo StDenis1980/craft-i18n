@@ -405,9 +405,6 @@ msgstr "Pridėti šriftai"
 msgid "Added {n} fonts"
 msgstr "Pridėta šriftų: {n}"
 
-msgid "Address"
-msgstr "Adresas"
-
 msgid "Address Block"
 msgstr "Adreso blokas"
 
@@ -765,9 +762,6 @@ msgstr "Azijos tipografija"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Asistentas"
 
 msgid "Assistant Suggestions"
 msgstr "Asistento patarimai"
@@ -5797,9 +5791,6 @@ msgstr "Neįdiegta — rodoma kaip"
 msgid "Not linked: click a text box"
 msgstr "Nesusieta: spustelėkite teksto lauką"
 
-msgid "Not now"
-msgstr "Ne dabar"
-
 msgid "Not saved"
 msgstr "Neįrašyta"
 
@@ -6373,6 +6364,9 @@ msgstr "Pastraipos įrankiai"
 
 msgid "Paragraph Up"
 msgstr "Pastraipa aukštyn"
+
+msgid "Paragraph {n} changed"
+msgstr "Pakeista {n} pastraipa"
 
 msgid "Paragraph\nTools"
 msgstr "Pastraipos\nįrankiai"
@@ -6989,9 +6983,6 @@ msgstr "Registruoto prekių ženklo simbolis"
 msgid "Regular expressions"
 msgstr "Reguliarieji reiškiniai"
 
-msgid "Reject"
-msgstr "Atmesti"
-
 msgid "Reject All Changes"
 msgstr "Atmesti visus keitimus"
 
@@ -7153,6 +7144,9 @@ msgstr "Pakeisti dokumento tekstą"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Pakeisti pažymėtą tekstą"
 
 msgid "Replace text as you type"
 msgstr "Keisti tekstą rašant"
@@ -7744,6 +7738,9 @@ msgstr "Pažymėtas tekstas"
 
 msgid "Selection Pane"
 msgstr "Žymėjimo sritis"
+
+msgid "Selection: {n} words"
+msgstr "Pažymėta: {n} žodžių"
 
 msgid "Semitransparent"
 msgstr "Pusiau skaidrus"
@@ -8540,6 +8537,9 @@ msgstr "Stilių sritis"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Pakeisti stiliai, antraštės, poraštės, komentarai arba dokumento nustatymai"
+
 msgid "Styles:"
 msgstr "Stiliai:"
 
@@ -8772,6 +8772,9 @@ msgstr "Lentelių stiliai"
 msgid "Table styles are edited from Table Design."
 msgstr "Lentelių stiliai redaguojami skiltyje Lentelės dizainas."
 
+msgid "Table {n} changed"
+msgstr "Pakeista {n} lentelė"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8936,6 +8939,9 @@ msgstr "Tos vietos dokumente nebėra."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Integruotas padėjėjas išjungtas. Įjunkite jį ir pasirinkite ryšį bei modelį skiltyje Failas › Parinktys › Agentai."
 
 msgid "The clipboard is empty."
 msgstr "Iškarpinė tuščia."
@@ -9840,9 +9846,6 @@ msgstr "Tuščia vieta"
 msgid "Who the document properties name as author"
 msgstr "Kas dokumento ypatybėse nurodytas kaip autorius"
 
-msgid "Whole document"
-msgstr "Visas dokumentas"
-
 msgid "Whole page"
 msgstr "Visas puslapis"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} nerastas."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} blokų nuo bloko {p} pakeista į {m}"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "Dar {n} pakeitimų tekste"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} pastraipų ar lentelių pridėta po bloko {p}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} pastraipų ar lentelių pašalinta nuo bloko {p}"
 
 msgid "{n} pica"
 msgstr ""

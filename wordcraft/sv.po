@@ -405,9 +405,6 @@ msgstr "Tillagda typsnitt"
 msgid "Added {n} fonts"
 msgstr "Lade till {n} typsnitt"
 
-msgid "Address"
-msgstr "Adress"
-
 msgid "Address Block"
 msgstr "Adressblock"
 
@@ -765,9 +762,6 @@ msgstr "Asiatisk typografi"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Assistentens förslag"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Inte länkad: klicka på en textruta"
 
-msgid "Not now"
-msgstr "Inte nu"
-
 msgid "Not saved"
 msgstr "Inte sparat"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Stycke uppåt"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Tecken för registrerat varumärke"
 msgid "Regular expressions"
 msgstr "Reguljära uttryck"
 
-msgid "Reject"
-msgstr "Avvisa"
-
 msgid "Reject All Changes"
 msgstr "Avvisa alla ändringar"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Ersätt dokumenttext"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Markerad text"
 
 msgid "Selection Pane"
 msgstr "Markeringspanel"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Halvgenomskinlig"
@@ -8540,6 +8537,9 @@ msgstr "Stilpanel"
 msgid "Styles Pane Position"
 msgstr "Stilpanelens placering"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stilar:"
 
@@ -8772,6 +8772,9 @@ msgstr "Tabellstilar"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11,00\" × 17,00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Blanktecken"
 msgid "Who the document properties name as author"
 msgstr "Den som anges som författare i dokumentegenskaperna"
 
-msgid "Whole document"
-msgstr "Hela dokumentet"
-
 msgid "Whole page"
 msgstr "Hela sidan"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} hittades inte."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

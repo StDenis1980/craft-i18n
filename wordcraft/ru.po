@@ -405,9 +405,6 @@ msgstr "Добавленные шрифты"
 msgid "Added {n} fonts"
 msgstr "Добавлено шрифтов: {n}"
 
-msgid "Address"
-msgstr "Адрес"
-
 msgid "Address Block"
 msgstr "Блок адреса"
 
@@ -765,9 +762,6 @@ msgstr "Азиатская типографика"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Помощник"
 
 msgid "Assistant Suggestions"
 msgstr "Подсказки помощника"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Не связано: щёлкните надпись"
 
-msgid "Not now"
-msgstr "Не сейчас"
-
 msgid "Not saved"
 msgstr "Не сохранено"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "На абзац вверх"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Знак зарегистрированного товарного зн�
 msgid "Regular expressions"
 msgstr "Регулярные выражения"
 
-msgid "Reject"
-msgstr "Отклонить"
-
 msgid "Reject All Changes"
 msgstr "Отклонить все изменения"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Заменить текст документа"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "К выделенному тексту"
 
 msgid "Selection Pane"
 msgstr "Область выделения"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Полупрозрачный"
@@ -8540,6 +8537,9 @@ msgstr "Область стилей"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Стили:"
 
@@ -8772,6 +8772,9 @@ msgstr "Стили таблиц"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Пробелы"
 msgid "Who the document properties name as author"
 msgstr "Автор, указанный в свойствах документа"
 
-msgid "Whole document"
-msgstr "Ко всему документу"
-
 msgid "Whole page"
 msgstr "Страница целиком"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} не найден."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

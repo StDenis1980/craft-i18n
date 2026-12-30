@@ -405,9 +405,6 @@ msgstr "الخطوط المضافة"
 msgid "Added {n} fonts"
 msgstr "أُضيف {n} من الخطوط"
 
-msgid "Address"
-msgstr "العنوان"
-
 msgid "Address Block"
 msgstr "كتلة العنوان"
 
@@ -765,9 +762,6 @@ msgstr "الطباعة الآسيوية"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "المساعد"
 
 msgid "Assistant Suggestions"
 msgstr "اقتراحات المساعد"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "غير مرتبط: انقر مربع نص"
 
-msgid "Not now"
-msgstr "ليس الآن"
-
 msgid "Not saved"
 msgstr "غير محفوظ"
 
@@ -6373,6 +6364,9 @@ msgstr "أدوات الفقرة"
 
 msgid "Paragraph Up"
 msgstr "فقرة للأعلى"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "رمز العلامة المسجلة"
 msgid "Regular expressions"
 msgstr "التعبيرات النمطية"
 
-msgid "Reject"
-msgstr "رفض"
-
 msgid "Reject All Changes"
 msgstr "رفض كل التغييرات"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "استبدال نص المستند"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "النص المحدد"
 
 msgid "Selection Pane"
 msgstr "جزء التحديد"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "شبه شفاف"
@@ -8540,6 +8537,9 @@ msgstr "جزء الأنماط"
 msgid "Styles Pane Position"
 msgstr "موضع جزء الأنماط"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "الأنماط:"
 
@@ -8772,6 +8772,9 @@ msgstr "أنماط الجدول"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11.00\" × 17.00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "المسافة البيضاء"
 msgid "Who the document properties name as author"
 msgstr "المؤلف المذكور في خصائص المستند"
 
-msgid "Whole document"
-msgstr "المستند كله"
-
 msgid "Whole page"
 msgstr "الصفحة كاملة"
 
@@ -10188,6 +10191,9 @@ msgstr "لم يُعثر على {name}."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

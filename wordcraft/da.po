@@ -405,9 +405,6 @@ msgstr "Tilføjede skrifttyper"
 msgid "Added {n} fonts"
 msgstr ""
 
-msgid "Address"
-msgstr "Adresse"
-
 msgid "Address Block"
 msgstr "Adresseblok"
 
@@ -765,9 +762,6 @@ msgstr "Asiatisk typografi"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Forslag fra Assistenten"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Ikke forbundet: klik på en tekstboks"
 
-msgid "Not now"
-msgstr "Ikke nu"
-
 msgid "Not saved"
 msgstr "Ikke gemt"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Afsnit op"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Symbol for registreret varemærke"
 msgid "Regular expressions"
 msgstr "Regulære udtryk"
 
-msgid "Reject"
-msgstr "Afvis"
-
 msgid "Reject All Changes"
 msgstr "Afvis alle ændringer"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Erstat dokumenttekst"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr ""
 
 msgid "Selection Pane"
 msgstr "Markeringsrude"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Delvist gennemsigtig"
@@ -8540,6 +8537,9 @@ msgstr "Stilrude"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stile:"
 
@@ -8772,6 +8772,9 @@ msgstr "Tabelstile"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Mellemrum"
 msgid "Who the document properties name as author"
 msgstr "Hvem dokumentegenskaberne angiver som forfatter"
 
-msgid "Whole document"
-msgstr "Hele dokumentet"
-
 msgid "Whole page"
 msgstr "Hele siden"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} blev ikke fundet."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

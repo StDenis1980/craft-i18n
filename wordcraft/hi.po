@@ -405,9 +405,6 @@ msgstr "जोड़े गए फ़ॉन्ट"
 msgid "Added {n} fonts"
 msgstr "{n} फ़ॉन्ट जोड़े गए"
 
-msgid "Address"
-msgstr "पता"
-
 msgid "Address Block"
 msgstr "पता ब्लॉक"
 
@@ -765,9 +762,6 @@ msgstr "एशियाई टाइपोग्राफ़ी"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "असिस्टेंट"
 
 msgid "Assistant Suggestions"
 msgstr "असिस्टेंट के सुझाव"
@@ -5797,9 +5791,6 @@ msgstr "इंस्टॉल नहीं है — इस रूप में
 msgid "Not linked: click a text box"
 msgstr "लिंक नहीं: किसी टेक्स्ट बॉक्स पर क्लिक करें"
 
-msgid "Not now"
-msgstr "अभी नहीं"
-
 msgid "Not saved"
 msgstr "सहेजा नहीं गया"
 
@@ -6373,6 +6364,9 @@ msgstr "अनुच्छेद टूल"
 
 msgid "Paragraph Up"
 msgstr "अनुच्छेद ऊपर"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr "अनुच्छेद\nटूल"
@@ -6989,9 +6983,6 @@ msgstr "पंजीकृत चिह्न"
 msgid "Regular expressions"
 msgstr "रेगुलर एक्सप्रेशन"
 
-msgid "Reject"
-msgstr "अस्वीकार करें"
-
 msgid "Reject All Changes"
 msgstr "सभी परिवर्तन अस्वीकार करें"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "दस्तावेज़ का टेक्स्ट बदलें"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "चुना गया टेक्स्ट"
 
 msgid "Selection Pane"
 msgstr "चयन फलक"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "अर्ध-पारदर्शी"
@@ -8540,6 +8537,9 @@ msgstr "शैली फलक"
 msgid "Styles Pane Position"
 msgstr "शैली फलक की स्थिति"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "शैलियाँ:"
 
@@ -8772,6 +8772,9 @@ msgstr "तालिका शैलियाँ"
 msgid "Table styles are edited from Table Design."
 msgstr "तालिका शैलियाँ तालिका डिज़ाइन से एडिट होती हैं।"
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr "वह जगह अब दस्तावेज़ में नहीं है।"
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "खाली स्पेस"
 msgid "Who the document properties name as author"
 msgstr "दस्तावेज़ गुणों में लेखक के रूप में किसका नाम है"
 
-msgid "Whole document"
-msgstr "पूरा दस्तावेज़"
-
 msgid "Whole page"
 msgstr "पूरा पृष्ठ"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} नहीं मिला।"
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

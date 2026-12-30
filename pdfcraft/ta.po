@@ -1039,9 +1039,6 @@ msgstr ""
 msgid "All tools"
 msgstr "அனைத்துக் கருவிகள்"
 
-msgid "Allow"
-msgstr "அனுமதி"
-
 msgid "Allow Rich Text Formatting"
 msgstr "செறிவான உரை வடிவமைப்பை அனுமதி"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "இந்த ஆவணத்தைப் பற்றிக் கேள்"
 
@@ -1327,9 +1321,6 @@ msgstr ""
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "GitHub-இடம் சமீபத்திய வெளியீட்டைக் கேட்கிறது. எதுவும் தானாகப் பதிவிறக்கப்படாது, நிறுவப்படாது."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "உள்ளடக்கத்துடன் தொடர்புடையது"
@@ -7439,9 +7430,6 @@ msgstr "LI (பட்டியல் உருப்படி)-இல் இல�
 msgid "Not in order"
 msgstr "வரிசையில் இல்லை"
 
-msgid "Not now"
-msgstr "இப்போது வேண்டாம்"
-
 msgid "Not present"
 msgstr "இல்லை"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "முதலில் ஒரு ஆவணத்தைத் திறக்கவும்"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr ""
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "சீரான தன்மை"
 
-msgid "Reject"
-msgstr ""
-
 msgid "Reject entire page"
 msgstr ""
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "ஒற்றைப் பக்கம் தொடர்ச்சிய�
 
 msgid "Single word or phrase"
 msgstr "ஒற்றைச் சொல் அல்லது சொற்றொடர்"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr ""
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

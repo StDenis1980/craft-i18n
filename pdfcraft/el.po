@@ -1039,9 +1039,6 @@ msgstr "Όλα τα δικαιώματα"
 msgid "All tools"
 msgstr "Όλα τα εργαλεία"
 
-msgid "Allow"
-msgstr "Να επιτραπεί"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Να επιτρέπεται μορφοποίηση εμπλουτισμένου κειμένου"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "Όπως δηλώνεται στο PDF"
 
-msgid "Ask"
-msgstr "Ερώτηση"
-
 msgid "Ask about this document"
 msgstr "Ερώτηση σχετικά με αυτό το έγγραφο"
 
@@ -1327,9 +1321,6 @@ msgstr "Ερώτηση στο {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Αναζητά την τελευταία έκδοση στο GitHub. Δεν γίνεται αυτόματα λήψη ή εγκατάσταση."
-
-msgid "Assistant"
-msgstr "Βοηθός"
 
 msgid "Associated with content"
 msgstr "Συσχέτιση με περιεχόμενο"
@@ -7439,9 +7430,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "Εκτός σειράς"
 
-msgid "Not now"
-msgstr "Όχι τώρα"
-
 msgid "Not present"
 msgstr "Δεν υπάρχει"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Ανοίξτε πρώτα ένα έγγραφο"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Ανοίξτε ένα νέο μήνυμα χωρίς αυτό και το PdfCraft θα εμφανίσει το {name} στον φάκελό του, ώστε να το επισυνάψετε μόνοι σας."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Ομοιομορφία"
 
-msgid "Reject"
-msgstr "Απόρριψη"
-
 msgid "Reject entire page"
 msgstr "Απόρριψη ολόκληρης σελίδας"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Η επιλογή αποτελέσματος εφαρμόζει αυτό το ερώτημα στην εύρεση του εγγράφου προορισμού."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "Συνεχής προβολή μίας σελίδας"
 
 msgid "Single word or phrase"
 msgstr "Μία λέξη ή φράση"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "Παράλειψη αρχείων που έχουν ήδη κείμενο"
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

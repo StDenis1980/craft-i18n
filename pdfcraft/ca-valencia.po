@@ -1039,9 +1039,6 @@ msgstr "Tots els permisos"
 msgid "All tools"
 msgstr "Totes les eines"
 
-msgid "Allow"
-msgstr "Permet"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Permet el format de text enriquit"
 
@@ -1286,9 +1283,6 @@ msgstr "Il·lustració"
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "Pregunta sobre este document"
 
@@ -1327,9 +1321,6 @@ msgstr "S'està consultant {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Consulta a GitHub la darrera versió. No es baixa ni s'instal·la res automàticament."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "Associat amb contingut"
@@ -7439,9 +7430,6 @@ msgstr "no és dins d'un LI (element de llista)"
 msgid "Not in order"
 msgstr "Not in order"
 
-msgid "Not now"
-msgstr "Ara no"
-
 msgid "Not present"
 msgstr "No present"
 
@@ -7676,6 +7664,9 @@ msgstr "Només s'obrin adreces web (http, https) i de correu, i PdfCraft pregunt
 
 msgid "Open a document first"
 msgstr "Obri primer un document"
+
+msgid "Open a document first."
+msgstr "Obre primer un document."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Obri un missatge nou sense el fitxer, i PdfCraft et mostrarà {name} a la seua carpeta perquè l'adjuntis tu mateix."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Regularitat"
 
-msgid "Reject"
-msgstr "Rebutja"
-
 msgid "Reject entire page"
 msgstr "Rebutja tota la pàgina"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Selecció: {n} caràcter"
+msgstr[1] "Selecció: {n} caràcters"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Selecciona la mida i l'orientació del paper des del controlador de la impressora. Per a la safata de paper, la qualitat d'impressió o altres valors predeterminats del controlador, feu servir Propietats…"
 
@@ -11043,9 +11037,6 @@ msgstr "Pàgina única contínua"
 
 msgid "Single word or phrase"
 msgstr "Una sola paraula o frase"
-
-msgid "Skip"
-msgstr "Omet"
 
 msgid "Skip files that already have text"
 msgstr "Omet els fitxers que ja tenen text"
@@ -11758,6 +11749,9 @@ msgstr "Els marcadors no tenen idioma: el document no n'establix cap (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "El diàleg d'impressió del navegador decidix les còpies, la impressió a doble cara i el color."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "L'assistent integrat està desactivat. Activa'l i tria una connexió i un model a Preferències › Integracions d'IA."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "El motor integrat (Rust pur)"

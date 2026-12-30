@@ -405,9 +405,6 @@ msgstr "추가된 글꼴"
 msgid "Added {n} fonts"
 msgstr "글꼴 {n}개를 추가했습니다"
 
-msgid "Address"
-msgstr "주소"
-
 msgid "Address Block"
 msgstr "주소 블록"
 
@@ -765,9 +762,6 @@ msgstr "아시아 문자 조판"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "도우미"
 
 msgid "Assistant Suggestions"
 msgstr "도우미 제안"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "연결되지 않음: 텍스트 상자를 클릭하세요"
 
-msgid "Not now"
-msgstr "나중에"
-
 msgid "Not saved"
 msgstr "저장되지 않음"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "단락 위로"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "등록 기호"
 msgid "Regular expressions"
 msgstr "정규식"
 
-msgid "Reject"
-msgstr "거부"
-
 msgid "Reject All Changes"
 msgstr "모든 변경 내용 거부"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "문서 텍스트 바꾸기"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "선택한 텍스트"
 
 msgid "Selection Pane"
 msgstr "선택 창"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "반투명"
@@ -8540,6 +8537,9 @@ msgstr "스타일 창"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "스타일:"
 
@@ -8772,6 +8772,9 @@ msgstr "표 스타일"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "공백"
 msgid "Who the document properties name as author"
 msgstr "문서 속성에 작성자로 지정된 사람"
 
-msgid "Whole document"
-msgstr "문서 전체"
-
 msgid "Whole page"
 msgstr "전체 페이지"
 
@@ -10188,6 +10191,9 @@ msgstr "{name}을(를) 찾을 수 없습니다."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

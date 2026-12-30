@@ -405,9 +405,6 @@ msgstr "追加したフォント"
 msgid "Added {n} fonts"
 msgstr "フォントを {n} 件追加しました"
 
-msgid "Address"
-msgstr "住所"
-
 msgid "Address Block"
 msgstr "住所ブロック"
 
@@ -765,9 +762,6 @@ msgstr "アジア文字の組版"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "アシスタント"
 
 msgid "Assistant Suggestions"
 msgstr "アシスタントの提案"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "リンクされていません: テキスト ボックスをクリックしてください"
 
-msgid "Not now"
-msgstr "今はいい"
-
 msgid "Not saved"
 msgstr "未保存"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "前の段落へ"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "登録商標記号"
 msgid "Regular expressions"
 msgstr "正規表現"
 
-msgid "Reject"
-msgstr "元に戻す"
-
 msgid "Reject All Changes"
 msgstr "すべての変更を元に戻す"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "文書のテキストを置換"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "選択したテキスト"
 
 msgid "Selection Pane"
 msgstr "オブジェクトの選択と表示"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "半透明"
@@ -8540,6 +8537,9 @@ msgstr "スタイル ウィンドウ"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "スタイル:"
 
@@ -8772,6 +8772,9 @@ msgstr "表のスタイル"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "空白"
 msgid "Who the document properties name as author"
 msgstr "文書の作成者"
 
-msgid "Whole document"
-msgstr "文書全体"
-
 msgid "Whole page"
 msgstr "ページ全体"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} が見つかりません。"
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

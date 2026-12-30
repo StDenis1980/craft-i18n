@@ -405,9 +405,6 @@ msgstr "Phông chữ đã thêm"
 msgid "Added {n} fonts"
 msgstr "Đã thêm {n} phông chữ"
 
-msgid "Address"
-msgstr "Địa chỉ"
-
 msgid "Address Block"
 msgstr "Khối địa chỉ"
 
@@ -765,9 +762,6 @@ msgstr "Kiểu chữ châu Á"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Trợ lý"
 
 msgid "Assistant Suggestions"
 msgstr "Gợi ý của trợ lý"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Chưa liên kết: nhấp vào một hộp văn bản"
 
-msgid "Not now"
-msgstr "Để sau"
-
 msgid "Not saved"
 msgstr "Chưa lưu"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Đưa con trỏ lên một đoạn"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Ký hiệu đã đăng ký"
 msgid "Regular expressions"
 msgstr "Biểu thức chính quy"
 
-msgid "Reject"
-msgstr "Từ chối"
-
 msgid "Reject All Changes"
 msgstr "Từ chối mọi thay đổi"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Thay toàn bộ văn bản tài liệu"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Văn bản đã chọn"
 
 msgid "Selection Pane"
 msgstr "Khung chọn đối tượng"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Bán trong suốt"
@@ -8540,6 +8537,9 @@ msgstr "Khung kiểu"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Kiểu:"
 
@@ -8772,6 +8772,9 @@ msgstr "Các kiểu bảng"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Giấy Tabloid 11.00\" × 17.00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Khoảng trắng"
 msgid "Who the document properties name as author"
 msgstr "Tác giả trong thuộc tính tài liệu"
 
-msgid "Whole document"
-msgstr "Toàn bộ tài liệu"
-
 msgid "Whole page"
 msgstr "Cả trang"
 
@@ -10188,6 +10191,9 @@ msgstr "Không tìm thấy {name}."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

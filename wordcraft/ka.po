@@ -405,9 +405,6 @@ msgstr "დამატებული შრიფტები"
 msgid "Added {n} fonts"
 msgstr "დაემატა შრიფტი: {n}"
 
-msgid "Address"
-msgstr "მისამართი"
-
 msgid "Address Block"
 msgstr "მისამართის ბლოკი"
 
@@ -765,9 +762,6 @@ msgstr "აზიური ტიპოგრაფია"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "ასისტენტი"
 
 msgid "Assistant Suggestions"
 msgstr "ასისტენტის შეთავაზებები"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "არ არის დაკავშირებული: დაწკაპეთ ტექსტურ ბლოკზე"
 
-msgid "Not now"
-msgstr "ახლა არა"
-
 msgid "Not saved"
 msgstr "არ არის შენახული"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "აბზაცით ზემოთ"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "რეგისტრაციის ნიშანი"
 msgid "Regular expressions"
 msgstr "რეგულარული გამოსახულებები"
 
-msgid "Reject"
-msgstr "უარყოფა"
-
 msgid "Reject All Changes"
 msgstr "ყველა ცვლილების უარყოფა"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "დოკუმენტის ტექსტის ჩანაცვლება"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "მონიშნული ტექსტი"
 
 msgid "Selection Pane"
 msgstr "მონიშვნის პანელი"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "ნახევრად გამჭვირვალე"
@@ -8540,6 +8537,9 @@ msgstr "სტილების პანელი"
 msgid "Styles Pane Position"
 msgstr "სტილების პანელის პოზიცია"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "სტილები:"
 
@@ -8772,6 +8772,9 @@ msgstr "ცხრილის სტილები"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11,00\" × 17,00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "ცარიელი სივრცე"
 msgid "Who the document properties name as author"
 msgstr "დოკუმენტის თვისებებში მითითებული ავტორი"
 
-msgid "Whole document"
-msgstr "მთელი დოკუმენტი"
-
 msgid "Whole page"
 msgstr "მთელი გვერდი"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} ვერ მოიძებნა."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

@@ -405,9 +405,6 @@ msgstr "Προστιθέμενες γραμματοσειρές"
 msgid "Added {n} fonts"
 msgstr "Προστέθηκαν {n} γραμματοσειρές"
 
-msgid "Address"
-msgstr "Διεύθυνση"
-
 msgid "Address Block"
 msgstr "Μπλοκ διευθύνσεων"
 
@@ -765,9 +762,6 @@ msgstr "Ασιατική τυπογραφία"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Βοηθός"
 
 msgid "Assistant Suggestions"
 msgstr "Προτάσεις βοηθού"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Μη συνδεδεμένο: κάντε κλικ σε πλαίσιο κειμένου"
 
-msgid "Not now"
-msgstr "Όχι τώρα"
-
 msgid "Not saved"
 msgstr "Μη αποθηκευμένο"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Παράγραφος πάνω"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Σύμβολο κατοχυρωμένου εμπορικού σήματ�
 msgid "Regular expressions"
 msgstr "Κανονικές εκφράσεις"
 
-msgid "Reject"
-msgstr "Απόρριψη"
-
 msgid "Reject All Changes"
 msgstr "Απόρριψη όλων των αλλαγών"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Αντικατάσταση κειμένου εγγράφου"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Επιλεγμένο κείμενο"
 
 msgid "Selection Pane"
 msgstr "Παράθυρο επιλογής"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr ""
@@ -8540,6 +8537,9 @@ msgstr "Παράθυρο στυλ"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Στυλ:"
 
@@ -8772,6 +8772,9 @@ msgstr "Στυλ πίνακα"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11,00\" × 17,00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Κενά διαστήματα"
 msgid "Who the document properties name as author"
 msgstr "Ποιος αναφέρεται ως συγγραφέας στις ιδιότητες εγγράφου"
 
-msgid "Whole document"
-msgstr "Ολόκληρο το έγγραφο"
-
 msgid "Whole page"
 msgstr "Ολόκληρη σελίδα"
 
@@ -10188,6 +10191,9 @@ msgstr "Το {name} δεν βρέθηκε."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

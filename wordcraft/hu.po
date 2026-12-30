@@ -405,9 +405,6 @@ msgstr "Hozzáadott betűtípusok"
 msgid "Added {n} fonts"
 msgstr "{n} betűtípus hozzáadva"
 
-msgid "Address"
-msgstr "Cím"
-
 msgid "Address Block"
 msgstr "Címblokk"
 
@@ -765,9 +762,6 @@ msgstr "Ázsiai tipográfia"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Asszisztens"
 
 msgid "Assistant Suggestions"
 msgstr "Asszisztens javaslatai"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Nincs csatolva: kattints egy szövegdobozra"
 
-msgid "Not now"
-msgstr "Most nem"
-
 msgid "Not saved"
 msgstr "Nincs mentve"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Bekezdés fel"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Bejegyzett védjegy jele"
 msgid "Regular expressions"
 msgstr "Reguláris kifejezések"
 
-msgid "Reject"
-msgstr "Elutasítás"
-
 msgid "Reject All Changes"
 msgstr "Összes módosítás elutasítása"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Dokumentumszöveg cseréje"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Kijelölt szöveg"
 
 msgid "Selection Pane"
 msgstr "Kijelölés panel"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Félig átlátszó"
@@ -8540,6 +8537,9 @@ msgstr "Stílusok panel"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stílusok:"
 
@@ -8772,6 +8772,9 @@ msgstr "Táblázatstílusok"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Üres karakterek"
 msgid "Who the document properties name as author"
 msgstr "A dokumentum tulajdonságaiban megadott szerző"
 
-msgid "Whole document"
-msgstr "Teljes dokumentum"
-
 msgid "Whole page"
 msgstr "Teljes oldal"
 
@@ -10188,6 +10191,9 @@ msgstr "Nem található: {name}"
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

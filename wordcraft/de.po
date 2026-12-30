@@ -405,9 +405,6 @@ msgstr "Hinzugefügte Schriftarten"
 msgid "Added {n} fonts"
 msgstr "{n} Schriftarten hinzugefügt"
 
-msgid "Address"
-msgstr "Adresse"
-
 msgid "Address Block"
 msgstr "Adressblock"
 
@@ -765,9 +762,6 @@ msgstr "Asiatische Typografie"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Vorschläge des Assistenten"
@@ -5797,9 +5791,6 @@ msgstr "Nicht installiert — angezeigt als"
 msgid "Not linked: click a text box"
 msgstr "Nicht verknüpft: Klicken Sie auf ein Textfeld"
 
-msgid "Not now"
-msgstr "Jetzt nicht"
-
 msgid "Not saved"
 msgstr "Nicht gespeichert"
 
@@ -6373,6 +6364,9 @@ msgstr "Absatzwerkzeuge"
 
 msgid "Paragraph Up"
 msgstr "Absatz nach oben"
+
+msgid "Paragraph {n} changed"
+msgstr "Absatz {n} geändert"
 
 msgid "Paragraph\nTools"
 msgstr "Absatz-\nwerkzeuge"
@@ -6989,9 +6983,6 @@ msgstr "Zeichen für eingetragene Marke"
 msgid "Regular expressions"
 msgstr "Reguläre Ausdrücke"
 
-msgid "Reject"
-msgstr "Ablehnen"
-
 msgid "Reject All Changes"
 msgstr "Alle Änderungen ablehnen"
 
@@ -7153,6 +7144,9 @@ msgstr "Dokumenttext ersetzen"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Markierten Text ersetzen"
 
 msgid "Replace text as you type"
 msgstr "Text während der Eingabe ersetzen"
@@ -7744,6 +7738,9 @@ msgstr "Markierter Text"
 
 msgid "Selection Pane"
 msgstr "Auswahlbereich"
+
+msgid "Selection: {n} words"
+msgstr "Auswahl: {n} Wörter"
 
 msgid "Semitransparent"
 msgstr "Halbtransparent"
@@ -8540,6 +8537,9 @@ msgstr "Formatvorlagenbereich"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Formatvorlagen, Kopfzeilen, Fußzeilen, Kommentare oder Dokumenteinstellungen geändert"
+
 msgid "Styles:"
 msgstr "Formatvorlagen:"
 
@@ -8772,6 +8772,9 @@ msgstr "Tabellenformate"
 msgid "Table styles are edited from Table Design."
 msgstr "Tabellenformatvorlagen werden über Tabellenentwurf bearbeitet."
 
+msgid "Table {n} changed"
+msgstr "Tabelle {n} geändert"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8936,6 +8939,9 @@ msgstr "Diese Stelle ist nicht mehr im Dokument."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Der integrierte Assistent ist aus. Schalten Sie ihn ein und wählen Sie unter Datei › Optionen › Agenten eine Verbindung und ein Modell."
 
 msgid "The clipboard is empty."
 msgstr "Die Zwischenablage ist leer."
@@ -9840,9 +9846,6 @@ msgstr "Leerraum"
 msgid "Who the document properties name as author"
 msgstr "Wen die Dokumenteigenschaften als Autor nennen"
 
-msgid "Whole document"
-msgstr "Gesamtes Dokument"
-
 msgid "Whole page"
 msgstr "Ganze Seite"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} wurde nicht gefunden."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} Blöcke ab Block {p} durch {m} ersetzt"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "{n} weitere Änderungen im Text"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} Absätze oder Tabellen nach Block {p} hinzugefügt"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} Absätze oder Tabellen ab Block {p} entfernt"
 
 msgid "{n} pica"
 msgstr ""

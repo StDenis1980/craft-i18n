@@ -1039,9 +1039,6 @@ msgstr ""
 msgid "All tools"
 msgstr "সব সরঞ্জাম"
 
-msgid "Allow"
-msgstr "অনুমতি দিন"
-
 msgid "Allow Rich Text Formatting"
 msgstr "রিচ টেক্সট বিন্যাসের অনুমতি দিন"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "এই নথি সম্পর্কে জিজ্ঞাসা করুন"
 
@@ -1327,9 +1321,6 @@ msgstr ""
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "সর্বশেষ প্রকাশনা জানতে GitHub-এ অনুরোধ করে। স্বয়ংক্রিয়ভাবে কিছুই ডাউনলোড বা ইনস্টল হয় না।"
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "বিষয়বস্তুর সঙ্গে যুক্ত"
@@ -7439,9 +7430,6 @@ msgstr "কোনো LI (তালিকার আইটেম)-এর ভেত
 msgid "Not in order"
 msgstr "ক্রমে নেই"
 
-msgid "Not now"
-msgstr "এখন নয়"
-
 msgid "Not present"
 msgstr "উপস্থিত নেই"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "আগে একটি নথি খুলুন"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr ""
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "নিয়মিততা"
 
-msgid "Reject"
-msgstr ""
-
 msgid "Reject entire page"
 msgstr ""
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "এক পৃষ্ঠা ধারাবাহিক"
 
 msgid "Single word or phrase"
 msgstr "একটি শব্দ বা বাক্যাংশ"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr ""
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

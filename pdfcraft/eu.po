@@ -1039,9 +1039,6 @@ msgstr ""
 msgid "All tools"
 msgstr "Tresna guztiak"
 
-msgid "Allow"
-msgstr "Baimendu"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Baimendu testu aberastuaren formatua"
 
@@ -1286,9 +1283,6 @@ msgstr "Ilustrazioa"
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "Galdetu dokumentu honi buruz"
 
@@ -1327,9 +1321,6 @@ msgstr ""
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "GitHub-i azken argitalpena galdetzen dio. Ez da ezer automatikoki deskargatzen edo instalatzen."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "Edukiarekin lotua"
@@ -7439,9 +7430,6 @@ msgstr "ez dago LI batean (zerrenda-elementua)"
 msgid "Not in order"
 msgstr "Ordenatik kanpo"
 
-msgid "Not now"
-msgstr "Orain ez"
-
 msgid "Not present"
 msgstr "Ez dago"
 
@@ -7676,6 +7664,9 @@ msgstr "Web-helbideak (http, https) eta posta-helbideak soilik irekitzen dira, e
 
 msgid "Open a document first"
 msgstr "Ireki dokumentu bat lehenik"
+
+msgid "Open a document first."
+msgstr "Ireki lehenik dokumentu bat."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr ""
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Erregulartasuna"
 
-msgid "Reject"
-msgstr "Baztertu"
-
 msgid "Reject entire page"
 msgstr "Baztertu orri osoa"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Hautapena: karaktere {n}"
+msgstr[1] "Hautapena: {n} karaktere"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Paper-tamaina eta orientazioa inprimagailuaren kontrolagailutik hautatzen ditu. Paper-erretilurako, inprimatze-kalitaterako edo kontrolagailuaren beste balio lehenetsietarako, erabili Propietateak…"
 
@@ -11043,9 +11037,6 @@ msgstr "Orri bakar jarraitua"
 
 msgid "Single word or phrase"
 msgstr "Hitz edo esaldi bakarra"
-
-msgid "Skip"
-msgstr "Saltatu"
 
 msgid "Skip files that already have text"
 msgstr "Saltatu dagoeneko testua duten fitxategiak"
@@ -11758,6 +11749,9 @@ msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "Nabigatzailearen inprimatze-elkarrizketak erabakitzen ditu kopiak, aurrealde-atzealdeko inprimaketa eta kolorea."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "Laguntzaile integratua desaktibatuta dago. Aktibatu eta aukeratu konexio bat eta eredu bat Hobespenak › AA integrazioak atalean."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Motor integratua (Rust hutsa)"

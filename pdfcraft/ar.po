@@ -1039,9 +1039,6 @@ msgstr "كل الأذونات"
 msgid "All tools"
 msgstr "كل الأدوات"
 
-msgid "Allow"
-msgstr "السماح"
-
 msgid "Allow Rich Text Formatting"
 msgstr "السماح بتنسيق النص الغني"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "كما هو مصرّح به في ملف PDF"
 
-msgid "Ask"
-msgstr "اسأل"
-
 msgid "Ask about this document"
 msgstr "اسأل عن هذا المستند"
 
@@ -1327,9 +1321,6 @@ msgstr "جارٍ سؤال {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "يسأل GitHub عن أحدث إصدار. لا يُنزَّل أو يُثبَّت شيء تلقائيًا."
-
-msgid "Assistant"
-msgstr "المساعد"
 
 msgid "Associated with content"
 msgstr "مرتبط بمحتوى"
@@ -7455,9 +7446,6 @@ msgstr "ليس في LI (عنصر قائمة)"
 msgid "Not in order"
 msgstr "خارج الترتيب"
 
-msgid "Not now"
-msgstr "ليس الآن"
-
 msgid "Not present"
 msgstr "غير موجود"
 
@@ -7692,6 +7680,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "افتح مستندًا أولًا"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "افتح رسالة جديدة بدونه، وسيُظهر PdfCraft الملف {name} في مجلده لتتمكن من إرفاقه بنفسك."
@@ -9218,9 +9209,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "الانتظام"
 
-msgid "Reject"
-msgstr "رفض"
-
 msgid "Reject entire page"
 msgstr "رفض الصفحة بأكملها"
 
@@ -10484,6 +10472,16 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "يطبّق اختيار نتيجة هذا الاستعلام على البحث في المستند الهدف."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11059,9 +11057,6 @@ msgstr "صفحة واحدة متواصلة"
 
 msgid "Single word or phrase"
 msgstr "كلمة أو عبارة واحدة"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "تخطي الملفات التي تحتوي على نص بالفعل"
@@ -11773,6 +11768,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

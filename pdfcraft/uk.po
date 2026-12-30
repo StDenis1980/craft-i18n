@@ -1039,9 +1039,6 @@ msgstr "Усі дозволи"
 msgid "All tools"
 msgstr "Усі інструменти"
 
-msgid "Allow"
-msgstr "Дозволити"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Дозволити форматування тексту"
 
@@ -1286,9 +1283,6 @@ msgstr "Ілюстрація"
 msgid "As declared in the PDF"
 msgstr "Як зазначено в PDF"
 
-msgid "Ask"
-msgstr "Запитати"
-
 msgid "Ask about this document"
 msgstr "Запитати про цей документ"
 
@@ -1327,9 +1321,6 @@ msgstr "Запит до {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Запитує в GitHub найновіший випуск. Нічого не завантажується й не встановлюється автоматично."
-
-msgid "Assistant"
-msgstr "Асистент"
 
 msgid "Associated with content"
 msgstr "Пов’язаний із вмістом"
@@ -7443,9 +7434,6 @@ msgstr ""
 msgid "Not in order"
 msgstr "Поза порядком"
 
-msgid "Not now"
-msgstr "Не зараз"
-
 msgid "Not present"
 msgstr "Відсутнє"
 
@@ -7680,6 +7668,9 @@ msgstr "Відкриваються лише вебадреси (http, https) т�
 
 msgid "Open a document first"
 msgstr "Спочатку відкрийте документ"
+
+msgid "Open a document first."
+msgstr "Спершу відкрийте документ."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Відкрийте новий лист без файла, і PdfCraft покаже {name} у його теці, щоб ви вклали його самі."
@@ -9206,9 +9197,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Регулярність"
 
-msgid "Reject"
-msgstr "Відхилити"
-
 msgid "Reject entire page"
 msgstr "Відхилити всю сторінку"
 
@@ -10472,6 +10460,13 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Вибір результату застосовує цей запит до пошуку в цільовому документі."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Виділено: {n} символ"
+msgstr[1] "Виділено: {n} символи"
+msgstr[2] "Виділено: {n} символів"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Вибирає розмір і орієнтацію паперу з драйвера принтера. Для лотка, якості друку й інших типових параметрів драйвера скористайтеся пунктом Властивості…"
 
@@ -11047,9 +11042,6 @@ msgstr "Одна сторінка, безперервно"
 
 msgid "Single word or phrase"
 msgstr "Окреме слово або фраза"
-
-msgid "Skip"
-msgstr "Пропустити"
 
 msgid "Skip files that already have text"
 msgstr "Пропускати файли, що вже містять текст"
@@ -11762,6 +11754,9 @@ msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "Кількість копій, двосторонній друк і колір задає діалогове вікно друку браузера."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "Вбудований помічник вимкнено. Увімкніть його, виберіть підключення та модель у Налаштування › Інтеграції ШІ."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Вбудований рушій (чистий Rust)"

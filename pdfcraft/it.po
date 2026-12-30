@@ -1039,9 +1039,6 @@ msgstr "Tutte le autorizzazioni"
 msgid "All tools"
 msgstr "Tutti gli strumenti"
 
-msgid "Allow"
-msgstr "Consenti"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Consenti formattazione avanzata del testo"
 
@@ -1286,9 +1283,6 @@ msgstr "Grafica"
 msgid "As declared in the PDF"
 msgstr "Come dichiarato nel PDF"
 
-msgid "Ask"
-msgstr "Chiedi"
-
 msgid "Ask about this document"
 msgstr "Fai domande su questo documento"
 
@@ -1327,9 +1321,6 @@ msgstr "Richiesta a {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Chiede a GitHub qual è l'ultima versione. Nulla viene scaricato o installato automaticamente."
-
-msgid "Assistant"
-msgstr "Assistente"
 
 msgid "Associated with content"
 msgstr "Associato al contenuto"
@@ -7439,9 +7430,6 @@ msgstr "non in un LI (voce di elenco)"
 msgid "Not in order"
 msgstr "Fuori ordine"
 
-msgid "Not now"
-msgstr "Non ora"
-
 msgid "Not present"
 msgstr "Non presente"
 
@@ -7676,6 +7664,9 @@ msgstr "Si aprono solo gli indirizzi web (http, https) ed e-mail, e PdfCraft chi
 
 msgid "Open a document first"
 msgstr "Apri prima un documento"
+
+msgid "Open a document first."
+msgstr "Apri prima un documento."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Apri un nuovo messaggio senza il file e PdfCraft mostrerà {name} nella sua cartella, così potrai allegarlo tu."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Regolarità"
 
-msgid "Reject"
-msgstr "Rifiuta"
-
 msgid "Reject entire page"
 msgstr "Rifiuta l'intera pagina"
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Selezionando un risultato, questa query viene applicata a Trova nel documento di destinazione."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Selezione: {n} carattere"
+msgstr[1] "Selezione: {n} caratteri"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Seleziona formato carta e orientamento dal driver della stampante. Per vassoio, qualità di stampa o altri valori predefiniti del driver, usa Proprietà…"
 
@@ -11043,9 +11037,6 @@ msgstr "Pagina singola continua"
 
 msgid "Single word or phrase"
 msgstr "Singola parola o frase"
-
-msgid "Skip"
-msgstr "Salta"
 
 msgid "Skip files that already have text"
 msgstr "Salta i file che contengono già testo"
@@ -11758,6 +11749,9 @@ msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "La finestra di stampa del browser decide copie, stampa fronte/retro e colore."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "L'assistente integrato è disattivato. Attivalo e scegli una connessione e un modello in Preferenze › Integrazioni IA."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Il motore integrato (puro Rust)"

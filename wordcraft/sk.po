@@ -405,9 +405,6 @@ msgstr "Pridané písma"
 msgid "Added {n} fonts"
 msgstr "Pridaných písiem: {n}"
 
-msgid "Address"
-msgstr "Adresa"
-
 msgid "Address Block"
 msgstr "Blok adresy"
 
@@ -764,9 +761,6 @@ msgid "Asian Typography"
 msgstr "Ázijská typografia"
 
 msgid "Ask to open {app}"
-msgstr ""
-
-msgid "Assistant"
 msgstr ""
 
 msgid "Assistant Suggestions"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Neprepojené: kliknite na textové pole"
 
-msgid "Not now"
-msgstr ""
-
 msgid "Not saved"
 msgstr "Neuložené"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Odsek nahor"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Symbol registrovanej ochrannej známky"
 msgid "Regular expressions"
 msgstr "Regulárne výrazy"
 
-msgid "Reject"
-msgstr "Odmietnuť"
-
 msgid "Reject All Changes"
 msgstr "Odmietnuť všetky zmeny"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Nahradiť text dokumentu"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Vybraný text"
 
 msgid "Selection Pane"
 msgstr "Tabla výberu"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Polopriehľadné"
@@ -8540,6 +8537,9 @@ msgstr "Tabla štýlov"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Štýly:"
 
@@ -8772,6 +8772,9 @@ msgstr "Štýly tabuliek"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11,00\" × 17,00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Prázdne miesto"
 msgid "Who the document properties name as author"
 msgstr "Autor uvedený vo vlastnostiach dokumentu"
 
-msgid "Whole document"
-msgstr "Celý dokument"
-
 msgid "Whole page"
 msgstr "Celá strana"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} sa nenašiel."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

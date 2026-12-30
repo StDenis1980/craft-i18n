@@ -1039,9 +1039,6 @@ msgstr "Toate permisiunile"
 msgid "All tools"
 msgstr "Toate instrumentele"
 
-msgid "Allow"
-msgstr "Permitere"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Permite formatare de text îmbogățit"
 
@@ -1286,9 +1283,6 @@ msgstr "Ilustrație"
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "Întrebări despre acest document"
 
@@ -1327,9 +1321,6 @@ msgstr "Se interoghează {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Întreabă GitHub care este cea mai nouă versiune. Nimic nu se descarcă sau se instalează automat."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "Asociat cu conținut"
@@ -7443,9 +7434,6 @@ msgstr "nu se află într-un LI (element de listă)"
 msgid "Not in order"
 msgstr "Not in order"
 
-msgid "Not now"
-msgstr "Nu acum"
-
 msgid "Not present"
 msgstr "Absent"
 
@@ -7680,6 +7668,9 @@ msgstr "Se deschid doar adresele web (http, https) și de e-mail, iar PdfCraft �
 
 msgid "Open a document first"
 msgstr "Deschideți întâi un document"
+
+msgid "Open a document first."
+msgstr "Deschide mai întâi un document."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Deschideți un mesaj nou fără el, iar PdfCraft va afișa {name} în folderul său, ca să îl puteți atașa singur."
@@ -9206,9 +9197,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Regularitate"
 
-msgid "Reject"
-msgstr "Respingere"
-
 msgid "Reject entire page"
 msgstr "Respingere întreaga pagină"
 
@@ -10472,6 +10460,13 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Selecție: {n} caracter"
+msgstr[1] "Selecție: {n} caractere"
+msgstr[2] "Selecție: {n} de caractere"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Alege dimensiunea hârtiei și orientarea din driverul imprimantei. Pentru tava de hârtie, calitatea imprimării sau alte valori implicite ale driverului, folosiți Proprietăți…"
 
@@ -11047,9 +11042,6 @@ msgstr "O singură pagină, continuu"
 
 msgid "Single word or phrase"
 msgstr "Un singur cuvânt sau o expresie"
-
-msgid "Skip"
-msgstr "Omitere"
 
 msgid "Skip files that already have text"
 msgstr "Omitere fișiere care au deja text"
@@ -11762,6 +11754,9 @@ msgstr "Semnele de carte nu au limbă: documentul nu setează niciuna (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "Fereastra de imprimare a browserului decide numărul de copii, imprimarea față-verso și culoarea."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "Asistentul integrat este dezactivat. Activează-l și alege o conexiune și un model în Preferințe › Integrări IA."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Motorul integrat (Rust pur)"

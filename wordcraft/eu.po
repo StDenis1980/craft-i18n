@@ -405,9 +405,6 @@ msgstr "Gehitutako letra-tipoak"
 msgid "Added {n} fonts"
 msgstr "{n} letra-tipo gehitu dira"
 
-msgid "Address"
-msgstr "Helbidea"
-
 msgid "Address Block"
 msgstr "Helbide-blokea"
 
@@ -765,9 +762,6 @@ msgstr "Tipografia asiarra"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Laguntzailea"
 
 msgid "Assistant Suggestions"
 msgstr "Laguntzailearen iradokizunak"
@@ -5797,9 +5791,6 @@ msgstr "Instalatu gabe — honela erakusten da"
 msgid "Not linked: click a text box"
 msgstr "Estekatu gabe: egin klik testu-koadro batean"
 
-msgid "Not now"
-msgstr "Orain ez"
-
 msgid "Not saved"
 msgstr "Gorde gabe"
 
@@ -6373,6 +6364,9 @@ msgstr "Paragrafo-erremintak"
 
 msgid "Paragraph Up"
 msgstr "Paragrafoa gora"
+
+msgid "Paragraph {n} changed"
+msgstr "{n}. paragrafoa aldatu da"
 
 msgid "Paragraph\nTools"
 msgstr "Paragrafo\nerremintak"
@@ -6989,9 +6983,6 @@ msgstr "Marka erregistratuaren ikurra"
 msgid "Regular expressions"
 msgstr "Adierazpen erregularrak"
 
-msgid "Reject"
-msgstr "Baztertu"
-
 msgid "Reject All Changes"
 msgstr "Baztertu aldaketa guztiak"
 
@@ -7153,6 +7144,9 @@ msgstr "Ordeztu dokumentuaren testua"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Ordeztu hautatutako testua"
 
 msgid "Replace text as you type"
 msgstr "Ordeztu testua idatzi ahala"
@@ -7744,6 +7738,9 @@ msgstr "Hautatutako testua"
 
 msgid "Selection Pane"
 msgstr "Hautapen-panela"
+
+msgid "Selection: {n} words"
+msgstr "Hautapena: {n} hitz"
 
 msgid "Semitransparent"
 msgstr ""
@@ -8540,6 +8537,9 @@ msgstr "Estiloen panela"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Estiloak, goiburuak, oinak, iruzkinak edo dokumentuaren ezarpenak aldatu dira"
+
 msgid "Styles:"
 msgstr "Estiloak:"
 
@@ -8772,6 +8772,9 @@ msgstr "Taula-estiloak"
 msgid "Table styles are edited from Table Design."
 msgstr "Taula-estiloak Taularen diseinua atalean editatzen dira."
 
+msgid "Table {n} changed"
+msgstr "{n}. taula aldatu da"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloidea   11,00\" × 17,00\""
 
@@ -8936,6 +8939,9 @@ msgstr "Leku hori ez dago dokumentuan jada."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Laguntzaile integratua desaktibatuta dago. Aktibatu eta aukeratu konexio bat eta eredu bat Fitxategia › Aukerak › Agenteak atalean."
 
 msgid "The clipboard is empty."
 msgstr "Arbela hutsik dago."
@@ -9840,9 +9846,6 @@ msgstr "Zuriunea"
 msgid "Who the document properties name as author"
 msgstr "Dokumentuaren propietateek egile gisa izendatzen dutena"
 
-msgid "Whole document"
-msgstr "Dokumentu osoa"
-
 msgid "Whole page"
 msgstr "Orri osoa"
 
@@ -10188,6 +10191,9 @@ msgstr "Ez da {name} aurkitu."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{p}. blokeko {n} bloke {m} blokeekin ordeztu dira"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "{n} aldaketa gehiago testuan"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "{n} paragrafo edo taula gehitu dira {p}. blokearen ondoren"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "{n} paragrafo edo taula kendu dira {p}. bloketik"
 
 msgid "{n} pica"
 msgstr ""

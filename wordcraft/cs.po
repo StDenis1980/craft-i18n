@@ -405,9 +405,6 @@ msgstr "Přidaná písma"
 msgid "Added {n} fonts"
 msgstr "Přidaná písma: {n}"
 
-msgid "Address"
-msgstr "Adresa"
-
 msgid "Address Block"
 msgstr "Blok adresy"
 
@@ -765,9 +762,6 @@ msgstr "Asijská typografie"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Asistent"
 
 msgid "Assistant Suggestions"
 msgstr "Návrhy asistenta"
@@ -5797,9 +5791,6 @@ msgstr "Nenainstalováno — zobrazeno jako"
 msgid "Not linked: click a text box"
 msgstr "Nepropojeno: klikněte na textové pole"
 
-msgid "Not now"
-msgstr "Teď ne"
-
 msgid "Not saved"
 msgstr "Neuloženo"
 
@@ -6373,6 +6364,9 @@ msgstr "Nástroje odstavce"
 
 msgid "Paragraph Up"
 msgstr "O odstavec nahoru"
+
+msgid "Paragraph {n} changed"
+msgstr "Odstavec {n} změněn"
 
 msgid "Paragraph\nTools"
 msgstr "Nástroje\nodstavce"
@@ -6989,9 +6983,6 @@ msgstr "Symbol registrované ochranné známky"
 msgid "Regular expressions"
 msgstr "Regulární výrazy"
 
-msgid "Reject"
-msgstr "Odmítnout"
-
 msgid "Reject All Changes"
 msgstr "Odmítnout všechny změny"
 
@@ -7153,6 +7144,9 @@ msgstr "Nahradit text dokumentu"
 
 msgid "Replace Fonts"
 msgstr ""
+
+msgid "Replace selected text"
+msgstr "Nahradit vybraný text"
 
 msgid "Replace text as you type"
 msgstr "Nahrazovat text při psaní"
@@ -7744,6 +7738,9 @@ msgstr "Vybraný text"
 
 msgid "Selection Pane"
 msgstr "Podokno výběru"
+
+msgid "Selection: {n} words"
+msgstr "Výběr: {n} slov"
 
 msgid "Semitransparent"
 msgstr "Poloprůhledné"
@@ -8540,6 +8537,9 @@ msgstr "Podokno stylů"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Změněny styly, záhlaví, zápatí, komentáře nebo nastavení dokumentu"
+
 msgid "Styles:"
 msgstr "Styly:"
 
@@ -8772,6 +8772,9 @@ msgstr "Styly tabulek"
 msgid "Table styles are edited from Table Design."
 msgstr "Styly tabulky se upravují v Návrhu tabulky."
 
+msgid "Table {n} changed"
+msgstr "Tabulka {n} změněna"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8936,6 +8939,9 @@ msgstr "Toto místo už v dokumentu není."
 
 msgid "The app"
 msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Vestavěný asistent je vypnutý. Zapněte ho a vyberte připojení a model v části Soubor › Možnosti › Agenti."
 
 msgid "The clipboard is empty."
 msgstr "Schránka je prázdná."
@@ -9840,9 +9846,6 @@ msgstr "Mezery"
 msgid "Who the document properties name as author"
 msgstr "Autor uvedený ve vlastnostech dokumentu"
 
-msgid "Whole document"
-msgstr "Celý dokument"
-
 msgid "Whole page"
 msgstr "Celá stránka"
 
@@ -10188,6 +10191,9 @@ msgstr "Položka {name} nebyla nalezena."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} bloků od bloku {p} nahrazeno blokem {m}"
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,11 +10245,20 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr "Dalších změn v textu: {n}"
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
 msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "Odstavců nebo tabulek přidáno za blok {p}: {n}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "Odstavců nebo tabulek odebráno od bloku {p}: {n}"
 
 msgid "{n} pica"
 msgstr ""

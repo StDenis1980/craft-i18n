@@ -1039,9 +1039,6 @@ msgstr "Kaikki oikeudet"
 msgid "All tools"
 msgstr "Kaikki työkalut"
 
-msgid "Allow"
-msgstr "Salli"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Salli RTF-muotoilu"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr ""
 
-msgid "Ask"
-msgstr ""
-
 msgid "Ask about this document"
 msgstr "Kysy tästä asiakirjasta"
 
@@ -1327,9 +1321,6 @@ msgstr "Kysytään palvelimelta {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Kysyy uusinta julkaisua GitHubista. Mitään ei ladata tai asenneta automaattisesti."
-
-msgid "Assistant"
-msgstr ""
 
 msgid "Associated with content"
 msgstr "Liitetty sisältöön"
@@ -7439,9 +7430,6 @@ msgstr "ei ole LI-elementissä (luettelokohde)"
 msgid "Not in order"
 msgstr "Not in order"
 
-msgid "Not now"
-msgstr "Ei nyt"
-
 msgid "Not present"
 msgstr "Ei mukana"
 
@@ -7676,6 +7664,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Avaa ensin asiakirja"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Avaa uusi viesti ilman sitä, niin PdfCraft näyttää tiedoston {name} sen kansiossa, ja voit liittää sen itse."
@@ -9202,9 +9193,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Säännöllisyys"
 
-msgid "Reject"
-msgstr ""
-
 msgid "Reject entire page"
 msgstr ""
 
@@ -10468,6 +10456,12 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11043,9 +11037,6 @@ msgstr "Yksi sivu, jatkuva"
 
 msgid "Single word or phrase"
 msgstr "Yksittäinen sana tai lause"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr ""
@@ -11757,6 +11748,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Kirjanmerkeillä ei ole kieltä: asiakirja ei määritä sitä (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

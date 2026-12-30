@@ -405,9 +405,6 @@ msgstr "Додані шрифти"
 msgid "Added {n} fonts"
 msgstr "Додано шрифтів: {n}"
 
-msgid "Address"
-msgstr "Адреса"
-
 msgid "Address Block"
 msgstr "Блок адреси"
 
@@ -765,9 +762,6 @@ msgstr "Азійська типографіка"
 
 msgid "Ask to open {app}"
 msgstr "Запитувати перед відкриттям {app}"
-
-msgid "Assistant"
-msgstr "Помічник"
 
 msgid "Assistant Suggestions"
 msgstr "Підказки помічника"
@@ -5797,9 +5791,6 @@ msgstr "Не встановлено — показано як"
 msgid "Not linked: click a text box"
 msgstr "Не зв’язано: клацніть текстове поле"
 
-msgid "Not now"
-msgstr "Не зараз"
-
 msgid "Not saved"
 msgstr "Не збережено"
 
@@ -6373,6 +6364,9 @@ msgstr "Інструменти абзацу"
 
 msgid "Paragraph Up"
 msgstr "На абзац вгору"
+
+msgid "Paragraph {n} changed"
+msgstr "Абзац {n} змінено"
 
 msgid "Paragraph\nTools"
 msgstr "Інструменти\nабзацу"
@@ -6989,9 +6983,6 @@ msgstr "Знак зареєстрованої торгової марки"
 msgid "Regular expressions"
 msgstr "Регулярні вирази"
 
-msgid "Reject"
-msgstr "Відхилити"
-
 msgid "Reject All Changes"
 msgstr "Відхилити всі зміни"
 
@@ -7153,6 +7144,9 @@ msgstr "Замінити текст документа"
 
 msgid "Replace Fonts"
 msgstr "Замінити шрифти"
+
+msgid "Replace selected text"
+msgstr "Замінити виділений текст"
 
 msgid "Replace text as you type"
 msgstr "Замінювати текст під час введення"
@@ -7744,6 +7738,9 @@ msgstr "До виділеного тексту"
 
 msgid "Selection Pane"
 msgstr "Панель виділення"
+
+msgid "Selection: {n} words"
+msgstr "Виділення: {n} слів"
 
 msgid "Semitransparent"
 msgstr "Напівпрозоре"
@@ -8540,6 +8537,9 @@ msgstr "Панель стилів"
 msgid "Styles Pane Position"
 msgstr "Положення панелі стилів"
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr "Змінилися стилі, колонтитули, коментарі або параметри документа"
+
 msgid "Styles:"
 msgstr "Стилі:"
 
@@ -8772,6 +8772,9 @@ msgstr "Стилі таблиць"
 msgid "Table styles are edited from Table Design."
 msgstr "Стилі таблиць редагують на вкладці «Конструктор таблиць»."
 
+msgid "Table {n} changed"
+msgstr "Таблицю {n} змінено"
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8936,6 +8939,9 @@ msgstr "Цього місця в документі більше немає."
 
 msgid "The app"
 msgstr "Застосунок"
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
+msgstr "Вбудований помічник вимкнено. Увімкніть його та виберіть підключення й модель у Файл › Параметри › Агенти."
 
 msgid "The clipboard is empty."
 msgstr "Буфер обміну порожній."
@@ -9840,9 +9846,6 @@ msgstr "Пробіли"
 msgid "Who the document properties name as author"
 msgstr "Автор документа"
 
-msgid "Whole document"
-msgstr "Увесь документ"
-
 msgid "Whole page"
 msgstr "Уся сторінка"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} не знайдено."
 msgid "{name}, {folder}, {column} {date}"
 msgstr "{name}, {folder}, {column} {date}"
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr "{n} блоків від блока {p} замінено на {m}"
+
 msgid "{n} characters"
 msgstr "Символів: {n}"
 
@@ -10239,11 +10245,20 @@ msgstr "{n} хв"
 msgid "{n} mm"
 msgstr "{n} мм"
 
+msgid "{n} more changes in the text"
+msgstr "Ще змін у тексті: {n}"
+
 msgid "{n} ms"
 msgstr "{n} мс"
 
 msgid "{n} of {total}"
 msgstr "{n} з {total}"
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr "Абзаців або таблиць додано після блока {p}: {n}"
+
+msgid "{n} paragraphs or tables removed from block {p}"
+msgstr "Абзаців або таблиць вилучено з блока {p}: {n}"
 
 msgid "{n} pica"
 msgstr "{n} пік"

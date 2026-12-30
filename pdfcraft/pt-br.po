@@ -1056,9 +1056,6 @@ msgstr "Todas as permissões"
 msgid "All tools"
 msgstr "Todas as ferramentas"
 
-msgid "Allow"
-msgstr "Permitir"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Permitir formatação de rich text"
 
@@ -1304,9 +1301,6 @@ msgstr "Ilustração"
 msgid "As declared in the PDF"
 msgstr "Conforme declarado no PDF"
 
-msgid "Ask"
-msgstr "Perguntar"
-
 msgid "Ask about this document"
 msgstr "Perguntar sobre este documento"
 
@@ -1345,9 +1339,6 @@ msgstr "Consultando {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Consulta o GitHub para obter o lançamento mais recente. Nada é baixado ou instalado automaticamente."
-
-msgid "Assistant"
-msgstr "Assistente"
 
 msgid "Associated with content"
 msgstr "Associado ao conteúdo"
@@ -7478,9 +7469,6 @@ msgstr "fora de um LI (item de lista)"
 msgid "Not in order"
 msgstr "Fora da ordem"
 
-msgid "Not now"
-msgstr "Agora não"
-
 msgid "Not present"
 msgstr "Não presente"
 
@@ -7716,6 +7704,9 @@ msgstr "Só endereços da web (http, https) e de e-mail são abertos, e o PdfCra
 
 msgid "Open a document first"
 msgstr "Abra um documento primeiro"
+
+msgid "Open a document first."
+msgstr "Abra um documento primeiro."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Abra uma nova mensagem sem ele, e o PdfCraft mostrará {name} na pasta dele para que você o anexe."
@@ -9256,9 +9247,6 @@ msgstr "Resíduo de registro"
 msgid "Regularity"
 msgstr "Regularidade"
 
-msgid "Reject"
-msgstr "Rejeitar"
-
 msgid "Reject entire page"
 msgstr "Rejeitar a página inteira"
 
@@ -10523,6 +10511,12 @@ msgstr "Unidade selecionada"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Selecionar um resultado aplica esta consulta à busca do documento de destino."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Seleção: {n} caractere"
+msgstr[1] "Seleção: {n} caracteres"
+
 #, fuzzy
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Seleciona o tamanho e a orientação do papel no driver da impressora. Para a bandeja de papel, a qualidade de impressão ou outros padrões do driver, use Propriedades…"
@@ -11101,9 +11095,6 @@ msgstr "Página única contínua"
 
 msgid "Single word or phrase"
 msgstr "Palavra ou frase única"
-
-msgid "Skip"
-msgstr "Pular"
 
 msgid "Skip files that already have text"
 msgstr "Pular arquivos que já têm texto"
@@ -11817,6 +11808,9 @@ msgstr "Os marcadores não têm idioma: o documento não define nenhum (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "A caixa de diálogo de impressão do navegador decide as cópias, a impressão frente e verso e a cor."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "O assistente integrado está desativado. Ative-o e escolha uma conexão e um modelo em Preferências › Integrações de IA."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "O mecanismo integrado (Rust puro)"

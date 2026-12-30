@@ -405,9 +405,6 @@ msgstr "已新增的字型"
 msgid "Added {n} fonts"
 msgstr "已新增 {n} 個字型"
 
-msgid "Address"
-msgstr "地址"
-
 msgid "Address Block"
 msgstr "地址區塊"
 
@@ -765,9 +762,6 @@ msgstr "亞洲版式"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "助理"
 
 msgid "Assistant Suggestions"
 msgstr "助理建議"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "未連結：請按一下文字方塊"
 
-msgid "Not now"
-msgstr "以後再說"
-
 msgid "Not saved"
 msgstr "未儲存"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "上移一段"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "註冊商標符號"
 msgid "Regular expressions"
 msgstr "規則運算式"
 
-msgid "Reject"
-msgstr "拒絕"
-
 msgid "Reject All Changes"
 msgstr "拒絕所有變更"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "取代文件文字"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "選取的文字"
 
 msgid "Selection Pane"
 msgstr "選取窗格"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "半透明"
@@ -8540,6 +8537,9 @@ msgstr "樣式窗格"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "樣式："
 
@@ -8772,6 +8772,9 @@ msgstr "表格樣式"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "空白"
 msgid "Who the document properties name as author"
 msgstr "文件的作者"
 
-msgid "Whole document"
-msgstr "整份文件"
-
 msgid "Whole page"
 msgstr "整頁"
 
@@ -10188,6 +10191,9 @@ msgstr "找不到 {name}。"
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

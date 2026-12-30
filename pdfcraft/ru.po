@@ -1039,9 +1039,6 @@ msgstr "Все разрешения"
 msgid "All tools"
 msgstr "Все инструменты"
 
-msgid "Allow"
-msgstr "Разрешить"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Разрешить форматированный текст"
 
@@ -1286,9 +1283,6 @@ msgstr ""
 msgid "As declared in the PDF"
 msgstr "Как указано в PDF"
 
-msgid "Ask"
-msgstr "Спросить"
-
 msgid "Ask about this document"
 msgstr "Спросить об этом документе"
 
@@ -1327,9 +1321,6 @@ msgstr "Запрос к {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "Запрашивает у GitHub последний релиз. Ничего не скачивается и не устанавливается автоматически."
-
-msgid "Assistant"
-msgstr "Ассистент"
 
 msgid "Associated with content"
 msgstr "Связан с содержимым"
@@ -7443,9 +7434,6 @@ msgstr "не внутри LI (элемента списка)"
 msgid "Not in order"
 msgstr "Вне порядка"
 
-msgid "Not now"
-msgstr "Не сейчас"
-
 msgid "Not present"
 msgstr "Отсутствует"
 
@@ -7680,6 +7668,9 @@ msgstr ""
 
 msgid "Open a document first"
 msgstr "Сначала откройте документ"
+
+msgid "Open a document first."
+msgstr ""
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Откройте новое письмо без файла, и PdfCraft покажет {name} в его папке, чтобы вы прикрепили его сами."
@@ -9206,9 +9197,6 @@ msgstr "Остаточная ошибка привязки"
 msgid "Regularity"
 msgstr "Регулярность"
 
-msgid "Reject"
-msgstr "Отклонить"
-
 msgid "Reject entire page"
 msgstr "Отклонить всю страницу"
 
@@ -10472,6 +10460,13 @@ msgstr "Выбранная единица"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Выбор результата применяет этот запрос к поиску в целевом документе."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr ""
 
@@ -11047,9 +11042,6 @@ msgstr "Одна страница, непрерывная"
 
 msgid "Single word or phrase"
 msgstr "Одно слово или фраза"
-
-msgid "Skip"
-msgstr ""
 
 msgid "Skip files that already have text"
 msgstr "Пропускать файлы, в которых уже есть текст"
@@ -11761,6 +11753,9 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
 msgstr ""
 
 msgid "The built-in engine (pure Rust)"

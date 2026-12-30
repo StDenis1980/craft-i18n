@@ -405,9 +405,6 @@ msgstr "Dodati fontovi"
 msgid "Added {n} fonts"
 msgstr "Dodato fontova: {n}"
 
-msgid "Address"
-msgstr "Adresa"
-
 msgid "Address Block"
 msgstr "Blok adrese"
 
@@ -765,9 +762,6 @@ msgstr "Azijska tipografija"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Asistent"
 
 msgid "Assistant Suggestions"
 msgstr "Predlozi asistenta"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Nije povezano: kliknite polje za tekst"
 
-msgid "Not now"
-msgstr "Ne sada"
-
 msgid "Not saved"
 msgstr "Nije sačuvano"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Pasus nagore"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Znak registrovanog žiga"
 msgid "Regular expressions"
 msgstr "Regularni izrazi"
 
-msgid "Reject"
-msgstr "Odbij"
-
 msgid "Reject All Changes"
 msgstr "Odbij sve izmene"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Zameni tekst dokumenta"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Izabrani tekst"
 
 msgid "Selection Pane"
 msgstr "Okno izbora"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Polutransparentno"
@@ -8540,6 +8537,9 @@ msgstr "Okno stilova"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Stilovi:"
 
@@ -8772,6 +8772,9 @@ msgstr "Stilovi tabele"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr ""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Razmaci"
 msgid "Who the document properties name as author"
 msgstr "Autor dokumenta"
 
-msgid "Whole document"
-msgstr "Ceo dokument"
-
 msgid "Whole page"
 msgstr "Cela strana"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} nije pronađen."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

@@ -405,9 +405,6 @@ msgstr "قلم‌های افزوده‌شده"
 msgid "Added {n} fonts"
 msgstr "{n} قلم افزوده شد"
 
-msgid "Address"
-msgstr "نشانی"
-
 msgid "Address Block"
 msgstr "بلوک نشانی"
 
@@ -764,9 +761,6 @@ msgid "Asian Typography"
 msgstr "حروف‌چینی آسیایی"
 
 msgid "Ask to open {app}"
-msgstr ""
-
-msgid "Assistant"
 msgstr ""
 
 msgid "Assistant Suggestions"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "پیوند نشده: روی یک جعبهٔ متن کلیک کنید"
 
-msgid "Not now"
-msgstr ""
-
 msgid "Not saved"
 msgstr "ذخیره نشده"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "پاراگراف بالا"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "نماد علامت ثبت"
 msgid "Regular expressions"
 msgstr "عبارت‌های باقاعده"
 
-msgid "Reject"
-msgstr "رد"
-
 msgid "Reject All Changes"
 msgstr "رد همهٔ تغییرات"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "جایگزینی متن سند"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "متن انتخاب‌شده"
 
 msgid "Selection Pane"
 msgstr "پنجرهٔ انتخاب"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "نیمه‌شفاف"
@@ -8540,6 +8537,9 @@ msgstr "پنجرهٔ سبک‌ها"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "سبک‌ها:"
 
@@ -8772,6 +8772,9 @@ msgstr "سبک‌های جدول"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   ۱۱٫۰۰\" × ۱۷٫۰۰\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "فضای خالی"
 msgid "Who the document properties name as author"
 msgstr "کسی که ویژگی‌های سند به‌عنوان نویسنده نام می‌برد"
 
-msgid "Whole document"
-msgstr "کل سند"
-
 msgid "Whole page"
 msgstr "کل صفحه"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} یافت نشد."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"

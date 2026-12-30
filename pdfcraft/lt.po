@@ -1039,9 +1039,6 @@ msgstr "Visi leidimai"
 msgid "All tools"
 msgstr "Visi įrankiai"
 
-msgid "Allow"
-msgstr "Leisti"
-
 msgid "Allow Rich Text Formatting"
 msgstr "Leisti raiškiojo teksto formatavimą"
 
@@ -1286,9 +1283,6 @@ msgstr "Iliustracija"
 msgid "As declared in the PDF"
 msgstr "Kaip nurodyta PDF faile"
 
-msgid "Ask"
-msgstr "Klausti"
-
 msgid "Ask about this document"
 msgstr "Klausti apie šį dokumentą"
 
@@ -1327,9 +1321,6 @@ msgstr "Klausiama {server}…"
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
 msgstr "„GitHub“ tikrinama, ar yra naujausia laida. Nieko automatiškai neatsisiunčiama ir neįdiegiama."
-
-msgid "Assistant"
-msgstr "Padėjėjas"
 
 msgid "Associated with content"
 msgstr "Susieta su turiniu"
@@ -7443,9 +7434,6 @@ msgstr "nepriklauso LI (sąrašo elementui)"
 msgid "Not in order"
 msgstr "Ne tvarkoje"
 
-msgid "Not now"
-msgstr "Ne dabar"
-
 msgid "Not present"
 msgstr "Nėra"
 
@@ -7680,6 +7668,9 @@ msgstr "Atveriami tik žiniatinklio (http, https) ir el. pašto adresai, o PdfCr
 
 msgid "Open a document first"
 msgstr "Pirmiausia atverkite dokumentą"
+
+msgid "Open a document first."
+msgstr "Pirmiausia atidarykite dokumentą."
 
 msgid "Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself."
 msgstr "Atverkite naują laišką be jo, ir PdfCraft parodys {name} jo aplanke, kad galėtumėte pridėti patys."
@@ -9206,9 +9197,6 @@ msgstr ""
 msgid "Regularity"
 msgstr "Taisyklingumas"
 
-msgid "Reject"
-msgstr "Atmesti"
-
 msgid "Reject entire page"
 msgstr "Atmesti visą puslapį"
 
@@ -10472,6 +10460,13 @@ msgstr ""
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Pasirinkus rezultatą ši užklausa pritaikoma tikslinio dokumento paieškai."
 
+msgctxt "@plural"
+msgid "Selection: {n} character"
+msgid_plural "Selection: {n} characters"
+msgstr[0] "Pažymėtas {n} simbolis"
+msgstr[1] "Pažymėti {n} simboliai"
+msgstr[2] "Pažymėta {n} simbolių"
+
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
 msgstr "Pasirenka popieriaus dydį ir padėtį iš spausdintuvo tvarkyklės. Popieriaus dėklui, spausdinimo kokybei ar kitoms tvarkyklės numatytosioms reikšmėms naudokite Ypatybės…"
 
@@ -11047,9 +11042,6 @@ msgstr "Vienas puslapis, nepertraukiamas rodinys"
 
 msgid "Single word or phrase"
 msgstr "Vienas žodis ar frazė"
-
-msgid "Skip"
-msgstr "Praleisti"
 
 msgid "Skip files that already have text"
 msgstr "Praleisti failus, kuriuose jau yra teksto"
@@ -11762,6 +11754,9 @@ msgstr "Žymelės neturi kalbos: dokumente ji nenurodyta (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
 msgstr "Kopijas, dvipusį spausdinimą ir spalvą nustato naršyklės spausdinimo dialogas."
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in Preferences › AI Integrations."
+msgstr "Integruotas padėjėjas išjungtas. Įjunkite jį ir pasirinkite ryšį bei modelį skiltyje Nuostatos › DI integracijos."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "Integruotas variklis (gryna Rust)"

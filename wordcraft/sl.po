@@ -405,9 +405,6 @@ msgstr "Dodane pisave"
 msgid "Added {n} fonts"
 msgstr "Added {n} fonts"
 
-msgid "Address"
-msgstr "Naslov"
-
 msgid "Address Block"
 msgstr "Blok z naslovom"
 
@@ -765,9 +762,6 @@ msgstr "Azijska tipografija"
 
 msgid "Ask to open {app}"
 msgstr ""
-
-msgid "Assistant"
-msgstr "Pomočnik"
 
 msgid "Assistant Suggestions"
 msgstr "Predlogi Pomočnika"
@@ -5797,9 +5791,6 @@ msgstr ""
 msgid "Not linked: click a text box"
 msgstr "Ni povezano: kliknite polje z besedilom"
 
-msgid "Not now"
-msgstr "Ne zdaj"
-
 msgid "Not saved"
 msgstr "Ni shranjeno"
 
@@ -6373,6 +6364,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Odstavek navzgor"
+
+msgid "Paragraph {n} changed"
+msgstr ""
 
 msgid "Paragraph\nTools"
 msgstr ""
@@ -6989,9 +6983,6 @@ msgstr "Znak za registrirano znamko"
 msgid "Regular expressions"
 msgstr "Regularni izrazi"
 
-msgid "Reject"
-msgstr "Zavrni"
-
 msgid "Reject All Changes"
 msgstr "Zavrni vse spremembe"
 
@@ -7152,6 +7143,9 @@ msgid "Replace Document Text"
 msgstr "Zamenjaj besedilo dokumenta"
 
 msgid "Replace Fonts"
+msgstr ""
+
+msgid "Replace selected text"
 msgstr ""
 
 msgid "Replace text as you type"
@@ -7744,6 +7738,9 @@ msgstr "Selected text"
 
 msgid "Selection Pane"
 msgstr "Podokno za izbor"
+
+msgid "Selection: {n} words"
+msgstr ""
 
 msgid "Semitransparent"
 msgstr "Polprosojno"
@@ -8540,6 +8537,9 @@ msgstr "Podokno slogov"
 msgid "Styles Pane Position"
 msgstr ""
 
+msgid "Styles, headers, footers, comments or document settings changed"
+msgstr ""
+
 msgid "Styles:"
 msgstr "Slogi:"
 
@@ -8772,6 +8772,9 @@ msgstr "Slogi tabel"
 msgid "Table styles are edited from Table Design."
 msgstr ""
 
+msgid "Table {n} changed"
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11.00\" × 17.00\""
 
@@ -8935,6 +8938,9 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "The built-in assistant is off. Turn it on, choose a connection and a model in File › Options › Agents."
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9840,9 +9846,6 @@ msgstr "Prazen prostor"
 msgid "Who the document properties name as author"
 msgstr "Kdo je v lastnostih dokumenta naveden kot avtor"
 
-msgid "Whole document"
-msgstr "Cel dokument"
-
 msgid "Whole page"
 msgstr "Cela stran"
 
@@ -10188,6 +10191,9 @@ msgstr "{name} ni bilo mogoče najti."
 msgid "{name}, {folder}, {column} {date}"
 msgstr ""
 
+msgid "{n} blocks from block {p} replaced by {m}"
+msgstr ""
+
 msgid "{n} characters"
 msgstr ""
 
@@ -10239,10 +10245,19 @@ msgstr ""
 msgid "{n} mm"
 msgstr ""
 
+msgid "{n} more changes in the text"
+msgstr ""
+
 msgid "{n} ms"
 msgstr ""
 
 msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} paragraphs or tables added after block {p}"
+msgstr ""
+
+msgid "{n} paragraphs or tables removed from block {p}"
 msgstr ""
 
 msgid "{n} pica"
