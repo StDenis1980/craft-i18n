@@ -1308,3 +1308,102 @@ unit	{n} TiB	{n} ТіБ
 	The settings could not be saved: {error}	Не вдалося зберегти налаштування: {error}
 	Use it here	Призначити сюди
 	{key} already belongs to {action}.	{key} уже належить дії «{action}».
+	A key is saved for this connection.	Для цього підключення збережено ключ.
+	API key	Ключ API
+	Accept all	Прийняти все
+	Add a connection:	Додати підключення:
+	Address	Адреса
+	Allow	Дозволити
+	Allow this step?	Дозволити цей крок?
+	Apply small edits (spelling, formatting) without asking; Undo still reverts them	Вносити дрібні правки (правопис, форматування) без запиту; «Скасувати» усе одно їх відміняє
+	Ask	Запитати
+	Ask for changes to the open document from inside the program. Off until you turn it on.	Просити зміни у відкритому документі просто із застосунку. Вимкнено, доки ви не ввімкнете.
+	Ask the assistant	Запитайте помічника
+	Assistant	Помічник
+	Built-in assistant	Вбудований помічник
+	Changes the copy of the document	Змінює копію документа
+	Check connection	Перевірити підключення
+	Checking…	Перевіряю…
+	Cloud: {}	Хмара: {}
+	Connection: {}	Підключення: {}
+	Connections	Підключення
+	Ctrl+Enter. One undo step.	Ctrl+Enter. Один крок скасування.
+	Delete key	Видалити ключ
+	Failed: {}	Не вдалося: {}
+	Get the program	Отримати застосунок
+	Key deleted.	Ключ видалено.
+	Key saved in the system keychain.	Ключ збережено в системному сховищі ключів.
+	Lists the models and sends one short test message. No document text is sent.	Показує список моделей і надсилає одне коротке тестове повідомлення. Текст документа не надсилається.
+	Local: the text stays on this computer.	Локально: текст лишається на цьому комп’ютері.
+	Local: {}	Локально: {}
+	Monthly limit, in tokens (empty: no limit)	Місячний ліміт у токенах (порожньо: без ліміту)
+	Next change	Наступна зміна
+	No connection yet. Add one below: a local model keeps everything on this computer.	Підключень ще немає. Додайте одне нижче: локальна модель тримає все на цьому комп’ютері.
+	No key saved.	Ключ не збережено.
+	Not allowed in this program	Заборонено у цьому застосунку
+	Not checked yet whether this model can use the program's commands.	Ще не перевірено, чи може ця модель користуватися командами застосунку.
+	Not now	Не зараз
+	Paste the key	Вставте ключ
+	Permission withdrawn.	Дозвіл скасовано.
+	Proposed changes: {}	Запропоновані зміни: {}
+	Provider's data terms	Умови щодо даних постачальника
+	Reads or writes files on this computer	Читає або записує файли на цьому комп’ютері
+	Reads the document	Читає документ
+	Refine the proposal	Уточнити пропозицію
+	Refine…	Уточнити…
+	Reject	Відхилити
+	Remove this connection	Видалити це підключення
+	Remove {}	Видалити {}
+	Replaces the whole document copy	Замінює всю копію документа
+	Save key	Зберегти ключ
+	Saved. Type a new key to replace it.	Збережено. Введіть новий ключ, щоб замінити його.
+	Send text to {}?	Надіслати текст до {}?
+	Sent with the request:	Надіслано разом із запитом:
+	Skip	Пропустити
+	Skipped by you	Пропущено вами
+	Stopped at the step limit; what was done so far is kept.	Зупинено на ліміті кроків; те, що вже зроблено, збережено.
+	Stopped.	Зупинено.
+	The assistant answered.	Помічник відповів.
+	The assistant asks to allow a step.	Помічник просить дозволити крок.
+	The assistant proposes changes.	Помічник пропонує зміни.
+	The connection works.	Підключення працює.
+	The provider answered but lists no models. Type the model name.	Постачальник відповів, але не показав жодної моделі. Введіть назву моделі.
+	The text is sent to this provider.	Текст надсилається цьому постачальнику.
+	The text stays on this computer.	Текст лишається на цьому комп’ютері.
+	Thinking…	Думаю…
+	This model can only answer in text; it cannot change the document.	Ця модель відповідає лише текстом; вона не може змінювати документ.
+	This model can use the program's commands.	Ця модель може користуватися командами застосунку.
+	Turn on the built-in assistant	Увімкнути вбудованого помічника
+	Use a local model instead	Використати натомість локальну модель
+	Used this month: {} tokens	Використано цього місяця: {} токенів
+	Using: {}	Використовується: {}
+	What should I do? Enter to ask, Esc to close	Що зробити? Enter — запитати, Esc — закрити
+	Where to get a key	Де отримати ключ
+	Whole document	Увесь документ
+	Withdraw permission	Скасувати дозвіл
+	You	Ви
+	You allowed sending text to this provider.	Ви дозволили надсилати текст цьому постачальнику.
+	You will be asked before the first text is sent to this provider.	Перед першим надсиланням тексту цьому постачальнику вас запитають.
+	{} (in use)	{} (використовується)
+	{} added.	{} додано.
+	{} removed.	{} видалено.
+	Allow sending text to this provider first.	Спершу дозвольте надсилати текст цьому постачальнику.
+	Could not reach the provider.	Не вдалося зв’язатися з постачальником.
+	Could not save the assistant settings.	Не вдалося зберегти налаштування помічника.
+	The answer was cut off.	Відповідь обірвано.
+	The assistant is not set up yet.	Помічника ще не налаштовано.
+	The assistant reached its limit for this task.	Помічник досяг ліміту для цього завдання.
+	The document could not be prepared or changed.	Не вдалося підготувати або змінити документ.
+	The model declined this request.	Модель відхилила цей запит.
+	The provider asks to wait, or the account has no credit left.	Постачальник просить зачекати, або на рахунку закінчилися кошти.
+	The provider did not accept the API key.	Постачальник не прийняв ключ API.
+	The provider does not know this model or address.	Постачальник не знає цієї моделі або адреси.
+	The provider is unavailable right now.	Постачальник зараз недоступний.
+	The provider rejected the request.	Постачальник відхилив запит.
+	The provider's answer could not be read.	Відповідь постачальника не вдалося прочитати.
+	This connection needs an API key.	Для цього підключення потрібен ключ API.
+	This model cannot use the program's commands.	Ця модель не може користуватися командами застосунку.
+	Built-in assistant (experimental)	Вбудований помічник (експериментально)
+	The built-in assistant is not available in the web version.	Вбудований помічник недоступний у веб-версії.
+	Changes applied as one undo step.	Зміни застосовано одним кроком скасування.
+	Changes rejected.	Зміни відхилено.
