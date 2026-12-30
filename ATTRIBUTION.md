@@ -621,3 +621,6 @@ New rows in `common.tsv` (the shared craft-assist and craft-assist-ui texts), `p
 fifteen locales (uk, es, ca, ca-valencia, gl, eu, lt, it, fr, de, pl, pt-pt, pt-br, ro, cs): AI-translated with
 Claude Code from the plain English. Not reviewed by a native speaker. Where an app catalog already held a row with
 the same translation as a new `common.tsv` row, the app row was removed (the checker rejects the duplicate).
+## Tinta Partitura: repeat, double-click, intervals, stems and beams (2026-12-30)
+
+New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assistance (Claude); no native speaker has reviewed them.
