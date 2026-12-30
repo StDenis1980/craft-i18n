@@ -615,6 +615,6 @@ AI-translated with Claude Code from the plain English. Not reviewed by a native 
 
 New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assistance (Claude); no native speaker has reviewed them.
 
-## Tinta Partitura: repeat, double-click and intervals (2026-12-30)
+## Tinta Partitura: repeat, double-click, intervals, stems and beams (2026-12-30)
 
 New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assistance (Claude); no native speaker has reviewed them.
