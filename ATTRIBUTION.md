@@ -632,3 +632,7 @@ Two new rows in each `pdfcraft.tsv` of the fifteen locales (the experimental-ass
 ## Texto assistant: change summaries and tool titles (2026-12-31)
 
 Seventeen new rows in each `wordcraft.tsv` of the fifteen locales (wordcraft#157): AI-translated with Claude Code; not reviewed by a native speaker.
+
+## Tinta Partitura: the What's New window of Preview 6 (2026-12-31)
+
+AI-made translations (Claude) of the new strings in the 15 languages; not reviewed by native speakers.
