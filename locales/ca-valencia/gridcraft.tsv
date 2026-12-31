@@ -1,0 +1,27 @@
+# Valencià (ca-valencia) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	experimental	experimental
+	Formatting or workbook settings changed	S'ha canviat el format o la configuració del llibre
+	Not applied.	No s'ha aplicat.
+	not set up	sense configurar
+	Open options	Obri les opcions
+	Selection: {}	Selecció: {}
+	The assistant is off. Open the options to turn it on and choose a connection.	L'assistent està desactivat. Obriu les opcions per a activar-lo i triar una connexió.
+	This action is not available to the assistant.	Esta acció no està disponible per a l'assistent.
+	{sheet}: charts {from} → {to}	{sheet}: gràfics {from} → {to}
+	{sheet}: new sheet	{sheet}: full nou
+	{sheet}: sheet removed	{sheet}: full eliminat
+	{sheet}: tables {from} → {to}	{sheet}: taules {from} → {to}
+	{sheet}: {n} cell(s) changed ({range})	{sheet}: {n} cel·la/es canviada/es ({range})
+	{sheet}: {n} cell(s) changed ({range}), {m} recalculated	{sheet}: {n} cel·la/es canviada/es ({range}), {m} recalculada/es
+	{sheet}: {n} cell(s) recalculated	{sheet}: {n} cel·la/es recalculada/es

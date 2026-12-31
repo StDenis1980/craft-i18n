@@ -1,0 +1,27 @@
+# Română (ro) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	experimental	experimental
+	Formatting or workbook settings changed	Formatarea sau setările registrului au fost modificate
+	Not applied.	Neaplicat.
+	not set up	neconfigurat
+	Open options	Deschide opțiunile
+	Selection: {}	Selecție: {}
+	The assistant is off. Open the options to turn it on and choose a connection.	Asistentul este dezactivat. Deschideți opțiunile pentru a-l activa și a alege o conexiune.
+	This action is not available to the assistant.	Această acțiune nu este disponibilă pentru asistent.
+	{sheet}: charts {from} → {to}	{sheet}: diagrame {from} → {to}
+	{sheet}: new sheet	{sheet}: foaie nouă
+	{sheet}: sheet removed	{sheet}: foaie eliminată
+	{sheet}: tables {from} → {to}	{sheet}: tabele {from} → {to}
+	{sheet}: {n} cell(s) changed ({range})	{sheet}: {n} celulă/celule modificată/modificate ({range})
+	{sheet}: {n} cell(s) changed ({range}), {m} recalculated	{sheet}: {n} celulă/celule modificată/modificate ({range}), {m} recalculată/recalculate
+	{sheet}: {n} cell(s) recalculated	{sheet}: {n} celulă/celule recalculată/recalculate
