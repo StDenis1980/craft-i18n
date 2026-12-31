@@ -183,6 +183,12 @@ msgstr "Потрібне число від {low} до {high}. Вставлено
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Нумерована послідовність (рисунки, таблиці…)"
 
+msgid "A paragraph or table added after paragraph {p}"
+msgstr "Додано абзац або таблицю після абзацу {p}"
+
+msgid "A paragraph or table added at the start"
+msgstr "Додано абзац або таблицю на початку"
+
 msgid "A password is required to open this document."
 msgstr "Щоб відкрити цей документ, потрібен пароль."
 
@@ -2624,6 +2630,9 @@ msgstr "Шаблон документа:"
 msgid "Document Text"
 msgstr "Текст документа"
 
+msgid "Document text"
+msgstr "Текст документа"
+
 msgid "Document1"
 msgstr "Документ1"
 
@@ -4233,6 +4242,9 @@ msgstr "Вставити схему"
 msgid "Insert Endnote"
 msgstr "Вставити кінцеву виноску"
 
+msgid "Insert filled table"
+msgstr "Вставити заповнену таблицю"
+
 msgid "Insert Footnote"
 msgstr "Вставити виноску"
 
@@ -4337,6 +4349,9 @@ msgstr "Внутрішня вертикальна межа"
 
 msgid "Inside:"
 msgstr "Усередині:"
+
+msgid "Inspect document"
+msgstr "Переглянути документ"
 
 msgid "Inspect Styles at Selection"
 msgstr "Переглянути стилі у виділенні"
@@ -4953,6 +4968,9 @@ msgstr "Посилання…"
 
 msgid "Linux display server"
 msgstr "Дисплейний сервер Linux"
+
+msgid "List commands"
+msgstr "Показати команди"
 
 msgid "List Definition"
 msgstr "Визначення списку"
@@ -6353,6 +6371,12 @@ msgstr "Знак абзацу"
 msgid "Paragraph marks"
 msgstr "Знаки абзацу"
 
+msgid "Paragraph or table {p} removed"
+msgstr "Вилучено абзац або таблицю {p}"
+
+msgid "Paragraph or table {p} replaced by {m} paragraphs or tables"
+msgstr "Абзац або таблицю {p} замінено на абзаців або таблиць: {m}"
+
 msgid "Paragraph Settings"
 msgstr "Параметри абзацу"
 
@@ -6376,6 +6400,15 @@ msgstr "Інструменти\nабзацу"
 
 msgid "Paragraphs"
 msgstr "Абзаци"
+
+msgid "Paragraphs or tables {p} to {q} removed"
+msgstr "Вилучено абзаци або таблиці з {p} по {q}"
+
+msgid "Paragraphs or tables {p} to {q} replaced by one paragraph or table"
+msgstr "Абзаци або таблиці з {p} по {q} замінено одним абзацом або таблицею"
+
+msgid "Paragraphs or tables {p} to {q} replaced by {m} paragraphs or tables"
+msgstr "Абзаци або таблиці з {p} по {q} замінено на абзаців або таблиць: {m}"
 
 msgid "Paragraph…"
 msgstr "Абзац…"
@@ -7397,6 +7430,12 @@ msgstr "Правила"
 msgid "Run"
 msgstr "Виконати"
 
+msgid "Run a command"
+msgstr "Виконати команду"
+
+msgid "Run several commands"
+msgstr "Виконати кілька команд"
+
 msgid "Run-in"
 msgstr "Суцільний"
 
@@ -7710,6 +7749,9 @@ msgid "Select Table Cells by Clicking"
 msgstr "Виділити комірки таблиці клацанням"
 
 msgid "Select Text"
+msgstr "Виділити текст"
+
+msgid "Select text"
 msgstr "Виділити текст"
 
 msgid "Select Text with Similar Formatting"
@@ -9475,6 +9517,9 @@ msgstr "Ввести звичайний (нематематичний) текс�
 msgid "Type Text"
 msgstr "Ввести текст"
 
+msgid "Type text"
+msgstr "Ввести текст"
+
 msgid "Type the categories down the side and a column of values per series."
 msgstr "Введіть категорії збоку та стовпець значень для кожного ряду."
 
@@ -10259,6 +10304,12 @@ msgstr "{n} з {total}"
 
 msgid "{n} paragraphs or tables added after block {p}"
 msgstr "Абзаців або таблиць додано після блока {p}: {n}"
+
+msgid "{n} paragraphs or tables added after paragraph {p}"
+msgstr "Додано абзаців або таблиць після абзацу {p}: {n}"
+
+msgid "{n} paragraphs or tables added at the start"
+msgstr "Додано на початку абзаців або таблиць: {n}"
 
 msgid "{n} paragraphs or tables removed from block {p}"
 msgstr "Абзаців або таблиць вилучено з блока {p}: {n}"
