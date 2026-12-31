@@ -628,3 +628,7 @@ New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assi
 ## Built-in assistant: PDF settings note and search keywords (2026-12-30)
 
 Two new rows in each `pdfcraft.tsv` of the fifteen locales (the experimental-assistant warning and the settings search keywords): AI-translated with Claude Code; not reviewed by a native speaker. Product names (MCP, ArtCraft Launcher) are kept.
+
+## Texto assistant: change summaries and tool titles (2026-12-31)
+
+Seventeen new rows in each `wordcraft.tsv` of the fifteen locales (wordcraft#157): AI-translated with Claude Code; not reviewed by a native speaker.
