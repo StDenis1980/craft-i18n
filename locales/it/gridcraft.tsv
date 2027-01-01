@@ -1,0 +1,27 @@
+# Italiano (it) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	experimental	sperimentale
+	Formatting or workbook settings changed	Formattazione o impostazioni della cartella modificate
+	Not applied.	Non applicato.
+	not set up	non configurato
+	Open options	Apri le opzioni
+	Selection: {}	Selezione: {}
+	The assistant is off. Open the options to turn it on and choose a connection.	L'assistente è disattivato. Apri le opzioni per attivarlo e scegliere una connessione.
+	This action is not available to the assistant.	Questa azione non è disponibile per l'assistente.
+	{sheet}: charts {from} → {to}	{sheet}: grafici {from} → {to}
+	{sheet}: new sheet	{sheet}: nuovo foglio
+	{sheet}: sheet removed	{sheet}: foglio rimosso
+	{sheet}: tables {from} → {to}	{sheet}: tabelle {from} → {to}
+	{sheet}: {n} cell(s) changed ({range})	{sheet}: {n} cella/e modificata/e ({range})
+	{sheet}: {n} cell(s) changed ({range}), {m} recalculated	{sheet}: {n} cella/e modificata/e ({range}), {m} ricalcolata/e
+	{sheet}: {n} cell(s) recalculated	{sheet}: {n} cella/e ricalcolata/e

@@ -624,6 +624,11 @@ the same translation as a new `common.tsv` row, the app row was removed (the che
 ## Tinta Partitura: repeat, double-click, intervals, stems and beams (2026-12-30)
 
 New rows in the 15 `locales/*/tintapartitura.tsv` catalogs, written with AI assistance (Claude); no native speaker has reviewed them.
+## GridCraft: assistant strings for ten more locales (2026-12-31)
+
+New `locales/<locale>/gridcraft.tsv` catalogs for uk, ca, ca-valencia, gl, eu, it, pl, ro, lt and pt-pt, so GridCraft embeds these
+locales' shared catalogs (the built-in assistant's panel texts in `common.tsv`). Each holds fifteen rows (the assistant's own
+labels and its change descriptions), written with AI assistance (Claude); no native speaker has reviewed them.
 
 ## Built-in assistant: PDF settings note and search keywords (2026-12-30)
 

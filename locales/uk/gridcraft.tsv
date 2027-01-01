@@ -1,0 +1,27 @@
+# Українська (uk) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	experimental	експериментально
+	Formatting or workbook settings changed	Змінено форматування або параметри книги
+	Not applied.	Не застосовано.
+	not set up	не налаштовано
+	Open options	Відкрити параметри
+	Selection: {}	Виділення: {}
+	The assistant is off. Open the options to turn it on and choose a connection.	Помічник вимкнено. Відкрийте параметри, щоб увімкнути його та вибрати підключення.
+	This action is not available to the assistant.	Ця дія недоступна для помічника.
+	{sheet}: charts {from} → {to}	{sheet}: діаграми {from} → {to}
+	{sheet}: new sheet	{sheet}: новий аркуш
+	{sheet}: sheet removed	{sheet}: аркуш видалено
+	{sheet}: tables {from} → {to}	{sheet}: таблиці {from} → {to}
+	{sheet}: {n} cell(s) changed ({range})	{sheet}: змінено клітинок: {n} ({range})
+	{sheet}: {n} cell(s) changed ({range}), {m} recalculated	{sheet}: змінено клітинок: {n} ({range}), перераховано: {m}
+	{sheet}: {n} cell(s) recalculated	{sheet}: перераховано клітинок: {n}

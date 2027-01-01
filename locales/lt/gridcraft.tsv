@@ -1,0 +1,27 @@
+# Lietuvių (lt) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	experimental	eksperimentinis
+	Formatting or workbook settings changed	Pakeistas formatavimas arba darbaknygės nustatymai
+	Not applied.	Netaikyta.
+	not set up	nenustatyta
+	Open options	Atverti parinktis
+	Selection: {}	Žymėjimas: {}
+	The assistant is off. Open the options to turn it on and choose a connection.	Pagalbininkas išjungtas. Atidarykite parinktis, kad jį įjungtumėte ir pasirinktumėte ryšį.
+	This action is not available to the assistant.	Šis veiksmas pagalbininkui nepasiekiamas.
+	{sheet}: charts {from} → {to}	{sheet}: diagramos {from} → {to}
+	{sheet}: new sheet	{sheet}: naujas lapas
+	{sheet}: sheet removed	{sheet}: lapas pašalintas
+	{sheet}: tables {from} → {to}	{sheet}: lentelės {from} → {to}
+	{sheet}: {n} cell(s) changed ({range})	{sheet}: pakeista langelių: {n} ({range})
+	{sheet}: {n} cell(s) changed ({range}), {m} recalculated	{sheet}: pakeista langelių: {n} ({range}), perskaičiuota: {m}
+	{sheet}: {n} cell(s) recalculated	{sheet}: perskaičiuota langelių: {n}
